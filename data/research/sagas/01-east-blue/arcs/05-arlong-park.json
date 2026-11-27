@@ -216,6 +216,7 @@
     {
       "number": 31,
       "title": {
+        "es": "¡El peor hombre del East Blue! ¡Arlong, el pirata hombre-pez!",
         "en": "The Worst Man in the Eastern Seas! Fishman Pirate Arlong!",
         "ja": "東の海最悪の男！魚人海賊アーロン！"
       },
@@ -253,6 +254,7 @@
     {
       "number": 32,
       "title": {
+        "es": "¡La bruja de Cocoyashi! ¡La lugarteniente de Arlong!",
         "en": "Witch of Cocoyashi Village! Arlong's Female Leader!",
         "ja": "ココヤシ村の魔女！アーロンの女幹部"
       },
@@ -290,6 +292,7 @@
     {
       "number": 33,
       "title": {
+        "es": "¿¡Usopp ha muerto!? ¿Aún no ha desembarcado Luffy?",
         "en": "Usopp Dead?! When is Luffy Going to Make Landfall?!",
         "ja": "ウソップ死す？！ルフィ上陸はまだ？"
       },
@@ -323,6 +326,7 @@
     {
       "number": 34,
       "title": {
+        "es": "¡Todos reunidos! ¡Usopp cuenta la verdad sobre Nami!",
         "en": "Everyone's Gathered! Usopp Speaks the Truth About Nami!",
         "ja": "全員集結！ウソップが語るナミの真実"
       },
@@ -362,6 +366,7 @@
     {
       "number": 35,
       "title": {
+        "es": "¡Un pasado oculto! ¡Bell-mère, la guerrera!",
         "en": "Untold Past! Female Warrior Bellemere!",
         "ja": "秘められた過去！女戦士ベルメール！"
       },
@@ -396,6 +401,7 @@
     {
       "number": 36,
       "title": {
+        "es": "¡Sobrevive! ¡El vínculo entre Nami y su madre, Bell-mère!",
         "en": "Survive! Mother Bellemere and Nami's Bond!",
         "ja": "生き抜け！母ベルメールとナミの絆！"
       },
@@ -433,6 +439,7 @@
     {
       "number": 37,
       "title": {
+        "es": "¡Luffy se levanta! ¡El final de la promesa traicionada!",
         "en": "Luffy Rises! Result of the Broken Promise!",
         "ja": "ルフィ立つ！裏切られた約束の結末！"
       },
@@ -469,6 +476,7 @@
     {
       "number": 38,
       "title": {
+        "es": "¡Luffy en apuros! ¡Hombres-pez vs. Piratas de Luffy!",
         "en": "Luffy in Big Trouble! Fishmen vs. the Luffy Pirates!",
         "ja": "ルフィ大ピンチ！魚人VSルフィ海賊団"
       },
@@ -504,6 +512,7 @@
     {
       "number": 39,
       "title": {
+        "es": "¡Luffy, bajo el agua! ¡Zoro vs. Hatchan el pulpo!",
         "en": "Luffy Submerged! Zoro vs. Hatchan the Octopus!",
         "ja": "ルフィ水没！ゾロVSタコのはっちゃん"
       },
@@ -542,6 +551,7 @@
     {
       "number": 40,
       "title": {
+        "es": "¡Guerreros orgullosos! ¡Los feroces combates de Sanji y Usopp!",
         "en": "Proud Warriors! Sanji and Usopp's Fierce Battles!",
         "ja": "誇り高き戦士！激闘サンジとウソップ"
       },
@@ -577,6 +587,7 @@
     {
       "number": 41,
       "title": {
+        "es": "¡Luffy a toda potencia! ¡La decisión de Nami y el sombrero de paja!",
         "en": "Luffy at Full Power! Nami's Determination and the Straw Hat!",
         "ja": "ルフィ全開！ナミの決意と麦わら帽子"
       },
@@ -612,8 +623,9 @@
     {
       "number": 42,
       "title": {
+        "es": "¡Explosión! ¡El feroz ataque de Arlong desde el mar!",
         "en": "Explosion! Fishman Arlong's Fierce Assault From the Sea!",
-        "ja": "炸裂！魚人ア!）ロン海からの猛攻撃！"
+        "ja": "炸裂！魚人アーロン海からの猛攻撃！"
       },
       "summary": {
         "es": "Arlong demuestra su verdadero poder como hombre-pez, mostrando su fuerza sobrehumana y sus afilados dientes de tiburón en la batalla contra Luffy.",
@@ -645,6 +657,7 @@
     {
       "number": 43,
       "title": {
+        "es": "¡El fin del imperio de los hombres-pez! ¡Nami es mi compañera!",
         "en": "End of the Fishman Empire! Nami's My Friend!",
         "ja": "魚人帝国の終わり！ナミは俺の仲間だ！"
       },
@@ -683,6 +696,7 @@
     {
       "number": 44,
       "title": {
+        "es": "¡Una partida con sonrisas! ¡Adiós, Cocoyashi, mi pueblo!",
         "en": "Departure! Farewell to the Brave Cocoyashi Village!",
         "ja": "笑顔の旅立ち！さらば故郷ココヤシ村"
       },

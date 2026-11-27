@@ -167,6 +167,7 @@
     {
       "number": 9,
       "title": {
+        "es": "¿Un mentiroso justiciero? ¡El capitán Usopp!",
         "en": "The Honorable Liar? Captain Usopp!",
         "ja": "正義のうそつき?キャプテンウソップ"
       },
@@ -196,6 +197,7 @@
     {
       "number": 10,
       "title": {
+        "es": "¡El tipo más raro de la historia! ¡Jango el hipnotizador!",
         "en": "The Weirdest Guy Ever! Jango the Hypnotist!",
         "ja": "史上最強の変な奴！催眠術師ジャンゴ"
       },
@@ -226,6 +228,7 @@
     {
       "number": 11,
       "title": {
+        "es": "¡Destapad la conspiración! ¡El mayordomo pirata, el capitán Kuro!",
         "en": "Expose the Plot! Pirate Butler, Captain Kuro!",
         "ja": "陰謀を暴け！海賊執事キャプテンクロ"
       },
@@ -255,6 +258,7 @@
     {
       "number": 12,
       "title": {
+        "es": "¡Choque! ¡Gran batalla en la cuesta contra los Piratas del Gato Negro!",
         "en": "Clash with the Black Cat Pirates! The Great Battle on the Slope!",
         "ja": "激突！クロネコ海賊団坂道の大攻防！"
       },
@@ -285,6 +289,7 @@
     {
       "number": 13,
       "title": {
+        "es": "¡Un dúo temible! ¡Los hermanos Nyaban vs. Zoro!",
         "en": "The Terrifying Duo! Meowban Brothers vs. Zoro!",
         "ja": "恐怖の二人組！ニャーバン兄弟VSゾロ"
       },
@@ -315,6 +320,7 @@
     {
       "number": 14,
       "title": {
+        "es": "¡Luffy vuelve! ¡La resistencia desesperada de la señorita Kaya!",
         "en": "Luffy Back in Action! Miss Kaya's Desperate Resistance!",
         "ja": "ルフィ復活！カヤお嬢様の決死の抵抗"
       },
@@ -344,6 +350,7 @@
     {
       "number": 15,
       "title": {
+        "es": "¡Derrotad a Kuro! ¡La firme decisión de Usopp entre lágrimas!",
         "en": "Beat Kuro! Usopp the Man's Tearful Resolve!",
         "ja": "クロを倒せ！男ウソップ涙の決意！"
       },
@@ -375,6 +382,7 @@
     {
       "number": 16,
       "title": {
+        "es": "¡Proteged a Kaya! ¡La gran actuación de los Piratas de Usopp!",
         "en": "Protect Kaya! The Usopp Pirates' Great Efforts!",
         "ja": "カヤを守れ！ウソップ海賊団大活躍！"
       },
@@ -405,6 +413,7 @@
     {
       "number": 17,
       "title": {
+        "es": "¡Estalla la ira! ¡Kuro vs. Luffy, el desenlace!",
         "en": "Anger Explosion! Kuro vs. Luffy! How It Ends!",
         "ja": "怒り爆発！クロVSルフィ決着の行方！"
       },
@@ -435,7 +444,8 @@
     {
       "number": 18,
       "title": {
-        "en": "You're the Weird One! Jango vs. Usopp!",
+        "es": "¡Tú sí que eres un bicho raro! ¡Gaimon y sus extraños amigos!",
+        "en": "You're the Weird Creature! Gaimon and His Strange Friends!",
         "ja": "あんたが珍獣！ガイモンと奇妙な仲間"
       },
       "summary": {

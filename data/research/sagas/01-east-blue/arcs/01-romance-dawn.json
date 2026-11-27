@@ -76,6 +76,7 @@
     {
       "number": 1,
       "title": {
+        "es": "¡Soy Luffy! ¡El hombre que será el Rey de los Piratas!",
         "en": "I'm Luffy! The Man Who's Gonna Be King of the Pirates!",
         "ja": "俺はルフィ！海賊王になる男だ！"
       },
@@ -102,6 +103,7 @@
     {
       "number": 2,
       "title": {
+        "es": "¡Aparece el gran espadachín! ¡El cazador de piratas Roronoa Zoro!",
         "en": "Enter the Great Swordsman! Pirate Hunter Roronoa Zoro!",
         "ja": "大剣豪現る！海賊狩りロロノア・ゾロ"
       },
@@ -132,6 +134,7 @@
     {
       "number": 3,
       "title": {
+        "es": "¡Morgan vs. Luffy! ¿Quién es la bella joven misteriosa?",
         "en": "Morgan vs. Luffy! Who's This Beautiful Young Woman?",
         "ja": "モーガンVSルフィ！謎の美少女は誰？"
       },

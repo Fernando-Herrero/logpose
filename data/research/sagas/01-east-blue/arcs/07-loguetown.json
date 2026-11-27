@@ -62,6 +62,7 @@
     {
       "number": 45,
       "title": {
+        "es": "¡Recompensa! ¡El mundo conoce a Luffy Sombrero de Paja!",
         "en": "Bounty! Straw Hat Luffy Becomes Known to the World!",
         "ja": "賞金首！麦わらのルフィ世に知れ渡る"
       },
@@ -103,6 +104,7 @@
     {
       "number": 48,
       "title": {
+        "es": "¡La ciudad del principio y del fin! ¡Llegada a Loguetown!",
         "en": "The Town of the Beginning and the End! Landfall at Logue Town!",
         "ja": "始まりと終りの町・ローグタウン上陸"
       },
@@ -134,6 +136,7 @@
     {
       "number": 49,
       "title": {
+        "es": "¡Sandai Kitetsu y Yubashiri! ¡Las nuevas espadas de Zoro y la sargento mayor!",
         "en": "Kitetsu III and Yubashiri! Zoro's New Swords and the Woman Sergeant Major!",
         "ja": "三代鬼徹と雪走！ゾロの新刀と女曹長"
       },
@@ -165,6 +168,7 @@
     {
       "number": 50,
       "title": {
+        "es": "¡Usopp vs. Daddy el Padre! ¡Duelo a mediodía!",
         "en": "Usopp vs. Daddy the Father! Showdown at High Noon!",
         "ja": "ウソップVS子連れのダディ真昼の決闘"
       },
@@ -193,6 +197,7 @@
     {
       "number": 51,
       "title": {
+        "es": "¿Una batalla culinaria ardiente? ¡Sanji vs. la bella chef!",
         "en": "Fiery Cooking Battle? Sanji vs. the Beautiful Chef!",
         "ja": "炎の料理バトル?サンジVS美人シェフ"
       },
@@ -227,6 +232,7 @@
     {
       "number": 52,
       "title": {
+        "es": "¡La venganza de Buggy! ¡El hombre que sonríe en el patíbulo!",
         "en": "Buggy's Revenge! The Man Who Smiles On the Execution Platform!",
         "ja": "バギーのリベンジ！処刑台で笑う男！"
       },
@@ -263,6 +269,7 @@
     {
       "number": 53,
       "title": {
+        "es": "¡Empieza la leyenda! ¡Rumbo al Grand Line!",
         "en": "The Legend Has Started! Head for the Grand Line!",
         "ja": "伝説は始まった！目指せ偉大なる航路"
       },

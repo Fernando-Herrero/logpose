@@ -216,6 +216,7 @@
     {
       "number": 19,
       "title": {
+        "es": "¡El pasado del Santōryū! ¡La promesa de Zoro y Kuina!",
         "en": "The Three-Sword Style's Past! Zoro and Kuina's Vow!",
         "ja": "三刀流の過去！ゾロとくいなの誓い！"
       },
@@ -245,6 +246,7 @@
     {
       "number": 20,
       "title": {
+        "es": "¡Un cocinero famoso! ¡Sanji, del restaurante marino!",
         "en": "Famous Cook! Sanji of the Sea Restaurant!",
         "ja": "名物コック！海上レストランのサンジ"
       },
@@ -275,6 +277,7 @@
     {
       "number": 21,
       "title": {
+        "es": "¡Un cliente indeseado! ¡La comida de Sanji y la deuda de Gin!",
         "en": "Unwelcome Customer! Sanji's Food and Ghin's Debt!",
         "ja": "招かれざる客！サンジの飯とギンの恩"
       },
@@ -307,6 +310,7 @@
     {
       "number": 22,
       "title": {
+        "es": "¡La flota pirata más fuerte! ¡El almirante Don Krieg!",
         "en": "The Strongest Pirate Fleet! Commodore Don Krieg!",
         "ja": "最強の海賊艦隊！提督ドン・クリーク"
       },
@@ -339,6 +343,7 @@
     {
       "number": 23,
       "title": {
+        "es": "¡Proteged el Baratie! ¡El gran pirata Zeff Pierna Roja!",
         "en": "Protect Baratie! The Great Pirate, Red Foot Zeff!",
         "ja": "守れバラティエ！大海賊・赫足のゼフ"
       },
@@ -374,6 +379,7 @@
     {
       "number": 24,
       "title": {
+        "es": "¡Mihawk Ojo de Halcón! ¡El espadachín Zoro cae en el mar!",
         "en": "Hawk-Eye Mihawk! The Great Swordsman vs. Pirate Hunter Zoro!",
         "ja": "鷹の目のミホーク！剣豪ゾロ海に散る"
       },
@@ -410,7 +416,8 @@
     {
       "number": 25,
       "title": {
-        "en": "The Emerge of the Deadly Weapon! Zoro's New Special Attack!",
+        "es": "¡Estalla la patada letal! ¡Sanji vs. Pearl el Muro de Hierro!",
+        "en": "The Deadly Leg Attack Explodes! Sanji vs. Ironwall Pearl!",
         "ja": "必殺足技炸裂！サンジVS鉄壁のパール"
       },
       "summary": {
@@ -443,7 +450,8 @@
     {
       "number": 26,
       "title": {
-        "en": "Zoro's Vow to His Captain! I'll Never Lose Again!",
+        "es": "¡El sueño de Zeff y Sanji! ¡El mítico All Blue!",
+        "en": "Zeff and Sanji's Dream! The Illusory All Blue!",
         "ja": "ゼフとサンジの夢　幻のオールブルー"
       },
       "summary": {
@@ -474,6 +482,7 @@
     {
       "number": 27,
       "title": {
+        "es": "¡Un demonio frío y despiadado! ¡Gin, comandante en jefe de la flota pirata!",
         "en": "Cool-headed, Cold-hearted Demon! Pirate Fleet Chief Commander Ghin!",
         "ja": "冷徹非情の鬼人　海賊艦隊総隊長ギン"
       },
@@ -506,6 +515,7 @@
     {
       "number": 28,
       "title": {
+        "es": "¡No pienso morir! ¡Lucha feroz, Luffy vs. Krieg!",
         "en": "I Won't Die! Fierce Battle, Luffy vs. Krieg!",
         "ja": "死なねェよ!激闘ルフィVSクリーク!"
       },
@@ -536,6 +546,7 @@
     {
       "number": 29,
       "title": {
+        "es": "¡Desenlace de la lucha a muerte! ¡La lanza de la determinación!",
         "en": "The Conclusion of the Deadly Battle! A Spear of Blind Determination!",
         "ja": "死闘の決着！腹にくくった１本の槍！"
       },
@@ -572,6 +583,7 @@
     {
       "number": 30,
       "title": {
+        "es": "¡Zarpamos! ¡El cocinero del mar se une a Luffy!",
         "en": "Set Sail! The Seafaring Cook Sets off With Luffy!",
         "ja": "旅立ち！海のコックはルフィとともに"
       },

@@ -125,6 +125,7 @@
     {
       "number": 4,
       "title": {
+        "es": "¡El pasado de Luffy! ¡Aparece Shanks el Pelirrojo!",
         "en": "Luffy's Past! The Red-Haired Shanks Appears!",
         "ja": "ルフィの過去！赤髪のシャンクス登場"
       },
@@ -153,6 +154,7 @@
     {
       "number": 5,
       "title": {
+        "es": "¡Un poder misterioso y aterrador! ¡El capitán Buggy, el pirata payaso!",
         "en": "A Terrifying Mysterious Power! Captain Buggy, the Clown Pirate!",
         "ja": "恐怖　謎の力！海賊道化バギー船長！"
       },
@@ -181,6 +183,7 @@
     {
       "number": 6,
       "title": {
+        "es": "¡Situación desesperada! ¡Mohji el domador de fieras vs. Luffy!",
         "en": "Desperate Situation! Beast Tamer Mohji vs. Luffy!",
         "ja": "絶体絶命！猛獣使いモージＶＳルフィ！"
       },
@@ -211,6 +214,7 @@
     {
       "number": 7,
       "title": {
+        "es": "¡Un duelo feroz! ¡El espadachín Zoro vs. Cabaji el acróbata!",
         "en": "Epic Showdown! Swordsman Zoro vs. Acrobat Cabaji!",
         "ja": "壮絶決闘！剣豪ゾロＶＳ曲芸のカバジ！"
       },
@@ -242,6 +246,7 @@
     {
       "number": 8,
       "title": {
+        "es": "¿Quién ganará? ¡Duelo de poderes de las frutas del diablo!",
         "en": "Who's the Lucky One? The Devil Fruit Power Showdown!",
         "ja": "勝者はどっち？悪魔の実の能力対決！"
       },

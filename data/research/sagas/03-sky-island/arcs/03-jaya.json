@@ -25,8 +25,14 @@
     {
       "number": 144,
       "title": {
+        "es": "¡El Log robado! ¡Masira, el rey del salvamento!",
         "en": "The Log is Taken! Salvage King, Masira!",
         "ja": "奪われた記録！サルベージ王マシラ！"
+      },
+      "summary": {
+        "es": "El Log Pose de Nami apunta al cielo y del cielo cae un barco de hace 200 años con un mapa de Skypiea. Masira y su banda llegan a reflotarlo, hasta que una tortuga gigante se lo traga todo.",
+        "en": "Nami's Log Pose points to the sky, and a 200-year-old ship falls from above carrying a map of Skypiea. Masira's crew arrives to salvage it, until a giant sea turtle swallows the whole wreck.",
+        "ja": "ナミのログポースが空を指し、空から200年前の船が落ちてくる。中にはスカイピアの地図。マシラ一味が引き揚げを始めるが、巨大な海亀が船ごと飲み込む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -50,8 +56,14 @@
     {
       "number": 145,
       "title": {
+        "es": "¡Aparecen los monstruos! No te metas con los Piratas de Barbablanca",
         "en": "Monsters Appear! Don't Touch the Whitebeard Pirates",
         "ja": "怪物登場！白ひげ一味には手を出すな"
+      },
+      "summary": {
+        "es": "La tripulación decide ir a Jaya a buscar información sobre Skypiea. Mientras, Ace viaja en el barco de Buggy, que deja claro que no quiere líos con Barbablanca.",
+        "en": "The crew decides to head to Jaya for information on Skypiea. Meanwhile, Ace hitches a ride with Buggy, who makes clear he wants no trouble with Whitebeard.",
+        "ja": "一味は空島の情報を求めてジャヤへ。一方エースはバギーの船に乗り込み、バギーは白ひげとの衝突だけは避けたがる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -75,8 +87,14 @@
     {
       "number": 146,
       "title": {
+        "es": "¡Deja de soñar! ¡Mock Town, la ciudad de la burla!",
         "en": "Stop Dreaming! The City of Ridicule, Mock Town!",
         "ja": "夢を見るな！嘲りの街モックタウン！"
+      },
+      "summary": {
+        "es": "La ciudad principal de Jaya está llena de piratas que se pelean sin parar. Bellamy la Hiena se ríe de los sueños de Luffy y Zoro y les da una paliza, pero ellos no devuelven ni un golpe.",
+        "en": "Jaya's main town is full of notorious pirates brawling nonstop. Bellamy the Hyena mocks Luffy and Zoro's dreams and beats them up, but they don't throw a single punch back.",
+        "ja": "ジャヤの町は喧嘩ばかりの海賊であふれている。ハイエナのベラミーにルフィとゾロは夢を笑われ殴られるが、一切やり返さない。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -102,8 +120,14 @@
     {
       "number": 147,
       "title": {
+        "es": "¡Las alturas del pirata! El hombre que habla de sueños y el rey de la exploración submarina",
         "en": "The Pirate's Summit! The Man Who Talks of Dreams and the King of Underwater Exploration",
         "ja": "海賊の高み！夢を語る男と海底探索王"
+      },
+      "summary": {
+        "es": "Al salir del bar, Luffy, Zoro y Nami conocen a un desconocido que les asegura que la isla del cielo existe. Ya fuera de Mock Town, chocan con Shoujou, el hermano de Masira.",
+        "en": "Outside the bar, Luffy, Zoro and Nami meet a stranger who insists Sky Island exists. After leaving Mock Town, they clash with Shoujou, Masira's brother.",
+        "ja": "酒場の外でルフィ、ゾロ、ナミは空島は実在すると語る男に出会う。町を出た一味はマシラの兄弟ショウジョウとぶつかる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -129,8 +153,14 @@
     {
       "number": 148,
       "title": {
+        "es": "¡La familia de leyenda! «Noland el Mentiroso»",
         "en": "The Legendary Family! 'Liar Noland'",
         "ja": "伝説の一族！うそつきノーランド"
+      },
+      "summary": {
+        "es": "La tripulación conoce a Montblanc Cricket, descendiente de Noland, el «mentiroso» que habló de una ciudad de oro en Jaya. Puede que sepa llegar a Skypiea. Mihawk ve las nuevas recompensas de Luffy y Zoro.",
+        "en": "The crew meets Montblanc Cricket, descendant of Noland, the \"liar\" who spoke of a city of gold on Jaya. He may know the way to Skypiea. Mihawk sees Luffy and Zoro's new bounties.",
+        "ja": "一味はジャヤに黄金郷があると語った「うそつき」ノーランドの子孫、モンブラン・クリケットに会う。最後にミホークがルフィとゾロの新たな手配書を見る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -155,8 +185,14 @@
     {
       "number": 149,
       "title": {
+        "es": "¡Todo el timón a las nubes! ¡A por el South Bird!",
         "en": "Hard Turn to the Clouds! Find the Southbird!",
         "ja": "雲舵いっぱい！サウスバードを追え！"
+      },
+      "summary": {
+        "es": "Cricket explica que para llegar a Skypiea deben subir por el Knock Up Stream, una corriente vertical. Antes tienen que atrapar un South Bird, que les indicará dónde brotará.",
+        "en": "Cricket explains they must ride the Knock Up Stream, a dangerous vertical current, to reach Skypiea. First they need to catch a South Bird to point them to where it will erupt.",
+        "ja": "クリケットは空島へ行くには突き上げる海流に乗るしかないと語る。まずは噴出地点を示すサウスバードを捕まえなければならない。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -180,8 +216,14 @@
     {
       "number": 150,
       "title": {
+        "es": "¿Los sueños no se cumplen? ¡Bellamy vs. la Alianza Saruyama!",
         "en": "Dreams Don't Come True!? Bellamy vs. The Saruyama Alliance",
         "ja": "幻想は叶わない!?ベラミーVS猿山連合"
+      },
+      "summary": {
+        "es": "Mientras la tripulación busca un South Bird, Bellamy y su banda asaltan la casa de Cricket y le roban el oro de años de trabajo. Al verlo, Luffy vuelve solo a Mock Town a recuperarlo.",
+        "en": "While the crew hunts for a South Bird, Bellamy's crew raids Cricket's house and steals the gold he gathered over years. Seeing this, Luffy heads back to Mock Town alone to take it back.",
+        "ja": "サウスバード探しの間に、ベラミー一味がクリケットの家を襲い、長年集めた黄金を奪う。ルフィは一人モックタウンへ取り返しに向かう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -208,8 +250,14 @@
     {
       "number": 151,
       "title": {
+        "es": "¡El hombre de los 100 millones! El poder supremo del mundo y el pirata Barbanegra",
         "en": "The 100,000,000 Man! The World's Highest Authority and the Pirate Blackbeard",
         "ja": "一億の男！世界最高権力と海賊黒ひげ"
+      },
+      "summary": {
+        "es": "Luffy derrota a Bellamy de un puñetazo y recupera el oro de Cricket. Barbanegra pone en su punto de mira al capitán de 100 millones, y el Gobierno Mundial intenta evitar que se encuentren dos grandes poderes.",
+        "en": "Luffy knocks out Bellamy with one punch and gets Cricket's gold back. Blackbeard sets his sights on the 100-million captain, and the World Government tries to keep two great powers from meeting.",
+        "ja": "ルフィはベラミーを一撃で倒し、クリケットの黄金を取り戻す。黒ひげが一億の男に狙いを定め、世界政府は二大勢力の接触を防ごうと動く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -237,8 +285,14 @@
     {
       "number": 152,
       "title": {
+        "es": "¡El barco surca el cielo! ¡Subid al Knock Up Stream!",
         "en": "Sail into the Sky! Ride the Knock-Up Stream",
         "ja": "船は空をゆく！突き上げる海流に乗れ"
+      },
+      "summary": {
+        "es": "Masira y Shoujou preparan el Going Merry para volar y la tripulación sube montada en el Knock Up Stream rumbo a Skypiea.",
+        "en": "Masira and Shoujou refit the Going Merry for flight, and the crew rides the Knock Up Stream up toward Skypiea.",
+        "ja": "マシラとショウジョウがメリー号を空へ飛べるよう改造し、一味は突き上げる海流に乗ってスカイピアへ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -432,6 +486,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_144",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

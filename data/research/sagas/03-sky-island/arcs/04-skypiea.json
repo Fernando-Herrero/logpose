@@ -25,8 +25,14 @@
     {
       "number": 153,
       "title": {
+        "es": "¡Este es el mar del cielo! El Caballero del Cielo y la Puerta del Paraíso",
         "en": "This is the Sea of the Sky! The Knight of the Sky and Heaven's Gate",
         "ja": "ここは空の海！空の騎士と天国の門"
+      },
+      "summary": {
+        "es": "La tripulación llega a un mar sobre las nubes. Usopp casi cae al vacío y un guerrero misterioso los ataca, pero el Caballero del Cielo los salva. Al fin cruzan la puerta que lleva a Skypiea.",
+        "en": "The crew reaches a sea above the clouds. Usopp nearly falls off the sky, and a mysterious warrior attacks them until the Knight of the Sky saves them. At last they pass the gate to Skypiea.",
+        "ja": "雲の上の海に着いた一味。ウソップは落ちかけ、謎の戦士に襲われるが空の騎士に救われる。そして天国の門を越え、スカイピアへ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -52,8 +58,14 @@
     {
       "number": 154,
       "title": {
+        "es": "¡Skypiea, el país de Dios! Los ángeles de la playa de nubes",
         "en": "Godland Skypiea! The Angels of the Cloud Beach",
         "ja": "神の国スカイピア！雲の渚の天使たち"
+      },
+      "summary": {
+        "es": "En Skypiea los recibe Conis con su mascota, Su. Ella y su padre les cuentan cómo es la vida en la isla del cielo y cómo funcionan los Dials.",
+        "en": "In Skypiea, Conis and her pet Su welcome the crew. She and her father explain life in the sky and how the different Dials work.",
+        "ja": "スカイピアでコニスと相棒のスーが一味を迎える。コニスと父は空の暮らしと様々な貝(ダイアル)について語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -78,8 +90,14 @@
     {
       "number": 155,
       "title": {
+        "es": "¡La tierra sagrada prohibida! ¡La isla donde vive Dios y el Juicio del Cielo!",
         "en": "Sacred Ground! The Island Where God Resides and Heaven's Judgement!",
         "ja": "禁断の聖地！神の住む島と天の裁き！"
+      },
+      "summary": {
+        "es": "Nami descubre qué les pasa a quienes entran en el bosque sagrado. Mientras, la policía de Skypiea asalta al resto de la tripulación, dispuesta a aplicarles el Juicio del Cielo.",
+        "en": "Nami learns what happens to anyone who enters the sacred forest. Meanwhile, Skypiea's police assault the rest of the crew, ready to carry out Heaven's Judgment.",
+        "ja": "ナミは森に入った者の運命を知る。一方、風を待つ一味の前にスカイピアの警察が現れ、天の裁きを下そうとする。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -104,8 +122,14 @@
     {
       "number": 156,
       "title": {
+        "es": "¿Ya somos criminales? Los guardianes de la ley de Skypiea",
         "en": "Criminals Already!? Skypiea's Upholders of the Law",
         "ja": "早くも犯罪者！？スカイピアの法の番人"
+      },
+      "summary": {
+        "es": "Los Boinas Blancas vienen a detener a la tripulación por no pagar la entrada, pero Luffy y Nami los derrotan sin esfuerzo.",
+        "en": "The White Berets come to arrest the crew for not paying the entrance fee, but Luffy and Nami beat them easily.",
+        "ja": "入国料を払っていない一味を捕まえにホワイトベレー部隊が来るが、ルフィとナミがあっさり撃退する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -129,8 +153,14 @@
     {
       "number": 157,
       "title": {
+        "es": "¿Podrán escapar? ¡Las pruebas de Dios se ponen en marcha!",
         "en": "Can we Escape!? God's Ordeals are Set in Motion!",
         "ja": "脱出なるか！？動きはじめた神の試練！"
+      },
+      "summary": {
+        "es": "Al intentar huir de Skypiea, Robin, Chopper, Nami y Zoro acaban en el bosque, arrastrados por una gamba gigante al servicio de Dios.",
+        "en": "Trying to flee Skypiea, Robin, Chopper, Nami and Zoro are carried off to the forest by a huge shrimp, a servant of God.",
+        "ja": "スカイピアから逃げようとしたロビン、チョッパー、ナミ、ゾロは、神の使いの巨大エビに森へ運ばれる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -154,8 +184,14 @@
     {
       "number": 158,
       "title": {
+        "es": "¡La trampa de Lovely Street! Enel, el Dios todopoderoso",
         "en": "Trap on Lovely Street! Almighty God Enel",
         "ja": "ラブリー通りの罠！全能なる神エネル"
+      },
+      "summary": {
+        "es": "Conis lleva a Luffy, Usopp y Sanji a un barco para ir a Upper Yard, pero confiesa que es una trampa. Por haber enfadado a Dios, casi muere bajo el Juicio del Cielo.",
+        "en": "Conis takes Luffy, Usopp and Sanji to a boat bound for Upper Yard, but confesses it's a trap and is nearly killed by Heaven's Judgment for angering God.",
+        "ja": "コニスはルフィたちをアッパーヤードへ向かう舟へ案内するが、罠だと打ち明け、神の怒りで天の裁きを受けかける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -179,8 +215,14 @@
     {
       "number": 159,
       "title": {
+        "es": "¡Adelante, Karasumaru! ¡Rumbo al altar del sacrificio!",
         "en": "Go Forth, Little Crow! To the Sacrificial Altar",
         "ja": "すすめカラス丸！生贄の祭壇を目指せ"
+      },
+      "summary": {
+        "es": "Luffy, Usopp y Sanji entran en Upper Yard por un camino lleno de trampas hasta llegar a las puertas de las pruebas. Mientras, Robin, Zoro y Nami exploran y Chopper se queda solo guardando el barco.",
+        "en": "Luffy, Usopp and Sanji enter Upper Yard along a trap-filled route and reach the gates of the ordeals. Meanwhile, Robin, Zoro and Nami explore while Chopper guards the ship alone.",
+        "ja": "ルフィ、ウソップ、サンジは罠だらけの道を抜けて試練の門へ。ロビン、ゾロ、ナミは探索に出て、チョッパーは一人で船を守る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -203,8 +245,14 @@
     {
       "number": 160,
       "title": {
+        "es": "¡10 % de supervivencia! ¡Satori, el sacerdote del Mantra!",
         "en": "Survival Rate: 10%! Priest Satori with the Power of Mantra!",
         "ja": "生存率10%！心綱使いの神官サトリ"
+      },
+      "summary": {
+        "es": "Luffy, Sanji y Usopp eligen la puerta de la Prueba de las Bolas y allí se encuentran con el sacerdote Satori, que lee sus movimientos con el Mantra.",
+        "en": "Luffy, Sanji and Usopp choose the gate of the Ordeal of Balls, where they run into Priest Satori, who reads their moves with Mantra.",
+        "ja": "ルフィ、サンジ、ウソップは「玉の試練」の門を選び、心綱で動きを読む神官サトリと出会う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -228,8 +276,14 @@
     {
       "number": 161,
       "title": {
+        "es": "¡La amenaza de la Prueba de las Bolas! Lucha a muerte en el bosque perdido",
         "en": "Peril of the Ordeal of Balls! Fight to the Death in the Lost Forest",
         "ja": "「玉の試練」の脅威！迷いの森の死闘"
+      },
+      "summary": {
+        "es": "En lo profundo del bosque, Luffy, Sanji y Usopp deben vencer a Satori, que vigila la salida, para superar la Prueba de las Bolas. Mientras, Chopper se topa con otro rival duro.",
+        "en": "Deep in the forest, Luffy, Sanji and Usopp must beat Satori, who guards the exit, to clear the Ordeal of Balls. Meanwhile, Chopper runs into another strong foe.",
+        "ja": "森の奥で出口を守るサトリを倒さねば「玉の試練」は抜けられない。一方チョッパーも強敵と遭遇する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -253,8 +307,14 @@
     {
       "number": 162,
       "title": {
+        "es": "¡Chopper en peligro! ¡El antiguo Dios vs. el sacerdote Shura!",
         "en": "Chopper's in Danger! Former God vs. Priest Shura",
         "ja": "チョッパー危うし！元神VS神官シュラ"
+      },
+      "summary": {
+        "es": "Amenazado por el sacerdote Shura, Chopper toca el silbato para llamar a Gan Fall, pero Shura lo ataca y empieza a quemar el Going Merry con su lanza. Mientras, Zoro, Nami y Robin siguen explorando.",
+        "en": "Threatened by Priest Shura, Chopper blows the whistle to summon Gan Fall, but Shura attacks him and starts burning the Going Merry with his fire lance. Meanwhile, Zoro, Nami and Robin keep exploring.",
+        "ja": "神官シュラに脅されたチョッパーは笛でガン・フォールを呼ぶが、シュラは炎の槍でメリー号を焼き始める。ゾロたちは探索を続ける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -279,8 +339,14 @@
     {
       "number": 163,
       "title": {
+        "es": "¡Qué misterio! ¿La Prueba de la Cuerda y la prueba del amor?",
         "en": "Ever Mysterious! Ordeal of String and Ordeal of Love!?",
         "ja": "摩訶不思議！紐の試練と恋の試練！？"
+      },
+      "summary": {
+        "es": "Gan Fall pierde contra Shura, señor de la Prueba de la Cuerda, y Chopper queda malherido. Mientras, Luffy y Sanji derrotan por fin a Satori en el bosque.",
+        "en": "Gan Fall loses to Shura, master of the Ordeal of String, leaving Chopper badly hurt. Meanwhile, Luffy and Sanji finally defeat Satori in the forest.",
+        "ja": "紐の試練の神官シュラにガン・フォールが敗れ、チョッパーも深手を負う。一方ルフィとサンジはついにサトリを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -303,8 +369,14 @@
     {
       "number": 164,
       "title": {
+        "es": "¡Enciende la llama de Shandora! El guerrero Wyper",
         "en": "Light the Fire of Shandia! Wyper the Warrior",
         "ja": "シャンドラの灯を燈せ！戦士ワイパー"
+      },
+      "summary": {
+        "es": "Unos South Birds gigantes salvan a Chopper y le cuentan que Gan Fall era Dios. Nami, Zoro y Robin descubren que Upper Yard fue parte de Jaya, la que vio Noland. Mientras, los shandia atacan.",
+        "en": "Giant South Birds save Chopper and tell him Gan Fall was once God. Nami, Zoro and Robin realize Upper Yard was once part of Jaya, the land Noland saw. Meanwhile, the Shandia attack.",
+        "ja": "巨大なサウスバードに救われたチョッパーは、ガン・フォールが元神だと知る。ナミたちはアッパーヤードがノーランドの見たジャヤの一部だと気づき、シャンディアが攻め込む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -328,8 +400,14 @@
     {
       "number": 165,
       "title": {
+        "es": "¡Jaya, la ciudad de oro del cielo! ¡Rumbo al santuario de Dios!",
         "en": "Floating Land of Gold, Jaya! To God's Shrine!",
         "ja": "天空の黄金郷ジャヤ！目指せ神の社"
+      },
+      "summary": {
+        "es": "Empieza el ataque de los shandia a Upper Yard. La tripulación por fin se reúne y cada uno cuenta lo que le ha pasado. Chopper cura a Gan Fall y planean llevarse el oro de la isla.",
+        "en": "The Shandia assault on Upper Yard begins. The crew finally regroups and shares what happened. Chopper tends to Gan Fall, and they plan to take the island's gold.",
+        "ja": "シャンディアのアッパーヤード攻撃が始まる。ようやく合流した一味は互いの出来事を語り、チョッパーはガン・フォールを手当てし、島の黄金を狙う計画を立てる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -353,8 +431,14 @@
     {
       "number": 166,
       "title": {
+        "es": "¡Fiesta en vísperas del oro! ¡El anhelo de «Vearth»!",
         "en": "Eve of Gold Festival! Feelings Toward 'Vearth'!",
         "ja": "黄金前夜祭!「ヴァース」への想い!"
+      },
+      "summary": {
+        "es": "La tripulación calcula dónde puede estar la ciudad de oro y Gan Fall les cuenta más de la historia de Upper Yard. Los shandia se preparan para volver a la tierra que fue suya.",
+        "en": "The crew works out where the City of Gold might be, and Gan Fall tells them more about Upper Yard's history. The Shandia prepare to return and reclaim their homeland.",
+        "ja": "一味は黄金郷の場所を推理し、ガン・フォールはアッパーヤードの歴史を語る。シャンディアは故郷を取り戻すため再び戦う覚悟を固める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -379,8 +463,14 @@
     {
       "number": 167,
       "title": {
+        "es": "¡¡Aparece Dios Enel!! Alborada para los supervivientes",
         "en": "God Enel Appears!! Aubade to the Survivors",
         "ja": "神・エネル登場!! 生き残りへの夜明曲"
+      },
+      "summary": {
+        "es": "Enel quita los límites a sus sacerdotes. Usopp ve una sombra misteriosa reparando el barco y al día siguiente el Going Merry aparece como nuevo. Lo bajan del altar y ponen en marcha su plan.",
+        "en": "Enel lifts the limits on his priests. Usopp sees a mysterious figure repairing the ship, and by morning the Going Merry looks as good as new. They lower it from the altar and set their plan in motion.",
+        "ja": "エネルが神官たちの縛りを解く。ウソップは謎の影が船を直すのを目撃し、翌朝メリー号は元通りに。一味は船を祭壇から下ろし作戦を開始する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -404,8 +494,14 @@
     {
       "number": 168,
       "title": {
+        "es": "¡La serpiente enseña los colmillos! ¡Empieza por fin el Juego de Supervivencia!",
         "en": "The Python Strikes! The Survival Game Begins",
         "ja": "牙むく大蛇!遂に始まる生き残り合戦"
+      },
+      "summary": {
+        "es": "Una serpiente gigante separa a Luffy, Robin, Chopper y Zoro camino de las ruinas del sur. Gan Fall cuenta el origen de la guerra entre los shandia y la gente del cielo, y los guerreros shandia entran en Upper Yard.",
+        "en": "A giant python splits up Luffy, Robin, Chopper and Zoro on the way to the southern ruins. Gan Fall recounts the origin of the war between the Shandia and the sky people, as Shandia warriors move into Upper Yard.",
+        "ja": "南の遺跡へ向かうルフィ、ロビン、チョッパー、ゾロは大蛇に引き裂かれる。ガン・フォールはシャンディアと空の民の戦いの由来を語り、戦士たちが攻め込む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -430,8 +526,14 @@
     {
       "number": 169,
       "title": {
+        "es": "¡Reject a vida o muerte! La determinación de Wyper, el demonio de la guerra",
         "en": "The Life-Threatening Reject! War Demon Wyper's Resolve",
         "ja": "捨て身の排撃!『戦鬼』ワイパーの覚悟"
+      },
+      "summary": {
+        "es": "Wyper acaba con Shura y cuenta su objetivo a los shandia. Enel predice cuántos seguirán en pie al final del Juego de Supervivencia: solo 5 de los 81.",
+        "en": "Wyper takes out Shura and reveals his goal to the Shandia. Enel predicts how many will be left standing at the end of the survival game: only 5 of the 81.",
+        "ja": "ワイパーはシュラを倒し、シャンディアに目的を語る。エネルは生き残りは81人中わずか5人と予言する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -456,8 +558,14 @@
     {
       "number": 170,
       "title": {
+        "es": "¡Feroz batalla en el aire! ¡El pirata Zoro vs. el guerrero Braham!",
         "en": "Fierce Sky Battle! Pirate Zoro vs. Fighter Braham",
         "ja": "空中の激戦!海賊ゾロVS戦士ブラハム"
+      },
+      "summary": {
+        "es": "Zoro vence al guerrero shandia Braham con su técnica de una espada, el Cañón de 36 Libras. Luffy empieza a pelear con Wyper y Chopper llega a las ruinas. Mientras, Enel se presenta en el Going Merry y tumba a Sanji.",
+        "en": "Zoro defeats Shandia warrior Braham with his One Sword Style 36 Pound Cannon. Luffy begins his fight with Wyper and Chopper reaches the ruins. Meanwhile, Enel visits the Going Merry and knocks out Sanji.",
+        "ja": "ゾロは一刀流「三十六煩悩鳳」でシャンディアの戦士ブラハムを倒す。ルフィとワイパーの戦いが始まり、エネルはメリー号のサンジを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -481,8 +589,14 @@
     {
       "number": 171,
       "title": {
+        "es": "¡¡Ruge el Burn Bazooka!! Luffy vs. Wyper, el demonio de la guerra",
         "en": "Howling Burn Bazooka!! Luffy vs. War Demon Wyper",
         "ja": "唸る燃焼砲!! ルフィVS戦鬼ワイパー"
+      },
+      "summary": {
+        "es": "Luffy pelea con Wyper hasta caer a unas ruinas subterráneas. En el Going Merry, Enel revela que busca la ciudad de oro, derrota a Usopp y Sanji y deja a Hotori y Kotori, hermanos de Satori, para vengarlo.",
+        "en": "Luffy fights Wyper until he falls into underground ruins. On the Going Merry, Enel reveals he's after the City of Gold, takes out Usopp and Sanji, and leaves Satori's brothers Hotori and Kotori to avenge him.",
+        "ja": "ルフィはワイパーと戦ううち地下遺跡へ落ちる。メリー号ではエネルが黄金郷が狙いだと明かし、ウソップとサンジを倒して、サトリの弟ホトリとコトリを残す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -506,8 +620,14 @@
     {
       "number": 172,
       "title": {
+        "es": "¡La Prueba del Pantano! ¡¡Chopper vs. el sacerdote Gedatsu!!",
         "en": "Ordeal of Swamp! Chopper vs. Priest Gedatsu!!",
         "ja": "沼の試練! チョッパーVS神官ゲダツ!!"
+      },
+      "summary": {
+        "es": "Gedatsu ataca a Chopper, pero no es muy listo y Chopper acaba hundiéndolo en el pantano. Mientras, Conis y Pagaya salvan a Aisa de un tiburón del cielo.",
+        "en": "Gedatsu attacks Chopper but isn't very bright, and Chopper ends up sinking him into the swamp. Meanwhile, Conis and Pagaya save Aisa from a sky shark.",
+        "ja": "チョッパーを襲ったゲダツは抜けていて、チョッパーに沼へ沈められる。一方コニスとパガヤはアイサを空のサメから救う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -532,8 +652,14 @@
     {
       "number": 173,
       "title": {
+        "es": "¡Un poder invencible! Se revela la verdadera naturaleza de Enel",
         "en": "The Invincible Ability! Enel's True Nature Revealed",
         "ja": "無敵の能力！明かされるエネルの正体"
+      },
+      "summary": {
+        "es": "Enel entra en el Juego de Supervivencia y con su poder derrota a Kamakiri, a varios shandia y a sus propios soldados. Nami y Gan Fall vencen a Hotori y Kotori.",
+        "en": "Enel joins the survival game and uses his power to defeat Kamakiri, several Shandia and even his own Divine Soldiers. Nami and Gan Fall beat Hotori and Kotori.",
+        "ja": "エネル自らサバイバルゲームに参戦し、カマキリやシャンディア、配下の神兵までも倒す。ナミとガン・フォールはホトリとコトリを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -558,8 +684,14 @@
     {
       "number": 174,
       "title": {
+        "es": "¡La ciudad fantasma! ¡¡Las majestuosas ruinas de Shandora!!",
         "en": "The Vanished City! The Magnificent Ruins of Shandora!!",
         "ja": "幻の都！雄大なるシャンドラの遺跡！！"
+      },
+      "summary": {
+        "es": "Mientras explora las ruinas, Robin se enfrenta a Yama, el jefe de los soldados de Enel, y lo derrota. Después encuentra la ciudad legendaria: Shandora.",
+        "en": "While exploring the ruins, Robin is attacked by Yama, the Chief Enforcer, and defeats him. Then she discovers the legendary city of Shandora.",
+        "ja": "遺跡を探るロビンは神兵長ヤマに襲われるが撃退し、伝説の都シャンドラを見つける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -583,8 +715,14 @@
     {
       "number": 175,
       "title": {
+        "es": "¡¡0 % de supervivencia!! ¡Chopper vs. el sacerdote Ohm!",
         "en": "Chance of Survival: 0%!! Chopper vs. Priest Ohm",
         "ja": "生存率0%！！チョッパーVS神官オーム"
+      },
+      "summary": {
+        "es": "El sacerdote Ohm intenta matar a Chopper. Un South Bird se lleva a Zoro de paseo por el cielo, Luffy golpea a la serpiente Nola desde dentro y Wyper empieza a subir por el Giant Jack.",
+        "en": "Priest Ohm tries to kill Chopper. A South Bird takes Zoro on a ride through the sky, Luffy pummels the python Nola from inside, and Wyper begins climbing Giant Jack.",
+        "ja": "神官オームがチョッパーを殺そうとする。ゾロはサウスバードに空へ運ばれ、ルフィは大蛇ノラの腹の中で暴れ、ワイパーたちは巨大豆蔓を登り始める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -609,8 +747,14 @@
     {
       "number": 176,
       "title": {
+        "es": "¡¡Subid por el Giant Jack!! Lucha a muerte en las ruinas superiores",
         "en": "Climb Giant Jack!! Showdown in the Upper Ruins",
         "ja": "\"巨大豆蔓”を登れ！！上層遺跡の死闘"
+      },
+      "summary": {
+        "es": "En las ruinas superiores empieza la pelea entre Ohm, Zoro, Gan Fall y Wyper. Cuando llega Nami, la serpiente gigante se la traga junto a Gan Fall y Aisa.",
+        "en": "In the Upper Ruins, the fight between Ohm, Zoro, Gan Fall and Wyper begins. When Nami arrives, the giant python swallows her along with Gan Fall and Aisa.",
+        "ja": "上層遺跡でオーム、ゾロ、ガン・フォール、ワイパーの戦いが始まる。現れたナミは、ガン・フォールとアイサとともに大蛇に飲み込まれる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -635,8 +779,14 @@
     {
       "number": 177,
       "title": {
+        "es": "¡Lo mejor de la Prueba del Hierro! ¡¡Combate a muerte en la alambrada blanca!!",
         "en": "Ultimate Test of the Ordeal of Iron! The White-Barbed Death Match!!",
         "ja": "鉄の試練の真骨頂！白荊デスマッチ！！"
+      },
+      "summary": {
+        "es": "Ohm encierra la zona en una jaula de alambre de espino. Enel derriba a Laki, y Nami, Aisa y Gan Fall descubren que la serpiente se revuelve porque Luffy también está dentro.",
+        "en": "Ohm traps the area in a cage of barbed wire. Enel knocks out Laki, and Nami, Aisa and Gan Fall learn the python is thrashing because Luffy is inside it too.",
+        "ja": "オームは一帯を鉄の茨の檻で囲む。エネルはラキを倒し、ナミたちは大蛇が暴れるのは腹の中のルフィのせいだと知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -661,8 +811,14 @@
     {
       "number": 178,
       "title": {
+        "es": "¡Tajos desbordantes! ¡¡Zoro vs. el sacerdote Ohm!!",
         "en": "Gushing Blade Attack! Zoro vs. Priest Ohm!!",
         "ja": "ほとばしる斬撃！ゾロVS神官オーム！！"
+      },
+      "summary": {
+        "es": "Zoro derrota por fin a Ohm con su Cañón de 108 Libras. Mientras, Pagaya y Conis descubren el terrible objetivo de Enel: acabar con todos los habitantes del cielo.",
+        "en": "Zoro finally defeats Ohm with his 108 Pound Cannon. Meanwhile, Pagaya and Conis learn Enel's terrible goal: to wipe out everyone in the sky.",
+        "ja": "ゾロは百八煩悩鳳でついにオームを倒す。パガヤとコニスはエネルの恐ろしい目的を知る。空の民の抹殺だ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -687,8 +843,14 @@
     {
       "number": 179,
       "title": {
+        "es": "¡Se derrumban las ruinas superiores! ¡¡Quinteto hacia el final!!",
         "en": "The Upper Ruins Crumble! The Quintet Finale!!",
         "ja": "崩れゆく上層遺跡！終曲への五重奏！！"
+      },
+      "summary": {
+        "es": "Conis corre a Angel Island para avisar del plan de Enel. Enel aparece en las ruinas para dejar a los supervivientes lo más cerca posible de su predicción, y Nami y Gan Fall salen de la tripa de Nola.",
+        "en": "Conis rushes to Angel Island to warn everyone of Enel's plan. Enel appears at the ruins to bring the survivors as close to his prediction as he can, and Nami and Gan Fall escape Nola's belly.",
+        "ja": "コニスはエネルの計画を知らせにエンジェル島へ急ぐ。エネルは予言通りの人数に減らそうと遺跡に現れ、ナミとガン・フォールはノラの腹から脱出する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -713,8 +875,14 @@
     {
       "number": 180,
       "title": {
+        "es": "¡Duelo en las ruinas antiguas! ¡¡El objetivo de Dios Enel!!",
         "en": "Battle in the Ancient Ruins! God Enel's Desire!!",
         "ja": "古代遺跡の対決！神・エネルの目的！！"
+      },
+      "summary": {
+        "es": "Enel derriba a Gan Fall y luego a Robin, cuando intenta frenarlo. Zoro lo impresiona con su fuerza, pero no puede con él, y hace falta el arma secreta de Wyper para tumbarlo.",
+        "en": "Enel strikes down Gan Fall, then Robin when she tries to stop him. Zoro impresses him but is easily beaten, and it takes Wyper's secret weapon to bring Enel down.",
+        "ja": "エネルはガン・フォールを倒し、止めようとしたロビンも退ける。ゾロも敵わず、ワイパーの秘密兵器がエネルを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -741,8 +909,14 @@
     {
       "number": 181,
       "title": {
+        "es": "La ambición por la Tierra Infinita: ¡¡el arca Maxim!!",
         "en": "Ambitions of Fairy Vearth - The Ark, Maxim!!",
         "ja": "限りない大地への野望方舟マクシム！！"
+      },
+      "summary": {
+        "es": "Enel se reanima y derrota a Zoro y Wyper. Nami lo sigue hasta una cueva donde guarda su arca, la Maxim. Luffy sale por fin de la serpiente con Aisa y le pide que lo lleve hasta Enel.",
+        "en": "Enel revives and defeats Zoro and Wyper. Nami follows him to a cave holding his ark, the Maxim. Luffy finally escapes the python with Aisa and asks her to lead him to Enel.",
+        "ja": "よみがえったエネルがゾロとワイパーを倒す。ナミは方舟マクシムのある洞窟までついていく。大蛇から出たルフィは、アイサにエネルの居場所へ案内を頼む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -769,8 +943,14 @@
     {
       "number": 182,
       "title": {
+        "es": "¡Por fin chocan! ¡¡El pirata Luffy vs. Dios Enel!!",
         "en": "Finally Clashing! Pirate Luffy vs. God Enel!!",
         "ja": "遂に激突！海賊ルフィVS神・エネル！！"
+      },
+      "summary": {
+        "es": "Luffy se planta por fin ante Enel, que descubre que su rayo no le hace nada porque es de goma. Mientras, Conis avisa a la gente de Angel Island del peligro de quedarse.",
+        "en": "Luffy finally confronts Enel, who discovers his lightning can't hurt a rubber man. Meanwhile, Conis warns the people of Angel Island of the danger of staying.",
+        "ja": "ついにエネルと対峙したルフィ。ゴム人間には雷が効かないとエネルは知る。一方コニスはエンジェル島の人々に避難を呼びかける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -798,8 +978,14 @@
     {
       "number": 183,
       "title": {
+        "es": "¡La Maxim despega! ¡¡Deathpiea se pone en marcha!!",
         "en": "Maxim Rises! The Start of Deathpiea!!",
         "ja": "マクシム浮上！動き始めたデスピア！！"
+      },
+      "summary": {
+        "es": "Sigue la pelea entre Luffy y Enel, que pone en marcha la máquina que traerá la muerte a Skypiea: Deathpiea.",
+        "en": "Luffy and Enel's fight goes on as Enel starts the machine that will bring death to Skypiea: Deathpiea.",
+        "ja": "ルフィとエネルの戦いは続き、エネルはスカイピアに死をもたらす装置「デスピア」を動かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -825,8 +1011,14 @@
     {
       "number": 184,
       "title": {
+        "es": "¡Luffy cae! ¡¡El juicio de Dios y el deseo de Nami!!",
         "en": "Luffy's Fall! God's Judgement and Nami's Desire!!",
         "ja": "ルフィ落下！神の裁きとナミの望み！！"
+      },
+      "summary": {
+        "es": "Enel funde oro del barco y se lo pega a Luffy en el brazo en forma de bola. Luffy cae del arca con ella, y Nami se enfrenta a Enel mientras Sanji y Usopp intentan rescatarla.",
+        "en": "Enel melts gold from the ship into a ball stuck to Luffy's arm, and Luffy falls from the ark with it. Nami stands up to Enel while Sanji and Usopp try to rescue her.",
+        "ja": "エネルは船の黄金で球を作り、ルフィの腕に貼りつける。ルフィは方舟から落ち、ナミがエネルに立ち向かう中、サンジとウソップが救出に動く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -853,8 +1045,14 @@
     {
       "number": 185,
       "title": {
+        "es": "¡Dos despiertan! ¡¡Rescate en el frente del amor ardiente!!",
         "en": "Two People Awaken! A Rescue in Front of Burning Love!!",
         "ja": "目覚めた二人！燃える恋の救出前線！！"
+      },
+      "summary": {
+        "es": "Usopp y Sanji se separan para rescatar a Nami. Usopp llega primero y, muerto de miedo, falla; Sanji lo salva en el último segundo y se queda atrás para que los dos escapen.",
+        "en": "Usopp and Sanji split up to rescue Nami. Usopp gets there first and fails, terrified; Sanji saves him at the last second and stays behind so Usopp and Nami can escape.",
+        "ja": "ウソップとサンジは別れてナミ救出へ。先に着いたウソップは怯えつつ失敗し、間一髪サンジが救って二人を逃がすため残る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -881,8 +1079,14 @@
     {
       "number": 186,
       "title": {
+        "es": "Capriccio hacia la desesperación: ¡¡se acerca el fin de la isla del cielo!!",
         "en": "Capriccio to Destruction! The Impending Doom of Sky Island!!",
         "ja": "絶望への狂想曲迫り来る空島の消滅！！"
+      },
+      "summary": {
+        "es": "Usopp salta del arca con Sanji inconsciente y aterriza a salvo. Las nubes de tormenta de Enel bajan sobre la isla del cielo con la evacuación a medias.",
+        "en": "Usopp jumps off the ark carrying the unconscious Sanji and lands safely. Enel's thunderclouds descend on Sky Island while the evacuation is only half done.",
+        "ja": "ウソップは気を失ったサンジを抱えて方舟から飛び降りる。避難が半ばのまま、エネルの雷雲が空島に迫る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -910,8 +1114,14 @@
     {
       "number": 187,
       "title": {
+        "es": "¡Guiados por el sonido de una campana! La historia del gran guerrero y el explorador",
         "en": "Guidance from the Sound of a Bell! The Great Warrior and Tales of an Explorer",
         "ja": "鐘の音の導き！大戦士と探検家の物語"
+      },
+      "summary": {
+        "es": "Wyper recuerda la historia de Montblanc Noland y Calgara, el gran guerrero shandia, de hace 400 años, cuando Jaya aún estaba en el Mar Azul.",
+        "en": "Through Wyper's memories, the story of Montblanc Noland and Calgara, the great Shandia warrior, unfolds from 400 years ago, when Jaya was still in the Blue Sea.",
+        "ja": "ワイパーの回想で、400年前、まだ青海にあったジャヤでのノーランドと大戦士カルガラの物語が語られる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -941,8 +1151,14 @@
     {
       "number": 188,
       "title": {
+        "es": "¡Liberados de la maldición! ¡¡Las lágrimas del gran guerrero!!",
         "en": "Released from Disgrace! The Tears of the Great Warrior!!",
         "ja": "呪縛からの解放！大戦士が流した涙！！"
+      },
+      "summary": {
+        "es": "En el recuerdo, Noland y su tripulación conviven felices con Calgara y su pueblo, hasta que un día los aldeanos empiezan a odiar a sus nuevos amigos.",
+        "en": "In the flashback, Noland and his crew live happily alongside Calgara and the villagers, until one day the villagers turn against their new friends.",
+        "ja": "回想の中、ノーランド一行はカルガラや村人と楽しく過ごすが、ある日村人たちは新しい友を憎み始める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -972,8 +1188,14 @@
     {
       "number": 189,
       "title": {
+        "es": "¡Amigos para siempre! ¡¡La campana del juramento resuena en el océano!!",
         "en": "Eternal Friendship! The Bell of Oath Echoes Throughout the Giant Ocean!!",
         "ja": "永遠の親友！大海原に響く誓いの鐘！！"
+      },
+      "summary": {
+        "es": "Se descubre el motivo del odio: Noland taló una arboleda sagrada donde, según los aldeanos, viven sus antepasados. Aun así, Calgara jura volver a ver a Noland.",
+        "en": "The cause of the hatred comes out: Noland cut down a sacred grove the villagers believed housed their ancestors. Even so, Calgara vows to meet Noland again.",
+        "ja": "憎しみの理由が明かされる。ノーランドが祖先の宿る神聖な木々を切ったのだ。それでもカルガラはノーランドとの再会を誓う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1003,8 +1225,14 @@
     {
       "number": 190,
       "title": {
+        "es": "¡Desaparece Angel Island! ¡¡El terror del Raigo que desciende!!",
         "en": "The Destruction of Angel Island! Terror of the Descending Raigo!!",
         "ja": "エンジェル島消滅！雷迎降臨の恐怖！！"
+      },
+      "summary": {
+        "es": "Los ataques de Enel destruyen Angel Island. Luffy decide ir a tocar la campana de oro antes de que Enel se la lleve.",
+        "en": "Enel's attacks destroy Angel Island. Luffy decides to go ring the golden bell before Enel can take it away.",
+        "ja": "エネルの攻撃でエンジェル島が消滅する。ルフィはエネルに奪われる前に黄金の鐘を鳴らすと決める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1031,8 +1259,14 @@
     {
       "number": 191,
       "title": {
+        "es": "¡Tirad abajo el Giant Jack! La última esperanza de escapar",
         "en": "Chop Down Giant Jack! The Last Hope of Escaping",
         "ja": "巨大豆蔓を倒せ！脱出への最後の望み"
+      },
+      "summary": {
+        "es": "Nami encuentra la forma de llegar hasta Enel: talar el Giant Jack. Robin le cuenta a Wyper que un descendiente de Noland busca la ciudad de oro, y por eso Luffy quiere tocar la campana.",
+        "en": "Nami finds a way to reach Enel: cutting down Giant Jack. Robin tells Wyper that a descendant of Noland is searching for the City of Gold, which is why Luffy wants to ring the bell.",
+        "ja": "ナミは巨大豆蔓を倒してエネルへ届く方法を見つける。ロビンはワイパーに、ノーランドの子孫が黄金郷を探しているからルフィは鐘を鳴らしたいのだと語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1060,8 +1294,14 @@
     {
       "number": 192,
       "title": {
+        "es": "¡El milagro del país de Dios! La canción de la isla que llegó a los ángeles",
         "en": "The Miracle in God's Country! A Love Song Heard by Angels",
         "ja": "神の国の奇跡！天使に届いた島の歌声"
+      },
+      "summary": {
+        "es": "Luffy derrota por fin a Enel con el Gomu Gomu no Ougon Rifle y hace sonar la campana de oro, que se oye en todo el cielo.",
+        "en": "Luffy finally defeats Enel with Gomu Gomu no Ougon Rifle and rings the golden bell, which echoes across the sky.",
+        "ja": "ルフィはゴムゴムの黄金ライフルでついにエネルを倒し、黄金の鐘を空に響かせる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1088,8 +1328,14 @@
     {
       "number": 193,
       "title": {
+        "es": "¡Fin de la guerra! La orgullosa fantasía que resuena a lo lejos",
         "en": "The War Draws to a Close! Ringing Far and Wide, the Proud Fantasia",
         "ja": "戦いの終焉！遠く響く誇り高き幻想曲"
+      },
+      "summary": {
+        "es": "Termina la guerra de 400 años. Cricket, Masira y Shoujou oyen la campana y entienden que la ciudad de oro estaba en el cielo. Enel parte hacia la luna, y skypieanos y shandia lo celebran con una hoguera.",
+        "en": "The 400-year war comes to an end. Cricket and the Masira brothers hear the bell and realize the City of Gold was in the sky. Enel heads for the moon, and Skypieans and Shandia celebrate with a great bonfire.",
+        "ja": "400年の戦いが終わる。鐘の音を聞いたクリケットたちは黄金郷が空にあったと知る。エネルは月へ旅立ち、空の民は大きな焚き火で祝う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1117,8 +1363,14 @@
     {
       "number": 194,
       "title": {
+        "es": "¡Aquí llegué! Lo que tejen los Poneglyph",
         "en": "I Have Come Here! The Weaving of the Poneglyphs",
         "ja": "我ここに至る！歴史の本文が紡ぐもの"
+      },
+      "summary": {
+        "es": "Robin descifra el Poneglyph de la campana y encuentra un mensaje de Gol D. Roger, que estuvo en Skypiea. La tripulación se va con el oro de la tripa de Nola, sin saber que los shandia les regalaban un pilar de oro.",
+        "en": "Robin deciphers the bell's Poneglyph and finds a message left by Gol D. Roger, who once visited Skypiea. The crew leaves with gold found in Nola's belly, unaware the Shandia were offering them a golden pillar.",
+        "ja": "ロビンは鐘のポーネグリフを読み、空島を訪れたゴール・D・ロジャーの伝言を見つける。一味はノラの腹の黄金を手に、シャンディアが贈ろうとした黄金の柱に気づかず去る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1142,8 +1394,14 @@
     {
       "number": 195,
       "title": {
+        "es": "¡¡Rumbo al Mar Azul!! El último movimiento que tejen los sentimientos",
         "en": "Now Heading Towards the Blue Sea!! Memories of an Interwoven Finale",
         "ja": "いざ青海へ！！想いが織りなす最終楽章"
+      },
+      "summary": {
+        "es": "Con ayuda de Conis y Pagaya, el Going Merry baja de las nubes con un pulpo globo mientras la campana suena en señal de gratitud. Al tocar el mar, aterrizan en plena base de la Marina.",
+        "en": "With Conis and Pagaya's help, the Going Merry descends on an Octopus Balloon as the golden bell rings in thanks. When it touches down, it lands right inside a Marine base.",
+        "ja": "コニスとパガヤの助けで、メリー号はタコバルーンで青海へ降りる。感謝の鐘が鳴り響くが、着いた先は海軍の基地だった。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1471,6 +1729,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_153",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

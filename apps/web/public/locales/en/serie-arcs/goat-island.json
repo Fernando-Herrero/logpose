@@ -1,13 +1,16 @@
 {
   "episodes": {
     "136": {
-      "name": "Zenny of Goat Island and the Pirate Ship in the Mountains!"
+      "name": "Zenny of Goat Island and the Pirate Ship in the Mountains!",
+      "description": "After escaping several Marine ships, the crew lands on an uncharted island and meets an old man named Zenny. Chopper finds that his weak heart may leave him only three days to live."
     },
     "137": {
-      "name": "How's That for Profit? Money Lender Zenny's Ambition!"
+      "name": "How's That for Profit? Money Lender Zenny's Ambition!",
+      "description": "The crew helps Zenny so his last days are good ones, learning of his past as a moneylender and his dream of being a pirate. Zoro notices he has already outlived Chopper's estimate."
     },
     "138": {
-      "name": "Where the Island's Treasure Lies! Zenny Pirates Full Charge!"
+      "name": "Where the Island's Treasure Lies! Zenny Pirates Full Charge!",
+      "description": "Despite his age, Zenny decides to follow his dream and become a pirate. He helps the crew shake off the Marines, and they part ways."
     }
   },
   "events": {

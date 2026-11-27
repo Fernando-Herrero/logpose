@@ -1,133 +1,176 @@
 {
   "episodes": {
     "153": {
-      "name": "This is the Sea of the Sky! The Knight of the Sky and Heaven's Gate"
+      "name": "¡Este es el mar del cielo! El Caballero del Cielo y la Puerta del Paraíso",
+      "description": "La tripulación llega a un mar sobre las nubes. Usopp casi cae al vacío y un guerrero misterioso los ataca, pero el Caballero del Cielo los salva. Al fin cruzan la puerta que lleva a Skypiea."
     },
     "154": {
-      "name": "Godland Skypiea! The Angels of the Cloud Beach"
+      "name": "¡Skypiea, el país de Dios! Los ángeles de la playa de nubes",
+      "description": "En Skypiea los recibe Conis con su mascota, Su. Ella y su padre les cuentan cómo es la vida en la isla del cielo y cómo funcionan los Dials."
     },
     "155": {
-      "name": "Sacred Ground! The Island Where God Resides and Heaven's Judgement!"
+      "name": "¡La tierra sagrada prohibida! ¡La isla donde vive Dios y el Juicio del Cielo!",
+      "description": "Nami descubre qué les pasa a quienes entran en el bosque sagrado. Mientras, la policía de Skypiea asalta al resto de la tripulación, dispuesta a aplicarles el Juicio del Cielo."
     },
     "156": {
-      "name": "Criminals Already!? Skypiea's Upholders of the Law"
+      "name": "¿Ya somos criminales? Los guardianes de la ley de Skypiea",
+      "description": "Los Boinas Blancas vienen a detener a la tripulación por no pagar la entrada, pero Luffy y Nami los derrotan sin esfuerzo."
     },
     "157": {
-      "name": "Can we Escape!? God's Ordeals are Set in Motion!"
+      "name": "¿Podrán escapar? ¡Las pruebas de Dios se ponen en marcha!",
+      "description": "Al intentar huir de Skypiea, Robin, Chopper, Nami y Zoro acaban en el bosque, arrastrados por una gamba gigante al servicio de Dios."
     },
     "158": {
-      "name": "Trap on Lovely Street! Almighty God Enel"
+      "name": "¡La trampa de Lovely Street! Enel, el Dios todopoderoso",
+      "description": "Conis lleva a Luffy, Usopp y Sanji a un barco para ir a Upper Yard, pero confiesa que es una trampa. Por haber enfadado a Dios, casi muere bajo el Juicio del Cielo."
     },
     "159": {
-      "name": "Go Forth, Little Crow! To the Sacrificial Altar"
+      "name": "¡Adelante, Karasumaru! ¡Rumbo al altar del sacrificio!",
+      "description": "Luffy, Usopp y Sanji entran en Upper Yard por un camino lleno de trampas hasta llegar a las puertas de las pruebas. Mientras, Robin, Zoro y Nami exploran y Chopper se queda solo guardando el barco."
     },
     "160": {
-      "name": "Survival Rate: 10%! Priest Satori with the Power of Mantra!"
+      "name": "¡10 % de supervivencia! ¡Satori, el sacerdote del Mantra!",
+      "description": "Luffy, Sanji y Usopp eligen la puerta de la Prueba de las Bolas y allí se encuentran con el sacerdote Satori, que lee sus movimientos con el Mantra."
     },
     "161": {
-      "name": "Peril of the Ordeal of Balls! Fight to the Death in the Lost Forest"
+      "name": "¡La amenaza de la Prueba de las Bolas! Lucha a muerte en el bosque perdido",
+      "description": "En lo profundo del bosque, Luffy, Sanji y Usopp deben vencer a Satori, que vigila la salida, para superar la Prueba de las Bolas. Mientras, Chopper se topa con otro rival duro."
     },
     "162": {
-      "name": "Chopper's in Danger! Former God vs. Priest Shura"
+      "name": "¡Chopper en peligro! ¡El antiguo Dios vs. el sacerdote Shura!",
+      "description": "Amenazado por el sacerdote Shura, Chopper toca el silbato para llamar a Gan Fall, pero Shura lo ataca y empieza a quemar el Going Merry con su lanza. Mientras, Zoro, Nami y Robin siguen explorando."
     },
     "163": {
-      "name": "Ever Mysterious! Ordeal of String and Ordeal of Love!?"
+      "name": "¡Qué misterio! ¿La Prueba de la Cuerda y la prueba del amor?",
+      "description": "Gan Fall pierde contra Shura, señor de la Prueba de la Cuerda, y Chopper queda malherido. Mientras, Luffy y Sanji derrotan por fin a Satori en el bosque."
     },
     "164": {
-      "name": "Light the Fire of Shandia! Wyper the Warrior"
+      "name": "¡Enciende la llama de Shandora! El guerrero Wyper",
+      "description": "Unos South Birds gigantes salvan a Chopper y le cuentan que Gan Fall era Dios. Nami, Zoro y Robin descubren que Upper Yard fue parte de Jaya, la que vio Noland. Mientras, los shandia atacan."
     },
     "165": {
-      "name": "Floating Land of Gold, Jaya! To God's Shrine!"
+      "name": "¡Jaya, la ciudad de oro del cielo! ¡Rumbo al santuario de Dios!",
+      "description": "Empieza el ataque de los shandia a Upper Yard. La tripulación por fin se reúne y cada uno cuenta lo que le ha pasado. Chopper cura a Gan Fall y planean llevarse el oro de la isla."
     },
     "166": {
-      "name": "Eve of Gold Festival! Feelings Toward 'Vearth'!"
+      "name": "¡Fiesta en vísperas del oro! ¡El anhelo de «Vearth»!",
+      "description": "La tripulación calcula dónde puede estar la ciudad de oro y Gan Fall les cuenta más de la historia de Upper Yard. Los shandia se preparan para volver a la tierra que fue suya."
     },
     "167": {
-      "name": "God Enel Appears!! Aubade to the Survivors"
+      "name": "¡¡Aparece Dios Enel!! Alborada para los supervivientes",
+      "description": "Enel quita los límites a sus sacerdotes. Usopp ve una sombra misteriosa reparando el barco y al día siguiente el Going Merry aparece como nuevo. Lo bajan del altar y ponen en marcha su plan."
     },
     "168": {
-      "name": "The Python Strikes! The Survival Game Begins"
+      "name": "¡La serpiente enseña los colmillos! ¡Empieza por fin el Juego de Supervivencia!",
+      "description": "Una serpiente gigante separa a Luffy, Robin, Chopper y Zoro camino de las ruinas del sur. Gan Fall cuenta el origen de la guerra entre los shandia y la gente del cielo, y los guerreros shandia entran en Upper Yard."
     },
     "169": {
-      "name": "The Life-Threatening Reject! War Demon Wyper's Resolve"
+      "name": "¡Reject a vida o muerte! La determinación de Wyper, el demonio de la guerra",
+      "description": "Wyper acaba con Shura y cuenta su objetivo a los shandia. Enel predice cuántos seguirán en pie al final del Juego de Supervivencia: solo 5 de los 81."
     },
     "170": {
-      "name": "Fierce Sky Battle! Pirate Zoro vs. Fighter Braham"
+      "name": "¡Feroz batalla en el aire! ¡El pirata Zoro vs. el guerrero Braham!",
+      "description": "Zoro vence al guerrero shandia Braham con su técnica de una espada, el Cañón de 36 Libras. Luffy empieza a pelear con Wyper y Chopper llega a las ruinas. Mientras, Enel se presenta en el Going Merry y tumba a Sanji."
     },
     "171": {
-      "name": "Howling Burn Bazooka!! Luffy vs. War Demon Wyper"
+      "name": "¡¡Ruge el Burn Bazooka!! Luffy vs. Wyper, el demonio de la guerra",
+      "description": "Luffy pelea con Wyper hasta caer a unas ruinas subterráneas. En el Going Merry, Enel revela que busca la ciudad de oro, derrota a Usopp y Sanji y deja a Hotori y Kotori, hermanos de Satori, para vengarlo."
     },
     "172": {
-      "name": "Ordeal of Swamp! Chopper vs. Priest Gedatsu!!"
+      "name": "¡La Prueba del Pantano! ¡¡Chopper vs. el sacerdote Gedatsu!!",
+      "description": "Gedatsu ataca a Chopper, pero no es muy listo y Chopper acaba hundiéndolo en el pantano. Mientras, Conis y Pagaya salvan a Aisa de un tiburón del cielo."
     },
     "173": {
-      "name": "The Invincible Ability! Enel's True Nature Revealed"
+      "name": "¡Un poder invencible! Se revela la verdadera naturaleza de Enel",
+      "description": "Enel entra en el Juego de Supervivencia y con su poder derrota a Kamakiri, a varios shandia y a sus propios soldados. Nami y Gan Fall vencen a Hotori y Kotori."
     },
     "174": {
-      "name": "The Vanished City! The Magnificent Ruins of Shandora!!"
+      "name": "¡La ciudad fantasma! ¡¡Las majestuosas ruinas de Shandora!!",
+      "description": "Mientras explora las ruinas, Robin se enfrenta a Yama, el jefe de los soldados de Enel, y lo derrota. Después encuentra la ciudad legendaria: Shandora."
     },
     "175": {
-      "name": "Chance of Survival: 0%!! Chopper vs. Priest Ohm"
+      "name": "¡¡0 % de supervivencia!! ¡Chopper vs. el sacerdote Ohm!",
+      "description": "El sacerdote Ohm intenta matar a Chopper. Un South Bird se lleva a Zoro de paseo por el cielo, Luffy golpea a la serpiente Nola desde dentro y Wyper empieza a subir por el Giant Jack."
     },
     "176": {
-      "name": "Climb Giant Jack!! Showdown in the Upper Ruins"
+      "name": "¡¡Subid por el Giant Jack!! Lucha a muerte en las ruinas superiores",
+      "description": "En las ruinas superiores empieza la pelea entre Ohm, Zoro, Gan Fall y Wyper. Cuando llega Nami, la serpiente gigante se la traga junto a Gan Fall y Aisa."
     },
     "177": {
-      "name": "Ultimate Test of the Ordeal of Iron! The White-Barbed Death Match!!"
+      "name": "¡Lo mejor de la Prueba del Hierro! ¡¡Combate a muerte en la alambrada blanca!!",
+      "description": "Ohm encierra la zona en una jaula de alambre de espino. Enel derriba a Laki, y Nami, Aisa y Gan Fall descubren que la serpiente se revuelve porque Luffy también está dentro."
     },
     "178": {
-      "name": "Gushing Blade Attack! Zoro vs. Priest Ohm!!"
+      "name": "¡Tajos desbordantes! ¡¡Zoro vs. el sacerdote Ohm!!",
+      "description": "Zoro derrota por fin a Ohm con su Cañón de 108 Libras. Mientras, Pagaya y Conis descubren el terrible objetivo de Enel: acabar con todos los habitantes del cielo."
     },
     "179": {
-      "name": "The Upper Ruins Crumble! The Quintet Finale!!"
+      "name": "¡Se derrumban las ruinas superiores! ¡¡Quinteto hacia el final!!",
+      "description": "Conis corre a Angel Island para avisar del plan de Enel. Enel aparece en las ruinas para dejar a los supervivientes lo más cerca posible de su predicción, y Nami y Gan Fall salen de la tripa de Nola."
     },
     "180": {
-      "name": "Battle in the Ancient Ruins! God Enel's Desire!!"
+      "name": "¡Duelo en las ruinas antiguas! ¡¡El objetivo de Dios Enel!!",
+      "description": "Enel derriba a Gan Fall y luego a Robin, cuando intenta frenarlo. Zoro lo impresiona con su fuerza, pero no puede con él, y hace falta el arma secreta de Wyper para tumbarlo."
     },
     "181": {
-      "name": "Ambitions of Fairy Vearth - The Ark, Maxim!!"
+      "name": "La ambición por la Tierra Infinita: ¡¡el arca Maxim!!",
+      "description": "Enel se reanima y derrota a Zoro y Wyper. Nami lo sigue hasta una cueva donde guarda su arca, la Maxim. Luffy sale por fin de la serpiente con Aisa y le pide que lo lleve hasta Enel."
     },
     "182": {
-      "name": "Finally Clashing! Pirate Luffy vs. God Enel!!"
+      "name": "¡Por fin chocan! ¡¡El pirata Luffy vs. Dios Enel!!",
+      "description": "Luffy se planta por fin ante Enel, que descubre que su rayo no le hace nada porque es de goma. Mientras, Conis avisa a la gente de Angel Island del peligro de quedarse."
     },
     "183": {
-      "name": "Maxim Rises! The Start of Deathpiea!!"
+      "name": "¡La Maxim despega! ¡¡Deathpiea se pone en marcha!!",
+      "description": "Sigue la pelea entre Luffy y Enel, que pone en marcha la máquina que traerá la muerte a Skypiea: Deathpiea."
     },
     "184": {
-      "name": "Luffy's Fall! God's Judgement and Nami's Desire!!"
+      "name": "¡Luffy cae! ¡¡El juicio de Dios y el deseo de Nami!!",
+      "description": "Enel funde oro del barco y se lo pega a Luffy en el brazo en forma de bola. Luffy cae del arca con ella, y Nami se enfrenta a Enel mientras Sanji y Usopp intentan rescatarla."
     },
     "185": {
-      "name": "Two People Awaken! A Rescue in Front of Burning Love!!"
+      "name": "¡Dos despiertan! ¡¡Rescate en el frente del amor ardiente!!",
+      "description": "Usopp y Sanji se separan para rescatar a Nami. Usopp llega primero y, muerto de miedo, falla; Sanji lo salva en el último segundo y se queda atrás para que los dos escapen."
     },
     "186": {
-      "name": "Capriccio to Destruction! The Impending Doom of Sky Island!!"
+      "name": "Capriccio hacia la desesperación: ¡¡se acerca el fin de la isla del cielo!!",
+      "description": "Usopp salta del arca con Sanji inconsciente y aterriza a salvo. Las nubes de tormenta de Enel bajan sobre la isla del cielo con la evacuación a medias."
     },
     "187": {
-      "name": "Guidance from the Sound of a Bell! The Great Warrior and Tales of an Explorer"
+      "name": "¡Guiados por el sonido de una campana! La historia del gran guerrero y el explorador",
+      "description": "Wyper recuerda la historia de Montblanc Noland y Calgara, el gran guerrero shandia, de hace 400 años, cuando Jaya aún estaba en el Mar Azul."
     },
     "188": {
-      "name": "Released from Disgrace! The Tears of the Great Warrior!!"
+      "name": "¡Liberados de la maldición! ¡¡Las lágrimas del gran guerrero!!",
+      "description": "En el recuerdo, Noland y su tripulación conviven felices con Calgara y su pueblo, hasta que un día los aldeanos empiezan a odiar a sus nuevos amigos."
     },
     "189": {
-      "name": "Eternal Friendship! The Bell of Oath Echoes Throughout the Giant Ocean!!"
+      "name": "¡Amigos para siempre! ¡¡La campana del juramento resuena en el océano!!",
+      "description": "Se descubre el motivo del odio: Noland taló una arboleda sagrada donde, según los aldeanos, viven sus antepasados. Aun así, Calgara jura volver a ver a Noland."
     },
     "190": {
-      "name": "The Destruction of Angel Island! Terror of the Descending Raigo!!"
+      "name": "¡Desaparece Angel Island! ¡¡El terror del Raigo que desciende!!",
+      "description": "Los ataques de Enel destruyen Angel Island. Luffy decide ir a tocar la campana de oro antes de que Enel se la lleve."
     },
     "191": {
-      "name": "Chop Down Giant Jack! The Last Hope of Escaping"
+      "name": "¡Tirad abajo el Giant Jack! La última esperanza de escapar",
+      "description": "Nami encuentra la forma de llegar hasta Enel: talar el Giant Jack. Robin le cuenta a Wyper que un descendiente de Noland busca la ciudad de oro, y por eso Luffy quiere tocar la campana."
     },
     "192": {
-      "name": "The Miracle in God's Country! A Love Song Heard by Angels"
+      "name": "¡El milagro del país de Dios! La canción de la isla que llegó a los ángeles",
+      "description": "Luffy derrota por fin a Enel con el Gomu Gomu no Ougon Rifle y hace sonar la campana de oro, que se oye en todo el cielo."
     },
     "193": {
-      "name": "The War Draws to a Close! Ringing Far and Wide, the Proud Fantasia"
+      "name": "¡Fin de la guerra! La orgullosa fantasía que resuena a lo lejos",
+      "description": "Termina la guerra de 400 años. Cricket, Masira y Shoujou oyen la campana y entienden que la ciudad de oro estaba en el cielo. Enel parte hacia la luna, y skypieanos y shandia lo celebran con una hoguera."
     },
     "194": {
-      "name": "I Have Come Here! The Weaving of the Poneglyphs"
+      "name": "¡Aquí llegué! Lo que tejen los Poneglyph",
+      "description": "Robin descifra el Poneglyph de la campana y encuentra un mensaje de Gol D. Roger, que estuvo en Skypiea. La tripulación se va con el oro de la tripa de Nola, sin saber que los shandia les regalaban un pilar de oro."
     },
     "195": {
-      "name": "Now Heading Towards the Blue Sea!! Memories of an Interwoven Finale"
+      "name": "¡¡Rumbo al Mar Azul!! El último movimiento que tejen los sentimientos",
+      "description": "Con ayuda de Conis y Pagaya, el Going Merry baja de las nubes con un pulpo globo mientras la campana suena en señal de gratitud. Al tocar el mar, aterrizan en plena base de la Marina."
     }
   },
   "events": {

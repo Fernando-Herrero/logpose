@@ -1,19 +1,24 @@
 {
   "episodes": {
     "139": {
-      "name": "Legend of the Rainbow Mist! Ruluka Island and the Old Man Henzo"
+      "name": "¡La leyenda de la Niebla Arcoíris! El anciano Henzo de la isla Ruluka",
+      "description": "En Ruluka, parte de la tripulación choca con el alcalde Wetton, que cobra impuestos por todo. Luffy, Usopp y Robin conocen al profesor Henzo, que investiga la Niebla Arcoíris y les pide el Going Merry para entrar en ella."
     },
     "140": {
-      "name": "Inhabitants of Neverland! The Pumpkin Pirates!"
+      "name": "¡Los habitantes del país eterno! ¡Los Piratas Calabaza!",
+      "description": "Dentro de la Niebla Arcoíris hay barcos hundidos y tesoros guardados por cinco niños: amigos de Henzo que se perdieron en la niebla hace más de 50 años."
     },
     "141": {
-      "name": "A Longing for Home! The Inescapable Pirate Graveyard!"
+      "name": "¡Añoranza del hogar! ¡El cementerio pirata del que no se puede escapar!",
+      "description": "Henzo, sus amigos y la tripulación buscan cómo salir del cementerio de barcos. Mientras, Wetton y sus hombres hablan de más sobre la niebla delante de los Sombrero de Paja que siguen en Ruluka."
     },
     "142": {
-      "name": "Frantic Struggle! Wetton's Plans and the Rainbow Tower!"
+      "name": "¡Caos asegurado! ¡La ambición de Wetton y la Torre del Arcoíris!",
+      "description": "Luffy sale disparado con Rapanui Pasqua hasta el final de la niebla. Un esbirro de Wetton le roba a Nami el tesoro y la cuerda que lleva al mundo real, y Wetton usa la Torre del Arcoíris para tender un puente hasta la niebla."
     },
     "143": {
-      "name": "And Then the Legend Begins! To the End of the Rainbow!"
+      "name": "¡Y así empieza la leyenda! ¡Al otro lado del arcoíris!",
+      "description": "El Going Merry escapa de la niebla muy dañado. A Wetton lo detienen unos marines muy fuertes: los amigos de Henzo, ya mayores, a los que el colapso de la niebla lanzó 50 años al pasado."
     }
   },
   "events": {

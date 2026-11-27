@@ -1,37 +1,48 @@
 {
   "episodes": {
     "196": {
-      "name": "Emergency Official Announcement! Notorious Pirate Ship Infiltration!"
+      "name": "¡Estado de emergencia! ¡Un barco pirata infame se cuela en la base!",
+      "description": "El Going Merry cae del cielo dentro de una fortaleza de la Marina, que lo toma por un barco fantasma. La tripulación queda repartida por la base."
     },
     "197": {
-      "name": "Sanji the Cook! Showing His Real Worth at the Marine Dining-room!"
+      "name": "¡Sanji, el cocinero! ¡Demuestra lo que vale en el comedor de la Marina!",
+      "description": "Disfrazado, Sanji se mete en la cocina de la base y enseña a los cocineros de la Marina cómo se prepara una comida de verdad."
     },
     "198": {
-      "name": "Zoro's Imprisonment and Chopper's Emergency Operation!"
+      "name": "¡Zoro, prisionero, y la operación urgente de Chopper!",
+      "description": "Zoro acaba preso, mientras Chopper y Nami ayudan a un médico nervioso a curar a los marines heridos."
     },
     "199": {
-      "name": "The Search of the Approaching Marines! The Second Person Who Was Captured!"
+      "name": "¡La Marina estrecha el cerco! ¡Cae un segundo prisionero!",
+      "description": "Robin y Usopp se disfrazan del mismo inspector de visita y Usopp acaba en el calabozo con Zoro. Luffy y Sanji, tras un descuido, son descubiertos por Jonathan."
     },
     "200": {
-      "name": "Luffy and Sanji's Desperate Decision! Large Rescue Maneuvers!"
+      "name": "¡Luffy y Sanji a vida o muerte! ¡Gran operación de rescate!",
+      "description": "El verdadero inspector Shepherd acaba en el calabozo con Zoro y Usopp, mientras Luffy y Sanji corren a rescatarlos sin que los vean."
     },
     "201": {
-      "name": "Hot Blood Special Unit Participation! Bridge Offensive and Defensive Battle!"
+      "name": "¡Entra en acción la unidad especial más ardiente! ¡Batalla en el puente!",
+      "description": "Tras liberar a Usopp y Zoro, Luffy y Sanji intentan escapar de la isla Navarone, pero sale la unidad Alma Ardiente. Mientras, el doctor Kobato lleva a Nami y Chopper a los muelles."
     },
     "202": {
-      "name": "Breaking Through the Siege! The Going Merry is Recovered"
+      "name": "¡Rompen el cerco! Recuperan el Going Merry",
+      "description": "La tripulación se reúne en los muelles, rodeada de marines. Con Nami como falsa rehén, engañan a la Marina para volver al Going Merry."
     },
     "203": {
-      "name": "The Missing Pirate Ship! 2nd Round Assault on the Fortress"
+      "name": "¡El barco pirata desaparecido! Segundo asalto en la fortaleza",
+      "description": "La tripulación disfraza el Going Merry de barco de la Marina para recuperar su tesoro. Con el oro, deciden que contratarán a un carpintero de barcos."
     },
     "204": {
-      "name": "The Gold Recovery Plan and the Waver Recovery Plan!"
+      "name": "¡Operación rescate del oro y operación rescate del Waver!",
+      "description": "Usopp divide a la tripulación en dos equipos: uno para recuperar el oro y otro para el Waver. Mientras, el inspector Shepherd decide atrapar a Luffy él solo."
     },
     "205": {
-      "name": "Catch Them All in One Net! Jonathan's Secret Scheme!"
+      "name": "¡Un plan para atraparlos a todos! La estrategia secreta de Jonathan",
+      "description": "Sanji, Zoro, Usopp y Robin siguen buscando el tesoro, mientras Luffy lleva a Nami al despacho del capitán, donde recuperan el oro."
     },
     "206": {
-      "name": "So Long, Marine Base! The Final Battle for Freedom"
+      "name": "¡Adiós, fortaleza de la Marina! La última batalla por escapar",
+      "description": "Con la marea baja, el Going Merry queda varado y Jonathan cree que les ha dado jaque mate. Con los Dials de impacto, aliento y llama, impulsan el barco, inflan otra vez el pulpo globo y escapan."
     }
   },
   "events": {

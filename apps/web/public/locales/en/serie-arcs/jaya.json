@@ -1,31 +1,40 @@
 {
   "episodes": {
     "144": {
-      "name": "The Log is Taken! Salvage King, Masira!"
+      "name": "The Log is Taken! Salvage King, Masira!",
+      "description": "Nami's Log Pose points to the sky, and a 200-year-old ship falls from above carrying a map of Skypiea. Masira's crew arrives to salvage it, until a giant sea turtle swallows the whole wreck."
     },
     "145": {
-      "name": "Monsters Appear! Don't Touch the Whitebeard Pirates"
+      "name": "Monsters Appear! Don't Touch the Whitebeard Pirates",
+      "description": "The crew decides to head to Jaya for information on Skypiea. Meanwhile, Ace hitches a ride with Buggy, who makes clear he wants no trouble with Whitebeard."
     },
     "146": {
-      "name": "Stop Dreaming! The City of Ridicule, Mock Town!"
+      "name": "Stop Dreaming! The City of Ridicule, Mock Town!",
+      "description": "Jaya's main town is full of notorious pirates brawling nonstop. Bellamy the Hyena mocks Luffy and Zoro's dreams and beats them up, but they don't throw a single punch back."
     },
     "147": {
-      "name": "The Pirate's Summit! The Man Who Talks of Dreams and the King of Underwater Exploration"
+      "name": "The Pirate's Summit! The Man Who Talks of Dreams and the King of Underwater Exploration",
+      "description": "Outside the bar, Luffy, Zoro and Nami meet a stranger who insists Sky Island exists. After leaving Mock Town, they clash with Shoujou, Masira's brother."
     },
     "148": {
-      "name": "The Legendary Family! 'Liar Noland'"
+      "name": "The Legendary Family! 'Liar Noland'",
+      "description": "The crew meets Montblanc Cricket, descendant of Noland, the \"liar\" who spoke of a city of gold on Jaya. He may know the way to Skypiea. Mihawk sees Luffy and Zoro's new bounties."
     },
     "149": {
-      "name": "Hard Turn to the Clouds! Find the Southbird!"
+      "name": "Hard Turn to the Clouds! Find the Southbird!",
+      "description": "Cricket explains they must ride the Knock Up Stream, a dangerous vertical current, to reach Skypiea. First they need to catch a South Bird to point them to where it will erupt."
     },
     "150": {
-      "name": "Dreams Don't Come True!? Bellamy vs. The Saruyama Alliance"
+      "name": "Dreams Don't Come True!? Bellamy vs. The Saruyama Alliance",
+      "description": "While the crew hunts for a South Bird, Bellamy's crew raids Cricket's house and steals the gold he gathered over years. Seeing this, Luffy heads back to Mock Town alone to take it back."
     },
     "151": {
-      "name": "The 100,000,000 Man! The World's Highest Authority and the Pirate Blackbeard"
+      "name": "The 100,000,000 Man! The World's Highest Authority and the Pirate Blackbeard",
+      "description": "Luffy knocks out Bellamy with one punch and gets Cricket's gold back. Blackbeard sets his sights on the 100-million captain, and the World Government tries to keep two great powers from meeting."
     },
     "152": {
-      "name": "Sail into the Sky! Ride the Knock-Up Stream"
+      "name": "Sail into the Sky! Ride the Knock-Up Stream",
+      "description": "Masira and Shoujou refit the Going Merry for flight, and the crew rides the Knock Up Stream up toward Skypiea."
     }
   },
   "events": {

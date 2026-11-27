@@ -1,19 +1,24 @@
 {
   "episodes": {
     "139": {
-      "name": "Legend of the Rainbow Mist! Ruluka Island and the Old Man Henzo"
+      "name": "Legend of the Rainbow Mist! Ruluka Island and the Old Man Henzo",
+      "description": "On Ruluka, part of the crew clashes with the mayor, Wetton, who taxes everything. Luffy, Usopp and Robin meet Professor Henzo, who studies the Rainbow Mist and borrows the Going Merry to explore it."
     },
     "140": {
-      "name": "Inhabitants of Neverland! The Pumpkin Pirates!"
+      "name": "Inhabitants of Neverland! The Pumpkin Pirates!",
+      "description": "Inside the Rainbow Mist lie wrecked ships and treasure guarded by five children: friends of Henzo who got lost in the mist over 50 years ago."
     },
     "141": {
-      "name": "A Longing for Home! The Inescapable Pirate Graveyard!"
+      "name": "A Longing for Home! The Inescapable Pirate Graveyard!",
+      "description": "Henzo, his friends and the crew look for a way out of the ship graveyard. Meanwhile, Wetton and his men let slip what they know about the mist to the Straw Hats still on Ruluka."
     },
     "142": {
-      "name": "Frantic Struggle! Wetton's Plans and the Rainbow Tower!"
+      "name": "Frantic Struggle! Wetton's Plans and the Rainbow Tower!",
+      "description": "Luffy accidentally launches himself and Rapanui Pasqua to the end of the mist. One of Wetton's men steals Nami's treasure and the rope to the real world, and Wetton uses the Rainbow Tower to bridge into the mist."
     },
     "143": {
-      "name": "And Then the Legend Begins! To the End of the Rainbow!"
+      "name": "And Then the Legend Begins! To the End of the Rainbow!",
+      "description": "The Going Merry escapes the Rainbow Mist badly damaged. Wetton is arrested by powerful Marines who turn out to be Henzo's friends, grown old after the mist's collapse threw them 50 years into the past."
     }
   },
   "events": {

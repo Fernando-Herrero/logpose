@@ -1,37 +1,48 @@
 {
   "episodes": {
     "196": {
-      "name": "Emergency Official Announcement! Notorious Pirate Ship Infiltration!"
+      "name": "Emergency Official Announcement! Notorious Pirate Ship Infiltration!",
+      "description": "The Going Merry crashes into a Marine fortress from the sky, and the Marines take it for a ghost ship. The crew ends up scattered around the base."
     },
     "197": {
-      "name": "Sanji the Cook! Showing His Real Worth at the Marine Dining-room!"
+      "name": "Sanji the Cook! Showing His Real Worth at the Marine Dining-room!",
+      "description": "In disguise, Sanji slips into the base's kitchen and shows the Marine cooks how to make a proper meal."
     },
     "198": {
-      "name": "Zoro's Imprisonment and Chopper's Emergency Operation!"
+      "name": "Zoro's Imprisonment and Chopper's Emergency Operation!",
+      "description": "Zoro is taken prisoner, while Chopper and Nami help a nervous doctor treat injured Marines."
     },
     "199": {
-      "name": "The Search of the Approaching Marines! The Second Person Who Was Captured!"
+      "name": "The Search of the Approaching Marines! The Second Person Who Was Captured!",
+      "description": "Robin and Usopp both disguise themselves as the same visiting inspector, and Usopp ends up in the brig with Zoro. After a slip-up, Luffy and Sanji are spotted by Jonathan."
     },
     "200": {
-      "name": "Luffy and Sanji's Desperate Decision! Large Rescue Maneuvers!"
+      "name": "Luffy and Sanji's Desperate Decision! Large Rescue Maneuvers!",
+      "description": "The real Inspector Shepherd is thrown in the brig with Zoro and Usopp, while Luffy and Sanji race to rescue them without being seen."
     },
     "201": {
-      "name": "Hot Blood Special Unit Participation! Bridge Offensive and Defensive Battle!"
+      "name": "Hot Blood Special Unit Participation! Bridge Offensive and Defensive Battle!",
+      "description": "After freeing Usopp and Zoro, Luffy and Sanji try to escape Navarone Island as the Burning Soul unit is deployed. Meanwhile, Dr. Kobato leads Nami and Chopper to the docks."
     },
     "202": {
-      "name": "Breaking Through the Siege! The Going Merry is Recovered"
+      "name": "Breaking Through the Siege! The Going Merry is Recovered",
+      "description": "The crew regroups at the docks, surrounded by Marines. Using Nami as a fake hostage, they trick the Marines into letting them back aboard the Going Merry."
     },
     "203": {
-      "name": "The Missing Pirate Ship! 2nd Round Assault on the Fortress"
+      "name": "The Missing Pirate Ship! 2nd Round Assault on the Fortress",
+      "description": "The crew disguises the Going Merry as a Marine ship to get their treasure back, and decides to use the gold to hire a shipwright."
     },
     "204": {
-      "name": "The Gold Recovery Plan and the Waver Recovery Plan!"
+      "name": "The Gold Recovery Plan and the Waver Recovery Plan!",
+      "description": "Usopp splits the crew into two teams, one to retrieve the gold and one for the Waver. Meanwhile, Inspector Shepherd decides to catch Luffy himself."
     },
     "205": {
-      "name": "Catch Them All in One Net! Jonathan's Secret Scheme!"
+      "name": "Catch Them All in One Net! Jonathan's Secret Scheme!",
+      "description": "Sanji, Zoro, Usopp and Robin keep searching for their treasure, while Luffy leads Nami to the captain's quarters, where they recover the gold."
     },
     "206": {
-      "name": "So Long, Marine Base! The Final Battle for Freedom"
+      "name": "So Long, Marine Base! The Final Battle for Freedom",
+      "description": "The Going Merry is stranded at low tide, and Jonathan thinks it's checkmate. Using the Impact, Breath and Flame Dials, the crew boosts the ship and reinflates the Octopus Balloon to escape."
     }
   },
   "events": {

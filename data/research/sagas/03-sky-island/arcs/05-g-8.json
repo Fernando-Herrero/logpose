@@ -21,8 +21,14 @@
     {
       "number": 196,
       "title": {
+        "es": "¡Estado de emergencia! ¡Un barco pirata infame se cuela en la base!",
         "en": "Emergency Official Announcement! Notorious Pirate Ship Infiltration!",
         "ja": "非常事態発令！悪名高き海賊船潜入！"
+      },
+      "summary": {
+        "es": "El Going Merry cae del cielo dentro de una fortaleza de la Marina, que lo toma por un barco fantasma. La tripulación queda repartida por la base.",
+        "en": "The Going Merry crashes into a Marine fortress from the sky, and the Marines take it for a ghost ship. The crew ends up scattered around the base.",
+        "ja": "空から落ちたメリー号は海軍要塞の中に着水し、海兵たちは幽霊船だと思い込む。一味は基地のあちこちに散らばる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -43,8 +49,14 @@
     {
       "number": 197,
       "title": {
+        "es": "¡Sanji, el cocinero! ¡Demuestra lo que vale en el comedor de la Marina!",
         "en": "Sanji the Cook! Showing His Real Worth at the Marine Dining-room!",
         "ja": "料理人サンジ！海軍食堂で真価発揮！"
+      },
+      "summary": {
+        "es": "Disfrazado, Sanji se mete en la cocina de la base y enseña a los cocineros de la Marina cómo se prepara una comida de verdad.",
+        "en": "In disguise, Sanji slips into the base's kitchen and shows the Marine cooks how to make a proper meal.",
+        "ja": "変装したサンジは海軍の食堂に入り込み、コックたちに本物の料理を見せつける。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -65,8 +77,14 @@
     {
       "number": 198,
       "title": {
+        "es": "¡Zoro, prisionero, y la operación urgente de Chopper!",
         "en": "Zoro's Imprisonment and Chopper's Emergency Operation!",
         "ja": "囚われたゾロとチョッパー緊急執刀！"
+      },
+      "summary": {
+        "es": "Zoro acaba preso, mientras Chopper y Nami ayudan a un médico nervioso a curar a los marines heridos.",
+        "en": "Zoro is taken prisoner, while Chopper and Nami help a nervous doctor treat injured Marines.",
+        "ja": "ゾロが捕らえられる一方、チョッパーとナミは気弱な軍医を手伝い、けがをした海兵を治療する。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -87,8 +105,14 @@
     {
       "number": 199,
       "title": {
+        "es": "¡La Marina estrecha el cerco! ¡Cae un segundo prisionero!",
         "en": "The Search of the Approaching Marines! The Second Person Who Was Captured!",
         "ja": "迫る海軍の捜査網！囚われた二人目！"
+      },
+      "summary": {
+        "es": "Robin y Usopp se disfrazan del mismo inspector de visita y Usopp acaba en el calabozo con Zoro. Luffy y Sanji, tras un descuido, son descubiertos por Jonathan.",
+        "en": "Robin and Usopp both disguise themselves as the same visiting inspector, and Usopp ends up in the brig with Zoro. After a slip-up, Luffy and Sanji are spotted by Jonathan.",
+        "ja": "ロビンとウソップは同じ視察官に変装し、ウソップはゾロと同じ牢へ。ルフィとサンジはちょっとした失敗でジョナサンに見つかる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -109,8 +133,14 @@
     {
       "number": 200,
       "title": {
+        "es": "¡Luffy y Sanji a vida o muerte! ¡Gran operación de rescate!",
         "en": "Luffy and Sanji's Desperate Decision! Large Rescue Maneuvers!",
         "ja": "決死のルフィとサンジ！救出大作戦！"
+      },
+      "summary": {
+        "es": "El verdadero inspector Shepherd acaba en el calabozo con Zoro y Usopp, mientras Luffy y Sanji corren a rescatarlos sin que los vean.",
+        "en": "The real Inspector Shepherd is thrown in the brig with Zoro and Usopp, while Luffy and Sanji race to rescue them without being seen.",
+        "ja": "本物の視察官シェパードがゾロとウソップと同じ牢に入れられる。ルフィとサンジは見つからないよう救出へ走る。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -131,8 +161,14 @@
     {
       "number": 201,
       "title": {
+        "es": "¡Entra en acción la unidad especial más ardiente! ¡Batalla en el puente!",
         "en": "Hot Blood Special Unit Participation! Bridge Offensive and Defensive Battle!",
         "ja": "熱血特別部隊参戦！ブリッジ攻防戦！"
+      },
+      "summary": {
+        "es": "Tras liberar a Usopp y Zoro, Luffy y Sanji intentan escapar de la isla Navarone, pero sale la unidad Alma Ardiente. Mientras, el doctor Kobato lleva a Nami y Chopper a los muelles.",
+        "en": "After freeing Usopp and Zoro, Luffy and Sanji try to escape Navarone Island as the Burning Soul unit is deployed. Meanwhile, Dr. Kobato leads Nami and Chopper to the docks.",
+        "ja": "ウソップとゾロを救ったルフィとサンジはナバロン島からの脱出を図るが、熱血特別部隊が出動。一方コバト医師はナミとチョッパーを港へ案内する。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -153,8 +189,14 @@
     {
       "number": 202,
       "title": {
+        "es": "¡Rompen el cerco! Recuperan el Going Merry",
         "en": "Breaking Through the Siege! The Going Merry is Recovered",
         "ja": "包囲網突破！奪還ゴーイングメリー号"
+      },
+      "summary": {
+        "es": "La tripulación se reúne en los muelles, rodeada de marines. Con Nami como falsa rehén, engañan a la Marina para volver al Going Merry.",
+        "en": "The crew regroups at the docks, surrounded by Marines. Using Nami as a fake hostage, they trick the Marines into letting them back aboard the Going Merry.",
+        "ja": "港で合流した一味は海兵に囲まれる。ナミを偽の人質にして海軍を欺き、メリー号を取り戻す。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -175,8 +217,14 @@
     {
       "number": 203,
       "title": {
+        "es": "¡El barco pirata desaparecido! Segundo asalto en la fortaleza",
         "en": "The Missing Pirate Ship! 2nd Round Assault on the Fortress",
         "ja": "消えた海賊船！要塞攻防第2ラウンド"
+      },
+      "summary": {
+        "es": "La tripulación disfraza el Going Merry de barco de la Marina para recuperar su tesoro. Con el oro, deciden que contratarán a un carpintero de barcos.",
+        "en": "The crew disguises the Going Merry as a Marine ship to get their treasure back, and decides to use the gold to hire a shipwright.",
+        "ja": "一味はメリー号を海軍の船に偽装して宝を取り戻しに向かう。黄金で船大工を雇おうと決める。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -199,8 +247,14 @@
     {
       "number": 204,
       "title": {
+        "es": "¡Operación rescate del oro y operación rescate del Waver!",
         "en": "The Gold Recovery Plan and the Waver Recovery Plan!",
         "ja": "黄金奪還作戦とウエイバー回収作戦!"
+      },
+      "summary": {
+        "es": "Usopp divide a la tripulación en dos equipos: uno para recuperar el oro y otro para el Waver. Mientras, el inspector Shepherd decide atrapar a Luffy él solo.",
+        "en": "Usopp splits the crew into two teams, one to retrieve the gold and one for the Waver. Meanwhile, Inspector Shepherd decides to catch Luffy himself.",
+        "ja": "ウソップは一味を黄金奪還班とウエイバー回収班に分ける。一方、シェパードは自らルフィを捕まえようとする。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -221,8 +275,14 @@
     {
       "number": 205,
       "title": {
+        "es": "¡Un plan para atraparlos a todos! La estrategia secreta de Jonathan",
         "en": "Catch Them All in One Net! Jonathan's Secret Scheme!",
         "ja": "一網打尽計画！ジョナサン自信の秘策"
+      },
+      "summary": {
+        "es": "Sanji, Zoro, Usopp y Robin siguen buscando el tesoro, mientras Luffy lleva a Nami al despacho del capitán, donde recuperan el oro.",
+        "en": "Sanji, Zoro, Usopp and Robin keep searching for their treasure, while Luffy leads Nami to the captain's quarters, where they recover the gold.",
+        "ja": "サンジ、ゾロ、ウソップ、ロビンは宝を探し続け、ルフィはナミを司令官室へ案内して黄金を取り戻す。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -243,8 +303,14 @@
     {
       "number": 206,
       "title": {
+        "es": "¡Adiós, fortaleza de la Marina! La última batalla por escapar",
         "en": "So Long, Marine Base! The Final Battle for Freedom",
         "ja": "さらば海軍要塞！脱出への最後の攻防"
+      },
+      "summary": {
+        "es": "Con la marea baja, el Going Merry queda varado y Jonathan cree que les ha dado jaque mate. Con los Dials de impacto, aliento y llama, impulsan el barco, inflan otra vez el pulpo globo y escapan.",
+        "en": "The Going Merry is stranded at low tide, and Jonathan thinks it's checkmate. Using the Impact, Breath and Flame Dials, the crew boosts the ship and reinflates the Octopus Balloon to escape.",
+        "ja": "引き潮でメリー号は動けず、ジョナサンは詰みだと確信する。一味は衝撃貝や噴風貝、炎貝で船を押し出し、タコバルーンを膨らませて脱出する。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -322,6 +388,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_196",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

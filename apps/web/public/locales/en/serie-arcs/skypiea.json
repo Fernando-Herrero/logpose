@@ -1,133 +1,176 @@
 {
   "episodes": {
     "153": {
-      "name": "This is the Sea of the Sky! The Knight of the Sky and Heaven's Gate"
+      "name": "This is the Sea of the Sky! The Knight of the Sky and Heaven's Gate",
+      "description": "The crew reaches a sea above the clouds. Usopp nearly falls off the sky, and a mysterious warrior attacks them until the Knight of the Sky saves them. At last they pass the gate to Skypiea."
     },
     "154": {
-      "name": "Godland Skypiea! The Angels of the Cloud Beach"
+      "name": "Godland Skypiea! The Angels of the Cloud Beach",
+      "description": "In Skypiea, Conis and her pet Su welcome the crew. She and her father explain life in the sky and how the different Dials work."
     },
     "155": {
-      "name": "Sacred Ground! The Island Where God Resides and Heaven's Judgement!"
+      "name": "Sacred Ground! The Island Where God Resides and Heaven's Judgement!",
+      "description": "Nami learns what happens to anyone who enters the sacred forest. Meanwhile, Skypiea's police assault the rest of the crew, ready to carry out Heaven's Judgment."
     },
     "156": {
-      "name": "Criminals Already!? Skypiea's Upholders of the Law"
+      "name": "Criminals Already!? Skypiea's Upholders of the Law",
+      "description": "The White Berets come to arrest the crew for not paying the entrance fee, but Luffy and Nami beat them easily."
     },
     "157": {
-      "name": "Can we Escape!? God's Ordeals are Set in Motion!"
+      "name": "Can we Escape!? God's Ordeals are Set in Motion!",
+      "description": "Trying to flee Skypiea, Robin, Chopper, Nami and Zoro are carried off to the forest by a huge shrimp, a servant of God."
     },
     "158": {
-      "name": "Trap on Lovely Street! Almighty God Enel"
+      "name": "Trap on Lovely Street! Almighty God Enel",
+      "description": "Conis takes Luffy, Usopp and Sanji to a boat bound for Upper Yard, but confesses it's a trap and is nearly killed by Heaven's Judgment for angering God."
     },
     "159": {
-      "name": "Go Forth, Little Crow! To the Sacrificial Altar"
+      "name": "Go Forth, Little Crow! To the Sacrificial Altar",
+      "description": "Luffy, Usopp and Sanji enter Upper Yard along a trap-filled route and reach the gates of the ordeals. Meanwhile, Robin, Zoro and Nami explore while Chopper guards the ship alone."
     },
     "160": {
-      "name": "Survival Rate: 10%! Priest Satori with the Power of Mantra!"
+      "name": "Survival Rate: 10%! Priest Satori with the Power of Mantra!",
+      "description": "Luffy, Sanji and Usopp choose the gate of the Ordeal of Balls, where they run into Priest Satori, who reads their moves with Mantra."
     },
     "161": {
-      "name": "Peril of the Ordeal of Balls! Fight to the Death in the Lost Forest"
+      "name": "Peril of the Ordeal of Balls! Fight to the Death in the Lost Forest",
+      "description": "Deep in the forest, Luffy, Sanji and Usopp must beat Satori, who guards the exit, to clear the Ordeal of Balls. Meanwhile, Chopper runs into another strong foe."
     },
     "162": {
-      "name": "Chopper's in Danger! Former God vs. Priest Shura"
+      "name": "Chopper's in Danger! Former God vs. Priest Shura",
+      "description": "Threatened by Priest Shura, Chopper blows the whistle to summon Gan Fall, but Shura attacks him and starts burning the Going Merry with his fire lance. Meanwhile, Zoro, Nami and Robin keep exploring."
     },
     "163": {
-      "name": "Ever Mysterious! Ordeal of String and Ordeal of Love!?"
+      "name": "Ever Mysterious! Ordeal of String and Ordeal of Love!?",
+      "description": "Gan Fall loses to Shura, master of the Ordeal of String, leaving Chopper badly hurt. Meanwhile, Luffy and Sanji finally defeat Satori in the forest."
     },
     "164": {
-      "name": "Light the Fire of Shandia! Wyper the Warrior"
+      "name": "Light the Fire of Shandia! Wyper the Warrior",
+      "description": "Giant South Birds save Chopper and tell him Gan Fall was once God. Nami, Zoro and Robin realize Upper Yard was once part of Jaya, the land Noland saw. Meanwhile, the Shandia attack."
     },
     "165": {
-      "name": "Floating Land of Gold, Jaya! To God's Shrine!"
+      "name": "Floating Land of Gold, Jaya! To God's Shrine!",
+      "description": "The Shandia assault on Upper Yard begins. The crew finally regroups and shares what happened. Chopper tends to Gan Fall, and they plan to take the island's gold."
     },
     "166": {
-      "name": "Eve of Gold Festival! Feelings Toward 'Vearth'!"
+      "name": "Eve of Gold Festival! Feelings Toward 'Vearth'!",
+      "description": "The crew works out where the City of Gold might be, and Gan Fall tells them more about Upper Yard's history. The Shandia prepare to return and reclaim their homeland."
     },
     "167": {
-      "name": "God Enel Appears!! Aubade to the Survivors"
+      "name": "God Enel Appears!! Aubade to the Survivors",
+      "description": "Enel lifts the limits on his priests. Usopp sees a mysterious figure repairing the ship, and by morning the Going Merry looks as good as new. They lower it from the altar and set their plan in motion."
     },
     "168": {
-      "name": "The Python Strikes! The Survival Game Begins"
+      "name": "The Python Strikes! The Survival Game Begins",
+      "description": "A giant python splits up Luffy, Robin, Chopper and Zoro on the way to the southern ruins. Gan Fall recounts the origin of the war between the Shandia and the sky people, as Shandia warriors move into Upper Yard."
     },
     "169": {
-      "name": "The Life-Threatening Reject! War Demon Wyper's Resolve"
+      "name": "The Life-Threatening Reject! War Demon Wyper's Resolve",
+      "description": "Wyper takes out Shura and reveals his goal to the Shandia. Enel predicts how many will be left standing at the end of the survival game: only 5 of the 81."
     },
     "170": {
-      "name": "Fierce Sky Battle! Pirate Zoro vs. Fighter Braham"
+      "name": "Fierce Sky Battle! Pirate Zoro vs. Fighter Braham",
+      "description": "Zoro defeats Shandia warrior Braham with his One Sword Style 36 Pound Cannon. Luffy begins his fight with Wyper and Chopper reaches the ruins. Meanwhile, Enel visits the Going Merry and knocks out Sanji."
     },
     "171": {
-      "name": "Howling Burn Bazooka!! Luffy vs. War Demon Wyper"
+      "name": "Howling Burn Bazooka!! Luffy vs. War Demon Wyper",
+      "description": "Luffy fights Wyper until he falls into underground ruins. On the Going Merry, Enel reveals he's after the City of Gold, takes out Usopp and Sanji, and leaves Satori's brothers Hotori and Kotori to avenge him."
     },
     "172": {
-      "name": "Ordeal of Swamp! Chopper vs. Priest Gedatsu!!"
+      "name": "Ordeal of Swamp! Chopper vs. Priest Gedatsu!!",
+      "description": "Gedatsu attacks Chopper but isn't very bright, and Chopper ends up sinking him into the swamp. Meanwhile, Conis and Pagaya save Aisa from a sky shark."
     },
     "173": {
-      "name": "The Invincible Ability! Enel's True Nature Revealed"
+      "name": "The Invincible Ability! Enel's True Nature Revealed",
+      "description": "Enel joins the survival game and uses his power to defeat Kamakiri, several Shandia and even his own Divine Soldiers. Nami and Gan Fall beat Hotori and Kotori."
     },
     "174": {
-      "name": "The Vanished City! The Magnificent Ruins of Shandora!!"
+      "name": "The Vanished City! The Magnificent Ruins of Shandora!!",
+      "description": "While exploring the ruins, Robin is attacked by Yama, the Chief Enforcer, and defeats him. Then she discovers the legendary city of Shandora."
     },
     "175": {
-      "name": "Chance of Survival: 0%!! Chopper vs. Priest Ohm"
+      "name": "Chance of Survival: 0%!! Chopper vs. Priest Ohm",
+      "description": "Priest Ohm tries to kill Chopper. A South Bird takes Zoro on a ride through the sky, Luffy pummels the python Nola from inside, and Wyper begins climbing Giant Jack."
     },
     "176": {
-      "name": "Climb Giant Jack!! Showdown in the Upper Ruins"
+      "name": "Climb Giant Jack!! Showdown in the Upper Ruins",
+      "description": "In the Upper Ruins, the fight between Ohm, Zoro, Gan Fall and Wyper begins. When Nami arrives, the giant python swallows her along with Gan Fall and Aisa."
     },
     "177": {
-      "name": "Ultimate Test of the Ordeal of Iron! The White-Barbed Death Match!!"
+      "name": "Ultimate Test of the Ordeal of Iron! The White-Barbed Death Match!!",
+      "description": "Ohm traps the area in a cage of barbed wire. Enel knocks out Laki, and Nami, Aisa and Gan Fall learn the python is thrashing because Luffy is inside it too."
     },
     "178": {
-      "name": "Gushing Blade Attack! Zoro vs. Priest Ohm!!"
+      "name": "Gushing Blade Attack! Zoro vs. Priest Ohm!!",
+      "description": "Zoro finally defeats Ohm with his 108 Pound Cannon. Meanwhile, Pagaya and Conis learn Enel's terrible goal: to wipe out everyone in the sky."
     },
     "179": {
-      "name": "The Upper Ruins Crumble! The Quintet Finale!!"
+      "name": "The Upper Ruins Crumble! The Quintet Finale!!",
+      "description": "Conis rushes to Angel Island to warn everyone of Enel's plan. Enel appears at the ruins to bring the survivors as close to his prediction as he can, and Nami and Gan Fall escape Nola's belly."
     },
     "180": {
-      "name": "Battle in the Ancient Ruins! God Enel's Desire!!"
+      "name": "Battle in the Ancient Ruins! God Enel's Desire!!",
+      "description": "Enel strikes down Gan Fall, then Robin when she tries to stop him. Zoro impresses him but is easily beaten, and it takes Wyper's secret weapon to bring Enel down."
     },
     "181": {
-      "name": "Ambitions of Fairy Vearth - The Ark, Maxim!!"
+      "name": "Ambitions of Fairy Vearth - The Ark, Maxim!!",
+      "description": "Enel revives and defeats Zoro and Wyper. Nami follows him to a cave holding his ark, the Maxim. Luffy finally escapes the python with Aisa and asks her to lead him to Enel."
     },
     "182": {
-      "name": "Finally Clashing! Pirate Luffy vs. God Enel!!"
+      "name": "Finally Clashing! Pirate Luffy vs. God Enel!!",
+      "description": "Luffy finally confronts Enel, who discovers his lightning can't hurt a rubber man. Meanwhile, Conis warns the people of Angel Island of the danger of staying."
     },
     "183": {
-      "name": "Maxim Rises! The Start of Deathpiea!!"
+      "name": "Maxim Rises! The Start of Deathpiea!!",
+      "description": "Luffy and Enel's fight goes on as Enel starts the machine that will bring death to Skypiea: Deathpiea."
     },
     "184": {
-      "name": "Luffy's Fall! God's Judgement and Nami's Desire!!"
+      "name": "Luffy's Fall! God's Judgement and Nami's Desire!!",
+      "description": "Enel melts gold from the ship into a ball stuck to Luffy's arm, and Luffy falls from the ark with it. Nami stands up to Enel while Sanji and Usopp try to rescue her."
     },
     "185": {
-      "name": "Two People Awaken! A Rescue in Front of Burning Love!!"
+      "name": "Two People Awaken! A Rescue in Front of Burning Love!!",
+      "description": "Usopp and Sanji split up to rescue Nami. Usopp gets there first and fails, terrified; Sanji saves him at the last second and stays behind so Usopp and Nami can escape."
     },
     "186": {
-      "name": "Capriccio to Destruction! The Impending Doom of Sky Island!!"
+      "name": "Capriccio to Destruction! The Impending Doom of Sky Island!!",
+      "description": "Usopp jumps off the ark carrying the unconscious Sanji and lands safely. Enel's thunderclouds descend on Sky Island while the evacuation is only half done."
     },
     "187": {
-      "name": "Guidance from the Sound of a Bell! The Great Warrior and Tales of an Explorer"
+      "name": "Guidance from the Sound of a Bell! The Great Warrior and Tales of an Explorer",
+      "description": "Through Wyper's memories, the story of Montblanc Noland and Calgara, the great Shandia warrior, unfolds from 400 years ago, when Jaya was still in the Blue Sea."
     },
     "188": {
-      "name": "Released from Disgrace! The Tears of the Great Warrior!!"
+      "name": "Released from Disgrace! The Tears of the Great Warrior!!",
+      "description": "In the flashback, Noland and his crew live happily alongside Calgara and the villagers, until one day the villagers turn against their new friends."
     },
     "189": {
-      "name": "Eternal Friendship! The Bell of Oath Echoes Throughout the Giant Ocean!!"
+      "name": "Eternal Friendship! The Bell of Oath Echoes Throughout the Giant Ocean!!",
+      "description": "The cause of the hatred comes out: Noland cut down a sacred grove the villagers believed housed their ancestors. Even so, Calgara vows to meet Noland again."
     },
     "190": {
-      "name": "The Destruction of Angel Island! Terror of the Descending Raigo!!"
+      "name": "The Destruction of Angel Island! Terror of the Descending Raigo!!",
+      "description": "Enel's attacks destroy Angel Island. Luffy decides to go ring the golden bell before Enel can take it away."
     },
     "191": {
-      "name": "Chop Down Giant Jack! The Last Hope of Escaping"
+      "name": "Chop Down Giant Jack! The Last Hope of Escaping",
+      "description": "Nami finds a way to reach Enel: cutting down Giant Jack. Robin tells Wyper that a descendant of Noland is searching for the City of Gold, which is why Luffy wants to ring the bell."
     },
     "192": {
-      "name": "The Miracle in God's Country! A Love Song Heard by Angels"
+      "name": "The Miracle in God's Country! A Love Song Heard by Angels",
+      "description": "Luffy finally defeats Enel with Gomu Gomu no Ougon Rifle and rings the golden bell, which echoes across the sky."
     },
     "193": {
-      "name": "The War Draws to a Close! Ringing Far and Wide, the Proud Fantasia"
+      "name": "The War Draws to a Close! Ringing Far and Wide, the Proud Fantasia",
+      "description": "The 400-year war comes to an end. Cricket and the Masira brothers hear the bell and realize the City of Gold was in the sky. Enel heads for the moon, and Skypieans and Shandia celebrate with a great bonfire."
     },
     "194": {
-      "name": "I Have Come Here! The Weaving of the Poneglyphs"
+      "name": "I Have Come Here! The Weaving of the Poneglyphs",
+      "description": "Robin deciphers the bell's Poneglyph and finds a message left by Gol D. Roger, who once visited Skypiea. The crew leaves with gold found in Nola's belly, unaware the Shandia were offering them a golden pillar."
     },
     "195": {
-      "name": "Now Heading Towards the Blue Sea!! Memories of an Interwoven Finale"
+      "name": "Now Heading Towards the Blue Sea!! Memories of an Interwoven Finale",
+      "description": "With Conis and Pagaya's help, the Going Merry descends on an Octopus Balloon as the golden bell rings in thanks. When it touches down, it lands right inside a Marine base."
     }
   },
   "events": {

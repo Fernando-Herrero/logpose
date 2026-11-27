@@ -1,13 +1,16 @@
 {
   "episodes": {
     "136": {
-      "name": "Zenny of Goat Island and the Pirate Ship in the Mountains!"
+      "name": "Zenny de la isla de las cabras y el barco pirata de la montaña",
+      "description": "Tras huir de varios barcos de la Marina, la tripulación desembarca en una isla sin mapa y conoce al anciano Zenny. Chopper descubre que, por su corazón, le quedan unos tres días de vida."
     },
     "137": {
-      "name": "How's That for Profit? Money Lender Zenny's Ambition!"
+      "name": "¿Qué tal el negocio? ¡La ambición del prestamista Zenny!",
+      "description": "La tripulación ayuda a Zenny para que sus últimos días sean buenos y descubre su pasado de prestamista y su sueño de ser pirata. Zoro se da cuenta de que ya ha vivido más de lo previsto."
     },
     "138": {
-      "name": "Where the Island's Treasure Lies! Zenny Pirates Full Charge!"
+      "name": "¡El paradero del tesoro de la isla! ¡Zarpan los Piratas de Zenny!",
+      "description": "Pese a su edad, Zenny decide cumplir su sueño y hacerse pirata. Ayuda a la tripulación a librarse de la Marina y cada uno sigue su camino."
     }
   },
   "events": {

@@ -21,8 +21,14 @@
     {
       "number": 139,
       "title": {
+        "es": "¡La leyenda de la Niebla Arcoíris! El anciano Henzo de la isla Ruluka",
         "en": "Legend of the Rainbow Mist! Ruluka Island and the Old Man Henzo",
         "ja": "虹色の霧伝説！ルルカ島の老人ヘンゾ"
+      },
+      "summary": {
+        "es": "En Ruluka, parte de la tripulación choca con el alcalde Wetton, que cobra impuestos por todo. Luffy, Usopp y Robin conocen al profesor Henzo, que investiga la Niebla Arcoíris y les pide el Going Merry para entrar en ella.",
+        "en": "On Ruluka, part of the crew clashes with the mayor, Wetton, who taxes everything. Luffy, Usopp and Robin meet Professor Henzo, who studies the Rainbow Mist and borrows the Going Merry to explore it.",
+        "ja": "ルルカ島で一味の一部は何にでも税をかける町長ウエットンともめる。ルフィたちは虹色の霧を研究するヘンゾと出会い、メリー号で霧の中へ。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -43,8 +49,14 @@
     {
       "number": 140,
       "title": {
+        "es": "¡Los habitantes del país eterno! ¡Los Piratas Calabaza!",
         "en": "Inhabitants of Neverland! The Pumpkin Pirates!",
         "ja": "永遠の国の住人！パンプキン海賊団！"
+      },
+      "summary": {
+        "es": "Dentro de la Niebla Arcoíris hay barcos hundidos y tesoros guardados por cinco niños: amigos de Henzo que se perdieron en la niebla hace más de 50 años.",
+        "en": "Inside the Rainbow Mist lie wrecked ships and treasure guarded by five children: friends of Henzo who got lost in the mist over 50 years ago.",
+        "ja": "虹色の霧の中には難破船と宝、そして5人の子どもがいた。50年以上前に霧で消えたヘンゾの友達だった。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -65,8 +77,14 @@
     {
       "number": 141,
       "title": {
+        "es": "¡Añoranza del hogar! ¡El cementerio pirata del que no se puede escapar!",
         "en": "A Longing for Home! The Inescapable Pirate Graveyard!",
         "ja": "故郷への想い！脱出不能の海賊墓場！"
+      },
+      "summary": {
+        "es": "Henzo, sus amigos y la tripulación buscan cómo salir del cementerio de barcos. Mientras, Wetton y sus hombres hablan de más sobre la niebla delante de los Sombrero de Paja que siguen en Ruluka.",
+        "en": "Henzo, his friends and the crew look for a way out of the ship graveyard. Meanwhile, Wetton and his men let slip what they know about the mist to the Straw Hats still on Ruluka.",
+        "ja": "ヘンゾたちは船の墓場からの脱出口を探す。一方、ウエットン一味はルルカ島に残った一味に霧の秘密をうっかり漏らす。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -87,8 +105,14 @@
     {
       "number": 142,
       "title": {
+        "es": "¡Caos asegurado! ¡La ambición de Wetton y la Torre del Arcoíris!",
         "en": "Frantic Struggle! Wetton's Plans and the Rainbow Tower!",
         "ja": "乱戦必至！ウエットンの野望と虹の塔"
+      },
+      "summary": {
+        "es": "Luffy sale disparado con Rapanui Pasqua hasta el final de la niebla. Un esbirro de Wetton le roba a Nami el tesoro y la cuerda que lleva al mundo real, y Wetton usa la Torre del Arcoíris para tender un puente hasta la niebla.",
+        "en": "Luffy accidentally launches himself and Rapanui Pasqua to the end of the mist. One of Wetton's men steals Nami's treasure and the rope to the real world, and Wetton uses the Rainbow Tower to bridge into the mist.",
+        "ja": "ルフィはラパヌイ・パスクアと霧の果てまで飛ばされる。ナミの宝と現実へつながる紐はウエットンの手下に奪われ、ウエットンは虹の塔で霧へ橋をかける。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -109,8 +133,14 @@
     {
       "number": 143,
       "title": {
+        "es": "¡Y así empieza la leyenda! ¡Al otro lado del arcoíris!",
         "en": "And Then the Legend Begins! To the End of the Rainbow!",
         "ja": "そして伝説が始まる！いざ虹の彼方へ"
+      },
+      "summary": {
+        "es": "El Going Merry escapa de la niebla muy dañado. A Wetton lo detienen unos marines muy fuertes: los amigos de Henzo, ya mayores, a los que el colapso de la niebla lanzó 50 años al pasado.",
+        "en": "The Going Merry escapes the Rainbow Mist badly damaged. Wetton is arrested by powerful Marines who turn out to be Henzo's friends, grown old after the mist's collapse threw them 50 years into the past.",
+        "ja": "メリー号は傷だらけで霧を脱出。ウエットンを捕らえた海兵たちは、霧の崩壊で50年前に飛ばされ大人になったヘンゾの友達だった。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -185,6 +215,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_139",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

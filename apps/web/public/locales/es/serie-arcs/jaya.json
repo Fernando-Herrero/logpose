@@ -1,31 +1,40 @@
 {
   "episodes": {
     "144": {
-      "name": "The Log is Taken! Salvage King, Masira!"
+      "name": "¡El Log robado! ¡Masira, el rey del salvamento!",
+      "description": "El Log Pose de Nami apunta al cielo y del cielo cae un barco de hace 200 años con un mapa de Skypiea. Masira y su banda llegan a reflotarlo, hasta que una tortuga gigante se lo traga todo."
     },
     "145": {
-      "name": "Monsters Appear! Don't Touch the Whitebeard Pirates"
+      "name": "¡Aparecen los monstruos! No te metas con los Piratas de Barbablanca",
+      "description": "La tripulación decide ir a Jaya a buscar información sobre Skypiea. Mientras, Ace viaja en el barco de Buggy, que deja claro que no quiere líos con Barbablanca."
     },
     "146": {
-      "name": "Stop Dreaming! The City of Ridicule, Mock Town!"
+      "name": "¡Deja de soñar! ¡Mock Town, la ciudad de la burla!",
+      "description": "La ciudad principal de Jaya está llena de piratas que se pelean sin parar. Bellamy la Hiena se ríe de los sueños de Luffy y Zoro y les da una paliza, pero ellos no devuelven ni un golpe."
     },
     "147": {
-      "name": "The Pirate's Summit! The Man Who Talks of Dreams and the King of Underwater Exploration"
+      "name": "¡Las alturas del pirata! El hombre que habla de sueños y el rey de la exploración submarina",
+      "description": "Al salir del bar, Luffy, Zoro y Nami conocen a un desconocido que les asegura que la isla del cielo existe. Ya fuera de Mock Town, chocan con Shoujou, el hermano de Masira."
     },
     "148": {
-      "name": "The Legendary Family! 'Liar Noland'"
+      "name": "¡La familia de leyenda! «Noland el Mentiroso»",
+      "description": "La tripulación conoce a Montblanc Cricket, descendiente de Noland, el «mentiroso» que habló de una ciudad de oro en Jaya. Puede que sepa llegar a Skypiea. Mihawk ve las nuevas recompensas de Luffy y Zoro."
     },
     "149": {
-      "name": "Hard Turn to the Clouds! Find the Southbird!"
+      "name": "¡Todo el timón a las nubes! ¡A por el South Bird!",
+      "description": "Cricket explica que para llegar a Skypiea deben subir por el Knock Up Stream, una corriente vertical. Antes tienen que atrapar un South Bird, que les indicará dónde brotará."
     },
     "150": {
-      "name": "Dreams Don't Come True!? Bellamy vs. The Saruyama Alliance"
+      "name": "¿Los sueños no se cumplen? ¡Bellamy vs. la Alianza Saruyama!",
+      "description": "Mientras la tripulación busca un South Bird, Bellamy y su banda asaltan la casa de Cricket y le roban el oro de años de trabajo. Al verlo, Luffy vuelve solo a Mock Town a recuperarlo."
     },
     "151": {
-      "name": "The 100,000,000 Man! The World's Highest Authority and the Pirate Blackbeard"
+      "name": "¡El hombre de los 100 millones! El poder supremo del mundo y el pirata Barbanegra",
+      "description": "Luffy derrota a Bellamy de un puñetazo y recupera el oro de Cricket. Barbanegra pone en su punto de mira al capitán de 100 millones, y el Gobierno Mundial intenta evitar que se encuentren dos grandes poderes."
     },
     "152": {
-      "name": "Sail into the Sky! Ride the Knock-Up Stream"
+      "name": "¡El barco surca el cielo! ¡Subid al Knock Up Stream!",
+      "description": "Masira y Shoujou preparan el Going Merry para volar y la tripulación sube montada en el Knock Up Stream rumbo a Skypiea."
     }
   },
   "events": {

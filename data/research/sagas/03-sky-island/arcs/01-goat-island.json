@@ -21,8 +21,14 @@
     {
       "number": 136,
       "title": {
+        "es": "Zenny de la isla de las cabras y el barco pirata de la montaña",
         "en": "Zenny of Goat Island and the Pirate Ship in the Mountains!",
         "ja": "ヤギの島のゼニィと山の中の海賊船"
+      },
+      "summary": {
+        "es": "Tras huir de varios barcos de la Marina, la tripulación desembarca en una isla sin mapa y conoce al anciano Zenny. Chopper descubre que, por su corazón, le quedan unos tres días de vida.",
+        "en": "After escaping several Marine ships, the crew lands on an uncharted island and meets an old man named Zenny. Chopper finds that his weak heart may leave him only three days to live.",
+        "ja": "海軍の船を振り切った一味は、地図にない島で老人ゼニィと出会う。チョッパーは心臓の悪い彼の余命が3日ほどだと知る。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -43,8 +49,14 @@
     {
       "number": 137,
       "title": {
+        "es": "¿Qué tal el negocio? ¡La ambición del prestamista Zenny!",
         "en": "How's That for Profit? Money Lender Zenny's Ambition!",
         "ja": "儲かりまっか？金貸しゼニィの野望"
+      },
+      "summary": {
+        "es": "La tripulación ayuda a Zenny para que sus últimos días sean buenos y descubre su pasado de prestamista y su sueño de ser pirata. Zoro se da cuenta de que ya ha vivido más de lo previsto.",
+        "en": "The crew helps Zenny so his last days are good ones, learning of his past as a moneylender and his dream of being a pirate. Zoro notices he has already outlived Chopper's estimate.",
+        "ja": "一味はゼニィの最期の日々を楽しくしようと手を貸し、金貸しだった過去と海賊になる夢を知る。ゾロは彼が予想より長生きしていると気づく。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -65,8 +77,14 @@
     {
       "number": 138,
       "title": {
+        "es": "¡El paradero del tesoro de la isla! ¡Zarpan los Piratas de Zenny!",
         "en": "Where the Island's Treasure Lies! Zenny Pirates Full Charge!",
         "ja": "島のお宝の行方！ゼニィ海賊団出撃！"
+      },
+      "summary": {
+        "es": "Pese a su edad, Zenny decide cumplir su sueño y hacerse pirata. Ayuda a la tripulación a librarse de la Marina y cada uno sigue su camino.",
+        "en": "Despite his age, Zenny decides to follow his dream and become a pirate. He helps the crew shake off the Marines, and they part ways.",
+        "ja": "年齢にかまわず、ゼニィは海賊になる夢を追うと決める。海軍から一味を救い、それぞれの航海へ。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -119,6 +137,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_136",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

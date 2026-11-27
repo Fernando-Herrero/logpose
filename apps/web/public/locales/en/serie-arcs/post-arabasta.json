@@ -1,19 +1,24 @@
 {
   "episodes": {
     "131": {
-      "name": "The First Patient! Anecdote of the Rumble Ball"
+      "name": "The First Patient! Anecdote of the Rumble Ball",
+      "description": "On a pineapple-shaped island, Chopper stays behind to guard the ship with Robin and recalls how he made the first Rumble Ball and his first patient, Dr. Kureha."
     },
     "132": {
-      "name": "The Navigator's Mutiny! For an Unwavering Dream!"
+      "name": "The Navigator's Mutiny! For an Unwavering Dream!",
+      "description": "Luffy fishes a strange salesman out of the sea. Nami gets a pile of \"1000-year paper\" to draw her charts, but the crew's antics keep interrupting her."
     },
     "133": {
-      "name": "Inherited Recipe! Sanji the Curry Iron Chef"
+      "name": "Inherited Recipe! Sanji the Curry Iron Chef",
+      "description": "In the fog, the Going Merry runs into Marine ships, and the crew meets Tajio, a trainee Marine cook. Sanji helps him out of a cooking jam."
     },
     "134": {
-      "name": "I'll Make it Bloom! Manly Usopp's Eight-Shaku Ball"
+      "name": "I'll Make it Bloom! Manly Usopp's Eight-Shaku Ball",
+      "description": "On an island preparing for its yearly fireworks festival, Usopp meets Kodama, a young fireworks maker, and helps her achieve her dream."
     },
     "135": {
-      "name": "Infamous Pirate Hunter! The Wandering Swordsman, Zoro!"
+      "name": "Infamous Pirate Hunter! The Wandering Swordsman, Zoro!",
+      "description": "Zoro looks back on the day he first met Johnny and Yosaku and took on Dick and his gang of bandits."
     }
   },
   "events": {},

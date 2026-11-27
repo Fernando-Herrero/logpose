@@ -1,10 +1,12 @@
 {
   "episodes": {
     "68": {
-      "name": "Try Hard, Koby! Diary of Koby-Meppo's Marine Struggles"
+      "name": "Try Hard, Koby! Diary of Koby-Meppo's Marine Struggles",
+      "description": "Luffy remembers Koby. Koby and Helmeppo struggle in the Marines; Morgan escapes because of them, and instead of dismissing them, Vice Admiral Garp takes them to headquarters."
     },
     "69": {
-      "name": "Koby-Meppo's Determination! Vice Admiral Garp's Fatherly Pride"
+      "name": "Koby-Meppo's Determination! Vice Admiral Garp's Fatherly Pride",
+      "description": "Garp learns Koby is friends with Luffy and tests the two boys. They can't beat him, but they pass, and he starts training them himself."
     }
   },
   "events": {

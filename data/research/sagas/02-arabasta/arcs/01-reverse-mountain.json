@@ -29,6 +29,11 @@
         "en": "The First Obstacle? Giant Whale Laboon Appears",
         "ja": "最初の砦?巨大クジラ・ラブーン現る"
       },
+      "summary": {
+        "es": "Nada más entrar en el Grand Line, la ballena gigante Laboon se traga el Going Merry. Luffy acaba separado del resto, que descubre que dentro no está solo.",
+        "en": "Right after entering the Grand Line, the giant whale Laboon swallows the Going Merry. Luffy is separated from the crew, who find they're not alone inside.",
+        "ja": "グランドラインに入った直後、巨大クジラのラブーンにメリー号が飲み込まれる。腹の中には先客がいた。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         102,
@@ -55,6 +60,11 @@
         "es": "¡Un hombre de promesa! Luffy y la ballena juran encontrarse nuevamente",
         "en": "A Man's Promise! Luffy and the Whale Vow to Meet Again",
         "ja": "男の約束！ルフィとクジラ再会の誓い"
+      },
+      "summary": {
+        "es": "Crocus cuenta por qué Laboon se golpea contra la Red Line. Luffy le promete una revancha y la tripulación aprende a navegar con el Log Pose antes de ir a Whisky Peak.",
+        "en": "Crocus explains why Laboon rams the Red Line. Luffy promises the whale a rematch, and the crew learns to navigate with a Log Pose before heading to Whisky Peak.",
+        "ja": "クロッカスからラブーンの過去を聞いたルフィは再戦を約束。一味はログポースの使い方を知り、ウイスキーピークへ向かう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -138,6 +148,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Reverse_Mountain_Arc",
       "field": "chapterRange,episodeRange"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_62",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

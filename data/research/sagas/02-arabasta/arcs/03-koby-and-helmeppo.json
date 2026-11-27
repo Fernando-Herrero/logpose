@@ -26,6 +26,11 @@
         "en": "Try Hard, Koby! Diary of Koby-Meppo's Marine Struggles",
         "ja": "頑張れコビー！コビメッポ海軍奮闘記"
       },
+      "summary": {
+        "es": "Luffy se acuerda de Koby. Koby y Helmeppo lo pasan mal en la Marina, Morgan escapa por su culpa y el vicealmirante Garp, en vez de echarlos, se los lleva al cuartel general.",
+        "en": "Luffy remembers Koby. Koby and Helmeppo struggle in the Marines; Morgan escapes because of them, and instead of dismissing them, Vice Admiral Garp takes them to headquarters.",
+        "ja": "コビーとヘルメッポの海軍での苦労。二人のせいでモーガンが逃げるが、ガープ中将は二人を本部へ連れていく。"
+      },
       "canon": "mixed",
       "adaptsChapters": [],
       "airDate": {
@@ -50,6 +55,11 @@
         "es": "¡La determinación de Kobymeppo! Orgullo paterno del Vicealmirante Garp",
         "en": "Koby-Meppo's Determination! Vice Admiral Garp's Fatherly Pride",
         "ja": "コビメッポの決意！ガープ中将の親心"
+      },
+      "summary": {
+        "es": "Garp descubre que Koby es amigo de Luffy y pone a prueba a los dos chicos. No pueden con él, pero lo convencen y empiezan a entrenar a sus órdenes.",
+        "en": "Garp learns Koby is friends with Luffy and tests the two boys. They can't beat him, but they pass, and he starts training them himself.",
+        "ja": "コビーがルフィの友と知ったガープは二人を試す。敵わなかったが認められ、ガープのもとで修業が始まる。"
       },
       "canon": "mixed",
       "adaptsChapters": [],
@@ -117,6 +127,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Koby_and_Helmeppo_Arc",
       "field": "chapterRange,episodeRange"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_68",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

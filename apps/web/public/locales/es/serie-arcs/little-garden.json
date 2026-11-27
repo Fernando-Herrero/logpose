@@ -1,28 +1,36 @@
 {
   "episodes": {
     "70": {
-      "name": "¡Isla prehistórica! ¡La sombra que está al acecho en Little Garden!"
+      "name": "¡Isla prehistórica! ¡La sombra que está al acecho en Little Garden!",
+      "description": "La tripulación llega a Little Garden, una isla de animales prehistóricos. Nami y Usopp se quedan en el barco mientras Mr. 3 y Miss Goldenweek reciben órdenes. Aparece un gigante."
     },
     "71": {
-      "name": "¡El gran duelo! Los gigantes Dorry y Brogy"
+      "name": "¡El gran duelo! Los gigantes Dorry y Brogy",
+      "description": "Nami y Usopp conocen al gigante Brogy, y Luffy y Vivi, a su rival, Dorry. Los dos guerreros de Elbaf llevan cien años batiéndose en duelo."
     },
     "72": {
-      "name": "¡La ira de Luffy! ¡Un truco sucio en una batalla sagrada!"
+      "name": "¡La ira de Luffy! ¡Un truco sucio en una batalla sagrada!",
+      "description": "El licor de Dorry le estalla dentro y él culpa a los Sombrero de Paja. Luffy se enfurece con quien ha ensuciado el duelo sagrado de los gigantes."
     },
     "73": {
-      "name": "¡Brogy se lamenta en la victoria! Juicio de Elbaph"
+      "name": "¡Brogy se lamenta en la victoria! Juicio de Elbaph",
+      "description": "Luffy intenta en vano que Dorry, herido, no vuelva a pelear con Brogy. Los agentes de Baroque Works que pusieron la bomba siguen saboteando el duelo."
     },
     "74": {
-      "name": "¡La vela del demonio! Lágrimas de arrepentimiento y lágrimas de cólera"
+      "name": "¡La vela del demonio! Lágrimas de arrepentimiento y lágrimas de cólera",
+      "description": "Con los gigantes fuera de combate, Mr. 3 atrapa a Zoro, Nami, Vivi y Brogy en su torta de cera, que los va convirtiendo en estatuas."
     },
     "75": {
-      "name": "¡Luffy atacado con magia! Colors Trap"
+      "name": "¡Luffy atacado con magia! Colors Trap",
+      "description": "Luffy intenta liberar a sus amigos, pero solo acelera la cera. Miss Goldenweek lo detiene con Colors Trap, que controla a la gente con colores."
     },
     "76": {
-      "name": "¡Contraataque crítico! ¡El rápido ingenio de Usopp y Kaenboshi!"
+      "name": "¡Contraataque crítico! ¡El rápido ingenio de Usopp y Kaenboshi!",
+      "description": "Usopp libera a Luffy del hechizo y, con ayuda de Karoo, prende la cera con su Kaenboshi. Mientras, Sanji vaga por la isla y da con una casa de cera."
     },
     "77": {
-      "name": "¡Adiós a la isla de los gigantes! Rumbo a Arabasta"
+      "name": "¡Adiós a la isla de los gigantes! Rumbo a Arabasta",
+      "description": "Sanji engaña a Mr. 0 por den den mushi y consigue un Eternal Pose a Arabasta. Al zarpar, Dorry y Brogy parten en dos al pez gigante que guarda la isla."
     }
   },
   "events": {

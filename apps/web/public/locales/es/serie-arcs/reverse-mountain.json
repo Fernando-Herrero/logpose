@@ -1,10 +1,12 @@
 {
   "episodes": {
     "62": {
-      "name": "¿El primer obstáculo? La ballena gigante Laboon"
+      "name": "¿El primer obstáculo? La ballena gigante Laboon",
+      "description": "Nada más entrar en el Grand Line, la ballena gigante Laboon se traga el Going Merry. Luffy acaba separado del resto, que descubre que dentro no está solo."
     },
     "63": {
-      "name": "¡Un hombre de promesa! Luffy y la ballena juran encontrarse nuevamente"
+      "name": "¡Un hombre de promesa! Luffy y la ballena juran encontrarse nuevamente",
+      "description": "Crocus cuenta por qué Laboon se golpea contra la Red Line. Luffy le promete una revancha y la tripulación aprende a navegar con el Log Pose antes de ir a Whisky Peak."
     }
   },
   "events": {

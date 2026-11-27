@@ -1,10 +1,12 @@
 {
   "episodes": {
     "68": {
-      "name": "¡No te rindas, Koby! Diario de las luchas de Kobymeppo  en la Marina"
+      "name": "¡No te rindas, Koby! Diario de las luchas de Kobymeppo  en la Marina",
+      "description": "Luffy se acuerda de Koby. Koby y Helmeppo lo pasan mal en la Marina, Morgan escapa por su culpa y el vicealmirante Garp, en vez de echarlos, se los lleva al cuartel general."
     },
     "69": {
-      "name": "¡La determinación de Kobymeppo! Orgullo paterno del Vicealmirante Garp"
+      "name": "¡La determinación de Kobymeppo! Orgullo paterno del Vicealmirante Garp",
+      "description": "Garp descubre que Koby es amigo de Luffy y pone a prueba a los dos chicos. No pueden con él, pero lo convencen y empiezan a entrenar a sus órdenes."
     }
   },
   "events": {

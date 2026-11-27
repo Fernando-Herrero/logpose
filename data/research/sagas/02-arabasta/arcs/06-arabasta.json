@@ -29,6 +29,11 @@
         "en": "The Hero of Arabasta and the Ballerina on Deck",
         "ja": "アラバスタの英雄と船上のバレリーナ"
       },
+      "summary": {
+        "es": "Pescan por accidente a Mr. 2 Bon Clay, que, sin saber quiénes son, les enseña su poder de copiar caras. Antes de llegar a Arabasta, Zoro idea un plan contra sus disfraces.",
+        "en": "The crew accidentally fishes up Mr. 2 Bon Clay, who, unaware they're enemies, shows off his face-copying power. Near Arabasta, Zoro comes up with a plan against his disguises.",
+        "ja": "釣り上げたMr.2ボン・クレーは、敵とも知らずにマネマネの能力を披露。アラバスタを前に、ゾロは変装への対策を考える。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         155,
@@ -61,6 +66,11 @@
         "en": "Coming to the Desert Kingdom! The Rain-Calling Powder and the Rebel Army",
         "ja": "いざ砂漠の国へ！雨を呼ぶ粉と反乱軍"
       },
+      "summary": {
+        "es": "Luffy se separa del grupo en cuanto llegan al puerto de Nanohana. Los demás se disfrazan mientras él descubre el Dance Powder, el polvo que hace llover.",
+        "en": "Luffy wanders off as soon as they reach the port of Nanohana. The others disguise themselves while he learns about Dance Powder, which makes rain fall.",
+        "ja": "港町ナノハナに着くなりルフィがはぐれる。仲間が変装する間に、ルフィは雨を呼ぶダンスパウダーを知る。"
+      },
       "canon": "mixed",
       "adaptsChapters": [
         158
@@ -86,6 +96,11 @@
         "es": "¡Reunión de poderosos! Su nombre es Ace Puño de Fuego",
         "en": "Reunion of the Powerful! His Name is Fire Fist Ace",
         "ja": "豪傑達の再会！奴の名は火拳のエース"
+      },
+      "summary": {
+        "es": "En Nanohana, Smoker y Tashigi dan con los Sombrero de Paja. Aparece un pirata, Portgas D. Ace, que resulta ser el hermano mayor de Luffy.",
+        "en": "In Nanohana, the Straw Hats run into Smoker and Tashigi. A pirate named Portgas D. Ace appears and turns out to be Luffy's older brother.",
+        "ja": "ナノハナでスモーカーとたしぎに遭遇。現れた海賊ポートガス・D・エースは、ルフィの兄だった。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -116,6 +131,11 @@
         "en": "Ace and Luffy! Warm Memories and Brotherly Bonds",
         "ja": "エースとルフィ！熱き想いと兄弟の絆"
       },
+      "summary": {
+        "es": "Ace frena a Smoker mientras la tripulación corre al barco. Luffy presenta a su hermano a los demás y Ace se deshace de unos agentes de Baroque Works.",
+        "en": "Ace holds off Smoker while the crew runs for the ship. Luffy introduces his brother to the others, and Ace takes down some Baroque Works agents.",
+        "ja": "エースがスモーカーを止め、一味は船へ。ルフィは兄を仲間に紹介し、エースはバロックワークスの刺客を片付ける。"
+      },
       "canon": "mixed",
       "adaptsChapters": [
         159
@@ -143,6 +163,11 @@
         "es": "¡La ciudad verde Erumalu y los Kung-Fu Dugong!",
         "en": "The Green City, Erumalu and the Kung Fu Dugongs!",
         "ja": "緑の町エルマルとクンフージュゴン！"
+      },
+      "summary": {
+        "es": "Ace, que persigue a Barbanegra, viaja un tiempo con ellos. En Erumalu, la ciudad verde, solo encuentran ruinas en la arena, y Vivi explica lo que el Dance Powder ha hecho al país.",
+        "en": "Ace, who is hunting Blackbeard, travels with them for a while. At Erumalu, the Green City, they find only ruins in the sand, and Vivi explains what Dance Powder did to Arabasta.",
+        "ja": "黒ひげを追うエースがしばらく同行する。緑の町エルマルは砂に埋もれた廃墟で、ビビはダンスパウダーが国にもたらしたものを語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -177,6 +202,11 @@
         "en": "Adventure in the Country of Sand! The Demons that Live in the Scorching Earth",
         "ja": "砂の国の冒険！炎熱の大地に棲む魔物"
       },
+      "summary": {
+        "es": "La travesía del desierto hacia Yuba agota a Luffy. Por la noche, Ace le habla a Vivi de su hermano, y de día los Warusagi, unos pájaros ladrones, les roban el equipaje.",
+        "en": "The desert trek toward Yuba wears Luffy out. At night Ace tells Vivi about his brother, and by day the Warusagi, bandit birds, steal the crew's supplies.",
+        "ja": "ユバを目指す砂漠の旅にルフィはへとへと。夜、エースはビビに弟のことを語り、昼には盗賊鳥ワルサギに荷物を奪われる。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         162
@@ -201,6 +231,11 @@
         "es": "¡Aquí llegan los Piratas de las Arenas! Hombres que viven libremente",
         "en": "Here Come the Desert Pirates! The Men Who Live Free",
         "ja": "砂漠の海賊団登場！自由に生きる男達"
+      },
+      "summary": {
+        "es": "Un cactus hace alucinar a Luffy y el grupo pierde de vista a Nami, Vivi y Ace. Dan con los Piratas de las Arenas de Barbarossa, y Vivi se reencuentra con alguien de su pasado.",
+        "en": "A cactus makes Luffy hallucinate, and the group loses sight of Nami, Vivi and Ace. They come across Barbarossa's desert pirates, and Vivi meets someone from her past.",
+        "ja": "サボテンで幻覚を見たルフィのせいで、ナミ、ビビ、エースとはぐれる。一行は砂漠の海賊団と出会い、ビビは昔の知り合いと再会する。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -229,6 +264,11 @@
         "en": "Spirit of the Fakes! Heart of the Rebel Army, Kamyu!",
         "ja": "ニセモノの意地！心の反乱軍カミュ!"
       },
+      "summary": {
+        "es": "En el pueblo de Ido, unos falsos rebeldes liderados por Camus protegen a los vecinos. Vivi pide poner a prueba su valor y, como plantan cara, los dejan quedarse.",
+        "en": "In the town of Ido, fake rebels led by Kamyu keep the villagers safe. Vivi asks to test their courage, and when they stand their ground, they're allowed to stay.",
+        "ja": "イドの町を守るのはカミュ率いる偽の反乱軍だった。ビビは彼らの覚悟を試し、逃げずに立ち向かった彼らを認める。"
+      },
       "canon": "filler",
       "adaptsChapters": [],
       "airDate": {
@@ -253,6 +293,11 @@
         "es": "¡Koza, guerrero del Ejército Rebelde! ¡El sueño que él juró a Vivi!",
         "en": "Rebel Warrior Koza! The Dream Sworn to Vivi!",
         "ja": "反乱軍戦士コーザ！ビビに誓った夢！"
+      },
+      "summary": {
+        "es": "De camino por el desierto, Vivi le cuenta a Nami su infancia y revela quién lidera a los rebeldes: Koza, su amigo de la niñez.",
+        "en": "Crossing the desert, Vivi tells Nami about her childhood and reveals who leads the rebels: Koza, her childhood friend.",
+        "ja": "砂漠を進む中、ビビはナミに幼い日々を語り、反乱軍のリーダーが幼なじみのコーザだと明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -286,6 +331,11 @@
         "en": "Heat Haze Duel! Ace vs. Scorpion Man",
         "ja": "陽炎の決闘！エースVS男スコーピオン"
       },
+      "summary": {
+        "es": "Ace se enfrenta a Scorpion, un cazarrecompensas que va a por él, y descubre que Barbanegra no está en Arabasta. Se marcha y le deja a Luffy un misterioso trozo de papel.",
+        "en": "Ace faces Scorpion, a bounty hunter after his head, and learns Blackbeard isn't in Arabasta after all. He leaves, giving Luffy a mysterious scrap of paper.",
+        "ja": "賞金稼ぎスコーピオンと戦ったエースは、黒ひげがアラバスタにいないと知る。ルフィに謎の紙切れを渡して去る。"
+      },
       "canon": "mixed",
       "adaptsChapters": [
         159
@@ -311,6 +361,11 @@
         "en": "Ruins and Lost Ways! Vivi, Her Friends, and the Country's Form",
         "ja": "遺跡と迷子！ビビと仲間と国のかたち"
       },
+      "summary": {
+        "es": "Por las alucinaciones de Luffy, él, Zoro y Chopper se pierden y acaban en unas enormes ruinas subterráneas donde hay un Poneglyph.",
+        "en": "Thanks to Luffy's hallucinations, he, Zoro and Chopper get lost and stumble upon huge underground ruins holding a Poneglyph.",
+        "ja": "ルフィの幻覚のせいで迷ったルフィ、ゾロ、チョッパーは、ポーネグリフのある巨大な地下遺跡にたどり着く。"
+      },
       "canon": "filler",
       "adaptsChapters": [],
       "airDate": {
@@ -333,6 +388,11 @@
         "es": "Los oficiales enemigos se reúnen en el Spiders Cafe a las 8:00PM",
         "en": "At Spiders Cafe - The Enemy Ringleaders Meet at 8 o'clock",
         "ja": "スパイダーズカフェに8時敵幹部集合"
+      },
+      "summary": {
+        "es": "Los agentes de Baroque Works se reúnen con Mr. 0 en el Spiders Cafe. La tripulación descubre que los rebeldes han dejado Yuba y que Koza está decidido a luchar contra el rey.",
+        "en": "Baroque Works' agents gather at the Spiders Cafe to meet Mr. 0. The crew learns the rebels have left Yuba for Katorea, and Koza is set on fighting the king.",
+        "ja": "バロックワークスのエージェントがスパイダーズカフェに集結。一味は反乱軍がユバを去ったと知り、コーザは国王との戦いを決意する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -372,6 +432,11 @@
         "en": "Luffy vs. Vivi! A Tearful Vow for Comrades",
         "ja": "ルフィVSビビ!仲間に賭ける涙の誓い"
       },
+      "summary": {
+        "es": "Los agentes descubren que Mr. 0 es Crocodile. Vivi y Luffy no se ponen de acuerdo en cómo parar la guerra y acaban peleándose en Yuba.",
+        "en": "The officer agents learn that Mr. 0 is Crocodile. Vivi and Luffy disagree on how to stop the war, and it turns into a fight between them.",
+        "ja": "エージェントたちはMr.0の正体がクロコダイルだと知る。戦争の止め方をめぐり、ビビとルフィがぶつかり合う。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         165,
@@ -409,6 +474,11 @@
         "en": "The Arabasta War Front! City of Dreams, Rainbase",
         "ja": "アラバスタ戦線！夢の町レインベース"
       },
+      "summary": {
+        "es": "Los Sombrero de Paja viajan a Rainbase para derrotar a Crocodile, pero se topan con Smoker y Tashigi, que los persiguen por la ciudad.",
+        "en": "The Straw Hats head to Rainbase to take down Crocodile, but run into Smoker and Tashigi, who give chase.",
+        "ja": "クロコダイルを倒すためレインベースへ向かった一味は、スモーカーとたしぎに追われる。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         167,
@@ -443,6 +513,11 @@
         "en": "Trap in a Desperate Situation! Breaking Into Rain Dinners",
         "ja": "絶体絶命の罠!レインディナーズ突入"
       },
+      "summary": {
+        "es": "Crocodile encierra a casi toda la tripulación, y a Smoker con ella, en Rain Dinners. Miss All Sunday derrota a Pell y captura a Vivi, y Crocodile muestra su poder de arena.",
+        "en": "Crocodile traps most of the crew, along with Smoker, in Rain Dinners. Miss All Sunday defeats Pell and captures Vivi, and Crocodile reveals his sand power.",
+        "ja": "クロコダイルがレインディナーズで一味とスモーカーを閉じ込める。ミス・オールサンデーはペルを倒してビビを捕らえる。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         169,
@@ -476,6 +551,11 @@
         "en": "Operation Utopia Commences! The Wave of Rebellion Begins to Move",
         "ja": "ユートピア作戦発動!動き出した反乱"
       },
+      "summary": {
+        "es": "Crocodile le explica a Vivi la Operación Utopía. Secuestran al rey, un impostor anuncia que arrasará Nanohana y Koza ordena al Ejército Rebelde ponerse en marcha.",
+        "en": "Crocodile explains Operation Utopia to Vivi. The king is kidnapped, an impostor announces Nanohana will be wiped out, and Koza orders the Rebel Army to move.",
+        "ja": "クロコダイルがビビにユートピア作戦を明かす。国王がさらわれ、偽者がナノハナを消すと宣言し、コーザは反乱軍を動かす。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         171,
@@ -507,6 +587,11 @@
         "es": "El terrible Bananawani y Mr. Prince",
         "en": "The Fearsome Bananawani and Mr. Prince",
         "ja": "恐怖のバナナワニとミスタープリンス"
+      },
+      "summary": {
+        "es": "Con la tripulación atrapada sin salida, Vivi sale a buscar ayuda. Mientras, Crocodile recibe una llamada de un tal «Mr. Prince».",
+        "en": "With the crew helplessly trapped, Vivi runs off to find help. Meanwhile, Crocodile gets a call from someone calling himself \"Mr. Prince.\"",
+        "ja": "閉じ込められた一味を救うため、ビビは助けを求めて走る。その頃クロコダイルに「Mr.プリンス」から電話が入る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -544,6 +629,11 @@
         "en": "The Key to Turning the Tide and a Great Escape! Doru Doru Ball!",
         "ja": "逆転大脱出への鍵！ドルドルボール！"
       },
+      "summary": {
+        "es": "Chopper distrae a Crocodile mientras Sanji libera a los demás, que vuelven a quedar atrapados. Smoker, salvado por ellos, decide no capturarlos por ahora.",
+        "en": "Chopper distracts Crocodile while Sanji frees the others, who end up trapped again. Saved by them, Smoker decides not to arrest them for now.",
+        "ja": "チョッパーがクロコダイルを引きつけ、サンジが仲間を救出する。助けられたスモーカーは今回は見逃すことにする。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         175,
@@ -572,6 +662,11 @@
         "es": "¡Combate a muerte sin piedad! Luffy vs. Crocodile",
         "en": "Merciless Fight to the Death! Luffy vs. Crocodile",
         "ja": "情無用の死闘！ルフィVSクロコダイル"
+      },
+      "summary": {
+        "es": "Tras escapar de Rain Dinners, salen hacia Alubarna. Crocodile atrapa a Vivi con su garfio, pero Luffy ocupa su lugar y empieza el primer asalto contra él.",
+        "en": "After escaping Rain Dinners, the crew sets off for Alubarna. Crocodile hooks Vivi, but Luffy takes her place and starts round one against him.",
+        "ja": "レインディナーズを脱出し、一味はアルバーナへ。クロコダイルに捕まったビビと入れ替わり、ルフィが第1戦に挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -602,6 +697,11 @@
         "es": "¡Correr hacia un milagro! Arabasta, reino animal",
         "en": "The Miracle Sprint! Arabasta the Animal Land",
         "ja": "奇跡への疾走！アラバスタ動物ランド"
+      },
+      "summary": {
+        "es": "Crocodile deja a Luffy por muerto, pero Miss All Sunday lo salva y le pregunta por qué siguen luchando los «D». El resto de la tripulación llega a Alubarna.",
+        "en": "Crocodile leaves Luffy for dead, but Miss All Sunday saves him and asks why those of the \"D\" keep fighting. The rest of the crew reaches Alubarna.",
+        "ja": "クロコダイルに敗れたルフィを、ミス・オールサンデーが助けて「D」について問う。仲間たちはアルバーナに着く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -643,6 +743,11 @@
         "en": "Rebel Army vs. Royal Army! The Battle will be in Alubarna!",
         "ja": "反乱軍VS国王軍！決戦はアルバーナ！"
       },
+      "summary": {
+        "es": "La rebelión está a punto de estallar y la tripulación traza un plan para frenarla. Vivi grita a los rebeldes que se detengan, pero Koza no la oye.",
+        "en": "The rebellion is about to start, and the crew devises a plan to stop it. Vivi screams for the rebels to halt, but Koza can't hear her.",
+        "ja": "反乱の開始が迫り、一味は止めるための策を練る。ビビは叫ぶが、その声はコーザに届かない。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         180,
@@ -680,6 +785,11 @@
         "en": "Alubarna is Crying! Fierce Fight of Captain Karoo!",
         "ja": "嘆きのアルバーナ!激闘カルー隊長!"
       },
+      "summary": {
+        "es": "Vivi no logra detener a los rebeldes y Mr. 2 la ataca, aunque escapa. Mientras, Usopp y Chopper empiezan su combate contra Mr. 4 y Miss Merry Christmas.",
+        "en": "Vivi fails to stop the rebels and is attacked by Mr. 2, but escapes. Meanwhile, Usopp and Chopper begin their fight against Mr. 4 and Miss Merry Christmas.",
+        "ja": "反乱軍を止められないビビはMr.2に襲われるが逃れる。ウソップとチョッパーはMr.4とミス・メリークリスマスとの戦いへ。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         182,
@@ -715,6 +825,11 @@
         "en": "Swear on Your Crewmate's Dream! Battle at Molehill 4th Avenue",
         "ja": "仲間の夢に誓う！決闘モグラ塚4番街"
       },
+      "summary": {
+        "es": "Usopp y Chopper reciben golpe tras golpe del equipo de Mr. 4, pero Usopp aprende lo que significa de verdad ser un hombre y la pelea puede cambiar.",
+        "en": "Usopp and Chopper take hit after hit from Mr. 4's team, but the tide may turn as Usopp learns what it truly means to be a man.",
+        "ja": "Mr.4ペアに追い込まれるウソップとチョッパー。だがウソップは男の意味を知り、流れが変わり始める。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         184,
@@ -745,6 +860,11 @@
         "es": "¡La gran interpretación de hoy! ¡Mane Mane montage!",
         "en": "Today's Grand Performance! Mane Mane Montage!",
         "ja": "本日大公開！マネマネモンタージュ！"
+      },
+      "summary": {
+        "es": "Malheridos, Usopp y Chopper derrotan por fin a Mr. 4 y Miss Merry Christmas. Mientras, Mr. 2 Bon Clay descubre el punto débil de Sanji: las mujeres.",
+        "en": "Badly beaten, Usopp and Chopper finally defeat Mr. 4 and Miss Merry Christmas. Meanwhile, Mr. 2 Bon Clay finds Sanji's weak spot: women.",
+        "ja": "傷だらけのウソップとチョッパーがMr.4とミス・メリークリスマスを倒す。Mr.2はサンジの弱点が女だと見抜く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -777,6 +897,11 @@
         "es": "¡Transformándose en Nami! El poderoso Ballet Kenpo de Bon Kurei",
         "en": "Transforming Into Nami! Bon Kurei's Hard-Hitting Ballet Kenpo",
         "ja": "ナミに変身！ボンクレ－連発バレエ拳法"
+      },
+      "summary": {
+        "es": "Pese a su punto débil, Sanji vence a Mr. 2 Bon Clay tras un combate igualado. Mientras, Crocodile aparece ante Vivi antes de que dé la orden de volar el palacio.",
+        "en": "Despite his weakness, Sanji beats Mr. 2 Bon Clay after an even fight. Meanwhile, Crocodile appears before Vivi can give the order to blow up the palace.",
+        "ja": "弱点を突かれながらも、サンジは互角の戦いの末にMr.2を倒す。宮殿の爆破を命じようとしたビビの前にクロコダイルが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -812,6 +937,11 @@
         "en": "Nami's Whirlwind Warning! Clima-Tact Explosion",
         "ja": "ナミの旋風注意報！クリマタクト炸裂"
       },
+      "summary": {
+        "es": "Nami se enfrenta a Miss Doublefinger mientras intenta entender el Clima-Tact, el arma nueva que le ha hecho Usopp.",
+        "en": "Nami faces Miss Doublefinger while trying to figure out the Clima-Tact, the new weapon Usopp made for her.",
+        "ja": "ミス・ダブルフィンガーと対峙したナミは、ウソップが作った新武器クリマ・タクトの使い方を探る。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         190,
@@ -841,6 +971,11 @@
         "es": "¡El secreto de la familia Real! Pluton, el arma ancestral",
         "en": "Secret of the Royal Family! The Ancient Weapon, Pluton",
         "ja": "王家に伝わる秘密！古代兵器プルトン"
+      },
+      "summary": {
+        "es": "Crocodile le habla a Vivi del arma ancestral Pluton. Nami derrota a Miss Doublefinger con el Tornado Tempo y Zoro empieza su duelo con Mr. 1.",
+        "en": "Crocodile tells Vivi about the ancient weapon Pluton. Nami defeats Miss Doublefinger with her Tornado Tempo, and Zoro begins his clash with Mr. 1.",
+        "ja": "クロコダイルがビビに古代兵器プルトンを語る。ナミはトルネード・テンポでミス・ダブルフィンガーを倒し、ゾロはMr.1と激突する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -873,6 +1008,11 @@
         "en": "Essence of a Mighty Sword! The Power to Cut Steel and the Breath of All Things",
         "ja": "豪剣の極意！鋼鉄を斬る力と物の呼吸"
       },
+      "summary": {
+        "es": "Zoro pelea con Mr. 1, que convierte su cuerpo en acero. En pleno combate aprende a cortar el acero y lo derrota.",
+        "en": "Zoro battles Mr. 1, who can turn his body into steel. Mid-fight, he learns to cut steel and finally defeats him.",
+        "ja": "全身を刃に変えるMr.1と戦うゾロは、鉄を斬る極意をつかんで勝利する。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         194,
@@ -899,6 +1039,11 @@
         "es": "¡La batalla ha terminado! Koza alza la bandera blanca",
         "en": "The Battle is Over! Koza Flies the White Flag",
         "ja": "戦いは終わった！コーザが掲げた白い旗"
+      },
+      "summary": {
+        "es": "Crocodile revela que ha puesto una bomba en la ciudad y derrota a Chaka. Vivi le cuenta la verdad a Koza, pero un agente infiltrado le dispara cuando intenta parar la lucha.",
+        "en": "Crocodile reveals a huge bomb in the city and defeats Chaka. Vivi tells Koza the truth, but a hidden Baroque Works agent shoots him as he tries to stop the fighting.",
+        "ja": "クロコダイルは町に巨大爆弾を仕掛けたと明かし、チャカを倒す。真実を知ったコーザは戦いを止めようとするが、潜んでいた刺客に撃たれる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -933,6 +1078,11 @@
         "en": "Vivi's Voice Goes Unheard! A Hero Descends!",
         "ja": "ビビの声の行方！英雄は舞い降りた！"
       },
+      "summary": {
+        "es": "Baroque Works reaviva la lucha mientras Koza intenta detenerla. Vivi cae desde el palacio hacia una muerte segura, pero Luffy la salva y reta otra vez a Crocodile.",
+        "en": "Baroque Works reignites the fighting as Koza tries to stop it. Vivi is thrown from the palace toward certain death, but Luffy saves her and challenges Crocodile again.",
+        "ja": "コーザの制止もむなしく、バロックワークスの介入で戦いは再燃。宮殿から落とされたビビをルフィが救い、クロコダイルに再び挑む。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         198,
@@ -964,6 +1114,11 @@
         "en": "Sand Crocodile and Water Luffy! Death Match: Round 2",
         "ja": "砂ワニと水ルフィ！決闘第2ラウンド"
       },
+      "summary": {
+        "es": "Luffy usa agua para golpear a Crocodile, pero vuelve a perder. Los demás buscan la bomba y Nico Robin obliga al rey Cobra a llevarla a la tumba del Poneglyph.",
+        "en": "Using water, Luffy lands hits on Crocodile but still loses the round. The others race to find the bomb, and Nico Robin forces King Cobra to lead her to the Poneglyph's tomb.",
+        "ja": "水を使ってクロコダイルに攻撃を当てるルフィだが、再び敗れる。仲間は爆弾を探し、ロビンはコブラ王にポーネグリフの墓所へ案内させる。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         200,
@@ -994,6 +1149,11 @@
         "en": "Smells Like Croc! Run to the Tomb of the Royal Family, Luffy!",
         "ja": "ワニっぽい！王家の墓へ走れルフィ！"
       },
+      "summary": {
+        "es": "Robin lee el Poneglyph y asegura que no habla de Pluton. Crocodile la acusa de mentir y la hiere. Luffy se recupera y lo sigue hasta la tumba.",
+        "en": "Robin reads the Poneglyph and says it doesn't mention Pluton. Crocodile accuses her of lying and stabs her. Luffy recovers and follows him into the tomb.",
+        "ja": "ロビンはポーネグリフにプルトンの記述はないと告げ、嘘だと疑うクロコダイルに刺される。回復したルフィが墓所へ追う。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         202,
@@ -1023,6 +1183,11 @@
         "es": "¡La pesadilla se acerca! La base secreta del clan Suna Suna",
         "en": "The Nightmare Draws Near! Secret Base of the Suna Suna Clan",
         "ja": "悪夢の時迫る！ここは砂砂団秘密基地"
+      },
+      "summary": {
+        "es": "Luffy usa la sangre de sus puños para poder golpear a Crocodile. Mientras, Vivi encuentra la bomba y avisa al resto de la tripulación.",
+        "en": "Luffy uses the blood on his fists to hit Crocodile. Meanwhile, Vivi finds the bomb and calls the others together.",
+        "ja": "ルフィは自らの血でクロコダイルを殴れるようにする。一方ビビは爆弾を見つけ、仲間を呼び集める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1056,6 +1221,11 @@
         "es": "¡Alas magníficas! Mi nombre es Pell, espíritu guardián del reino",
         "en": "Magnificent Wings! My Name is Pell, Guardian Spirit of the Kingdom",
         "ja": "偉大なる翼！我が名は国の守護神ペル"
+      },
+      "summary": {
+        "es": "La bomba está en la torre del reloj, vigilada por Mr. 7 y Miss Father's Day. Caen los dos, pero no hay forma de pararla: Pell se la lleva al cielo, dispuesto a dar la vida.",
+        "en": "The bomb is in the clock tower, guarded by Mr. 7 and Miss Father's Day. Both fall, but the bomb can't be stopped, so Pell flies it into the sky, ready to give his life.",
+        "ja": "爆弾は時計台にあり、Mr.7とミス・ファーザーズデーが守っていた。止められない爆弾を、ペルが命を懸けて空へ運ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1092,6 +1262,11 @@
         "en": "I Will Surpass You! Rain Falls on Arabasta!",
         "ja": "越えていく！アラバスタに雨が降る！"
       },
+      "summary": {
+        "es": "Luffy y Crocodile llegan al final de su combate, pero vencer al Señor de la Guerra no basta para parar la guerra civil. Vuelve a llover en Arabasta.",
+        "en": "Luffy and Crocodile reach the end of their battle, but defeating the Warlord isn't enough to end the civil war. Rain finally falls on Arabasta.",
+        "ja": "ルフィとクロコダイルの戦いに決着。だが七武海を倒しても内乱は止まらない。アラバスタに雨が降る。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         208,
@@ -1125,6 +1300,11 @@
         "es": "¡Adiós a las armas! Piratas y un poco de justicia",
         "en": "A Farewell to Arms! Pirates and a Little Justice",
         "ja": "武器よさらば！海賊といくつかの正義"
+      },
+      "summary": {
+        "es": "Acabada la lucha y con Crocodile detenido, sale a la luz lo que de verdad pasó en Arabasta y empieza la larga recuperación del país.",
+        "en": "With the fighting over and Crocodile in custody, the truth of what happened in Arabasta comes out, and the country's long recovery begins.",
+        "ja": "戦いが終わり、クロコダイルは捕らえられる。アラバスタで起きた真実が明かされ、復興への道が始まる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1164,6 +1344,11 @@
         "en": "The Pirates' Banquet and Operation Escape Arabasta!",
         "ja": "海賊たちの宴とアラバスタ脱出作戦!"
       },
+      "summary": {
+        "es": "Luffy se recupera y el rey Cobra agradece a la tripulación que salvara su reino y a su hija. La Marina se acerca y Vivi duda entre el mar y Arabasta.",
+        "en": "Luffy recovers, and King Cobra thanks the crew for saving his kingdom and his daughter. The Marines close in, and Vivi wonders whether her future lies at sea or in Arabasta.",
+        "ja": "回復したルフィたちにコブラ王が感謝を伝える。海軍が迫る中、ビビは海か祖国かで揺れる。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         213,
@@ -1194,6 +1379,11 @@
         "es": "¡Todo comenzó aquel día! ¡Vivi cuenta sus aventuras!",
         "en": "Everything Began That Day! Vivi Tells of Her Adventures!",
         "ja": "始まりはあの日!ビビが語る冒険譚"
+      },
+      "summary": {
+        "es": "Vivi decide quedarse en Arabasta y se despide desde el muelle; la tripulación le enseña la X del brazo. Bon Clay les ayuda a escapar de Hina.",
+        "en": "Vivi decides to stay in Arabasta and says goodbye from the dock; the crew shows her the X on their arms. Bon Clay helps them escape Hina the Black Cage.",
+        "ja": "ビビは国に残ると決め、港から別れを告げる。一味は腕の×印を掲げ、ボン・クレーは一味をヒナの包囲から逃がす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1226,6 +1416,11 @@
         "es": "¡Cuidado con su aroma! ¡La séptima es Nico Robin!",
         "en": "Beware Her Scent! The Seventh One is Nico Robin!",
         "ja": "危険な香り！七人目はニコ・ロビン！"
+      },
+      "summary": {
+        "es": "Tras escapar de la Marina, Nico Robin aparece en el Going Merry y convence a la tripulación para unirse, porque Luffy no la dejó morir. Al final, Pell aparece junto a su propia tumba.",
+        "en": "After escaping the Marines, Nico Robin turns up aboard the Going Merry and talks her way into the crew, since Luffy didn't let her die. At the end, Pell stands by his own grave.",
+        "ja": "海軍を振り切った後、メリー号にニコ・ロビンが現れ、死なせてくれなかったルフィを理由に仲間入りする。最後には自分の墓の前に立つペルの姿が。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1564,6 +1759,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Arabasta_Arc",
       "field": "chapterRange,episodeRange"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_92",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

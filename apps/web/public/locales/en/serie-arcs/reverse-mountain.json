@@ -1,10 +1,12 @@
 {
   "episodes": {
     "62": {
-      "name": "The First Obstacle? Giant Whale Laboon Appears"
+      "name": "The First Obstacle? Giant Whale Laboon Appears",
+      "description": "Right after entering the Grand Line, the giant whale Laboon swallows the Going Merry. Luffy is separated from the crew, who find they're not alone inside."
     },
     "63": {
-      "name": "A Man's Promise! Luffy and the Whale Vow to Meet Again"
+      "name": "A Man's Promise! Luffy and the Whale Vow to Meet Again",
+      "description": "Crocus explains why Laboon rams the Red Line. Luffy promises the whale a rematch, and the crew learns to navigate with a Log Pose before heading to Whisky Peak."
     }
   },
   "events": {

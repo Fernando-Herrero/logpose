@@ -1,16 +1,20 @@
 {
   "episodes": {
     "64": {
-      "name": "¿Un pueblo de amantes de los piratas? Llegada a Whisky Peak"
+      "name": "¿Un pueblo de amantes de los piratas? Llegada a Whisky Peak",
+      "description": "Whisky Peak, un pueblo que adora a los piratas, recibe a la tripulación con un banquete. Mientras los demás duermen, Zoro descubre lo que esconde el pueblo."
     },
     "65": {
-      "name": "¡Santōryū explosivo! ¡Zoro vs. Baroque Works!"
+      "name": "¡Santōryū explosivo! ¡Zoro vs. Baroque Works!",
+      "description": "Zoro derrota él solo a los cazarrecompensas de Baroque Works. Llegan entonces Mr. 5 y Miss Valentine a eliminar a Mr. 8 y Miss Wednesday, que conocen el secreto del jefe."
     },
     "66": {
-      "name": "¡Una seria batalla! Luffy vs. Zoro ¡El duelo inesperado!"
+      "name": "¡Una seria batalla! Luffy vs. Zoro ¡El duelo inesperado!",
+      "description": "Luffy cree que Zoro ha atacado a la buena gente del pueblo y se pelea con él. Mientras, Mr. 5 y Miss Valentine van a por la princesa Vivi."
     },
     "67": {
-      "name": "¡Entregar a la princesa Vivi! Huida de los piratas de Luffy"
+      "name": "¡Entregar a la princesa Vivi! Huida de los piratas de Luffy",
+      "description": "La tripulación se convierte en objetivo de Crocodile, uno de los Siete Señores de la Guerra, y decide llevar a Vivi a Arabasta. Luffy rompe el Eternal Pose que les ofrece Miss All Sunday."
     }
   },
   "events": {

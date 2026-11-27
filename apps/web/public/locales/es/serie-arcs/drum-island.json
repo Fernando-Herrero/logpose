@@ -1,46 +1,60 @@
 {
   "episodes": {
     "78": {
-      "name": "¿Nami está enferma? ¡Más allá de donde cae la nieve en el océano!"
+      "name": "¿Nami está enferma? ¡Más allá de donde cae la nieve en el océano!",
+      "description": "Nami cae gravemente enferma y no hay médico a bordo; Vivi explica lo serio que es. Mientras, Mr. 2 sale hacia Little Garden a arreglar el desastre de Mr. 3."
     },
     "79": {
-      "name": "¡Emboscada! El Bliking y Wapol el Blik"
+      "name": "¡Emboscada! El Bliking y Wapol el Blik",
+      "description": "Buscando médico, se topan con Wapol, que los amenaza, y Luffy lo manda volando. Al llegar a la isla de Drum, sus habitantes no los dejan desembarcar."
     },
     "80": {
-      "name": "¿Una isla sin médicos? ¡Aventura en el país sin nombre!"
+      "name": "¿Una isla sin médicos? ¡Aventura en el país sin nombre!",
+      "description": "Se ganan la confianza de los isleños, que los llevan al pueblo. La única médica vive en lo alto de una montaña, y Dalton cuenta a Vivi y Usopp el pasado de Wapol."
     },
     "81": {
-      "name": "¿Es usted feliz? ¡La médica que es llamada bruja!"
+      "name": "¿Es usted feliz? ¡La médica que es llamada bruja!",
+      "description": "Luffy y Sanji avanzan por la nieve con Nami a cuestas mientras Wapol vuelve a la isla. Dalton, que iba a buscar a la médica con Usopp y Vivi, regresa para hacerle frente."
     },
     "82": {
-      "name": "¡La solución de Dalton! El desembarco de las fuerzas de Wapol"
+      "name": "¡La solución de Dalton! El desembarco de las fuerzas de Wapol",
+      "description": "Dalton se enfrenta a Wapol, pero las flechas de Chess lo derriban. Un alud corta la pelea y hiere a Sanji, y Luffy empieza a escalar la montaña con los dos a cuestas."
     },
     "83": {
-      "name": "¡La isla que vive en la nieve! ¡Ascenso de Drum Rockies!"
+      "name": "¡La isla que vive en la nieve! ¡Ascenso de Drum Rockies!",
+      "description": "Con ayuda de un lapahn, Luffy escapa de Wapol y escala las Drum Rockies hasta el castillo de la doctora Kureha. Usopp, Vivi y Zoro salvan a Dalton, y Nami conoce a Chopper."
     },
     "84": {
-      "name": "¡El reno de nariz azul! El secreto de Chopper"
+      "name": "¡El reno de nariz azul! El secreto de Chopper",
+      "description": "Nami invita a Chopper a unirse a la tripulación, pero él dice que no. Kureha cuenta parte de su pasado y Luffy, al ver lo que sabe hacer, se empeña en ficharlo."
     },
     "85": {
-      "name": "¡El sueño de un forajido! ¡El curandero Hiriluk!"
+      "name": "¡El sueño de un forajido! ¡El curandero Hiriluk!",
+      "description": "Kureha sigue contando la vida de Chopper: rechazado por los suyos por su nariz azul, lo acogió Hiriluk, un médico de pega."
     },
     "86": {
-      "name": "¡Los cerezos de Hiriluk y la voluntad heredada!"
+      "name": "¡Los cerezos de Hiriluk y la voluntad heredada!",
+      "description": "Sale a la luz el final de Hiriluk y las crueldades de Wapol como rey. Mientras, Wapol llega al castillo donde descansan los Sombrero de Paja."
     },
     "87": {
-      "name": "¡VS el ejército de Wapol! ¡Las habilidades de la Fruta Baku Baku!"
+      "name": "¡VS el ejército de Wapol! ¡Las habilidades de la Fruta Baku Baku!",
+      "description": "Wapol quiere arrancar la bandera de Hiriluk, y Luffy, Sanji y Chopper le plantan cara. Wapol muestra el poder de la Fruta Baku Baku."
     },
     "88": {
-      "name": "¡Fruta del diablo de la familia Zoan! Las siete trasformaciones de Chopper"
+      "name": "¡Fruta del diablo de la familia Zoan! Las siete trasformaciones de Chopper",
+      "description": "Chopper usa la Rumble Ball y sus siete transformaciones para vencer a Chessmarimo. Mientras, Dalton vuelve en sí gracias a la Isshi-20."
     },
     "89": {
-      "name": "¡Cuando la tiranía del reino acaba! La bandera de la convicción durara por siempre"
+      "name": "¡Cuando la tiranía del reino acaba! La bandera de la convicción durara por siempre",
+      "description": "Wapol prueba truco tras truco dentro del castillo, pero Luffy lo acorrala y lo manda por los aires. Los aldeanos, Zoro, Vivi y Usopp suben al castillo en teleférico."
     },
     "90": {
-      "name": "¡Los cerezos de Hiriluk! El milagro de Drum Rockies"
+      "name": "¡Los cerezos de Hiriluk! El milagro de Drum Rockies",
+      "description": "Chopper acepta unirse a Luffy y se lo dice a Kureha, que no se lo toma bien. Cuando huye del castillo, ella les regala una despedida preciosa: nieve rosa."
     },
     "91": {
-      "name": "¡Adiós, Isla de Drum! ¡Me voy al mar!"
+      "name": "¡Adiós, Isla de Drum! ¡Me voy al mar!",
+      "description": "Chopper zarpa con los Sombrero de Paja rumbo a Arabasta y le ponen al día de sus aventuras. Mr. 2 Bon Clay, sin rastro de Mr. 3, también pone rumbo a Arabasta."
     }
   },
   "events": {

@@ -449,9 +449,9 @@
         "ja": "あんたが珍獣！ガイモンと奇妙な仲間"
       },
       "summary": {
-        "es": "Enfrentamiento final entre Usopp y Jango. Usopp demuestra su valor y habilidad como tirador en una batalla decisiva.",
-        "en": "Final showdown between Usopp and Jango as Usopp proves his marksmanship in a decisive battle.",
-        "ja": "ウソップ対ジャンゴ。狙撃手としての実力を示す。"
+        "es": "La tripulación diseña su bandera pirata y llega a la isla de los animales raros en busca de un tesoro. No lo encuentran, pero conocen a Gaimon, que lleva veinte años metido en un cofre.",
+        "en": "After designing their Jolly Roger, the crew visits the Island of Rare Animals for treasure. They find none, but befriend Gaimon, who has been stuck in a box there for twenty years.",
+        "ja": "海賊旗を描いた一味は宝を求めて珍獣の島へ。宝はなかったが、20年も箱にはまったままのガイモンと出会う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -555,6 +555,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_18",
+      "field": "episodes.summary (18; a partir de su Short Summary)"
     }
   ]
 }

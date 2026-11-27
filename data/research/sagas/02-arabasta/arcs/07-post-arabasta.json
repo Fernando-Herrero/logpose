@@ -26,6 +26,11 @@
         "en": "The First Patient! Anecdote of the Rumble Ball",
         "ja": "はじめての患者！ランブルボール秘話"
       },
+      "summary": {
+        "es": "En una isla con forma de piña, Chopper se queda guardando el barco con Robin y recuerda cómo creó la Rumble Ball y quién fue su primera paciente: Kureha.",
+        "en": "On a pineapple-shaped island, Chopper stays behind to guard the ship with Robin and recalls how he made the first Rumble Ball and his first patient, Dr. Kureha.",
+        "ja": "パイナップル型の島で船番をするチョッパーは、ロビンと過ごしながらランブルボール誕生と最初の患者くれはを思い出す。"
+      },
       "canon": "filler",
       "adaptsChapters": [],
       "airDate": {
@@ -47,6 +52,11 @@
         "es": "¡El motín de la navegante! ¡Por un sueño firme!",
         "en": "The Navigator's Mutiny! For an Unwavering Dream!",
         "ja": "航海士の反乱！ゆずれない夢の為に！"
+      },
+      "summary": {
+        "es": "Luffy pesca a un vendedor estrafalario que les ofrece su mercancía. Nami consigue «papel de mil años» para dibujar sus mapas, pero los demás no la dejan trabajar.",
+        "en": "Luffy fishes a strange salesman out of the sea. Nami gets a pile of \"1000-year paper\" to draw her charts, but the crew's antics keep interrupting her.",
+        "ja": "ルフィが釣り上げた妙な商人から、ナミは海図用の「千年紙」を手に入れる。だが仲間の騒ぎで作業ははかどらない。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -70,6 +80,11 @@
         "en": "Inherited Recipe! Sanji the Curry Iron Chef",
         "ja": "受け継がれる夢！カレーの鉄人サンジ"
       },
+      "summary": {
+        "es": "Entre la niebla, el Going Merry topa con barcos de la Marina y conocen a Tajio, un aprendiz de cocinero marine. Sanji le saca de un apuro en la cocina.",
+        "en": "In the fog, the Going Merry runs into Marine ships, and the crew meets Tajio, a trainee Marine cook. Sanji helps him out of a cooking jam.",
+        "ja": "霧の中で海軍の船団と遭遇した一味は、見習いコックのタジオと出会う。サンジは彼の料理の窮地を救う。"
+      },
       "canon": "filler",
       "adaptsChapters": [],
       "airDate": {
@@ -92,6 +107,11 @@
         "en": "I'll Make it Bloom! Manly Usopp's Eight-Shaku Ball",
         "ja": "咲かせてみせます！男ウソップ八尺玉"
       },
+      "summary": {
+        "es": "En una isla que prepara su festival de fuegos artificiales, Usopp conoce a Kodama, una joven pirotécnica, y la ayuda a cumplir su sueño.",
+        "en": "On an island preparing for its yearly fireworks festival, Usopp meets Kodama, a young fireworks maker, and helps her achieve her dream.",
+        "ja": "花火祭りを控えた島で、ウソップは若い花火師コダマと出会い、彼女の夢をかなえる手助けをする。"
+      },
       "canon": "filler",
       "adaptsChapters": [],
       "airDate": {
@@ -113,6 +133,11 @@
         "es": "¡El infame cazador de piratas! El espadachín vagabundo, Zoro",
         "en": "Infamous Pirate Hunter! The Wandering Swordsman, Zoro!",
         "ja": "噂の海賊狩り！さすらいの剣士ゾロ！"
+      },
+      "summary": {
+        "es": "Zoro recuerda cuando conoció a Johnny y Yosaku, en sus tiempos de cazador de piratas, y se enfrentó a Dick y su banda de bandidos.",
+        "en": "Zoro looks back on the day he first met Johnny and Yosaku and took on Dick and his gang of bandits.",
+        "ja": "ゾロは賞金稼ぎ時代にジョニーとヨサクに出会い、ディック率いる山賊と戦った日を思い出す。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -155,6 +180,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Post-Arabasta_Arc",
       "field": "chapterRange,episodeRange"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_131",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

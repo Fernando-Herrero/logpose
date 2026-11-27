@@ -1,28 +1,36 @@
 {
   "episodes": {
     "70": {
-      "name": "Prehistoric Island! The Shadow Lurking in Little Garden!"
+      "name": "Prehistoric Island! The Shadow Lurking in Little Garden!",
+      "description": "The crew reaches Little Garden, an island of prehistoric animals. Nami and Usopp stay on the ship while Mr. 3 and Miss Goldenweek get new orders. Then a giant appears."
     },
     "71": {
-      "name": "Humongous Battle! The Giants Dorry and Brogy!"
+      "name": "Humongous Battle! The Giants Dorry and Brogy!",
+      "description": "Nami and Usopp meet the giant Brogy, while Luffy and Vivi meet his rival Dorry. The two warriors of Elbaf have been dueling for a hundred years."
     },
     "72": {
-      "name": "Luffy's Anger! A Dirty Trick in a Sacred Battle"
+      "name": "Luffy's Anger! A Dirty Trick in a Sacred Battle",
+      "description": "The drink Dorry swallows explodes inside him, and he blames the Straw Hats. Luffy is furious that someone would sabotage the giants' sacred duel."
     },
     "73": {
-      "name": "Brogy Wails in Victory! Elbaph's Judgement"
+      "name": "Brogy Wails in Victory! Elbaph's Judgement",
+      "description": "Luffy tries in vain to stop the wounded Dorry from fighting Brogy. The Baroque Works agents behind the bomb keep tampering with the duel."
     },
     "74": {
-      "name": "The Devil's Candle! Tears of Regret and Tears of Anger"
+      "name": "The Devil's Candle! Tears of Regret and Tears of Anger",
+      "description": "With the giants out of the fight, Mr. 3 traps Zoro, Nami, Vivi and Brogy in his wax cake, slowly turning them into statues."
     },
     "75": {
-      "name": "Luffy Attacked by Magic! Colors Trap"
+      "name": "Luffy Attacked by Magic! Colors Trap",
+      "description": "Luffy tries to free his friends but only speeds up the wax. Miss Goldenweek stops him with Colors Trap, which controls people through colors."
     },
     "76": {
-      "name": "Critical Counterattack! Usopp's Quick Wit and Kaenboshi!"
+      "name": "Critical Counterattack! Usopp's Quick Wit and Kaenboshi!",
+      "description": "Usopp breaks Miss Goldenweek's spell on Luffy and, with Karoo's help, sets the wax on fire with his Kaenboshi. Meanwhile, Sanji wanders into a wax house."
     },
     "77": {
-      "name": "Farewell to the Giants' Island! On to Arabasta"
+      "name": "Farewell to the Giants' Island! On to Arabasta",
+      "description": "Sanji fools Mr. 0 over the Den Den Mushi and gets an Eternal Pose to Arabasta. As the crew sails off, Dorry and Brogy split the island's giant guardian fish in two."
     }
   },
   "events": {

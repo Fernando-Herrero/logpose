@@ -1,46 +1,60 @@
 {
   "episodes": {
     "78": {
-      "name": "Nami is Sick? Beyond the Snow that Falls on the Ocean!"
+      "name": "Nami is Sick? Beyond the Snow that Falls on the Ocean!",
+      "description": "Nami falls seriously ill and there's no doctor aboard; Vivi explains how dangerous it is. Meanwhile, Mr. 2 heads to Little Garden to clean up Mr. 3's mess."
     },
     "79": {
-      "name": "Ambush! The Bliking and Wapol the Blik"
+      "name": "Ambush! The Bliking and Wapol the Blik",
+      "description": "Searching for a doctor, they run into Wapol, who threatens them, and Luffy sends him flying. At Drum Island, the locals won't let them land."
     },
     "80": {
-      "name": "A Doctorless Island? Adventure in the Country Without a Name!"
+      "name": "A Doctorless Island? Adventure in the Country Without a Name!",
+      "description": "The crew wins over the islanders and is taken to the village. The island's only doctor lives on a mountaintop, and Dalton tells Vivi and Usopp about Wapol's past."
     },
     "81": {
-      "name": "Ya Happy? The Doctor Who is Called a Witch!"
+      "name": "Ya Happy? The Doctor Who is Called a Witch!",
+      "description": "Luffy and Sanji trudge through the snow carrying Nami as Wapol returns to the island. Dalton, who had set off with Usopp and Vivi to find the doctor, turns back to face him."
     },
     "82": {
-      "name": "Dalton's Resolve! Wapol's Forces Land"
+      "name": "Dalton's Resolve! Wapol's Forces Land",
+      "description": "Dalton faces Wapol but is brought down by Chess's arrows. An avalanche ends the fight and injures Sanji, and Luffy starts climbing the mountain carrying both of them."
     },
     "83": {
-      "name": "Island that Lives in Snow! Ascend The Drum Rockies!"
+      "name": "Island that Lives in Snow! Ascend The Drum Rockies!",
+      "description": "With a lapahn's help, Luffy escapes Wapol and climbs the Drum Rockies to Dr. Kureha's castle. Vivi, Usopp and Zoro fight the king's army to save Dalton, and Nami meets Chopper."
     },
     "84": {
-      "name": "The Blue-Nosed Reindeer! Chopper's Secret"
+      "name": "The Blue-Nosed Reindeer! Chopper's Secret",
+      "description": "Nami invites Chopper to join the crew, but he refuses. Kureha shares part of his past, and Luffy, after seeing his abilities, is set on recruiting him."
     },
     "85": {
-      "name": "Dream of the Outcasts! The Quack Doctor Hiriluk!"
+      "name": "Dream of the Outcasts! The Quack Doctor Hiriluk!",
+      "description": "Kureha continues Chopper's story: shunned by his herd for his blue nose, he was taken in by Hiriluk, a quack doctor."
     },
     "86": {
-      "name": "Hiriluk's Cherry Blossoms and Inherited Will!"
+      "name": "Hiriluk's Cherry Blossoms and Inherited Will!",
+      "description": "Hiriluk's fate and Wapol's cruelty as king come to light. Meanwhile, Wapol reaches the castle where the Straw Hats are resting."
     },
     "87": {
-      "name": "Against Wapol's Army Corps! The Abilities of the Baku Baku no Mi!"
+      "name": "Against Wapol's Army Corps! The Abilities of the Baku Baku no Mi!",
+      "description": "Wapol is set on tearing down Hiriluk's flag, and Luffy, Sanji and Chopper take him on. Wapol shows the power of the Baku Baku no Mi."
     },
     "88": {
-      "name": "Zoan Type Devil's Fruit! Chopper's Seven-Level Transformation"
+      "name": "Zoan Type Devil's Fruit! Chopper's Seven-Level Transformation",
+      "description": "Chopper uses his Rumble Ball and seven transformations to defeat Chessmarimo. Meanwhile, Dalton is revived by the Isshi-20."
     },
     "89": {
-      "name": "When the Kingdom's Rule is Over! The Flag of Conviction Lasts Forever"
+      "name": "When the Kingdom's Rule is Over! The Flag of Conviction Lasts Forever",
+      "description": "Wapol tries trick after trick inside Drum Castle, but Luffy finally corners him and sends him flying. The villagers, Zoro, Vivi and Usopp ride the ropeway up to the castle."
     },
     "90": {
-      "name": "Hiriluk's Cherry Blossoms! Miracle of the Drum Rockies"
+      "name": "Hiriluk's Cherry Blossoms! Miracle of the Drum Rockies",
+      "description": "Chopper agrees to join Luffy and tells Kureha, who doesn't take it well. After he flees the castle, she gives the crew a beautiful farewell gift: pink snow."
     },
     "91": {
-      "name": "Farewell, Drum Island! I'm Going Out to Sea!"
+      "name": "Farewell, Drum Island! I'm Going Out to Sea!",
+      "description": "Chopper sets sail with the Straw Hats for Arabasta, and they catch him up on their adventures. Mr. 2 Bon Clay, unable to find Mr. 3, heads for Arabasta too."
     }
   },
   "events": {

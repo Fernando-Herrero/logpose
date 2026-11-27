@@ -421,9 +421,9 @@
         "ja": "必殺足技炸裂！サンジVS鉄壁のパール"
       },
       "summary": {
-        "es": "Zoro desata una nueva técnica especial en su batalla desesperada contra el espadachín más poderoso del mundo.",
-        "en": "Zoro unleashes a new special technique in his desperate battle against the world's most powerful swordsman.",
-        "ja": "絶体絶命のゾロが新技を放つ。"
+        "es": "Krieg empieza el asalto al Baratie y Pearl el Muro de Hierro arrolla a los cocineros. Sanji lo derrota, pero Gin apunta a Zeff con una pistola.",
+        "en": "Krieg launches his assault on the Baratie, and Ironwall Pearl overwhelms the cooks. Sanji defeats him, but Gin now holds Zeff at gunpoint.",
+        "ja": "クリークがバラティエ襲撃を開始し、鉄壁のパールがコックたちを圧倒する。サンジはパールを倒すが、ギンがゼフに銃を向ける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -455,9 +455,9 @@
         "ja": "ゼフとサンジの夢　幻のオールブルー"
       },
       "summary": {
-        "es": "Después de su aplastante derrota ante Mihawk, Zoro hace una promesa solemne a Luffy que definirá su futuro.",
-        "en": "After his crushing defeat by Mihawk, Zoro makes a solemn promise to Luffy that will define his future.",
-        "ja": "ミホークに敗れたゾロがルフィに誓う「二度と負けない」。"
+        "es": "Se descubre el pasado de Sanji: Zeff le salvó la vida a costa de su pierna para que pudiera buscar el All Blue. En el presente, Luffy destroza la aleta de babor del Baratie.",
+        "en": "Sanji's past comes to light: Zeff saved his life at the cost of his leg so he could chase the All Blue. In the present, Luffy wrecks the Baratie's port-side fin.",
+        "ja": "サンジの過去が明かされる。ゼフは足を犠牲にしてサンジを救い、オールブルーの夢をつないだ。現在、ルフィはバラティエのヒレを壊す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -727,6 +727,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_25",
+      "field": "episodes.summary (25, 26; a partir de su Short Summary)"
     }
   ]
 }

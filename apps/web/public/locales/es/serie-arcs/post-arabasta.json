@@ -1,19 +1,24 @@
 {
   "episodes": {
     "131": {
-      "name": "¡El primer paciente! La anécdota de la Rumble Ball"
+      "name": "¡El primer paciente! La anécdota de la Rumble Ball",
+      "description": "En una isla con forma de piña, Chopper se queda guardando el barco con Robin y recuerda cómo creó la Rumble Ball y quién fue su primera paciente: Kureha."
     },
     "132": {
-      "name": "¡El motín de la navegante! ¡Por un sueño firme!"
+      "name": "¡El motín de la navegante! ¡Por un sueño firme!",
+      "description": "Luffy pesca a un vendedor estrafalario que les ofrece su mercancía. Nami consigue «papel de mil años» para dibujar sus mapas, pero los demás no la dejan trabajar."
     },
     "133": {
-      "name": "¡La receta heredada! Sanji, el experto del curry"
+      "name": "¡La receta heredada! Sanji, el experto del curry",
+      "description": "Entre la niebla, el Going Merry topa con barcos de la Marina y conocen a Tajio, un aprendiz de cocinero marine. Sanji le saca de un apuro en la cocina."
     },
     "134": {
-      "name": "¡La haré florecer! La bola 8-Shaku del varonil Usopp"
+      "name": "¡La haré florecer! La bola 8-Shaku del varonil Usopp",
+      "description": "En una isla que prepara su festival de fuegos artificiales, Usopp conoce a Kodama, una joven pirotécnica, y la ayuda a cumplir su sueño."
     },
     "135": {
-      "name": "¡El infame cazador de piratas! El espadachín vagabundo, Zoro"
+      "name": "¡El infame cazador de piratas! El espadachín vagabundo, Zoro",
+      "description": "Zoro recuerda cuando conoció a Johnny y Yosaku, en sus tiempos de cazador de piratas, y se enfrentó a Dick y su banda de bandidos."
     }
   },
   "events": {},

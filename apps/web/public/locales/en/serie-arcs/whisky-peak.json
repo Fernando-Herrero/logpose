@@ -1,16 +1,20 @@
 {
   "episodes": {
     "64": {
-      "name": "A Pirate-Loving Town? Arrival at Whisky Peak"
+      "name": "A Pirate-Loving Town? Arrival at Whisky Peak",
+      "description": "Whisky Peak, a town that loves pirates, welcomes the crew with a feast. While the others sleep, Zoro uncovers what the town is really hiding."
     },
     "65": {
-      "name": "Exploding Santoryu! Zoro vs. Baroque Works!"
+      "name": "Exploding Santoryu! Zoro vs. Baroque Works!",
+      "description": "Zoro single-handedly defeats Baroque Works' bounty hunters. Then Mr. 5 and Miss Valentine arrive to eliminate Mr. 8 and Miss Wednesday, who know their boss's secret."
     },
     "66": {
-      "name": "A Serious Fight! Luffy vs. Zoro: the Baffling Duel!"
+      "name": "A Serious Fight! Luffy vs. Zoro: the Baffling Duel!",
+      "description": "Thinking Zoro has attacked the town's kind people, Luffy starts a fight with him. Meanwhile, Mr. 5 and Miss Valentine go after Princess Vivi."
     },
     "67": {
-      "name": "Deliver Princess Vivi! Luffy Pirates Depart"
+      "name": "Deliver Princess Vivi! Luffy Pirates Depart",
+      "description": "The Straw Hats become targets of Crocodile, one of the Seven Warlords of the Sea, and agree to take Vivi home. Luffy smashes the Eternal Pose Miss All Sunday offers them."
     }
   },
   "events": {

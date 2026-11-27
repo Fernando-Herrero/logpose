@@ -1,121 +1,160 @@
 {
   "episodes": {
     "92": {
-      "name": "The Hero of Arabasta and the Ballerina on Deck"
+      "name": "The Hero of Arabasta and the Ballerina on Deck",
+      "description": "The crew accidentally fishes up Mr. 2 Bon Clay, who, unaware they're enemies, shows off his face-copying power. Near Arabasta, Zoro comes up with a plan against his disguises."
     },
     "93": {
-      "name": "Coming to the Desert Kingdom! The Rain-Calling Powder and the Rebel Army"
+      "name": "Coming to the Desert Kingdom! The Rain-Calling Powder and the Rebel Army",
+      "description": "Luffy wanders off as soon as they reach the port of Nanohana. The others disguise themselves while he learns about Dance Powder, which makes rain fall."
     },
     "94": {
-      "name": "Reunion of the Powerful! His Name is Fire Fist Ace"
+      "name": "Reunion of the Powerful! His Name is Fire Fist Ace",
+      "description": "In Nanohana, the Straw Hats run into Smoker and Tashigi. A pirate named Portgas D. Ace appears and turns out to be Luffy's older brother."
     },
     "95": {
-      "name": "Ace and Luffy! Warm Memories and Brotherly Bonds"
+      "name": "Ace and Luffy! Warm Memories and Brotherly Bonds",
+      "description": "Ace holds off Smoker while the crew runs for the ship. Luffy introduces his brother to the others, and Ace takes down some Baroque Works agents."
     },
     "96": {
-      "name": "The Green City, Erumalu and the Kung Fu Dugongs!"
+      "name": "The Green City, Erumalu and the Kung Fu Dugongs!",
+      "description": "Ace, who is hunting Blackbeard, travels with them for a while. At Erumalu, the Green City, they find only ruins in the sand, and Vivi explains what Dance Powder did to Arabasta."
     },
     "97": {
-      "name": "Adventure in the Country of Sand! The Demons that Live in the Scorching Earth"
+      "name": "Adventure in the Country of Sand! The Demons that Live in the Scorching Earth",
+      "description": "The desert trek toward Yuba wears Luffy out. At night Ace tells Vivi about his brother, and by day the Warusagi, bandit birds, steal the crew's supplies."
     },
     "98": {
-      "name": "Here Come the Desert Pirates! The Men Who Live Free"
+      "name": "Here Come the Desert Pirates! The Men Who Live Free",
+      "description": "A cactus makes Luffy hallucinate, and the group loses sight of Nami, Vivi and Ace. They come across Barbarossa's desert pirates, and Vivi meets someone from her past."
     },
     "99": {
-      "name": "Spirit of the Fakes! Heart of the Rebel Army, Kamyu!"
+      "name": "Spirit of the Fakes! Heart of the Rebel Army, Kamyu!",
+      "description": "In the town of Ido, fake rebels led by Kamyu keep the villagers safe. Vivi asks to test their courage, and when they stand their ground, they're allowed to stay."
     },
     "100": {
-      "name": "Rebel Warrior Koza! The Dream Sworn to Vivi!"
+      "name": "Rebel Warrior Koza! The Dream Sworn to Vivi!",
+      "description": "Crossing the desert, Vivi tells Nami about her childhood and reveals who leads the rebels: Koza, her childhood friend."
     },
     "101": {
-      "name": "Heat Haze Duel! Ace vs. Scorpion Man"
+      "name": "Heat Haze Duel! Ace vs. Scorpion Man",
+      "description": "Ace faces Scorpion, a bounty hunter after his head, and learns Blackbeard isn't in Arabasta after all. He leaves, giving Luffy a mysterious scrap of paper."
     },
     "102": {
-      "name": "Ruins and Lost Ways! Vivi, Her Friends, and the Country's Form"
+      "name": "Ruins and Lost Ways! Vivi, Her Friends, and the Country's Form",
+      "description": "Thanks to Luffy's hallucinations, he, Zoro and Chopper get lost and stumble upon huge underground ruins holding a Poneglyph."
     },
     "103": {
-      "name": "At Spiders Cafe - The Enemy Ringleaders Meet at 8 o'clock"
+      "name": "At Spiders Cafe - The Enemy Ringleaders Meet at 8 o'clock",
+      "description": "Baroque Works' agents gather at the Spiders Cafe to meet Mr. 0. The crew learns the rebels have left Yuba for Katorea, and Koza is set on fighting the king."
     },
     "104": {
-      "name": "Luffy vs. Vivi! A Tearful Vow for Comrades"
+      "name": "Luffy vs. Vivi! A Tearful Vow for Comrades",
+      "description": "The officer agents learn that Mr. 0 is Crocodile. Vivi and Luffy disagree on how to stop the war, and it turns into a fight between them."
     },
     "105": {
-      "name": "The Arabasta War Front! City of Dreams, Rainbase"
+      "name": "The Arabasta War Front! City of Dreams, Rainbase",
+      "description": "The Straw Hats head to Rainbase to take down Crocodile, but run into Smoker and Tashigi, who give chase."
     },
     "106": {
-      "name": "Trap in a Desperate Situation! Breaking Into Rain Dinners"
+      "name": "Trap in a Desperate Situation! Breaking Into Rain Dinners",
+      "description": "Crocodile traps most of the crew, along with Smoker, in Rain Dinners. Miss All Sunday defeats Pell and captures Vivi, and Crocodile reveals his sand power."
     },
     "107": {
-      "name": "Operation Utopia Commences! The Wave of Rebellion Begins to Move"
+      "name": "Operation Utopia Commences! The Wave of Rebellion Begins to Move",
+      "description": "Crocodile explains Operation Utopia to Vivi. The king is kidnapped, an impostor announces Nanohana will be wiped out, and Koza orders the Rebel Army to move."
     },
     "108": {
-      "name": "The Fearsome Bananawani and Mr. Prince"
+      "name": "The Fearsome Bananawani and Mr. Prince",
+      "description": "With the crew helplessly trapped, Vivi runs off to find help. Meanwhile, Crocodile gets a call from someone calling himself \"Mr. Prince.\""
     },
     "109": {
-      "name": "The Key to Turning the Tide and a Great Escape! Doru Doru Ball!"
+      "name": "The Key to Turning the Tide and a Great Escape! Doru Doru Ball!",
+      "description": "Chopper distracts Crocodile while Sanji frees the others, who end up trapped again. Saved by them, Smoker decides not to arrest them for now."
     },
     "110": {
-      "name": "Merciless Fight to the Death! Luffy vs. Crocodile"
+      "name": "Merciless Fight to the Death! Luffy vs. Crocodile",
+      "description": "After escaping Rain Dinners, the crew sets off for Alubarna. Crocodile hooks Vivi, but Luffy takes her place and starts round one against him."
     },
     "111": {
-      "name": "The Miracle Sprint! Arabasta the Animal Land"
+      "name": "The Miracle Sprint! Arabasta the Animal Land",
+      "description": "Crocodile leaves Luffy for dead, but Miss All Sunday saves him and asks why those of the \"D\" keep fighting. The rest of the crew reaches Alubarna."
     },
     "112": {
-      "name": "Rebel Army vs. Royal Army! The Battle will be in Alubarna!"
+      "name": "Rebel Army vs. Royal Army! The Battle will be in Alubarna!",
+      "description": "The rebellion is about to start, and the crew devises a plan to stop it. Vivi screams for the rebels to halt, but Koza can't hear her."
     },
     "113": {
-      "name": "Alubarna is Crying! Fierce Fight of Captain Karoo!"
+      "name": "Alubarna is Crying! Fierce Fight of Captain Karoo!",
+      "description": "Vivi fails to stop the rebels and is attacked by Mr. 2, but escapes. Meanwhile, Usopp and Chopper begin their fight against Mr. 4 and Miss Merry Christmas."
     },
     "114": {
-      "name": "Swear on Your Crewmate's Dream! Battle at Molehill 4th Avenue"
+      "name": "Swear on Your Crewmate's Dream! Battle at Molehill 4th Avenue",
+      "description": "Usopp and Chopper take hit after hit from Mr. 4's team, but the tide may turn as Usopp learns what it truly means to be a man."
     },
     "115": {
-      "name": "Today's Grand Performance! Mane Mane Montage!"
+      "name": "Today's Grand Performance! Mane Mane Montage!",
+      "description": "Badly beaten, Usopp and Chopper finally defeat Mr. 4 and Miss Merry Christmas. Meanwhile, Mr. 2 Bon Clay finds Sanji's weak spot: women."
     },
     "116": {
-      "name": "Transforming Into Nami! Bon Kurei's Hard-Hitting Ballet Kenpo"
+      "name": "Transforming Into Nami! Bon Kurei's Hard-Hitting Ballet Kenpo",
+      "description": "Despite his weakness, Sanji beats Mr. 2 Bon Clay after an even fight. Meanwhile, Crocodile appears before Vivi can give the order to blow up the palace."
     },
     "117": {
-      "name": "Nami's Whirlwind Warning! Clima-Tact Explosion"
+      "name": "Nami's Whirlwind Warning! Clima-Tact Explosion",
+      "description": "Nami faces Miss Doublefinger while trying to figure out the Clima-Tact, the new weapon Usopp made for her."
     },
     "118": {
-      "name": "Secret of the Royal Family! The Ancient Weapon, Pluton"
+      "name": "Secret of the Royal Family! The Ancient Weapon, Pluton",
+      "description": "Crocodile tells Vivi about the ancient weapon Pluton. Nami defeats Miss Doublefinger with her Tornado Tempo, and Zoro begins his clash with Mr. 1."
     },
     "119": {
-      "name": "Essence of a Mighty Sword! The Power to Cut Steel and the Breath of All Things"
+      "name": "Essence of a Mighty Sword! The Power to Cut Steel and the Breath of All Things",
+      "description": "Zoro battles Mr. 1, who can turn his body into steel. Mid-fight, he learns to cut steel and finally defeats him."
     },
     "120": {
-      "name": "The Battle is Over! Koza Flies the White Flag"
+      "name": "The Battle is Over! Koza Flies the White Flag",
+      "description": "Crocodile reveals a huge bomb in the city and defeats Chaka. Vivi tells Koza the truth, but a hidden Baroque Works agent shoots him as he tries to stop the fighting."
     },
     "121": {
-      "name": "Vivi's Voice Goes Unheard! A Hero Descends!"
+      "name": "Vivi's Voice Goes Unheard! A Hero Descends!",
+      "description": "Baroque Works reignites the fighting as Koza tries to stop it. Vivi is thrown from the palace toward certain death, but Luffy saves her and challenges Crocodile again."
     },
     "122": {
-      "name": "Sand Crocodile and Water Luffy! Death Match: Round 2"
+      "name": "Sand Crocodile and Water Luffy! Death Match: Round 2",
+      "description": "Using water, Luffy lands hits on Crocodile but still loses the round. The others race to find the bomb, and Nico Robin forces King Cobra to lead her to the Poneglyph's tomb."
     },
     "123": {
-      "name": "Smells Like Croc! Run to the Tomb of the Royal Family, Luffy!"
+      "name": "Smells Like Croc! Run to the Tomb of the Royal Family, Luffy!",
+      "description": "Robin reads the Poneglyph and says it doesn't mention Pluton. Crocodile accuses her of lying and stabs her. Luffy recovers and follows him into the tomb."
     },
     "124": {
-      "name": "The Nightmare Draws Near! Secret Base of the Suna Suna Clan"
+      "name": "The Nightmare Draws Near! Secret Base of the Suna Suna Clan",
+      "description": "Luffy uses the blood on his fists to hit Crocodile. Meanwhile, Vivi finds the bomb and calls the others together."
     },
     "125": {
-      "name": "Magnificent Wings! My Name is Pell, Guardian Spirit of the Kingdom"
+      "name": "Magnificent Wings! My Name is Pell, Guardian Spirit of the Kingdom",
+      "description": "The bomb is in the clock tower, guarded by Mr. 7 and Miss Father's Day. Both fall, but the bomb can't be stopped, so Pell flies it into the sky, ready to give his life."
     },
     "126": {
-      "name": "I Will Surpass You! Rain Falls on Arabasta!"
+      "name": "I Will Surpass You! Rain Falls on Arabasta!",
+      "description": "Luffy and Crocodile reach the end of their battle, but defeating the Warlord isn't enough to end the civil war. Rain finally falls on Arabasta."
     },
     "127": {
-      "name": "A Farewell to Arms! Pirates and a Little Justice"
+      "name": "A Farewell to Arms! Pirates and a Little Justice",
+      "description": "With the fighting over and Crocodile in custody, the truth of what happened in Arabasta comes out, and the country's long recovery begins."
     },
     "128": {
-      "name": "The Pirates' Banquet and Operation Escape Arabasta!"
+      "name": "The Pirates' Banquet and Operation Escape Arabasta!",
+      "description": "Luffy recovers, and King Cobra thanks the crew for saving his kingdom and his daughter. The Marines close in, and Vivi wonders whether her future lies at sea or in Arabasta."
     },
     "129": {
-      "name": "Everything Began That Day! Vivi Tells of Her Adventures!"
+      "name": "Everything Began That Day! Vivi Tells of Her Adventures!",
+      "description": "Vivi decides to stay in Arabasta and says goodbye from the dock; the crew shows her the X on their arms. Bon Clay helps them escape Hina the Black Cage."
     },
     "130": {
-      "name": "Beware Her Scent! The Seventh One is Nico Robin!"
+      "name": "Beware Her Scent! The Seventh One is Nico Robin!",
+      "description": "After escaping the Marines, Nico Robin turns up aboard the Going Merry and talks her way into the crew, since Luffy didn't let her die. At the end, Pell stands by his own grave."
     }
   },
   "events": {

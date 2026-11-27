@@ -29,6 +29,11 @@
         "en": "Nami is Sick? Beyond the Snow that Falls on the Ocean!",
         "ja": "ナミが病気?海に降る雪の向こうに！"
       },
+      "summary": {
+        "es": "Nami cae gravemente enferma y no hay médico a bordo; Vivi explica lo serio que es. Mientras, Mr. 2 sale hacia Little Garden a arreglar el desastre de Mr. 3.",
+        "en": "Nami falls seriously ill and there's no doctor aboard; Vivi explains how dangerous it is. Meanwhile, Mr. 2 heads to Little Garden to clean up Mr. 3's mess.",
+        "ja": "ナミが重い病に倒れるが、船に医者はいない。一方Mr.2はMr.3の後始末にリトルガーデンへ向かう。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         129,
@@ -59,6 +64,11 @@
         "es": "¡Emboscada! El Bliking y Wapol el Blik",
         "en": "Ambush! The Bliking and Wapol the Blik",
         "ja": "奇襲！ブリキング号とブリキのワポル"
+      },
+      "summary": {
+        "es": "Buscando médico, se topan con Wapol, que los amenaza, y Luffy lo manda volando. Al llegar a la isla de Drum, sus habitantes no los dejan desembarcar.",
+        "en": "Searching for a doctor, they run into Wapol, who threatens them, and Luffy sends him flying. At Drum Island, the locals won't let them land.",
+        "ja": "医者を探す途中でワポルに絡まれ、ルフィが吹き飛ばす。たどり着いたドラム島では上陸を拒まれる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -93,6 +103,11 @@
         "en": "A Doctorless Island? Adventure in the Country Without a Name!",
         "ja": "医者のいない島?名も無き国の冒険！"
       },
+      "summary": {
+        "es": "Se ganan la confianza de los isleños, que los llevan al pueblo. La única médica vive en lo alto de una montaña, y Dalton cuenta a Vivi y Usopp el pasado de Wapol.",
+        "en": "The crew wins over the islanders and is taken to the village. The island's only doctor lives on a mountaintop, and Dalton tells Vivi and Usopp about Wapol's past.",
+        "ja": "島民の信頼を得た一味は村へ。唯一の医者は山頂に住んでおり、ドルトンはビビとウソップにワポルの過去を語る。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         132,
@@ -122,6 +137,11 @@
         "es": "¿Es usted feliz? ¡La médica que es llamada bruja!",
         "en": "Ya Happy? The Doctor Who is Called a Witch!",
         "ja": "ハッピーかい?魔女と呼ばれた医者！"
+      },
+      "summary": {
+        "es": "Luffy y Sanji avanzan por la nieve con Nami a cuestas mientras Wapol vuelve a la isla. Dalton, que iba a buscar a la médica con Usopp y Vivi, regresa para hacerle frente.",
+        "en": "Luffy and Sanji trudge through the snow carrying Nami as Wapol returns to the island. Dalton, who had set off with Usopp and Vivi to find the doctor, turns back to face him.",
+        "ja": "ナミを背負い雪山を進むルフィとサンジ。ワポルが島に戻り、医者を探しに出たドルトンは引き返して立ち向かう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -154,6 +174,11 @@
         "en": "Dalton's Resolve! Wapol's Forces Land",
         "ja": "ドルトンの覚悟！ワポル軍団島に上陸"
       },
+      "summary": {
+        "es": "Dalton se enfrenta a Wapol, pero las flechas de Chess lo derriban. Un alud corta la pelea y hiere a Sanji, y Luffy empieza a escalar la montaña con los dos a cuestas.",
+        "en": "Dalton faces Wapol but is brought down by Chess's arrows. An avalanche ends the fight and injures Sanji, and Luffy starts climbing the mountain carrying both of them.",
+        "ja": "ドルトンはワポルに挑むがチェスの矢に倒れる。雪崩でサンジが負傷し、ルフィは二人を背負って山を登り始める。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         136,
@@ -181,6 +206,11 @@
         "es": "¡La isla que vive en la nieve! ¡Ascenso de Drum Rockies!",
         "en": "Island that Lives in Snow! Ascend The Drum Rockies!",
         "ja": "雪の住む島！ドラムロッキーを登れ！"
+      },
+      "summary": {
+        "es": "Con ayuda de un lapahn, Luffy escapa de Wapol y escala las Drum Rockies hasta el castillo de la doctora Kureha. Usopp, Vivi y Zoro salvan a Dalton, y Nami conoce a Chopper.",
+        "en": "With a lapahn's help, Luffy escapes Wapol and climbs the Drum Rockies to Dr. Kureha's castle. Vivi, Usopp and Zoro fight the king's army to save Dalton, and Nami meets Chopper.",
+        "ja": "ラパーンに助けられたルフィはドラムロッキーを登り、Dr.くれはの城へ。ビビたちはドルトンを救い、回復したナミはチョッパーと出会う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -212,6 +242,11 @@
         "en": "The Blue-Nosed Reindeer! Chopper's Secret",
         "ja": "トナカイは青っ鼻！チョッパーの秘密"
       },
+      "summary": {
+        "es": "Nami invita a Chopper a unirse a la tripulación, pero él dice que no. Kureha cuenta parte de su pasado y Luffy, al ver lo que sabe hacer, se empeña en ficharlo.",
+        "en": "Nami invites Chopper to join the crew, but he refuses. Kureha shares part of his past, and Luffy, after seeing his abilities, is set on recruiting him.",
+        "ja": "ナミの誘いをチョッパーは断る。くれはが彼の過去を語り、その力を見たルフィは仲間にしようと燃える。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         139,
@@ -242,6 +277,11 @@
         "en": "Dream of the Outcasts! The Quack Doctor Hiriluk!",
         "ja": "はみだし者の夢！やぶ医者ヒルルク！"
       },
+      "summary": {
+        "es": "Kureha sigue contando la vida de Chopper: rechazado por los suyos por su nariz azul, lo acogió Hiriluk, un médico de pega.",
+        "en": "Kureha continues Chopper's story: shunned by his herd for his blue nose, he was taken in by Hiriluk, a quack doctor.",
+        "ja": "くれはが語るチョッパーの生い立ち。青っ鼻で群れを追われた彼を拾ったのは、ヤブ医者ヒルルクだった。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         140,
@@ -267,6 +307,11 @@
         "es": "¡Los cerezos de Hiriluk y la voluntad heredada!",
         "en": "Hiriluk's Cherry Blossoms and Inherited Will!",
         "ja": "ヒルルクの桜と受け継がれゆく意志！"
+      },
+      "summary": {
+        "es": "Sale a la luz el final de Hiriluk y las crueldades de Wapol como rey. Mientras, Wapol llega al castillo donde descansan los Sombrero de Paja.",
+        "en": "Hiriluk's fate and Wapol's cruelty as king come to light. Meanwhile, Wapol reaches the castle where the Straw Hats are resting.",
+        "ja": "ヒルルクの最期と、王ワポルの非道が明かされる。その頃ワポルは一味のいる城に到着する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -298,6 +343,11 @@
         "en": "Against Wapol's Army Corps! The Abilities of the Baku Baku no Mi!",
         "ja": "VSワポル軍団！バクバクの実の能力！"
       },
+      "summary": {
+        "es": "Wapol quiere arrancar la bandera de Hiriluk, y Luffy, Sanji y Chopper le plantan cara. Wapol muestra el poder de la Fruta Baku Baku.",
+        "en": "Wapol is set on tearing down Hiriluk's flag, and Luffy, Sanji and Chopper take him on. Wapol shows the power of the Baku Baku no Mi.",
+        "ja": "ヒルルクの旗を倒そうとするワポルに、ルフィ、サンジ、チョッパーが立ちはだかる。バクバクの実の力が明らかになる。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         145,
@@ -327,6 +377,11 @@
         "es": "¡Fruta del diablo de la familia Zoan! Las siete trasformaciones de Chopper",
         "en": "Zoan Type Devil's Fruit! Chopper's Seven-Level Transformation",
         "ja": "動物系悪魔の実！チョッパー七段変形"
+      },
+      "summary": {
+        "es": "Chopper usa la Rumble Ball y sus siete transformaciones para vencer a Chessmarimo. Mientras, Dalton vuelve en sí gracias a la Isshi-20.",
+        "en": "Chopper uses his Rumble Ball and seven transformations to defeat Chessmarimo. Meanwhile, Dalton is revived by the Isshi-20.",
+        "ja": "チョッパーがランブルボールで七段変形を見せ、チェスマリモを倒す。ドルトンはイッシー20に救われる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -358,6 +413,11 @@
         "es": "¡Cuando la tiranía del reino acaba! La bandera de la convicción durara por siempre",
         "en": "When the Kingdom's Rule is Over! The Flag of Conviction Lasts Forever",
         "ja": "王国の支配終る時！信念の旗は永遠に"
+      },
+      "summary": {
+        "es": "Wapol prueba truco tras truco dentro del castillo, pero Luffy lo acorrala y lo manda por los aires. Los aldeanos, Zoro, Vivi y Usopp suben al castillo en teleférico.",
+        "en": "Wapol tries trick after trick inside Drum Castle, but Luffy finally corners him and sends him flying. The villagers, Zoro, Vivi and Usopp ride the ropeway up to the castle.",
+        "ja": "城内で小細工を重ねるワポルを、ルフィがついに追い詰めて吹き飛ばす。村人とゾロ、ビビ、ウソップはロープウェイで城へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -391,6 +451,11 @@
         "en": "Hiriluk's Cherry Blossoms! Miracle of the Drum Rockies",
         "ja": "ヒルルクの桜！ドラムロッキーの奇跡"
       },
+      "summary": {
+        "es": "Chopper acepta unirse a Luffy y se lo dice a Kureha, que no se lo toma bien. Cuando huye del castillo, ella les regala una despedida preciosa: nieve rosa.",
+        "en": "Chopper agrees to join Luffy and tells Kureha, who doesn't take it well. After he flees the castle, she gives the crew a beautiful farewell gift: pink snow.",
+        "ja": "仲間入りを決めたチョッパーにくれはは怒る。だが城を去る彼に、桃色の雪という最高の餞別を贈る。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         152,
@@ -418,6 +483,11 @@
         "es": "¡Adiós, Isla de Drum! ¡Me voy al mar!",
         "en": "Farewell, Drum Island! I'm Going Out to Sea!",
         "ja": "さようならドラム島！僕は海へ出る！"
+      },
+      "summary": {
+        "es": "Chopper zarpa con los Sombrero de Paja rumbo a Arabasta y le ponen al día de sus aventuras. Mr. 2 Bon Clay, sin rastro de Mr. 3, también pone rumbo a Arabasta.",
+        "en": "Chopper sets sail with the Straw Hats for Arabasta, and they catch him up on their adventures. Mr. 2 Bon Clay, unable to find Mr. 3, heads for Arabasta too.",
+        "ja": "チョッパーを加えた一味はアラバスタへ。リトルガーデンでMr.3を見つけられなかったMr.2ボン・クレーもアラバスタを目指す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -604,6 +674,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Drum_Island_Arc",
       "field": "chapterRange,episodeRange"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_78",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

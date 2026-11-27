@@ -29,6 +29,11 @@
         "en": "A Pirate-Loving Town? Arrival at Whisky Peak",
         "ja": "海賊歓迎の町?ウイスキーピーク上陸"
       },
+      "summary": {
+        "es": "Whisky Peak, un pueblo que adora a los piratas, recibe a la tripulación con un banquete. Mientras los demás duermen, Zoro descubre lo que esconde el pueblo.",
+        "en": "Whisky Peak, a town that loves pirates, welcomes the crew with a feast. While the others sleep, Zoro uncovers what the town is really hiding.",
+        "ja": "海賊を歓迎する町ウイスキーピークで宴が開かれる。皆が眠る中、ゾロは町の正体に気づく。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         106,
@@ -55,6 +60,11 @@
         "es": "¡Santōryū explosivo! ¡Zoro vs. Baroque Works!",
         "en": "Exploding Santoryu! Zoro vs. Baroque Works!",
         "ja": "炸裂三刀流！ゾロVSバロックワークス"
+      },
+      "summary": {
+        "es": "Zoro derrota él solo a los cazarrecompensas de Baroque Works. Llegan entonces Mr. 5 y Miss Valentine a eliminar a Mr. 8 y Miss Wednesday, que conocen el secreto del jefe.",
+        "en": "Zoro single-handedly defeats Baroque Works' bounty hunters. Then Mr. 5 and Miss Valentine arrive to eliminate Mr. 8 and Miss Wednesday, who know their boss's secret.",
+        "ja": "ゾロが一人でバロックワークスの賞金稼ぎを倒す。そこへ、ボスの秘密を知ったMr.8とミス・ウェンズデーを始末しにMr.5とミス・バレンタインが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -88,6 +98,11 @@
         "en": "A Serious Fight! Luffy vs. Zoro: the Baffling Duel!",
         "ja": "真剣勝負！ルフィVSゾロ謎の大決闘！"
       },
+      "summary": {
+        "es": "Luffy cree que Zoro ha atacado a la buena gente del pueblo y se pelea con él. Mientras, Mr. 5 y Miss Valentine van a por la princesa Vivi.",
+        "en": "Thinking Zoro has attacked the town's kind people, Luffy starts a fight with him. Meanwhile, Mr. 5 and Miss Valentine go after Princess Vivi.",
+        "ja": "町の人を襲ったと誤解したルフィがゾロと激突。その間にMr.5とミス・バレンタインがビビ王女を追う。"
+      },
       "canon": "canon",
       "adaptsChapters": [
         110,
@@ -116,6 +131,11 @@
         "es": "¡Entregar a la princesa Vivi! Huida de los piratas de Luffy",
         "en": "Deliver Princess Vivi! Luffy Pirates Depart",
         "ja": "王女ビビを届けろ！ルフィ海賊団出航"
+      },
+      "summary": {
+        "es": "La tripulación se convierte en objetivo de Crocodile, uno de los Siete Señores de la Guerra, y decide llevar a Vivi a Arabasta. Luffy rompe el Eternal Pose que les ofrece Miss All Sunday.",
+        "en": "The Straw Hats become targets of Crocodile, one of the Seven Warlords of the Sea, and agree to take Vivi home. Luffy smashes the Eternal Pose Miss All Sunday offers them.",
+        "ja": "王下七武海のクロコダイルに狙われることになった一味は、ビビを祖国へ送ると決める。ルフィはミス・オールサンデーが渡したエターナルポースを握り潰す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -263,6 +283,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Whisky_Peak_Arc",
       "field": "chapterRange,episodeRange"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_64",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

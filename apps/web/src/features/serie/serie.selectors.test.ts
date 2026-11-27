@@ -320,7 +320,8 @@ describe('getNextAvatar', () => {
     ['encendido, a un episodio de Robin', 66, true, 91, 'robin', 1],
     // Robin ya está (67 >= 67); Chopper (81): del 68 al 81 son 14.
     ['justo al desbloquear a Robin', 67, false, 91, 'chopper', 14],
-    // Chopper ya está; Brook (337): del 82 al 337 son 256, nada saltable.
+    // Chopper ya está; Brook (337): del 82 al 337 son 256. En estos arcos nada
+    // es saltable; con la serie entera serían 200.
     ['apagado, tras el 81', 81, false, 1155, 'brook', 256],
     ['encendido, tras el 81', 81, true, 1155, 'brook', 256],
     // Brook ya está; Jimbe (416): del 338 al 416 son 79.

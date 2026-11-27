@@ -1,6 +1,4 @@
-import { avatarPreviewPath } from '@logpose/contracts/common/avatar';
-import { Flex, Text } from '@radix-ui/themes';
-import Image from 'next/image';
+import { Avatar, Flex, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 
 import {
@@ -30,16 +28,9 @@ export function DashboardNextAvatar({
 
   return (
     <Flex align="center" gap="3" mt="4">
-      <Image
-        src={avatarPreviewPath(next.id)}
-        alt=""
-        width={48}
-        height={48}
-        className="rounded-full"
-      />
+      <Avatar fallback="?" size="4" radius="full" aria-hidden />
       <Text as="p" size="2">
         {t('dashboard.pages.home.next_avatar', {
-          name: t(`avatar.characters.${next.id}`),
           count: next.remaining,
         })}
       </Text>

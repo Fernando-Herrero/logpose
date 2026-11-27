@@ -3,9 +3,11 @@ import { useTranslation } from 'next-i18next/pages';
 
 import { useSerieTotalExperience } from '@/features/serie/api/use-serie';
 import { getSerieXpPercent } from '@/features/serie/serie.selectors';
+import { useLocale } from '@/integrations/next-i18next/use-locale';
 
 export function SerieXpProgress({ experience }: { experience: number }) {
   const { t } = useTranslation();
+  const locale = useLocale();
   const totalExperience = useSerieTotalExperience();
 
   return (
@@ -15,7 +17,8 @@ export function SerieXpProgress({ experience }: { experience: number }) {
           {t('serie.progress_label')}
         </Text>
         <Text as="p" size="1" weight="medium" className="text-highlight">
-          {experience.toLocaleString()} / {totalExperience.toLocaleString()} XP
+          {experience.toLocaleString(locale)} /{' '}
+          {totalExperience.toLocaleString(locale)} XP
         </Text>
       </Flex>
       <Progress

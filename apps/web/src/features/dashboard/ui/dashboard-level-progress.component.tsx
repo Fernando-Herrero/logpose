@@ -5,8 +5,11 @@ import {
 import { Box, Flex, Progress, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 
+import { useLocale } from '@/integrations/next-i18next/use-locale';
+
 export function DashboardLevelProgress({ experience }: { experience: number }) {
   const { t } = useTranslation();
+  const locale = useLocale();
   const level = levelFromExperience(experience);
   const floor = experienceForLevel(level);
   const next = experienceForLevel(level + 1);
@@ -19,7 +22,7 @@ export function DashboardLevelProgress({ experience }: { experience: number }) {
         </Text>
         <Text as="p" size="1" className="text-foreground/70">
           {t('dashboard.pages.home.level_remaining', {
-            xp: (next - experience).toLocaleString(),
+            xp: (next - experience).toLocaleString(locale),
             next: level + 1,
           })}
         </Text>

@@ -40,7 +40,7 @@ pages/<ruta>.page.tsx              → thin: routing + getServerSideProps + getL
 
 **Composición entre verticals:** una página puede importar de otros features (ej. `login.page-content` usa `landing` layout + `auth` forms), pero cada vertical **posee** su propia capa `api/` y `ui/`.
 
-**Shared real:** `components/error-boundary/` (`PageError`, `QueryErrorFallback`), `components/icons/`, `components/verified-badge/`, `features/dashboard/` layout.
+**Shared real:** `components/error-boundary/` (`PageError`, `QueryErrorFallback`), `components/icons/`, `components/map-header/`, `components/verified-badge/`, `features/dashboard/` layout.
 
 **Contenido compartido entre público y dashboard:** cuando la misma pantalla debe existir dentro y fuera de la sesión (FAQ, contacto, tripulación), el contenido vive en un vertical neutro — `features/help/` — y cada lado aporta solo su layout: `LandingPublicLayout` en la landing, `SettingsPageShell` en el dashboard. **Nunca duplicar el contenido ni enlazar desde el dashboard a una ruta de la landing:** sacaría al usuario con sesión a la pantalla con login/registro.
 

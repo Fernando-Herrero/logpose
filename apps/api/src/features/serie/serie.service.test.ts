@@ -14,7 +14,7 @@ describe('SerieService.listSagas', () => {
   it('suma la experiencia de los 1180 episodios con la regla del ADR 0021', () => {
     const { totalExperience } = new SerieService().listSagas();
 
-    expect(totalExperience).toBe(145_360);
+    expect(totalExperience).toBe(145_335);
   });
 });
 

@@ -1875,7 +1875,7 @@
         "franky",
         "fukurou"
       ],
-      "episode": 288,
+      "episode": 289,
       "chapter": 404,
       "description": {
         "es": "Franky derrota a Fukurou.",
@@ -1885,19 +1885,18 @@
       "cardWorthy": false
     },
     {
-      "slug": "usopp-chopper-vs-kumadori",
+      "slug": "chopper-vs-kumadori",
       "kind": "battle",
       "characters": [
-        "usopp",
         "tony-tony-chopper",
         "kumadori"
       ],
-      "episode": 290,
+      "episode": 293,
       "chapter": 405,
       "description": {
-        "es": "Usopp y Chopper derrotan a Kumadori.",
-        "en": "Usopp and Chopper defeat Kumadori.",
-        "ja": "ウソップとチョッパーがクマドリを倒す。"
+        "es": "Chopper derrota a Kumadori en Monster Point.",
+        "en": "Chopper defeats Kumadori in Monster Point.",
+        "ja": "モンスターポイントのチョッパーがクマドリを倒す。"
       },
       "cardWorthy": false
     },
@@ -1972,7 +1971,7 @@
         "usopp",
         "franky"
       ],
-      "episode": 302,
+      "episode": 301,
       "chapter": 420,
       "description": {
         "es": "Sogeking y Franky liberan a Robin de las esposas de Kairoseki.",

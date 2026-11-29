@@ -111,7 +111,7 @@ describe('ProgressService.set', () => {
 
     expect(after).toEqual({
       lastWatchedEpisode: 500,
-      experience: 63_505,
+      experience: 63_480,
       level: 65,
       avatars: ['chopper', 'robin', 'brook', 'jimbe'],
     });

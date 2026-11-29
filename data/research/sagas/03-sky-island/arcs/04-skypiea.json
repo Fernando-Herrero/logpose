@@ -1531,22 +1531,6 @@
       "cardWorthy": true
     },
     {
-      "slug": "luffy-defeats-gedatsu",
-      "kind": "battle",
-      "characters": [
-        "monkey-d-luffy",
-        "gedatsu"
-      ],
-      "episode": 172,
-      "chapter": 262,
-      "description": {
-        "es": "Luffy derrota al sacerdote Gedatsu en el pantano.",
-        "en": "Luffy defeats Priest Gedatsu in the swamp.",
-        "ja": "ルフィが沼で神官ゲダツを倒す。"
-      },
-      "cardWorthy": false
-    },
-    {
       "slug": "enel-goro-goro-reveal",
       "kind": "reveal",
       "characters": [

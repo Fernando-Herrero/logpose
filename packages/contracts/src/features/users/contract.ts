@@ -142,7 +142,7 @@ export const usersContract = oc
         path: '/{id}/preferences',
         inputStructure: 'detailed',
         description:
-          'Update own notification, timeline and accessibility preferences',
+          'Update own notification, timeline, accessibility and series preferences',
       })
       .input(updatePreferencesInputSchema)
       .errors(usersErrors)

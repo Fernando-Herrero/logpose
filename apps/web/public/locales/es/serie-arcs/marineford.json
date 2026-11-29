@@ -1,103 +1,136 @@
 {
   "episodes": {
     "457": {
-      "name": "Special Retrospective Before Marineford - The Siblings' Vow!"
+      "name": "Especial de recuerdos antes de Marineford: ¡El juramento de los hermanos!",
+      "description": "Luffy recuerda su infancia con Ace, el reencuentro en Arabasta, la Vivre Card y su choque con Barbanegra en Impel Down. En Marineford, Ace espera su ejecución pensando en Barbanegra."
     },
     "458": {
-      "name": "Special Retrospective Before Marineford - Assemble! The Three Admirals"
+      "name": "Especial de recuerdos antes de Marineford: ¡Reunidos! Los tres almirantes",
+      "description": "Mientras Luffy va a rescatar a Ace, el cuartel general de la Marina se prepara para la ejecución. Llegan los Siete Señores de la Guerra y los tres almirantes, y se repasa lo que se sabe de cada uno."
     },
     "459": {
-      "name": "The Time of the Decisive Battle Draws Near! The Marine's Strongest Battle Formation is Ready!"
+      "name": "¡Se acerca la hora de la batalla decisiva! ¡La Marina forma su defensa más fuerte!",
+      "description": "Faltan tres horas para la ejecución y Luffy encuentra cerradas las Puertas de la Justicia. En Marineford, Sengoku revela al mundo que Ace es hijo de Gol D. Roger."
     },
     "460": {
-      "name": "An Enormous Fleet Appears - Invasion! The Whitebeard Pirates"
+      "name": "Aparece una flota enorme. ¡Ataque! Los Piratas de Barbablanca",
+      "description": "Garp recuerda que Roger le pidió cuidar de su hijo, y que Portgas D. Rouge retrasó el parto veinte meses para protegerlo. Las Puertas de la Justicia se abren y Barbablanca ataca desde el mar."
     },
     "461": {
-      "name": "The Beginning of the Battle! Ace and Whitebeard's Past"
+      "name": "¡Empieza la batalla decisiva! El pasado de Ace y Barbablanca",
+      "description": "Barbablanca muestra su poder. Se cuenta cómo Ace, capitán de los Piratas Spade, intentó matarlo y acabó en su tripulación, y cómo se fue tras Barbanegra cuando este mató a Thatch."
     },
     "462": {
-      "name": "The Power to Destroy the World! The Gura Gura no Mi's Ability"
+      "name": "¡El poder que destruye el mundo! La habilidad de la Gura Gura no Mi",
+      "description": "Los maremotos de Barbablanca lanzan un tsunami contra Marineford, pero Aokiji lo congela. Empieza la guerra y Mihawk ataca a Barbablanca con un tajo enorme."
     },
     "463": {
-      "name": "Burn Everything to Ash! Admiral Akainu's Power"
+      "name": "¡Reducirlo todo a cenizas! El poder del almirante Akainu",
+      "description": "Los comandantes de Barbablanca y los marines muestran su fuerza, y Akainu derrite con magma el bloque de hielo de Jozu. Koby y Helmeppo dudan de su valor y llega el gigante Little Oars Jr."
     },
     "464": {
-      "name": "The Devil's Descendant! Little Oars Jr. Dashes Off!"
+      "name": "¡El descendiente del demonio! ¡Little Oars Jr. avanza sin freno!",
+      "description": "Oars Jr. va directo a por Ace y Hancock ataca a piratas y marines por igual. Kuma lo derriba y, aunque Oars se levanta por Ace, Doflamingo le corta una pierna y Moria lo remata."
     },
     "465": {
-      "name": "Only the Winner is Justice - Put Into Motion! Sengoku's Plan!"
+      "name": "Solo el que gana es la justicia. ¡En marcha el plan de Sengoku!",
+      "description": "Koby y Helmeppo intentan huir y descubren un plan de Sengoku. Garp sube al patíbulo junto a Ace y adelantan la hora de la ejecución. Entonces cae del cielo un buque con Luffy y los fugados."
     },
     "466": {
-      "name": "The Straw Hat Team Arrives — The Battlefield Grows More Intense"
+      "name": "Llega el equipo de Sombrero de Paja: el campo de batalla se agita",
+      "description": "Luffy llega con los fugados de Impel Down y frena el ataque de Crocodile a Barbablanca. Cara a cara con el hombre más fuerte del mundo, le dice que el próximo Rey de los Piratas será él."
     },
     "467": {
-      "name": "I'll Save You Even If I Die - Luffy vs. The Marines, The Battle Starts"
+      "name": "Te salvaré aunque muera: empieza la lucha de Luffy contra la Marina",
+      "description": "Luffy anima a los piratas y se abre paso entre vicealmirantes. Ace le pide que no se meta, pero Luffy sigue porque son hermanos. Sengoku revela que es hijo de Dragon y Barbablanca ordena protegerlo."
     },
     "468": {
-      "name": "Consecutive Battles! Devil Fruit User Army vs. Devil Fruit User Army"
+      "name": "¡Combates sin descanso! Usuarios de frutas del diablo contra usuarios de frutas del diablo",
+      "description": "Buggy se une a Barbablanca, Jinbe vence a Moria y Smoker casi acaba con Luffy hasta que Hancock lo defiende. Ivankov se enfrenta a Kuma, y Doflamingo revela que el Kuma que conocía ya no existe."
     },
     "469": {
-      "name": "Kuma Causes Disaster — Iva-san's Angry Attack"
+      "name": "El cambio de Kuma: el golpe furioso de Iva-san",
+      "description": "Hancock le da a Luffy la llave de las esposas de Ace y se imagina su boda. Ivankov lucha contra Kuma, Jozu frena a Crocodile y Mihawk se cruza en el camino de Luffy."
     },
     "470": {
-      "name": "Master Swordsman Mihawk - The Black Sword's Slash Draws Near Luffy"
+      "name": "Mihawk, el gran espadachín: el tajo de la espada negra alcanza a Luffy",
+      "description": "Luffy esquiva a Mihawk con el Gear Second, pero su espada negra lo alcanza de lejos. Usa a Buggy de escudo y Vista frena a Mihawk. Sentomaru llega con un ejército de Pacifistas."
     },
     "471": {
-      "name": "The Extermination Operation Begins - The Might of the Pacifista Army"
+      "name": "Empieza la operación de exterminio: el poder del ejército de Pacifistas",
+      "description": "Los Pacifistas destrozan a los piratas aliados de fuera de la bahía. Los presos retransmiten a Buggy por un Den Den Mushi, Izou salva a Luffy y el capitán Squard apuñala a Barbablanca."
     },
     "472": {
-      "name": "Akainu's Plot! Whitebeard Entrapped"
+      "name": "¡La trampa de Akainu! Barbablanca, engañado",
+      "description": "Squard apuñaló a Barbablanca porque Akainu le hizo creer que los había vendido a cambio de Ace. Aokiji congela a Buggy para cortar la retransmisión, y Barbablanca perdona a su «hijo tonto»."
     },
     "473": {
-      "name": "The Encirclement Walls Activated! The Whitebeard Pirates Driven Into a Corner!!"
+      "name": "¡Se activan los muros de asedio! ¡¡Los Piratas de Barbablanca, acorralados!!",
+      "description": "La Marina levanta muros alrededor de la bahía, aunque el cuerpo de Oars bloquea uno. Barbablanca derrota a John Giant y Akainu lanza su Meteor Volcano para derretir el hielo."
     },
     "474": {
-      "name": "The Order to Perform the Execution is Given - Break Through the Encircling Wall!"
+      "name": "Dan la orden de ejecutar: ¡Atravesad el muro de asedio!",
+      "description": "El magma hunde los barcos y deja a los piratas en agua hirviendo bajo los cañones. Sengoku ordena la ejecución, Oars despierta, Jinbe lanza a Luffy por encima del muro y Barbablanca va a usar su as."
     },
     "475": {
-      "name": "Rush Into the Final Phase! Whitebeard's Maneuver to Turn the Tides"
+      "name": "¡Empieza la fase final! La jugada de Barbablanca para darle la vuelta a la batalla",
+      "description": "Kizaru tumba a Luffy y Crocodile frena a los verdugos. Marco salva a Luffy de Aokiji, y Barbablanca saca a flote un barco de ruedas que Oars empuja hasta la plaza con los piratas a bordo."
     },
     "476": {
-      "name": "Luffy's Strength is Exhausted! All-Out War in the Oris Plaza!!"
+      "name": "¡Luffy se queda sin fuerzas! ¡¡La batalla total en la plaza de Oris!!",
+      "description": "Jozu golpea a Aokiji y Koby decide luchar por su promesa a Luffy. Kizaru deja a Luffy al borde del desmayo, Barbablanca y Akainu chocan con todo y Garp aparta a Marco de un puñetazo."
     },
     "477": {
-      "name": "Power that Reduces One's Life - Tension Hormones Return"
+      "name": "El poder que acorta la vida: otra vez las hormonas de tensión",
+      "description": "La edad le pasa factura a Barbablanca y Akainu lo hiere. Kizaru y Aokiji frenan a Marco y Jozu, Ace se culpa de las muertes y Luffy le pide a Ivankov otra dosis de hormonas de tensión."
     },
     "478": {
-      "name": "For a Promise!! Luffy and Koby Clash!"
+      "name": "¡¡Por una promesa!! ¡Choque entre Luffy y Koby!",
+      "description": "Con las hormonas, Luffy aparta a los marines y vence a Koby. Hancock frena a los Pacifistas y Barbablanca resiste malherido. Cuando van a ejecutar a Ace, el Haki del Rey de Luffy derriba a los verdugos."
     },
     "479": {
-      "name": "In Front of the Execution Platform! The Path to Ace is Opened!!"
+      "name": "¡Ante el patíbulo! ¡¡Se abre el camino hacia Ace!!",
+      "description": "Luffy ha usado el Haki sin darse cuenta. Los Piratas de Barbablanca y sus aliados le abren camino hasta el patíbulo, pero Garp se pone delante."
     },
     "480": {
-      "name": "The Path they Each Chose - Luffy vs. Garp!"
+      "name": "El camino que eligió cada uno: ¡Luffy vs. Garp!",
+      "description": "Luffy golpea a Garp y llega al patíbulo, pero Kizaru rompe la llave. Sengoku destroza el patíbulo con el poder de su fruta y, mientras caen, Mr. 3 hace una llave de cera y Luffy libera a Ace."
     },
     "481": {
-      "name": "Ace Freed! Whitebeard's Final Captain's Order!"
+      "name": "¡Ace, liberado! ¡La última orden del capitán Barbablanca!",
+      "description": "Ace y Luffy luchan juntos para escapar. Squard entra con el barco de ruedas para sacar a todos, pero Barbablanca se queda y ordena a sus hijos huir: la nueva era no lo necesita."
     },
     "482": {
-      "name": "The Power that Burns Even Fire - Akainu's Ruthless Pursuit"
+      "name": "El poder que quema hasta el fuego: la persecución implacable de Akainu",
+      "description": "Ace se despide de Barbablanca, pero Akainu lo insulta y Ace se para a luchar. Akainu lo supera y, cuando va a matar a Luffy, Ace se pone en medio y recibe el golpe."
     },
     "483": {
-      "name": "Searching for an Answer - Fire Fist Ace Dies on the Battlefield"
+      "name": "En busca de una respuesta: Ace Puño de Fuego muere en el campo de batalla",
+      "description": "Ace cae en brazos de Luffy con las entrañas quemadas. Recuerda que vivió preguntándose si merecía haber nacido y muere dando las gracias por haberlo querido. Luffy rompe a llorar."
     },
     "484": {
-      "name": "Marine Headquarters Collapses! Whitebeard's Silent Rage!"
+      "name": "¡Se derrumba el cuartel general de la Marina! ¡La ira silenciosa de Barbablanca!",
+      "description": "Luffy se derrumba y Jinbe se lo lleva. Barbablanca, furioso, vence a Akainu y parte Marineford en dos. Entonces aparecen los Piratas de Barbanegra con los presos del nivel 6 de Impel Down."
     },
     "485": {
-      "name": "Settling the Score - Whitebeard vs. The Blackbeard Pirates"
+      "name": "Saldar cuentas: Barbablanca vs. los Piratas de Barbanegra",
+      "description": "Barbablanca lucha contra Barbanegra por Ace y Thatch y casi lo mata, pero la tripulación lo acribilla. Muere de pie tras anunciar al mundo que el One Piece existe."
     },
     "486": {
-      "name": "The Start of the Show - Blackbeard's Plot Revealed"
+      "name": "Empieza el espectáculo: se revela el plan de Barbanegra",
+      "description": "La muerte de Barbablanca recorre el mundo. Ivankov e Inazuma frenan a Akainu, que persigue a Luffy, y Barbanegra se cubre con una tela y aparece con el poder del terremoto de Barbablanca."
     },
     "487": {
-      "name": "Akainu's Tenacity! The Fist of Magma Attacks Luffy"
+      "name": "¡La obstinación de Akainu! El puño de magma ataca a Luffy",
+      "description": "Sengoku frena a Barbanegra y anima a los marines, mientras Koby duda de esa justicia. Akainu hiere a Jinbe y a Luffy; Crocodile y los comandantes lo frenan y Law ofrece curar a Luffy."
     },
     "488": {
-      "name": "A Desperate Cry - Seconds of Valor that Change Destiny"
+      "name": "Un grito desesperado: los segundos de valor que cambian el destino",
+      "description": "La guerra sigue aunque ya está ganada. Koby, harto de muertes, se planta y pide que paren. Akainu va a matarlo y llega Shanks: esos segundos de valor han cambiado el destino del mundo."
     },
     "489": {
-      "name": "Enter Shanks! The Ultimate War Ends at Last"
+      "name": "¡Llega Shanks! Por fin termina la Guerra de la cumbre",
+      "description": "Law se lleva a Luffy y a Jinbe en su submarino. Shanks hace retirarse a Barbanegra y pide que los piratas entierren a Ace y a Barbablanca. Sengoku acepta y la Marina anuncia su victoria."
     }
   },
   "events": {

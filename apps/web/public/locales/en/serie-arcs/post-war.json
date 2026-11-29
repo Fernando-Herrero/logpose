@@ -1,85 +1,112 @@
 {
   "episodes": {
     "490": {
-      "name": "Powerful Independent Rivals! The Beginning of the \"New Era\"!"
+      "name": "Powerful Independent Rivals! The Beginning of the \"New Era\"!",
+      "description": "As Luffy hangs between life and death, the world celebrates the Marines' victory. But Whitebeard's death breaks the balance, and his last words about the One Piece stir up pirates everywhere."
     },
     "491": {
-      "name": "Arrival at the Island of Women - Cruel Reality Tortures Luffy"
+      "name": "Arrival at the Island of Women - Cruel Reality Tortures Luffy",
+      "description": "Ivankov says goodbye, and Hancock brings Luffy, Jinbe and the Heart Pirates to Amazon Lily. Luffy wakes up, rampages in search of Ace and, talking with Jinbe, accepts that he is dead."
     },
     "492": {
-      "name": "The Strongest Tag-Team! Luffy and Toriko's Hard Struggle!"
+      "name": "The Strongest Tag-Team! Luffy and Toriko's Hard Struggle!",
+      "description": "After eating a Hungry-La Bird, Luffy and Toriko team up again to rescue Nami and Komatsu, who have been kidnapped by the Cocoalas."
     },
     "493": {
-      "name": "Luffy and Ace - The Story of the Brothers' Meeting!"
+      "name": "Luffy and Ace - The Story of the Brothers' Meeting!",
+      "description": "Garp leaves Luffy with the Dadan Family, where he meets Ace, who can't stand him. Luffy follows him every day for three months until, at the edge of the forest, he discovers the Gray Terminal."
     },
     "494": {
-      "name": "Enter Sabo! The Boy From Grey Terminal"
+      "name": "Enter Sabo! The Boy From Grey Terminal",
+      "description": "In the Gray Terminal dump, Luffy finds Ace with Sabo and their hidden treasure. Porchemy, whom they had robbed, captures Luffy and tortures him, but Luffy says nothing."
     },
     "495": {
-      "name": "I Won't Run - Ace's Desperate Rescue Operation"
+      "name": "I Won't Run - Ace's Desperate Rescue Operation",
+      "description": "Ace and Sabo defeat Porchemy and rescue Luffy. Bluejam punishes Porchemy's failure by killing him. Luffy finally gets along with both, and Sabo moves in with the Dadan Family."
     },
     "496": {
-      "name": "Someday to the Sea! The Three Brat's Sake Cups of Oath!"
+      "name": "Someday to the Sea! The Three Brat's Sake Cups of Oath!",
+      "description": "Sabo pretends not to know his father, then admits to Ace and Luffy that he is a noble's son. The three become brothers by sharing a cup of sake."
     },
     "497": {
-      "name": "Leaving the Dadan Family!? The Secret Base is Complete!"
+      "name": "Leaving the Dadan Family!? The Secret Base is Complete!",
+      "description": "Garp beats them for still wanting to be pirates, and the three run off so he won't kill them. With materials from the Gray Terminal they build a tree hideout that looks like a pirate ship."
     },
     "498": {
-      "name": "Apprentice Luffy!? The Man who Fought the Pirate King!"
+      "name": "Apprentice Luffy!? The Man who Fought the Pirate King!",
+      "description": "A tiger steals their prey and a bear chases them until Naguri, a former pirate captain, stops it with Haki. Sabo's father asks Bluejam to bring his son back."
     },
     "499": {
-      "name": "The Battle Against the Big Tiger! Who Will Be the Captain?!"
+      "name": "The Battle Against the Big Tiger! Who Will Be the Captain?!",
+      "description": "Ace, Sabo and Luffy help Naguri build a pirate ship, defeat the tiger and say goodbye to him. Bluejam orders his crew to tell Sabo's father they've found him."
     },
     "500": {
-      "name": "Stolen Freedom! The Nobles' Trap Draws Near the Three Brothers"
+      "name": "Stolen Freedom! The Nobles' Trap Draws Near the Three Brothers",
+      "description": "The Bluejam Pirates catch the three. Sabo returns to High Town and learns the nobles plan to burn the Gray Terminal. He escapes to warn Ace and Luffy."
     },
     "501": {
-      "name": "The Flames Are Lit - The Gray Terminal's Crisis"
+      "name": "The Flames Are Lit - The Gray Terminal's Crisis",
+      "description": "Sabo fails to warn his brothers. A huge fire engulfs the Gray Terminal, and Ace and Luffy try to escape while fighting the Bluejam Pirates."
     },
     "502": {
-      "name": "Where Is Freedom? The Boy's Sad Departure"
+      "name": "Where Is Freedom? The Boy's Sad Departure",
+      "description": "Dadan and Ace stay to fight Bluejam while the others flee with Luffy. Sabo realizes he will never be free in the Goa Kingdom and sets sail the day a Celestial Dragon arrives."
     },
     "503": {
-      "name": "I'm Counting On You! A Letter From a Brother!"
+      "name": "I'm Counting On You! A Letter From a Brother!",
+      "description": "A Celestial Dragon destroys Sabo's boat. Ace and Dadan make it home, and Dogra tells them Sabo is dead. Ace receives a letter Sabo left asking him to look after Luffy."
     },
     "504": {
-      "name": "To Fulfill the Promise - Separate Departures!"
+      "name": "To Fulfill the Promise - Separate Departures!",
+      "description": "Ace and Luffy keep training. At seventeen Ace sets sail; three years later Luffy does too, defeating the Sea King that ate Shanks's arm. In the present, Luffy feels too weak."
     },
     "505": {
-      "name": "I Want to See Them! Luffy's Tearful Scream"
+      "name": "I Want to See Them! Luffy's Tearful Scream",
+      "description": "Luffy blames Ace's death on his own weakness. Jinbe helps him see what he still has, and Luffy resolves to reunite with his crewmates."
     },
     "506": {
-      "name": "The Straw Hat Crew Shocked! The Bad News is Received"
+      "name": "The Straw Hat Crew Shocked! The Bad News is Received",
+      "description": "Scattered across the world, each crewmate learns of Ace's death from the newspaper: Zoro from Mihawk, Sanji in the Kamabakka Kingdom, Franky on Karakuri Island and the rest."
     },
     "507": {
-      "name": "Reunion with Dark King Rayleigh - It's Time For Luffy's Decision"
+      "name": "Reunion with Dark King Rayleigh - It's Time For Luffy's Decision",
+      "description": "Rayleigh arrives on Amazon Lily, returns Luffy's straw hat and explains he can't go back to Sabaody yet. He offers to train him. On the Boin Archipelago, Usopp vows to Heracles he won't abandon Luffy."
     },
     "508": {
-      "name": "Back to the Captain - Jailbreak from Sky Island and the Incident on the Winter Island"
+      "name": "Back to the Captain - Jailbreak from Sky Island and the Incident on the Winter Island",
+      "description": "Luffy hesitates over Rayleigh's offer, since he promised to meet up in three days. Nami tries to flee Weatheria in a balloon, and Franky blows up Vegapunk's lab on Karakuri Island."
     },
     "509": {
-      "name": "Contact! The Great Swordsman Mihawk - Zoro's Struggle of Willpower"
+      "name": "Contact! The Great Swordsman Mihawk - Zoro's Struggle of Willpower",
+      "description": "Zoro tries to return to sea in Mihawk's boat, but the Humandrills stop him. Brook is caught by the Longarm Tribe, and Luffy accepts Rayleigh's plan to go back to Marineford."
     },
     "510": {
-      "name": "Sanji's Suffering - The Queen Returns to His Kingdom!"
+      "name": "Sanji's Suffering - The Queen Returns to His Kingdom!",
+      "description": "Chopper leaves Torino Kingdom to help Luffy, and Robin is relieved to read he's safe. Ivankov returns to the Kamabakka Kingdom and, because Sanji's wanted poster looks nothing like him, won't believe he's in Luffy's crew."
     },
     "511": {
-      "name": "An Unexpected Return! Luffy, to Marineford!"
+      "name": "An Unexpected Return! Luffy, to Marineford!",
+      "description": "Luffy, Jinbe and Rayleigh return to Marineford. Luffy rings the Ox Bell sixteen times and observes a moment of silence. Sengoku resigns, Koby discovers Haki and Smoker asks for a transfer to G-5."
     },
     "512": {
-      "name": "Delivered to the Crew - The Big News Comes Through!"
+      "name": "Delivered to the Crew - The Big News Comes Through!",
+      "description": "Luffy's old friends read the news of his return to Marineford. The Rosy Life Riders defend the Thousand Sunny, and the Straw Hats see Luffy's photo in the newspaper."
     },
     "513": {
-      "name": "The Pirates Move Out! The Earth Shattering New World"
+      "name": "The Pirates Move Out! The Earth Shattering New World",
+      "description": "Law talks with his crew about heading to the New World. Drake and Apoo run into trouble, and Bonney escapes from Blackbeard when Akainu shows up. Chopper debuts his alter ego, \"Chopper Mask\"."
     },
     "514": {
-      "name": "Live Through Hell - Sanji's Fight with Men at Stake"
+      "name": "Live Through Hell - Sanji's Fight with Men at Stake",
+      "description": "Nami tricks the old men into letting her stay on Weatheria. Franky finds more of Vegapunk's blueprints and starts studying them, and Sanji takes on Ivankov's challenge to win some recipes."
     },
     "515": {
-      "name": "I'll Get Stronger and Stronger! Zoro's Vow to his Captain"
+      "name": "I'll Get Stronger and Stronger! Zoro's Vow to his Captain",
+      "description": "Brook, Robin and Usopp each decide to get ready to help Luffy. Zoro kneels before Mihawk to ask him for training, and explains to Perona the hidden message Luffy left for the crew."
     },
     "516": {
-      "name": "Luffy's Training Begins. See You 2 Years later, At The Promised Place"
+      "name": "Luffy's Training Begins. See You 2 Years later, At The Promised Place",
+      "description": "Jinbe says goodbye until Fish-Man Island in two years. Rayleigh takes Luffy to Rusukaina, explains the three types of Haki, and Luffy leaves his hat in the only safe spot to begin training."
     }
   },
   "events": {

@@ -1,85 +1,112 @@
 {
   "episodes": {
     "490": {
-      "name": "Powerful Independent Rivals! The Beginning of the \"New Era\"!"
+      "name": "¡Rivales poderosos por todas partes! ¡Empieza la «nueva era»!",
+      "description": "Mientras Luffy sigue entre la vida y la muerte, el mundo celebra la victoria de la Marina. Pero la muerte de Barbablanca rompe el equilibrio y sus últimas palabras sobre el One Piece agitan a los piratas."
     },
     "491": {
-      "name": "Arrival at the Island of Women - Cruel Reality Tortures Luffy"
+      "name": "Desembarco en la isla de las mujeres: la dura realidad atormenta a Luffy",
+      "description": "Ivankov se despide y Hancock lleva a Luffy, Jinbe y los Piratas Heart a Amazon Lily. Luffy despierta, sale fuera de sí a buscar a Ace y, hablando con Jinbe, asume que ha muerto."
     },
     "492": {
-      "name": "The Strongest Tag-Team! Luffy and Toriko's Hard Struggle!"
+      "name": "¡El dúo más fuerte! ¡Luffy y Toriko luchan a fondo!",
+      "description": "Tras comerse un pájaro Hungry-La, Luffy y Toriko vuelven a unir fuerzas para rescatar a Nami y a Komatsu, secuestrados por los Cocoalas."
     },
     "493": {
-      "name": "Luffy and Ace - The Story of the Brothers' Meeting!"
+      "name": "Luffy y Ace: ¡La historia de cómo se conocieron los hermanos!",
+      "description": "Garp deja a Luffy con la Familia Dadan, donde conoce a Ace, que no lo soporta. Luffy lo sigue cada día durante tres meses hasta que, al final del bosque, descubre el Gray Terminal."
     },
     "494": {
-      "name": "Enter Sabo! The Boy From Grey Terminal"
+      "name": "¡Aparece Sabo! El chico del Gray Terminal",
+      "description": "En el vertedero del Gray Terminal, Luffy descubre a Ace con Sabo y su tesoro escondido. Porchemy, al que habían robado, captura a Luffy y lo tortura, pero Luffy no dice nada."
     },
     "495": {
-      "name": "I Won't Run - Ace's Desperate Rescue Operation"
+      "name": "No huiré: la arriesgada operación de rescate de Ace",
+      "description": "Ace y Sabo vencen a Porchemy y rescatan a Luffy. Bluejam castiga el fracaso de Porchemy matándolo. Luffy por fin se lleva bien con los dos y Sabo se queda con la Familia Dadan."
     },
     "496": {
-      "name": "Someday to the Sea! The Three Brat's Sake Cups of Oath!"
+      "name": "¡Algún día, al mar! ¡Las copas del juramento de los tres granujas!",
+      "description": "Sabo finge no conocer a su padre y luego confiesa a Ace y Luffy que es hijo de nobles. Los tres se hacen hermanos compartiendo una copa de sake."
     },
     "497": {
-      "name": "Leaving the Dadan Family!? The Secret Base is Complete!"
+      "name": "¿¡Adiós a la Familia Dadan!? ¡Terminada la base secreta!",
+      "description": "Garp les da una paliza por querer ser piratas y los tres huyen para que no los mate. Con material del Gray Terminal construyen un escondite en un árbol que parece un barco pirata."
     },
     "498": {
-      "name": "Apprentice Luffy!? The Man who Fought the Pirate King!"
+      "name": "¿¡Luffy, aprendiz!? ¡El hombre que luchó contra el Rey de los Piratas!",
+      "description": "Un tigre les roba la presa y un oso los persigue hasta que Naguri, un antiguo capitán pirata, lo frena con Haki. El padre de Sabo pide a Bluejam que le devuelva a su hijo."
     },
     "499": {
-      "name": "The Battle Against the Big Tiger! Who Will Be the Captain?!"
+      "name": "¡La pelea contra el gran tigre! ¿¡Quién será el capitán!?",
+      "description": "Ace, Sabo y Luffy ayudan a Naguri a construir un barco pirata, vencen al tigre y se despiden de él. Bluejam ordena avisar al padre de Sabo de que lo han encontrado."
     },
     "500": {
-      "name": "Stolen Freedom! The Nobles' Trap Draws Near the Three Brothers"
+      "name": "¡La libertad robada! La trampa de los nobles acecha a los tres hermanos",
+      "description": "Los Piratas de Bluejam atrapan a los tres. Sabo vuelve a la ciudad alta y se entera de que los nobles van a quemar el Gray Terminal. Se escapa para avisar a Ace y a Luffy."
     },
     "501": {
-      "name": "The Flames Are Lit - The Gray Terminal's Crisis"
+      "name": "Se prende el fuego: el Gray Terminal en peligro",
+      "description": "Sabo no consigue avisar a sus hermanos. Un enorme incendio arrasa el Gray Terminal y Ace y Luffy intentan escapar mientras se enfrentan a los Piratas de Bluejam."
     },
     "502": {
-      "name": "Where Is Freedom? The Boy's Sad Departure"
+      "name": "¿Dónde está la libertad? La triste partida de un chico",
+      "description": "Dadan y Ace se quedan luchando contra Bluejam mientras los demás huyen con Luffy. Sabo comprende que en el reino de Goa nunca será libre y se hace a la mar el día que llega un Dragón Celestial."
     },
     "503": {
-      "name": "I'm Counting On You! A Letter From a Brother!"
+      "name": "¡Cuento contigo! ¡La carta de un hermano!",
+      "description": "Un Dragón Celestial destruye el barco de Sabo. Ace y Dadan vuelven a casa y Dogra les cuenta que Sabo ha muerto. Ace recibe una carta que Sabo le dejó pidiéndole que cuide de Luffy."
     },
     "504": {
-      "name": "To Fulfill the Promise - Separate Departures!"
+      "name": "Para cumplir la promesa: ¡Cada uno parte por su lado!",
+      "description": "Ace y Luffy siguen entrenando. A los diecisiete, Ace se hace a la mar; tres años después lo hace Luffy, que vence al rey marino que se comió el brazo de Shanks. En el presente, Luffy se siente débil."
     },
     "505": {
-      "name": "I Want to See Them! Luffy's Tearful Scream"
+      "name": "¡Quiero verlos! El grito entre lágrimas de Luffy",
+      "description": "Luffy se culpa de la muerte de Ace por ser débil. Jinbe le ayuda a ver lo que todavía tiene y Luffy decide reunirse con sus compañeros."
     },
     "506": {
-      "name": "The Straw Hat Crew Shocked! The Bad News is Received"
+      "name": "¡Los Sombrero de Paja, conmocionados! Llega la mala noticia",
+      "description": "Repartidos por el mundo, cada miembro de la tripulación se entera por el periódico de la muerte de Ace: Zoro por Mihawk, Sanji en el reino Kamabakka, Franky en la isla Karakuri y los demás."
     },
     "507": {
-      "name": "Reunion with Dark King Rayleigh - It's Time For Luffy's Decision"
+      "name": "Reencuentro con Rayleigh, el Rey Oscuro: llega la hora de que Luffy decida",
+      "description": "Rayleigh llega a Amazon Lily, devuelve a Luffy su sombrero y le explica que no puede volver aún a Sabaody. Le ofrece entrenarlo. En la isla Boin, Usopp jura a Heracles que no abandonará a Luffy."
     },
     "508": {
-      "name": "Back to the Captain - Jailbreak from Sky Island and the Incident on the Winter Island"
+      "name": "Hacia el capitán: la fuga de la isla del cielo y el incidente de la isla de invierno",
+      "description": "Luffy duda con la oferta de Rayleigh porque prometió reunirse en tres días. Nami intenta huir de Weatheria en globo, y Franky hace estallar el laboratorio de Vegapunk en la isla Karakuri."
     },
     "509": {
-      "name": "Contact! The Great Swordsman Mihawk - Zoro's Struggle of Willpower"
+      "name": "¡Contacto! El gran espadachín Mihawk: la lucha a muerte de un Zoro testarudo",
+      "description": "Zoro intenta volver al mar en el bote de Mihawk, pero los Humandrills se lo impiden. Brook cae en manos de la tribu de los brazos largos y Luffy acepta el plan de Rayleigh de volver a Marineford."
     },
     "510": {
-      "name": "Sanji's Suffering - The Queen Returns to His Kingdom!"
+      "name": "El calvario de Sanji: ¡La reina vuelve a su reino!",
+      "description": "Chopper deja el reino de Torino para ayudar a Luffy y Robin respira al leer que está a salvo. Ivankov vuelve al reino Kamabakka y, por lo mal dibujado que está su cartel, no se cree que Sanji sea de la tripulación."
     },
     "511": {
-      "name": "An Unexpected Return! Luffy, to Marineford!"
+      "name": "¡Un regreso inesperado! ¡Luffy, a Marineford!",
+      "description": "Luffy, Jinbe y Rayleigh vuelven a Marineford. Luffy toca dieciséis veces la Ox Bell y guarda un minuto de silencio. Sengoku dimite, Koby descubre el Haki y Smoker pide el traslado a la G-5."
     },
     "512": {
-      "name": "Delivered to the Crew - The Big News Comes Through!"
+      "name": "Que llegue a los compañeros: ¡La gran noticia da la vuelta al mundo!",
+      "description": "Los viejos amigos de Luffy leen la noticia de su vuelta a Marineford. Los Rosy Life Riders defienden el Thousand Sunny, y los Sombrero de Paja ven la foto de Luffy en el periódico."
     },
     "513": {
-      "name": "The Pirates Move Out! The Earth Shattering New World"
+      "name": "¡Los piratas se ponen en marcha! El asombroso Nuevo Mundo",
+      "description": "Law habla con su tripulación de ir al Nuevo Mundo. Drake y Apoo tienen problemas en sus islas, y Bonney escapa de Barbanegra cuando aparece Akainu. Chopper estrena su otro yo, «Chopper Mask»."
     },
     "514": {
-      "name": "Live Through Hell - Sanji's Fight with Men at Stake"
+      "name": "Sobrevive al infierno: Sanji se juega su hombría",
+      "description": "Nami engaña a los ancianos para quedarse en Weatheria. Franky encuentra más planos de Vegapunk y se pone a estudiarlos, y Sanji acepta el reto de Ivankov para ganarse unas recetas."
     },
     "515": {
-      "name": "I'll Get Stronger and Stronger! Zoro's Vow to his Captain"
+      "name": "¡Me haré cada vez más fuerte! El juramento de Zoro a su capitán",
+      "description": "Brook, Robin y Usopp deciden prepararse para ayudar a Luffy. Zoro se arrodilla ante Mihawk para que lo entrene, y le explica a Perona el mensaje oculto que Luffy dejó a la tripulación."
     },
     "516": {
-      "name": "Luffy's Training Begins. See You 2 Years later, At The Promised Place"
+      "name": "Empieza el entrenamiento de Luffy: dentro de 2 años, en el lugar acordado",
+      "description": "Jinbe se despide hasta la isla Gyojin, dentro de dos años. Rayleigh lleva a Luffy a Rusukaina, le explica los tres tipos de Haki y Luffy deja su sombrero en el único lugar seguro para empezar a entrenar."
     }
   },
   "events": {

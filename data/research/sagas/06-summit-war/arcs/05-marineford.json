@@ -25,9 +25,14 @@
     {
       "number": 457,
       "title": {
-        "es": null,
+        "es": "Especial de recuerdos antes de Marineford: ¡El juramento de los hermanos!",
         "en": "Special Retrospective Before Marineford - The Siblings' Vow!",
         "ja": "海軍本部直前回想特別編 兄弟の誓い！"
+      },
+      "summary": {
+        "es": "Luffy recuerda su infancia con Ace, el reencuentro en Arabasta, la Vivre Card y su choque con Barbanegra en Impel Down. En Marineford, Ace espera su ejecución pensando en Barbanegra.",
+        "en": "Luffy recalls his childhood with Ace, their reunion in Arabasta, the Vivre Card and his clash with Blackbeard in Impel Down. In Marineford, Ace awaits execution thinking of Blackbeard.",
+        "ja": "ルフィはエースとの思い出を振り返る。処刑を待つエースは黒ひげとの因縁を思い出す。"
       },
       "canon": "recap",
       "adaptsChapters": [],
@@ -53,9 +58,14 @@
     {
       "number": 458,
       "title": {
-        "es": null,
+        "es": "Especial de recuerdos antes de Marineford: ¡Reunidos! Los tres almirantes",
         "en": "Special Retrospective Before Marineford - Assemble! The Three Admirals",
         "ja": "海軍本部直前回想特別編 集結! 三大将"
+      },
+      "summary": {
+        "es": "Mientras Luffy va a rescatar a Ace, el cuartel general de la Marina se prepara para la ejecución. Llegan los Siete Señores de la Guerra y los tres almirantes, y se repasa lo que se sabe de cada uno.",
+        "en": "As Luffy heads to rescue Ace, Marine Headquarters prepares for the execution. The Seven Warlords of the Sea and the three admirals gather, with a look back at each of them.",
+        "ja": "処刑に備える海軍本部に七武海と三大将が集結。それぞれの過去の場面が振り返られる。"
       },
       "canon": "recap",
       "adaptsChapters": [],
@@ -92,9 +102,14 @@
     {
       "number": 459,
       "title": {
-        "es": null,
+        "es": "¡Se acerca la hora de la batalla decisiva! ¡La Marina forma su defensa más fuerte!",
         "en": "The Time of the Decisive Battle Draws Near! The Marine's Strongest Battle Formation is Ready!",
         "ja": "決戦の刻迫る！ 海軍最強の布陣完成！"
+      },
+      "summary": {
+        "es": "Faltan tres horas para la ejecución y Luffy encuentra cerradas las Puertas de la Justicia. En Marineford, Sengoku revela al mundo que Ace es hijo de Gol D. Roger.",
+        "en": "Three hours remain before the execution, and Luffy finds the Gates of Justice closed. In Marineford, Sengoku reveals to the world that Ace is the son of Gol D. Roger.",
+        "ja": "処刑まで3時間。センゴクはエースがゴール・D・ロジャーの息子だと世界に明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -129,9 +144,14 @@
     {
       "number": 460,
       "title": {
-        "es": null,
+        "es": "Aparece una flota enorme. ¡Ataque! Los Piratas de Barbablanca",
         "en": "An Enormous Fleet Appears - Invasion! The Whitebeard Pirates",
         "ja": "巨大艦隊あらわる　襲来！ 白ひげ海賊団"
+      },
+      "summary": {
+        "es": "Garp recuerda que Roger le pidió cuidar de su hijo, y que Portgas D. Rouge retrasó el parto veinte meses para protegerlo. Las Puertas de la Justicia se abren y Barbablanca ataca desde el mar.",
+        "en": "Garp recalls Roger asking him to look after his son, and how Portgas D. Rouge delayed the birth twenty months to protect him. The Gates of Justice open and Whitebeard attacks from the sea.",
+        "ja": "ロジャーに息子を託されたガープ。正義の門が開き、白ひげ海賊団が海中から現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -167,9 +187,14 @@
     {
       "number": 461,
       "title": {
-        "es": null,
+        "es": "¡Empieza la batalla decisiva! El pasado de Ace y Barbablanca",
         "en": "The Beginning of the Battle! Ace and Whitebeard's Past",
         "ja": "決戦の幕開け！ エースと白ひげの過去"
+      },
+      "summary": {
+        "es": "Barbablanca muestra su poder. Se cuenta cómo Ace, capitán de los Piratas Spade, intentó matarlo y acabó en su tripulación, y cómo se fue tras Barbanegra cuando este mató a Thatch.",
+        "en": "Whitebeard shows his power. We learn how Ace, captain of the Spade Pirates, tried to kill him and ended up in his crew, and how he went after Blackbeard when he killed Thatch.",
+        "ja": "スペード海賊団の船長エースは白ひげを狙ううちに息子となった。サッチを殺した黒ひげを追った過去が語られる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -205,9 +230,14 @@
     {
       "number": 462,
       "title": {
-        "es": null,
+        "es": "¡El poder que destruye el mundo! La habilidad de la Gura Gura no Mi",
         "en": "The Power to Destroy the World! The Gura Gura no Mi's Ability",
         "ja": "世界を滅ぼす力！ グラグラの実の能力"
+      },
+      "summary": {
+        "es": "Los maremotos de Barbablanca lanzan un tsunami contra Marineford, pero Aokiji lo congela. Empieza la guerra y Mihawk ataca a Barbablanca con un tajo enorme.",
+        "en": "Whitebeard's seaquakes send a tsunami at Marineford, but Aokiji freezes it. The war begins, and Mihawk attacks Whitebeard with an enormous slash.",
+        "ja": "白ひげの起こす津波を青キジが凍らせ、戦争が始まる。ミホークが白ひげに斬撃を放つ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -244,9 +274,14 @@
     {
       "number": 463,
       "title": {
-        "es": null,
+        "es": "¡Reducirlo todo a cenizas! El poder del almirante Akainu",
         "en": "Burn Everything to Ash! Admiral Akainu's Power",
         "ja": "すべてを焼き尽くす！ 大将赤犬の能力"
+      },
+      "summary": {
+        "es": "Los comandantes de Barbablanca y los marines muestran su fuerza, y Akainu derrite con magma el bloque de hielo de Jozu. Koby y Helmeppo dudan de su valor y llega el gigante Little Oars Jr.",
+        "en": "Whitebeard's commanders and the Marines show their strength, and Akainu melts Jozu's ice block with magma. Koby and Helmeppo doubt their worth, and the giant Little Oars Jr. arrives.",
+        "ja": "隊長たちと海兵が激突。赤犬はマグマでジョズの氷塊を溶かす。リトルオーズJr.が現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -274,9 +309,14 @@
     {
       "number": 464,
       "title": {
-        "es": null,
+        "es": "¡El descendiente del demonio! ¡Little Oars Jr. avanza sin freno!",
         "en": "The Devil's Descendant! Little Oars Jr. Dashes Off!",
         "ja": "魔人の子孫！ リトルオーズJr.驀進！"
+      },
+      "summary": {
+        "es": "Oars Jr. va directo a por Ace y Hancock ataca a piratas y marines por igual. Kuma lo derriba y, aunque Oars se levanta por Ace, Doflamingo le corta una pierna y Moria lo remata.",
+        "en": "Oars Jr. heads straight for Ace, and Hancock attacks pirates and Marines alike. Kuma knocks him down, and though Oars rises again for Ace, Doflamingo cuts his leg and Moria strikes him down.",
+        "ja": "エースを目指すオーズJr.。くまに倒されても立ち上がるが、ドフラミンゴとモリアに沈められる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -308,9 +348,14 @@
     {
       "number": 465,
       "title": {
-        "es": null,
+        "es": "Solo el que gana es la justicia. ¡En marcha el plan de Sengoku!",
         "en": "Only the Winner is Justice - Put Into Motion! Sengoku's Plan!",
         "ja": "勝者だけが正義 発動！センゴクの作戦！"
+      },
+      "summary": {
+        "es": "Koby y Helmeppo intentan huir y descubren un plan de Sengoku. Garp sube al patíbulo junto a Ace y adelantan la hora de la ejecución. Entonces cae del cielo un buque con Luffy y los fugados.",
+        "en": "Koby and Helmeppo try to flee and stumble on a plan by Sengoku. Garp joins Ace on the scaffold and the execution is moved forward. Then a warship falls from the sky with Luffy and the escapees.",
+        "ja": "処刑の時刻が早められる中、空から軍艦が落ちてくる。乗っていたのはルフィと脱獄囚たちだった。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -344,9 +389,14 @@
     {
       "number": 466,
       "title": {
-        "es": null,
+        "es": "Llega el equipo de Sombrero de Paja: el campo de batalla se agita",
         "en": "The Straw Hat Team Arrives — The Battlefield Grows More Intense",
         "ja": "麦わらチーム到着 風雲急を告げる戦場"
+      },
+      "summary": {
+        "es": "Luffy llega con los fugados de Impel Down y frena el ataque de Crocodile a Barbablanca. Cara a cara con el hombre más fuerte del mundo, le dice que el próximo Rey de los Piratas será él.",
+        "en": "Luffy arrives with the Impel Down escapees and stops Crocodile's attack on Whitebeard. Face to face with the world's strongest man, he tells him the next Pirate King will be him.",
+        "ja": "ルフィはクロコダイルの白ひげ襲撃を止める。白ひげを前に、海賊王になるのは自分だと宣言する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -381,9 +431,14 @@
     {
       "number": 467,
       "title": {
-        "es": null,
+        "es": "Te salvaré aunque muera: empieza la lucha de Luffy contra la Marina",
         "en": "I'll Save You Even If I Die - Luffy vs. The Marines, The Battle Starts",
         "ja": "死んでも助ける ルフィVS海軍戦闘開始"
+      },
+      "summary": {
+        "es": "Luffy anima a los piratas y se abre paso entre vicealmirantes. Ace le pide que no se meta, pero Luffy sigue porque son hermanos. Sengoku revela que es hijo de Dragon y Barbablanca ordena protegerlo.",
+        "en": "Luffy rallies the pirates and pushes through vice admirals. Ace begs him to stay out of it, but Luffy keeps going because they're brothers. Sengoku reveals he is Dragon's son, and Whitebeard orders him protected.",
+        "ja": "兄弟だからと止まらないルフィ。センゴクは彼がドラゴンの息子だと明かし、白ひげはマルコに守れと命じる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -417,9 +472,14 @@
     {
       "number": 468,
       "title": {
-        "es": null,
+        "es": "¡Combates sin descanso! Usuarios de frutas del diablo contra usuarios de frutas del diablo",
         "en": "Consecutive Battles! Devil Fruit User Army vs. Devil Fruit User Army",
         "ja": "激戦の連続! 能力者軍団VS能力者軍団"
+      },
+      "summary": {
+        "es": "Buggy se une a Barbablanca, Jinbe vence a Moria y Smoker casi acaba con Luffy hasta que Hancock lo defiende. Ivankov se enfrenta a Kuma, y Doflamingo revela que el Kuma que conocía ya no existe.",
+        "en": "Buggy joins Whitebeard, Jinbe beats Moria and Smoker nearly finishes Luffy until Hancock steps in. Ivankov faces Kuma, and Doflamingo reveals the Kuma he knew is gone.",
+        "ja": "ジンベエがモリアを倒し、ハンコックはスモーカーからルフィを守る。イワンコフはくまの異変を知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -448,9 +508,14 @@
     {
       "number": 469,
       "title": {
-        "es": null,
+        "es": "El cambio de Kuma: el golpe furioso de Iva-san",
         "en": "Kuma Causes Disaster — Iva-san's Angry Attack",
         "ja": "クマに起きた異変 イワさん怒りの一撃"
+      },
+      "summary": {
+        "es": "Hancock le da a Luffy la llave de las esposas de Ace y se imagina su boda. Ivankov lucha contra Kuma, Jozu frena a Crocodile y Mihawk se cruza en el camino de Luffy.",
+        "en": "Hancock gives Luffy the key to Ace's cuffs and daydreams about their wedding. Ivankov fights Kuma, Jozu stops Crocodile and Mihawk blocks Luffy's path.",
+        "ja": "ハンコックからエースの手錠の鍵を受け取るルフィ。イワンコフはくまと戦い、ミホークが立ちはだかる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -486,9 +551,14 @@
     {
       "number": 470,
       "title": {
-        "es": null,
+        "es": "Mihawk, el gran espadachín: el tajo de la espada negra alcanza a Luffy",
         "en": "Master Swordsman Mihawk - The Black Sword's Slash Draws Near Luffy",
         "ja": "剣豪ミホーク ルフィに迫る黒刀の斬撃"
+      },
+      "summary": {
+        "es": "Luffy esquiva a Mihawk con el Gear Second, pero su espada negra lo alcanza de lejos. Usa a Buggy de escudo y Vista frena a Mihawk. Sentomaru llega con un ejército de Pacifistas.",
+        "en": "Luffy dodges Mihawk with Gear Second, but the black blade reaches him from afar. He uses Buggy as a shield and Vista stops Mihawk. Sentomaru arrives with an army of Pacifistas.",
+        "ja": "ミホークの黒刀から逃げるルフィはバギーを盾にし、ビスタが割って入る。パシフィスタ軍団が到着する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -526,9 +596,14 @@
     {
       "number": 471,
       "title": {
-        "es": null,
+        "es": "Empieza la operación de exterminio: el poder del ejército de Pacifistas",
         "en": "The Extermination Operation Begins - The Might of the Pacifista Army",
         "ja": "殲滅作戦始動 パシフィスタ軍団の威力"
+      },
+      "summary": {
+        "es": "Los Pacifistas destrozan a los piratas aliados de fuera de la bahía. Los presos retransmiten a Buggy por un Den Den Mushi, Izou salva a Luffy y el capitán Squard apuñala a Barbablanca.",
+        "en": "The Pacifistas tear through the allied pirates outside the bay. The prisoners broadcast Buggy on a Den Den Mushi, Izou saves Luffy, and Captain Squard stabs Whitebeard.",
+        "ja": "パシフィスタが傘下の海賊を襲う。イゾウがルフィを救い、スクアードが白ひげを刺す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -558,9 +633,14 @@
     {
       "number": 472,
       "title": {
-        "es": null,
+        "es": "¡La trampa de Akainu! Barbablanca, engañado",
         "en": "Akainu's Plot! Whitebeard Entrapped",
         "ja": "赤犬の謀略! おとしいれられた白ひげ"
+      },
+      "summary": {
+        "es": "Squard apuñaló a Barbablanca porque Akainu le hizo creer que los había vendido a cambio de Ace. Aokiji congela a Buggy para cortar la retransmisión, y Barbablanca perdona a su «hijo tonto».",
+        "en": "Squard stabbed Whitebeard because Akainu made him believe he had sold them out for Ace. Aokiji freezes Buggy to cut the broadcast, and Whitebeard forgives his \"foolish son\".",
+        "ja": "赤犬にだまされたスクアード。白ひげは「バカな息子」を許し、仲間たちに戦う意志を問う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -593,9 +673,14 @@
     {
       "number": 473,
       "title": {
-        "es": null,
+        "es": "¡Se activan los muros de asedio! ¡¡Los Piratas de Barbablanca, acorralados!!",
         "en": "The Encirclement Walls Activated! The Whitebeard Pirates Driven Into a Corner!!",
-        "ja": "包囲壁作動! 白ひげ海賊団絶体絶命<nowiki>!!</nowiki>"
+        "ja": "包囲壁作動! 白ひげ海賊団絶体絶命!!"
+      },
+      "summary": {
+        "es": "La Marina levanta muros alrededor de la bahía, aunque el cuerpo de Oars bloquea uno. Barbablanca derrota a John Giant y Akainu lanza su Meteor Volcano para derretir el hielo.",
+        "en": "The Marines raise walls around the bay, though Oars's body blocks one. Whitebeard defeats John Giant, and Akainu unleashes Meteor Volcano to melt the ice.",
+        "ja": "湾を囲む包囲壁が作動するが、オーズの体が一か所を塞ぐ。赤犬は流星火山で氷を溶かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -623,9 +708,14 @@
     {
       "number": 474,
       "title": {
-        "es": null,
+        "es": "Dan la orden de ejecutar: ¡Atravesad el muro de asedio!",
         "en": "The Order to Perform the Execution is Given - Break Through the Encircling Wall!",
         "ja": "処刑執行命令下る 包囲壁を突破せよ!"
+      },
+      "summary": {
+        "es": "El magma hunde los barcos y deja a los piratas en agua hirviendo bajo los cañones. Sengoku ordena la ejecución, Oars despierta, Jinbe lanza a Luffy por encima del muro y Barbablanca va a usar su as.",
+        "en": "The magma sinks the ships and leaves the pirates in boiling water under cannon fire. Sengoku orders the execution, Oars wakes, Jinbe throws Luffy over the wall and Whitebeard prepares his trump card.",
+        "ja": "マグマで船が沈み海は煮え立つ。処刑命令が下る中、ジンベエはルフィを壁の向こうへ投げる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -656,9 +746,14 @@
     {
       "number": 475,
       "title": {
-        "es": null,
+        "es": "¡Empieza la fase final! La jugada de Barbablanca para darle la vuelta a la batalla",
         "en": "Rush Into the Final Phase! Whitebeard's Maneuver to Turn the Tides",
         "ja": "最終局面突入! 白ひげ起死回生の一手"
+      },
+      "summary": {
+        "es": "Kizaru tumba a Luffy y Crocodile frena a los verdugos. Marco salva a Luffy de Aokiji, y Barbablanca saca a flote un barco de ruedas que Oars empuja hasta la plaza con los piratas a bordo.",
+        "en": "Kizaru knocks Luffy down and Crocodile stops the executioners. Marco saves Luffy from Aokiji, and Whitebeard surfaces a paddle ship that Oars pushes into the plaza with the pirates aboard.",
+        "ja": "黄猿に倒されたルフィをマルコが救う。白ひげの外輪船をオーズが押し、海賊たちは広場へなだれ込む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -691,9 +786,14 @@
     {
       "number": 476,
       "title": {
-        "es": null,
+        "es": "¡Luffy se queda sin fuerzas! ¡¡La batalla total en la plaza de Oris!!",
         "en": "Luffy's Strength is Exhausted! All-Out War in the Oris Plaza!!",
-        "ja": "ルフィ力尽く! オリス広場の総力戦<nowiki>!!</nowiki>"
+        "ja": "ルフィ力尽く! オリス広場の総力戦!!"
+      },
+      "summary": {
+        "es": "Jozu golpea a Aokiji y Koby decide luchar por su promesa a Luffy. Kizaru deja a Luffy al borde del desmayo, Barbablanca y Akainu chocan con todo y Garp aparta a Marco de un puñetazo.",
+        "en": "Jozu strikes Aokiji, and Koby decides to fight for his promise to Luffy. Kizaru leaves Luffy on the verge of collapse, Whitebeard and Akainu clash at full power, and Garp punches Marco away.",
+        "ja": "黄猿にやられたルフィは意識を失いかける。白ひげと赤犬が激突し、ガープはマルコを殴り飛ばす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -725,9 +825,14 @@
     {
       "number": 477,
       "title": {
-        "es": null,
+        "es": "El poder que acorta la vida: otra vez las hormonas de tensión",
         "en": "Power that Reduces One's Life - Tension Hormones Return",
         "ja": "命を削る力 テンション・ホルモン再び"
+      },
+      "summary": {
+        "es": "La edad le pasa factura a Barbablanca y Akainu lo hiere. Kizaru y Aokiji frenan a Marco y Jozu, Ace se culpa de las muertes y Luffy le pide a Ivankov otra dosis de hormonas de tensión.",
+        "en": "Age catches up with Whitebeard and Akainu wounds him. Kizaru and Aokiji stop Marco and Jozu, Ace blames himself for the deaths, and Luffy asks Ivankov for another dose of tension hormones.",
+        "ja": "老いで隙を見せた白ひげを赤犬が襲う。ルフィはイワンコフにテンション・ホルモンを頼む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -759,9 +864,14 @@
     {
       "number": 478,
       "title": {
-        "es": null,
+        "es": "¡¡Por una promesa!! ¡Choque entre Luffy y Koby!",
         "en": "For a Promise!! Luffy and Koby Clash!",
-        "ja": "約束のために激突!<nowiki>!!</nowiki> ルフィとコビー<nowiki>!!</nowiki>"
+        "ja": "約束のために!! 激突! ルフィとコビー"
+      },
+      "summary": {
+        "es": "Con las hormonas, Luffy aparta a los marines y vence a Koby. Hancock frena a los Pacifistas y Barbablanca resiste malherido. Cuando van a ejecutar a Ace, el Haki del Rey de Luffy derriba a los verdugos.",
+        "en": "Fueled by the hormones, Luffy scatters the Marines and defeats Koby. Hancock holds off the Pacifistas while Whitebeard endures his wounds. As Ace is about to be executed, Luffy's Conqueror's Haki drops the executioners.",
+        "ja": "ルフィはコビーを退ける。処刑の瞬間、ルフィの覇王色の覇気が処刑人を気絶させる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -793,9 +903,14 @@
     {
       "number": 479,
       "title": {
-        "es": null,
+        "es": "¡Ante el patíbulo! ¡¡Se abre el camino hacia Ace!!",
         "en": "In Front of the Execution Platform! The Path to Ace is Opened!!",
-        "ja": "処刑台目前! 開かれたエースへの道<nowiki>!!</nowiki>"
+        "ja": "処刑台目前! 開かれたエースへの道!!"
+      },
+      "summary": {
+        "es": "Luffy ha usado el Haki sin darse cuenta. Los Piratas de Barbablanca y sus aliados le abren camino hasta el patíbulo, pero Garp se pone delante.",
+        "en": "Luffy has used Haki without realizing it. The Whitebeard Pirates and their allies clear a path to the scaffold for him, but Garp stands in his way.",
+        "ja": "白ひげ海賊団と仲間たちが処刑台への道を開く。だがルフィの前にガープが立ちはだかる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -828,9 +943,14 @@
     {
       "number": 480,
       "title": {
-        "es": null,
+        "es": "El camino que eligió cada uno: ¡Luffy vs. Garp!",
         "en": "The Path they Each Chose - Luffy vs. Garp!",
         "ja": "それぞれの選んだ道　ルフィVSガープ!"
+      },
+      "summary": {
+        "es": "Luffy golpea a Garp y llega al patíbulo, pero Kizaru rompe la llave. Sengoku destroza el patíbulo con el poder de su fruta y, mientras caen, Mr. 3 hace una llave de cera y Luffy libera a Ace.",
+        "en": "Luffy strikes Garp and reaches the scaffold, but Kizaru breaks the key. Sengoku shatters the scaffold with his fruit's power, and as they fall, Mr. 3 makes a wax key and Luffy frees Ace.",
+        "ja": "ガープを殴り処刑台へ。黄猿に鍵を壊されるが、Mr.3がロウで鍵を作り、ルフィはエースを解放する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -858,9 +978,14 @@
     {
       "number": 481,
       "title": {
-        "es": null,
+        "es": "¡Ace, liberado! ¡La última orden del capitán Barbablanca!",
         "en": "Ace Freed! Whitebeard's Final Captain's Order!",
-        "ja": "エース救出! 白ひげ最後の船長命令<nowiki>!!</nowiki>"
+        "ja": "エース救出! 白ひげ最後の船長命令!"
+      },
+      "summary": {
+        "es": "Ace y Luffy luchan juntos para escapar. Squard entra con el barco de ruedas para sacar a todos, pero Barbablanca se queda y ordena a sus hijos huir: la nueva era no lo necesita.",
+        "en": "Ace and Luffy fight together to escape. Squard brings in the paddle ship to get everyone out, but Whitebeard stays behind and orders his sons to flee: the new era doesn't need him.",
+        "ja": "エースとルフィは共に脱出を目指す。白ひげは残ると決め、息子たちに逃げろと最後の命令を下す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -895,9 +1020,14 @@
     {
       "number": 482,
       "title": {
-        "es": null,
+        "es": "El poder que quema hasta el fuego: la persecución implacable de Akainu",
         "en": "The Power that Burns Even Fire - Akainu's Ruthless Pursuit",
         "ja": "火をも焼き尽くす能力 赤犬非情の追撃"
+      },
+      "summary": {
+        "es": "Ace se despide de Barbablanca, pero Akainu lo insulta y Ace se para a luchar. Akainu lo supera y, cuando va a matar a Luffy, Ace se pone en medio y recibe el golpe.",
+        "en": "Ace says goodbye to Whitebeard, but Akainu insults him and Ace turns to fight. Akainu overpowers him, and when he goes to kill Luffy, Ace steps in and takes the blow.",
+        "ja": "白ひげを侮辱されたエースは赤犬に挑む。ルフィを狙った拳から、エースは弟をかばう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -925,9 +1055,14 @@
     {
       "number": 483,
       "title": {
-        "es": null,
+        "es": "En busca de una respuesta: Ace Puño de Fuego muere en el campo de batalla",
         "en": "Searching for an Answer - Fire Fist Ace Dies on the Battlefield",
         "ja": "答えを探して 火拳のエース戦場に死す"
+      },
+      "summary": {
+        "es": "Ace cae en brazos de Luffy con las entrañas quemadas. Recuerda que vivió preguntándose si merecía haber nacido y muere dando las gracias por haberlo querido. Luffy rompe a llorar.",
+        "en": "Ace falls into Luffy's arms, his insides burned. He remembers living with the question of whether he deserved to be born, and dies thanking everyone for loving him. Luffy breaks down in tears.",
+        "ja": "ルフィの腕の中で、エースは愛してくれてありがとうと言い残し息を引き取る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -955,9 +1090,14 @@
     {
       "number": 484,
       "title": {
-        "es": null,
+        "es": "¡Se derrumba el cuartel general de la Marina! ¡La ira silenciosa de Barbablanca!",
         "en": "Marine Headquarters Collapses! Whitebeard's Silent Rage!",
         "ja": "海軍本部崩壊! 白ひげ言葉なき怒り!"
+      },
+      "summary": {
+        "es": "Luffy se derrumba y Jinbe se lo lleva. Barbablanca, furioso, vence a Akainu y parte Marineford en dos. Entonces aparecen los Piratas de Barbanegra con los presos del nivel 6 de Impel Down.",
+        "en": "Luffy breaks down and Jinbe carries him off. A furious Whitebeard defeats Akainu and splits Marineford in two. Then the Blackbeard Pirates appear with prisoners from Impel Down's Level 6.",
+        "ja": "ジンベエはルフィを連れて逃げる。怒る白ひげは赤犬を倒し本部を割る。そこへ黒ひげ海賊団が現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -986,9 +1126,14 @@
     {
       "number": 485,
       "title": {
-        "es": null,
+        "es": "Saldar cuentas: Barbablanca vs. los Piratas de Barbanegra",
         "en": "Settling the Score - Whitebeard vs. The Blackbeard Pirates",
         "ja": "ケジメをつける 白ひげVS黒ひげ海賊団"
+      },
+      "summary": {
+        "es": "Barbablanca lucha contra Barbanegra por Ace y Thatch y casi lo mata, pero la tripulación lo acribilla. Muere de pie tras anunciar al mundo que el One Piece existe.",
+        "en": "Whitebeard fights Blackbeard for Ace and Thatch and nearly kills him, but the crew riddles him with shots. He dies standing after announcing to the world that the One Piece exists.",
+        "ja": "エースとサッチの仇を討つ白ひげ。黒ひげ一味の銃撃に倒れ、ワンピースは実在すると告げ立ったまま死す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1017,9 +1162,14 @@
     {
       "number": 486,
       "title": {
-        "es": null,
+        "es": "Empieza el espectáculo: se revela el plan de Barbanegra",
         "en": "The Start of the Show - Blackbeard's Plot Revealed",
         "ja": "ショーの開幕 明かされた黒ひげの企み"
+      },
+      "summary": {
+        "es": "La muerte de Barbablanca recorre el mundo. Ivankov e Inazuma frenan a Akainu, que persigue a Luffy, y Barbanegra se cubre con una tela y aparece con el poder del terremoto de Barbablanca.",
+        "en": "Whitebeard's death spreads across the world. Ivankov and Inazuma hold off Akainu, who is chasing Luffy, and Blackbeard hides under a cloth and emerges with Whitebeard's quake power.",
+        "ja": "白ひげの死が世界に広まる。黒ひげは白ひげのグラグラの実の能力を奪い、自分の時代だと宣言する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1053,9 +1203,14 @@
     {
       "number": 487,
       "title": {
-        "es": null,
+        "es": "¡La obstinación de Akainu! El puño de magma ataca a Luffy",
         "en": "Akainu's Tenacity! The Fist of Magma Attacks Luffy",
         "ja": "赤犬の執念! ルフィを襲うマグマの拳"
+      },
+      "summary": {
+        "es": "Sengoku frena a Barbanegra y anima a los marines, mientras Koby duda de esa justicia. Akainu hiere a Jinbe y a Luffy; Crocodile y los comandantes lo frenan y Law ofrece curar a Luffy.",
+        "en": "Sengoku blasts Blackbeard and rallies the Marines, while Koby questions their justice. Akainu wounds Jinbe and Luffy; Crocodile and the commanders hold him back, and Law offers to treat Luffy.",
+        "ja": "赤犬はルフィとジンベエを追い詰める。クロコダイルや隊長たちが止め、ローが医者として名乗り出る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1084,9 +1239,14 @@
     {
       "number": 488,
       "title": {
-        "es": null,
+        "es": "Un grito desesperado: los segundos de valor que cambian el destino",
         "en": "A Desperate Cry - Seconds of Valor that Change Destiny",
         "ja": "必死の叫び 運命を変える勇気ある数秒"
+      },
+      "summary": {
+        "es": "La guerra sigue aunque ya está ganada. Koby, harto de muertes, se planta y pide que paren. Akainu va a matarlo y llega Shanks: esos segundos de valor han cambiado el destino del mundo.",
+        "en": "The war goes on though it's already won. Koby, sick of the deaths, stands up and begs them to stop. Akainu moves to kill him, and Shanks arrives: those seconds of courage changed the world's fate.",
+        "ja": "勝敗は決したのに戦いは続く。止めろと叫ぶコビーを赤犬が狙ったとき、シャンクスが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1113,9 +1273,14 @@
     {
       "number": 489,
       "title": {
-        "es": null,
+        "es": "¡Llega Shanks! Por fin termina la Guerra de la cumbre",
         "en": "Enter Shanks! The Ultimate War Ends at Last",
         "ja": "シャンクス見参! 頂上戦争ついに終結"
+      },
+      "summary": {
+        "es": "Law se lleva a Luffy y a Jinbe en su submarino. Shanks hace retirarse a Barbanegra y pide que los piratas entierren a Ace y a Barbablanca. Sengoku acepta y la Marina anuncia su victoria.",
+        "en": "Law takes Luffy and Jinbe aboard his submarine. Shanks drives off Blackbeard and asks that the pirates bury Ace and Whitebeard. Sengoku agrees and the Marines announce their victory.",
+        "ja": "ローはルフィとジンベエを潜水艦へ。シャンクスが黒ひげを退かせ、頂上戦争は終わる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1390,6 +1555,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_457",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

@@ -1,103 +1,136 @@
 {
   "episodes": {
     "457": {
-      "name": "Special Retrospective Before Marineford - The Siblings' Vow!"
+      "name": "Special Retrospective Before Marineford - The Siblings' Vow!",
+      "description": "Luffy recalls his childhood with Ace, their reunion in Arabasta, the Vivre Card and his clash with Blackbeard in Impel Down. In Marineford, Ace awaits execution thinking of Blackbeard."
     },
     "458": {
-      "name": "Special Retrospective Before Marineford - Assemble! The Three Admirals"
+      "name": "Special Retrospective Before Marineford - Assemble! The Three Admirals",
+      "description": "As Luffy heads to rescue Ace, Marine Headquarters prepares for the execution. The Seven Warlords of the Sea and the three admirals gather, with a look back at each of them."
     },
     "459": {
-      "name": "The Time of the Decisive Battle Draws Near! The Marine's Strongest Battle Formation is Ready!"
+      "name": "The Time of the Decisive Battle Draws Near! The Marine's Strongest Battle Formation is Ready!",
+      "description": "Three hours remain before the execution, and Luffy finds the Gates of Justice closed. In Marineford, Sengoku reveals to the world that Ace is the son of Gol D. Roger."
     },
     "460": {
-      "name": "An Enormous Fleet Appears - Invasion! The Whitebeard Pirates"
+      "name": "An Enormous Fleet Appears - Invasion! The Whitebeard Pirates",
+      "description": "Garp recalls Roger asking him to look after his son, and how Portgas D. Rouge delayed the birth twenty months to protect him. The Gates of Justice open and Whitebeard attacks from the sea."
     },
     "461": {
-      "name": "The Beginning of the Battle! Ace and Whitebeard's Past"
+      "name": "The Beginning of the Battle! Ace and Whitebeard's Past",
+      "description": "Whitebeard shows his power. We learn how Ace, captain of the Spade Pirates, tried to kill him and ended up in his crew, and how he went after Blackbeard when he killed Thatch."
     },
     "462": {
-      "name": "The Power to Destroy the World! The Gura Gura no Mi's Ability"
+      "name": "The Power to Destroy the World! The Gura Gura no Mi's Ability",
+      "description": "Whitebeard's seaquakes send a tsunami at Marineford, but Aokiji freezes it. The war begins, and Mihawk attacks Whitebeard with an enormous slash."
     },
     "463": {
-      "name": "Burn Everything to Ash! Admiral Akainu's Power"
+      "name": "Burn Everything to Ash! Admiral Akainu's Power",
+      "description": "Whitebeard's commanders and the Marines show their strength, and Akainu melts Jozu's ice block with magma. Koby and Helmeppo doubt their worth, and the giant Little Oars Jr. arrives."
     },
     "464": {
-      "name": "The Devil's Descendant! Little Oars Jr. Dashes Off!"
+      "name": "The Devil's Descendant! Little Oars Jr. Dashes Off!",
+      "description": "Oars Jr. heads straight for Ace, and Hancock attacks pirates and Marines alike. Kuma knocks him down, and though Oars rises again for Ace, Doflamingo cuts his leg and Moria strikes him down."
     },
     "465": {
-      "name": "Only the Winner is Justice - Put Into Motion! Sengoku's Plan!"
+      "name": "Only the Winner is Justice - Put Into Motion! Sengoku's Plan!",
+      "description": "Koby and Helmeppo try to flee and stumble on a plan by Sengoku. Garp joins Ace on the scaffold and the execution is moved forward. Then a warship falls from the sky with Luffy and the escapees."
     },
     "466": {
-      "name": "The Straw Hat Team Arrives — The Battlefield Grows More Intense"
+      "name": "The Straw Hat Team Arrives — The Battlefield Grows More Intense",
+      "description": "Luffy arrives with the Impel Down escapees and stops Crocodile's attack on Whitebeard. Face to face with the world's strongest man, he tells him the next Pirate King will be him."
     },
     "467": {
-      "name": "I'll Save You Even If I Die - Luffy vs. The Marines, The Battle Starts"
+      "name": "I'll Save You Even If I Die - Luffy vs. The Marines, The Battle Starts",
+      "description": "Luffy rallies the pirates and pushes through vice admirals. Ace begs him to stay out of it, but Luffy keeps going because they're brothers. Sengoku reveals he is Dragon's son, and Whitebeard orders him protected."
     },
     "468": {
-      "name": "Consecutive Battles! Devil Fruit User Army vs. Devil Fruit User Army"
+      "name": "Consecutive Battles! Devil Fruit User Army vs. Devil Fruit User Army",
+      "description": "Buggy joins Whitebeard, Jinbe beats Moria and Smoker nearly finishes Luffy until Hancock steps in. Ivankov faces Kuma, and Doflamingo reveals the Kuma he knew is gone."
     },
     "469": {
-      "name": "Kuma Causes Disaster — Iva-san's Angry Attack"
+      "name": "Kuma Causes Disaster — Iva-san's Angry Attack",
+      "description": "Hancock gives Luffy the key to Ace's cuffs and daydreams about their wedding. Ivankov fights Kuma, Jozu stops Crocodile and Mihawk blocks Luffy's path."
     },
     "470": {
-      "name": "Master Swordsman Mihawk - The Black Sword's Slash Draws Near Luffy"
+      "name": "Master Swordsman Mihawk - The Black Sword's Slash Draws Near Luffy",
+      "description": "Luffy dodges Mihawk with Gear Second, but the black blade reaches him from afar. He uses Buggy as a shield and Vista stops Mihawk. Sentomaru arrives with an army of Pacifistas."
     },
     "471": {
-      "name": "The Extermination Operation Begins - The Might of the Pacifista Army"
+      "name": "The Extermination Operation Begins - The Might of the Pacifista Army",
+      "description": "The Pacifistas tear through the allied pirates outside the bay. The prisoners broadcast Buggy on a Den Den Mushi, Izou saves Luffy, and Captain Squard stabs Whitebeard."
     },
     "472": {
-      "name": "Akainu's Plot! Whitebeard Entrapped"
+      "name": "Akainu's Plot! Whitebeard Entrapped",
+      "description": "Squard stabbed Whitebeard because Akainu made him believe he had sold them out for Ace. Aokiji freezes Buggy to cut the broadcast, and Whitebeard forgives his \"foolish son\"."
     },
     "473": {
-      "name": "The Encirclement Walls Activated! The Whitebeard Pirates Driven Into a Corner!!"
+      "name": "The Encirclement Walls Activated! The Whitebeard Pirates Driven Into a Corner!!",
+      "description": "The Marines raise walls around the bay, though Oars's body blocks one. Whitebeard defeats John Giant, and Akainu unleashes Meteor Volcano to melt the ice."
     },
     "474": {
-      "name": "The Order to Perform the Execution is Given - Break Through the Encircling Wall!"
+      "name": "The Order to Perform the Execution is Given - Break Through the Encircling Wall!",
+      "description": "The magma sinks the ships and leaves the pirates in boiling water under cannon fire. Sengoku orders the execution, Oars wakes, Jinbe throws Luffy over the wall and Whitebeard prepares his trump card."
     },
     "475": {
-      "name": "Rush Into the Final Phase! Whitebeard's Maneuver to Turn the Tides"
+      "name": "Rush Into the Final Phase! Whitebeard's Maneuver to Turn the Tides",
+      "description": "Kizaru knocks Luffy down and Crocodile stops the executioners. Marco saves Luffy from Aokiji, and Whitebeard surfaces a paddle ship that Oars pushes into the plaza with the pirates aboard."
     },
     "476": {
-      "name": "Luffy's Strength is Exhausted! All-Out War in the Oris Plaza!!"
+      "name": "Luffy's Strength is Exhausted! All-Out War in the Oris Plaza!!",
+      "description": "Jozu strikes Aokiji, and Koby decides to fight for his promise to Luffy. Kizaru leaves Luffy on the verge of collapse, Whitebeard and Akainu clash at full power, and Garp punches Marco away."
     },
     "477": {
-      "name": "Power that Reduces One's Life - Tension Hormones Return"
+      "name": "Power that Reduces One's Life - Tension Hormones Return",
+      "description": "Age catches up with Whitebeard and Akainu wounds him. Kizaru and Aokiji stop Marco and Jozu, Ace blames himself for the deaths, and Luffy asks Ivankov for another dose of tension hormones."
     },
     "478": {
-      "name": "For a Promise!! Luffy and Koby Clash!"
+      "name": "For a Promise!! Luffy and Koby Clash!",
+      "description": "Fueled by the hormones, Luffy scatters the Marines and defeats Koby. Hancock holds off the Pacifistas while Whitebeard endures his wounds. As Ace is about to be executed, Luffy's Conqueror's Haki drops the executioners."
     },
     "479": {
-      "name": "In Front of the Execution Platform! The Path to Ace is Opened!!"
+      "name": "In Front of the Execution Platform! The Path to Ace is Opened!!",
+      "description": "Luffy has used Haki without realizing it. The Whitebeard Pirates and their allies clear a path to the scaffold for him, but Garp stands in his way."
     },
     "480": {
-      "name": "The Path they Each Chose - Luffy vs. Garp!"
+      "name": "The Path they Each Chose - Luffy vs. Garp!",
+      "description": "Luffy strikes Garp and reaches the scaffold, but Kizaru breaks the key. Sengoku shatters the scaffold with his fruit's power, and as they fall, Mr. 3 makes a wax key and Luffy frees Ace."
     },
     "481": {
-      "name": "Ace Freed! Whitebeard's Final Captain's Order!"
+      "name": "Ace Freed! Whitebeard's Final Captain's Order!",
+      "description": "Ace and Luffy fight together to escape. Squard brings in the paddle ship to get everyone out, but Whitebeard stays behind and orders his sons to flee: the new era doesn't need him."
     },
     "482": {
-      "name": "The Power that Burns Even Fire - Akainu's Ruthless Pursuit"
+      "name": "The Power that Burns Even Fire - Akainu's Ruthless Pursuit",
+      "description": "Ace says goodbye to Whitebeard, but Akainu insults him and Ace turns to fight. Akainu overpowers him, and when he goes to kill Luffy, Ace steps in and takes the blow."
     },
     "483": {
-      "name": "Searching for an Answer - Fire Fist Ace Dies on the Battlefield"
+      "name": "Searching for an Answer - Fire Fist Ace Dies on the Battlefield",
+      "description": "Ace falls into Luffy's arms, his insides burned. He remembers living with the question of whether he deserved to be born, and dies thanking everyone for loving him. Luffy breaks down in tears."
     },
     "484": {
-      "name": "Marine Headquarters Collapses! Whitebeard's Silent Rage!"
+      "name": "Marine Headquarters Collapses! Whitebeard's Silent Rage!",
+      "description": "Luffy breaks down and Jinbe carries him off. A furious Whitebeard defeats Akainu and splits Marineford in two. Then the Blackbeard Pirates appear with prisoners from Impel Down's Level 6."
     },
     "485": {
-      "name": "Settling the Score - Whitebeard vs. The Blackbeard Pirates"
+      "name": "Settling the Score - Whitebeard vs. The Blackbeard Pirates",
+      "description": "Whitebeard fights Blackbeard for Ace and Thatch and nearly kills him, but the crew riddles him with shots. He dies standing after announcing to the world that the One Piece exists."
     },
     "486": {
-      "name": "The Start of the Show - Blackbeard's Plot Revealed"
+      "name": "The Start of the Show - Blackbeard's Plot Revealed",
+      "description": "Whitebeard's death spreads across the world. Ivankov and Inazuma hold off Akainu, who is chasing Luffy, and Blackbeard hides under a cloth and emerges with Whitebeard's quake power."
     },
     "487": {
-      "name": "Akainu's Tenacity! The Fist of Magma Attacks Luffy"
+      "name": "Akainu's Tenacity! The Fist of Magma Attacks Luffy",
+      "description": "Sengoku blasts Blackbeard and rallies the Marines, while Koby questions their justice. Akainu wounds Jinbe and Luffy; Crocodile and the commanders hold him back, and Law offers to treat Luffy."
     },
     "488": {
-      "name": "A Desperate Cry - Seconds of Valor that Change Destiny"
+      "name": "A Desperate Cry - Seconds of Valor that Change Destiny",
+      "description": "The war goes on though it's already won. Koby, sick of the deaths, stands up and begs them to stop. Akainu moves to kill him, and Shanks arrives: those seconds of courage changed the world's fate."
     },
     "489": {
-      "name": "Enter Shanks! The Ultimate War Ends at Last"
+      "name": "Enter Shanks! The Ultimate War Ends at Last",
+      "description": "Law takes Luffy and Jinbe aboard his submarine. Shanks drives off Blackbeard and asks that the pirates bury Ace and Whitebeard. Sengoku agrees and the Marines announce their victory."
     }
   },
   "events": {

@@ -25,9 +25,14 @@
     {
       "number": 490,
       "title": {
-        "es": null,
+        "es": "¡Rivales poderosos por todas partes! ¡Empieza la «nueva era»!",
         "en": "Powerful Independent Rivals! The Beginning of the \"New Era\"!",
         "ja": "群雄割拠す! \"新しい時代\"の始まり!"
+      },
+      "summary": {
+        "es": "Mientras Luffy sigue entre la vida y la muerte, el mundo celebra la victoria de la Marina. Pero la muerte de Barbablanca rompe el equilibrio y sus últimas palabras sobre el One Piece agitan a los piratas.",
+        "en": "As Luffy hangs between life and death, the world celebrates the Marines' victory. But Whitebeard's death breaks the balance, and his last words about the One Piece stir up pirates everywhere.",
+        "ja": "海軍の勝利に世界が沸く一方、白ひげの死で均衡が崩れ、海賊たちが動き出す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -54,9 +59,14 @@
     {
       "number": 491,
       "title": {
-        "es": null,
+        "es": "Desembarco en la isla de las mujeres: la dura realidad atormenta a Luffy",
         "en": "Arrival at the Island of Women - Cruel Reality Tortures Luffy",
         "ja": "女ヶ島上陸 ルフィを責める過酷な現実"
+      },
+      "summary": {
+        "es": "Ivankov se despide y Hancock lleva a Luffy, Jinbe y los Piratas Heart a Amazon Lily. Luffy despierta, sale fuera de sí a buscar a Ace y, hablando con Jinbe, asume que ha muerto.",
+        "en": "Ivankov says goodbye, and Hancock brings Luffy, Jinbe and the Heart Pirates to Amazon Lily. Luffy wakes up, rampages in search of Ace and, talking with Jinbe, accepts that he is dead.",
+        "ja": "女ヶ島で目覚めたルフィはエースを探して暴れる。ジンベエと話し、エースの死を受け止める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -84,9 +94,14 @@
     {
       "number": 492,
       "title": {
-        "es": null,
+        "es": "¡El dúo más fuerte! ¡Luffy y Toriko luchan a fondo!",
         "en": "The Strongest Tag-Team! Luffy and Toriko's Hard Struggle!",
         "ja": "最強タッグ! 奮闘、ルフィとトリコ!"
+      },
+      "summary": {
+        "es": "Tras comerse un pájaro Hungry-La, Luffy y Toriko vuelven a unir fuerzas para rescatar a Nami y a Komatsu, secuestrados por los Cocoalas.",
+        "en": "After eating a Hungry-La Bird, Luffy and Toriko team up again to rescue Nami and Komatsu, who have been kidnapped by the Cocoalas.",
+        "ja": "ルフィとトリコが再び手を組み、さらわれたナミと小松を助けに行く。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -108,9 +123,14 @@
     {
       "number": 493,
       "title": {
-        "es": null,
+        "es": "Luffy y Ace: ¡La historia de cómo se conocieron los hermanos!",
         "en": "Luffy and Ace - The Story of the Brothers' Meeting!",
         "ja": "ルフィとエース 兄弟の出会いの物語!"
+      },
+      "summary": {
+        "es": "Garp deja a Luffy con la Familia Dadan, donde conoce a Ace, que no lo soporta. Luffy lo sigue cada día durante tres meses hasta que, al final del bosque, descubre el Gray Terminal.",
+        "en": "Garp leaves Luffy with the Dadan Family, where he meets Ace, who can't stand him. Luffy follows him every day for three months until, at the edge of the forest, he discovers the Gray Terminal.",
+        "ja": "ダダン一家に預けられたルフィはエースと出会う。3か月追いかけ続け、森の先で不確かな物の終着駅を知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -131,9 +151,14 @@
     {
       "number": 494,
       "title": {
-        "es": null,
+        "es": "¡Aparece Sabo! El chico del Gray Terminal",
         "en": "Enter Sabo! The Boy From Grey Terminal",
         "ja": "サボ登場! 不確かな物の終着駅の少年"
+      },
+      "summary": {
+        "es": "En el vertedero del Gray Terminal, Luffy descubre a Ace con Sabo y su tesoro escondido. Porchemy, al que habían robado, captura a Luffy y lo tortura, pero Luffy no dice nada.",
+        "en": "In the Gray Terminal dump, Luffy finds Ace with Sabo and their hidden treasure. Porchemy, whom they had robbed, captures Luffy and tortures him, but Luffy says nothing.",
+        "ja": "ルフィはエースとサボの秘密の宝を知る。ポルシェーミに捕まり痛めつけられても口を割らない。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -152,9 +177,14 @@
     {
       "number": 495,
       "title": {
-        "es": null,
+        "es": "No huiré: la arriesgada operación de rescate de Ace",
         "en": "I Won't Run - Ace's Desperate Rescue Operation",
         "ja": "おれは逃げない　エース決死の救出作戦"
+      },
+      "summary": {
+        "es": "Ace y Sabo vencen a Porchemy y rescatan a Luffy. Bluejam castiga el fracaso de Porchemy matándolo. Luffy por fin se lleva bien con los dos y Sabo se queda con la Familia Dadan.",
+        "en": "Ace and Sabo defeat Porchemy and rescue Luffy. Bluejam punishes Porchemy's failure by killing him. Luffy finally gets along with both, and Sabo moves in with the Dadan Family.",
+        "ja": "エースとサボがルフィを救出。三人は打ち解け、サボもダダン一家で暮らし始める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -173,9 +203,14 @@
     {
       "number": 496,
       "title": {
-        "es": null,
+        "es": "¡Algún día, al mar! ¡Las copas del juramento de los tres granujas!",
         "en": "Someday to the Sea! The Three Brat's Sake Cups of Oath!",
         "ja": "いつか海へ! 三人の悪童ちかいの盃!"
+      },
+      "summary": {
+        "es": "Sabo finge no conocer a su padre y luego confiesa a Ace y Luffy que es hijo de nobles. Los tres se hacen hermanos compartiendo una copa de sake.",
+        "en": "Sabo pretends not to know his father, then admits to Ace and Luffy that he is a noble's son. The three become brothers by sharing a cup of sake.",
+        "ja": "サボは貴族の生まれだと打ち明ける。三人は盃を交わし兄弟になる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -193,9 +228,14 @@
     {
       "number": 497,
       "title": {
-        "es": null,
+        "es": "¿¡Adiós a la Familia Dadan!? ¡Terminada la base secreta!",
         "en": "Leaving the Dadan Family!? The Secret Base is Complete!",
         "ja": "ダダン一家との別れ!? 完成! 秘密基地"
+      },
+      "summary": {
+        "es": "Garp les da una paliza por querer ser piratas y los tres huyen para que no los mate. Con material del Gray Terminal construyen un escondite en un árbol que parece un barco pirata.",
+        "en": "Garp beats them for still wanting to be pirates, and the three run off so he won't kill them. With materials from the Gray Terminal they build a tree hideout that looks like a pirate ship.",
+        "ja": "海賊志望を咎めるガープから逃げた三人は、不確かな物の終着駅の廃材で秘密基地を作る。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -215,9 +255,14 @@
     {
       "number": 498,
       "title": {
-        "es": null,
+        "es": "¿¡Luffy, aprendiz!? ¡El hombre que luchó contra el Rey de los Piratas!",
         "en": "Apprentice Luffy!? The Man who Fought the Pirate King!",
         "ja": "ルフィ弟子入り!?　海賊王と戦った男!"
+      },
+      "summary": {
+        "es": "Un tigre les roba la presa y un oso los persigue hasta que Naguri, un antiguo capitán pirata, lo frena con Haki. El padre de Sabo pide a Bluejam que le devuelva a su hijo.",
+        "en": "A tiger steals their prey and a bear chases them until Naguri, a former pirate captain, stops it with Haki. Sabo's father asks Bluejam to bring his son back.",
+        "ja": "熊に追われた三人を元海賊船長ナグリが覇気で救う。サボの父はブルージャムに息子の連れ戻しを頼む。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -238,9 +283,14 @@
     {
       "number": 499,
       "title": {
-        "es": null,
+        "es": "¡La pelea contra el gran tigre! ¿¡Quién será el capitán!?",
         "en": "The Battle Against the Big Tiger! Who Will Be the Captain?!",
         "ja": "ビッグタイガーとの戦い! 誰がキャプテンになるの!?"
+      },
+      "summary": {
+        "es": "Ace, Sabo y Luffy ayudan a Naguri a construir un barco pirata, vencen al tigre y se despiden de él. Bluejam ordena avisar al padre de Sabo de que lo han encontrado.",
+        "en": "Ace, Sabo and Luffy help Naguri build a pirate ship, defeat the tiger and say goodbye to him. Bluejam orders his crew to tell Sabo's father they've found him.",
+        "ja": "三人はナグリの船作りを手伝い、虎を倒して別れる。ブルージャムはサボの居場所を父親に知らせる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -257,9 +307,14 @@
     {
       "number": 500,
       "title": {
-        "es": null,
+        "es": "¡La libertad robada! La trampa de los nobles acecha a los tres hermanos",
         "en": "Stolen Freedom! The Nobles' Trap Draws Near the Three Brothers",
         "ja": "奪われた自由! 三兄弟に迫る貴族の罠"
+      },
+      "summary": {
+        "es": "Los Piratas de Bluejam atrapan a los tres. Sabo vuelve a la ciudad alta y se entera de que los nobles van a quemar el Gray Terminal. Se escapa para avisar a Ace y a Luffy.",
+        "en": "The Bluejam Pirates catch the three. Sabo returns to High Town and learns the nobles plan to burn the Gray Terminal. He escapes to warn Ace and Luffy.",
+        "ja": "ブルージャム一味に捕まった三人。家に戻されたサボは、貴族が終着駅を焼き払う計画を知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -278,9 +333,14 @@
     {
       "number": 501,
       "title": {
-        "es": null,
+        "es": "Se prende el fuego: el Gray Terminal en peligro",
         "en": "The Flames Are Lit - The Gray Terminal's Crisis",
         "ja": "放たれた炎 グレイ・ターミナルの危機"
+      },
+      "summary": {
+        "es": "Sabo no consigue avisar a sus hermanos. Un enorme incendio arrasa el Gray Terminal y Ace y Luffy intentan escapar mientras se enfrentan a los Piratas de Bluejam.",
+        "en": "Sabo fails to warn his brothers. A huge fire engulfs the Gray Terminal, and Ace and Luffy try to escape while fighting the Bluejam Pirates.",
+        "ja": "サボは兄弟に知らせられない。炎に包まれる終着駅で、エースとルフィはブルージャムと対峙する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -301,9 +361,14 @@
     {
       "number": 502,
       "title": {
-        "es": null,
+        "es": "¿Dónde está la libertad? La triste partida de un chico",
         "en": "Where Is Freedom? The Boy's Sad Departure",
         "ja": "自由はどこにある? 少年の悲しき船出"
+      },
+      "summary": {
+        "es": "Dadan y Ace se quedan luchando contra Bluejam mientras los demás huyen con Luffy. Sabo comprende que en el reino de Goa nunca será libre y se hace a la mar el día que llega un Dragón Celestial.",
+        "en": "Dadan and Ace stay to fight Bluejam while the others flee with Luffy. Sabo realizes he will never be free in the Goa Kingdom and sets sail the day a Celestial Dragon arrives.",
+        "ja": "ダダンとエースはブルージャムと戦う。ゴア王国に自由はないと悟ったサボは、天竜人の来訪日に海へ出る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -326,9 +391,14 @@
     {
       "number": 503,
       "title": {
-        "es": null,
+        "es": "¡Cuento contigo! ¡La carta de un hermano!",
         "en": "I'm Counting On You! A Letter From a Brother!",
         "ja": "よろしく頼む! 兄弟から届いた手紙!"
+      },
+      "summary": {
+        "es": "Un Dragón Celestial destruye el barco de Sabo. Ace y Dadan vuelven a casa y Dogra les cuenta que Sabo ha muerto. Ace recibe una carta que Sabo le dejó pidiéndole que cuide de Luffy.",
+        "en": "A Celestial Dragon destroys Sabo's boat. Ace and Dadan make it home, and Dogra tells them Sabo is dead. Ace receives a letter Sabo left asking him to look after Luffy.",
+        "ja": "サボの船は天竜人に撃たれる。エースはルフィを頼むと書かれたサボの手紙を受け取る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -350,9 +420,14 @@
     {
       "number": 504,
       "title": {
-        "es": null,
+        "es": "Para cumplir la promesa: ¡Cada uno parte por su lado!",
         "en": "To Fulfill the Promise - Separate Departures!",
         "ja": "約束を果たすため それぞれの旅立ち!"
+      },
+      "summary": {
+        "es": "Ace y Luffy siguen entrenando. A los diecisiete, Ace se hace a la mar; tres años después lo hace Luffy, que vence al rey marino que se comió el brazo de Shanks. En el presente, Luffy se siente débil.",
+        "en": "Ace and Luffy keep training. At seventeen Ace sets sail; three years later Luffy does too, defeating the Sea King that ate Shanks's arm. In the present, Luffy feels too weak.",
+        "ja": "エースが17歳で海へ出て、3年後にルフィも旅立つ。今のルフィは自分の弱さを嘆く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -378,9 +453,14 @@
     {
       "number": 505,
       "title": {
-        "es": null,
+        "es": "¡Quiero verlos! El grito entre lágrimas de Luffy",
         "en": "I Want to See Them! Luffy's Tearful Scream",
         "ja": "あいつらに会いてェ! ルフィ涙の叫び"
+      },
+      "summary": {
+        "es": "Luffy se culpa de la muerte de Ace por ser débil. Jinbe le ayuda a ver lo que todavía tiene y Luffy decide reunirse con sus compañeros.",
+        "en": "Luffy blames Ace's death on his own weakness. Jinbe helps him see what he still has, and Luffy resolves to reunite with his crewmates.",
+        "ja": "エースの死を自分の弱さのせいにするルフィ。ジンベエの言葉で、仲間に会いたいと涙ながらに叫ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -420,9 +500,14 @@
     {
       "number": 506,
       "title": {
-        "es": null,
+        "es": "¡Los Sombrero de Paja, conmocionados! Llega la mala noticia",
         "en": "The Straw Hat Crew Shocked! The Bad News is Received",
         "ja": "麦わらの一味激震! もたらされた凶報"
+      },
+      "summary": {
+        "es": "Repartidos por el mundo, cada miembro de la tripulación se entera por el periódico de la muerte de Ace: Zoro por Mihawk, Sanji en el reino Kamabakka, Franky en la isla Karakuri y los demás.",
+        "en": "Scattered across the world, each crewmate learns of Ace's death from the newspaper: Zoro from Mihawk, Sanji in the Kamabakka Kingdom, Franky on Karakuri Island and the rest.",
+        "ja": "世界中に散った一味は、それぞれ新聞でエースの死を知る。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -447,9 +532,14 @@
     {
       "number": 507,
       "title": {
-        "es": null,
+        "es": "Reencuentro con Rayleigh, el Rey Oscuro: llega la hora de que Luffy decida",
         "en": "Reunion with Dark King Rayleigh - It's Time For Luffy's Decision",
         "ja": "冥王レイリーとの再会 ルフィ決断の時"
+      },
+      "summary": {
+        "es": "Rayleigh llega a Amazon Lily, devuelve a Luffy su sombrero y le explica que no puede volver aún a Sabaody. Le ofrece entrenarlo. En la isla Boin, Usopp jura a Heracles que no abandonará a Luffy.",
+        "en": "Rayleigh arrives on Amazon Lily, returns Luffy's straw hat and explains he can't go back to Sabaody yet. He offers to train him. On the Boin Archipelago, Usopp vows to Heracles he won't abandon Luffy.",
+        "ja": "レイリーは麦わら帽子を返し、ルフィに修行を持ちかける。ウソップはルフィを見捨てないと誓う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -484,9 +574,14 @@
     {
       "number": 508,
       "title": {
-        "es": null,
+        "es": "Hacia el capitán: la fuga de la isla del cielo y el incidente de la isla de invierno",
         "en": "Back to the Captain - Jailbreak from Sky Island and the Incident on the Winter Island",
         "ja": "船長のもとへ 空島の脱獄と冬島の事件"
+      },
+      "summary": {
+        "es": "Luffy duda con la oferta de Rayleigh porque prometió reunirse en tres días. Nami intenta huir de Weatheria en globo, y Franky hace estallar el laboratorio de Vegapunk en la isla Karakuri.",
+        "en": "Luffy hesitates over Rayleigh's offer, since he promised to meet up in three days. Nami tries to flee Weatheria in a balloon, and Franky blows up Vegapunk's lab on Karakuri Island.",
+        "ja": "三日後の約束に悩むルフィ。ナミはウェザリアから逃げようとし、フランキーはベガパンクの研究所を爆破する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -512,9 +607,14 @@
     {
       "number": 509,
       "title": {
-        "es": null,
+        "es": "¡Contacto! El gran espadachín Mihawk: la lucha a muerte de un Zoro testarudo",
         "en": "Contact! The Great Swordsman Mihawk - Zoro's Struggle of Willpower",
         "ja": "接触! 大剣豪ミホーク ゾロ意地の死闘"
+      },
+      "summary": {
+        "es": "Zoro intenta volver al mar en el bote de Mihawk, pero los Humandrills se lo impiden. Brook cae en manos de la tribu de los brazos largos y Luffy acepta el plan de Rayleigh de volver a Marineford.",
+        "en": "Zoro tries to return to sea in Mihawk's boat, but the Humandrills stop him. Brook is caught by the Longarm Tribe, and Luffy accepts Rayleigh's plan to go back to Marineford.",
+        "ja": "ゾロはヒューマンドリルに阻まれる。ブルックは手長族に捕まり、ルフィは海軍本部へ戻ると決める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -545,9 +645,14 @@
     {
       "number": 510,
       "title": {
-        "es": null,
+        "es": "El calvario de Sanji: ¡La reina vuelve a su reino!",
         "en": "Sanji's Suffering - The Queen Returns to His Kingdom!",
         "ja": "サンジの受難 王国へと帰還した女王!"
+      },
+      "summary": {
+        "es": "Chopper deja el reino de Torino para ayudar a Luffy y Robin respira al leer que está a salvo. Ivankov vuelve al reino Kamabakka y, por lo mal dibujado que está su cartel, no se cree que Sanji sea de la tripulación.",
+        "en": "Chopper leaves Torino Kingdom to help Luffy, and Robin is relieved to read he's safe. Ivankov returns to the Kamabakka Kingdom and, because Sanji's wanted poster looks nothing like him, won't believe he's in Luffy's crew.",
+        "ja": "チョッパーはトリノ王国を発つ。カマバッカ王国に戻ったイワンコフは、手配書のせいでサンジを信じない。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -579,9 +684,14 @@
     {
       "number": 511,
       "title": {
-        "es": null,
+        "es": "¡Un regreso inesperado! ¡Luffy, a Marineford!",
         "en": "An Unexpected Return! Luffy, to Marineford!",
         "ja": "まさかの再上陸! ルフィ海軍本部へ!"
+      },
+      "summary": {
+        "es": "Luffy, Jinbe y Rayleigh vuelven a Marineford. Luffy toca dieciséis veces la Ox Bell y guarda un minuto de silencio. Sengoku dimite, Koby descubre el Haki y Smoker pide el traslado a la G-5.",
+        "en": "Luffy, Jinbe and Rayleigh return to Marineford. Luffy rings the Ox Bell sixteen times and observes a moment of silence. Sengoku resigns, Koby discovers Haki and Smoker asks for a transfer to G-5.",
+        "ja": "ルフィは海軍本部に戻りオックス・ベルを16回鳴らす。センゴクは引退を決め、コビーは覇気に目覚める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -608,9 +718,14 @@
     {
       "number": 512,
       "title": {
-        "es": null,
+        "es": "Que llegue a los compañeros: ¡La gran noticia da la vuelta al mundo!",
         "en": "Delivered to the Crew - The Big News Comes Through!",
         "ja": "仲間に届け かけめぐる大ニュース!"
+      },
+      "summary": {
+        "es": "Los viejos amigos de Luffy leen la noticia de su vuelta a Marineford. Los Rosy Life Riders defienden el Thousand Sunny, y los Sombrero de Paja ven la foto de Luffy en el periódico.",
+        "en": "Luffy's old friends read the news of his return to Marineford. The Rosy Life Riders defend the Thousand Sunny, and the Straw Hats see Luffy's photo in the newspaper.",
+        "ja": "ルフィの再上陸のニュースが世界中の仲間に届く。ロージーライフライダーズはサニー号を守る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -647,9 +762,14 @@
     {
       "number": 513,
       "title": {
-        "es": null,
+        "es": "¡Los piratas se ponen en marcha! El asombroso Nuevo Mundo",
         "en": "The Pirates Move Out! The Earth Shattering New World",
         "ja": "動き出す海賊たち! 驚天動地の新世界"
+      },
+      "summary": {
+        "es": "Law habla con su tripulación de ir al Nuevo Mundo. Drake y Apoo tienen problemas en sus islas, y Bonney escapa de Barbanegra cuando aparece Akainu. Chopper estrena su otro yo, «Chopper Mask».",
+        "en": "Law talks with his crew about heading to the New World. Drake and Apoo run into trouble, and Bonney escapes from Blackbeard when Akainu shows up. Chopper debuts his alter ego, \"Chopper Mask\".",
+        "ja": "ローは新世界を目指す。ボニーは黒ひげに捕まるが、赤犬の登場で逃れる。チョッパーマスクが登場する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -679,9 +799,14 @@
     {
       "number": 514,
       "title": {
-        "es": null,
+        "es": "Sobrevive al infierno: Sanji se juega su hombría",
         "en": "Live Through Hell - Sanji's Fight with Men at Stake",
         "ja": "地獄を生き抜け サンジ男をかけた勝負"
+      },
+      "summary": {
+        "es": "Nami engaña a los ancianos para quedarse en Weatheria. Franky encuentra más planos de Vegapunk y se pone a estudiarlos, y Sanji acepta el reto de Ivankov para ganarse unas recetas.",
+        "en": "Nami tricks the old men into letting her stay on Weatheria. Franky finds more of Vegapunk's blueprints and starts studying them, and Sanji takes on Ivankov's challenge to win some recipes.",
+        "ja": "ナミはウェザリアに残り、フランキーは設計図を学ぶ。サンジはレシピを懸けてイワンコフの勝負に挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -705,9 +830,14 @@
     {
       "number": 515,
       "title": {
-        "es": null,
+        "es": "¡Me haré cada vez más fuerte! El juramento de Zoro a su capitán",
         "en": "I'll Get Stronger and Stronger! Zoro's Vow to his Captain",
         "ja": "まだまだ強くなる!ゾロ船長への誓い"
+      },
+      "summary": {
+        "es": "Brook, Robin y Usopp deciden prepararse para ayudar a Luffy. Zoro se arrodilla ante Mihawk para que lo entrene, y le explica a Perona el mensaje oculto que Luffy dejó a la tripulación.",
+        "en": "Brook, Robin and Usopp each decide to get ready to help Luffy. Zoro kneels before Mihawk to ask him for training, and explains to Perona the hidden message Luffy left for the crew.",
+        "ja": "ブルック、ロビン、ウソップは強くなると決める。ゾロはミホークに頭を下げ、ルフィの伝言の意味を語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -736,9 +866,14 @@
     {
       "number": 516,
       "title": {
-        "es": null,
+        "es": "Empieza el entrenamiento de Luffy: dentro de 2 años, en el lugar acordado",
         "en": "Luffy's Training Begins. See You 2 Years later, At The Promised Place",
         "ja": "ルフィ修行開始　2年後に約束の場所で"
+      },
+      "summary": {
+        "es": "Jinbe se despide hasta la isla Gyojin, dentro de dos años. Rayleigh lleva a Luffy a Rusukaina, le explica los tres tipos de Haki y Luffy deja su sombrero en el único lugar seguro para empezar a entrenar.",
+        "en": "Jinbe says goodbye until Fish-Man Island in two years. Rayleigh takes Luffy to Rusukaina, explains the three types of Haki, and Luffy leaves his hat in the only safe spot to begin training.",
+        "ja": "ジンベエは2年後の魚人島での再会を約束。レイリーはルスカイナでルフィに覇気を教え、修行が始まる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -884,6 +1019,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_490",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

@@ -171,21 +171,25 @@ export default function HomePageContent() {
   const { t } = useTranslation();
   const { user } = useAuthSession();
   const headingId = useId();
-  const lastWatchedEpisode = user?.lastWatchedEpisode ?? 0;
-  const skipFiller = user?.preferences.serie.skipFiller ?? false;
 
   return (
     <Box className="mx-auto max-w-3xl lg:max-w-4xl">
       <MapHeader title={t('dashboard.pages.home.title')}>
-        <DashboardLevelProgress experience={user?.experience ?? 0} />
-        <ErrorBoundary FallbackComponent={QueryErrorFallback}>
-          <Suspense fallback={<Skeleton height="48px" mt="4" />}>
-            <DashboardNextAvatar
-              lastWatchedEpisode={lastWatchedEpisode}
-              skipFiller={skipFiller}
-            />
-          </Suspense>
-        </ErrorBoundary>
+        {user ? (
+          <>
+            <DashboardLevelProgress experience={user.experience} />
+            <ErrorBoundary FallbackComponent={QueryErrorFallback}>
+              <Suspense fallback={<Skeleton height="48px" mt="4" />}>
+                <DashboardNextAvatar
+                  lastWatchedEpisode={user.lastWatchedEpisode}
+                  skipFiller={user.preferences.serie.skipFiller}
+                />
+              </Suspense>
+            </ErrorBoundary>
+          </>
+        ) : (
+          <Skeleton height="100px" mt="8" className="max-w-md" />
+        )}
       </MapHeader>
       <Card asChild className="card p-6">
         <section aria-labelledby={headingId}>
@@ -200,10 +204,14 @@ export default function HomePageContent() {
           </Heading>
           <ErrorBoundary FallbackComponent={QueryErrorFallback}>
             <Suspense fallback={<Skeleton height="140px" />}>
-              <HomeNextEpisode
-                lastWatchedEpisode={lastWatchedEpisode}
-                skipFiller={skipFiller}
-              />
+              {user ? (
+                <HomeNextEpisode
+                  lastWatchedEpisode={user.lastWatchedEpisode}
+                  skipFiller={user.preferences.serie.skipFiller}
+                />
+              ) : (
+                <Skeleton height="140px" />
+              )}
             </Suspense>
           </ErrorBoundary>
         </section>

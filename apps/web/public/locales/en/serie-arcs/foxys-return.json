@@ -1,10 +1,12 @@
 {
   "episodes": {
     "225": {
-      "name": "Proud Man! Silver Fox Foxy!"
+      "name": "Proud Man! Silver Fox Foxy!",
+      "description": "Luffy rescues Foxy, Hamburg and Porche from a storm. Back at the Sexy Foxy, they find a new captain in charge, and Foxy accepts a Davy Back Fight to win back his ship and crew."
     },
     "226": {
-      "name": "The Guy Who's the Closest To Invincible? And the Most Dangerous Man!"
+      "name": "The Guy Who's the Closest To Invincible? And the Most Dangerous Man!",
+      "description": "Foxy wins back his crew and captures the Straw Hats, but Luffy and Nami beat him and his crew welcomes him back. On the next island, Robin recognizes a Marine: Aokiji."
     }
   },
   "events": {},

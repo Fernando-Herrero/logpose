@@ -1,109 +1,144 @@
 {
   "episodes": {
     "229": {
-      "name": "The Dashing Sea Train and the City of Water: Water Seven!"
+      "name": "El tren marino a toda velocidad y la ciudad del agua, Water 7",
+      "description": "El Going Merry casi choca con un tren marino. La tripulación conoce a la anciana Kokoro y a su nieta Chimney, que les dan un mapa de Water 7, y Luffy, Nami y Usopp se mueven en Yagara."
     },
     "230": {
-      "name": "Adventure in the City on the Water! Head to the Mammoth Shipbuilding Plant!"
+      "name": "¡Aventura en la ciudad sobre el agua! Rumbo al gran astillero",
+      "description": "Luffy, Nami y Usopp recorren los canales de Water 7 y se enteran de que los carpinteros de Galley-La han dado una paliza a unos piratas. Chopper pierde a Robin y unos desconocidos amenazan a Zoro."
     },
     "231": {
-      "name": "The Franky Family and Iceburg!"
+      "name": "La Familia Franky y el señor Iceburg",
+      "description": "Los que atacan a Zoro son la Familia Franky, que no puede con él. Luffy cambia el oro por dinero y conoce a Kaku, capataz de Galley-La. Mientras habla con Iceburg, la Familia Franky roba dos maletines."
     },
     "232": {
-      "name": "Galley-La Company! A Grand Sight: Dock #1!"
+      "name": "¡Galley-La Company! El espectacular Dique 1",
+      "description": "Paulie aparece huyendo de sus acreedores. Kalifa les enseña el Dique 1 y la Familia Franky asalta a Usopp para quitarle el dinero. Kaku vuelve del Going Merry: la quilla no tiene arreglo."
     },
     "233": {
-      "name": "Pirate Abduction Incident! A Pirate Ship That Can Only Await Her End!"
+      "name": "Un secuestro pirata y un barco que solo espera la muerte",
+      "description": "Luffy se niega a creer que el Going Merry no tenga arreglo, y descubren que Usopp ha desaparecido y los maletines están vacíos. Nami encuentra a Usopp malherido, pero él va solo a la Franky House."
     },
     "234": {
-      "name": "Rescuing Our Friend! Raid on the Franky House!"
+      "name": "¡A rescatar a un compañero! Asalto a la Franky House",
+      "description": "Luffy, Sanji, Zoro y Chopper siguen el rastro de sangre de Usopp hasta la Franky House y arrasan con la banda, pero Franky ya se ha ido con el dinero. Luffy decide despedirse del Merry."
     },
     "235": {
-      "name": "Big Fight Under the Moon! The Pirate Flag Flutters With Sorrow!"
+      "name": "¡Una pelea bajo la luna! La bandera pirata ondea con tristeza",
+      "description": "Luffy le dice a Usopp que el Going Merry ya no tiene arreglo y que buscarán otro barco. Usopp lo siente como una traición al barco, deja la tripulación y reta a Luffy a un duelo por el Merry."
     },
     "236": {
-      "name": "Luffy vs. Usopp! Collision of Two Men's Pride!"
+      "name": "¡Luffy vs. Usopp! Choca el orgullo de dos hombres",
+      "description": "Herido, Usopp lucha como nunca, mientras Luffy recuerda lo buenos amigos que han sido en el mismo barco. Al final, Luffy lo derrota y la tripulación deja atrás a Usopp y al Merry."
     },
     "237": {
-      "name": "Severe Shock Hits the City of Water! Iceburg Targeted!"
+      "name": "¡Sacudida en la ciudad del agua! ¡Van a por Iceburg!",
+      "description": "Ya en un hotel, Nami trae una noticia urgente: han disparado a Iceburg. Sanji y Chopper se enteran de que llega el Aqua Laguna. Luffy y Nami van a ver a Iceburg, y Franky aparece buscando venganza."
     },
     "238": {
-      "name": "Gum-Gum Human vs. Fire-Breathing Cyborg!"
+      "name": "¡El hombre de goma contra el cyborg que escupe fuego!",
+      "description": "Luffy pelea contra Franky delante del hospital. Dentro, Iceburg despierta y recuerda haber visto a Robin y a un hombre alto antes del disparo. Galley-La los separa y acusa a los Sombrero de Paja."
     },
     "239": {
-      "name": "The Straw Hat Pirates Are the Culprits? The Protectors of the City of Water!"
+      "name": "¿Los culpables, los Sombrero de Paja? Los guardaespaldas de la ciudad del agua",
+      "description": "Galley-La va a por Luffy: Robin y un enmascarado atacaron a Iceburg. Sanji y Chopper corren a avisar a Usopp del Aqua Laguna, y Luffy arma lío para ver a Iceburg, que quiere ver a Robin una vez más."
     },
     "240": {
-      "name": "Eternal Farewell? Nico Robin: The Woman Who Draws Darkness!"
+      "name": "¿Adiós para siempre? Nico Robin, la mujer que arrastra la oscuridad",
+      "description": "En un bar, Franky y Kokoro hablan de quién disparó a Iceburg, y Robin se reúne con alguien del CP9. Sanji y Chopper la encuentran y ella lo confiesa: fue ella, y quiere dejar la tripulación."
     },
     "241": {
-      "name": "Capture Robin! The Determination of the Straw Hats!"
+      "name": "¡Atrapad a Robin! La decisión de los Sombrero de Paja",
+      "description": "Chopper vuelve sin Sanji y cuenta lo ocurrido, y Luffy decide atrapar a Robin para saber la verdad. Usopp intenta reforzar el Merry contra el Aqua Laguna, y Franky quiere secuestrarlo para hacer salir a Luffy."
     },
     "242": {
-      "name": "Cannon Fire Is the Signal! CP9 Goes Into Action!"
+      "name": "¡La señal es un cañonazo! El CP9 se pone en marcha",
+      "description": "La tripulación corre a Galley-La mientras Robin y el CP9 asaltan la sede. Le dicen a Iceburg que culparon a los piratas a propósito: buscan unos planos. Luffy se queda atrapado lejos de los demás."
     },
     "243": {
-      "name": "CP9 Takes Off Their Masks! Their Shocking True Faces!"
+      "name": "¡El CP9 se quita la máscara! Sus sorprendentes rostros",
+      "description": "El CP9 se desenmascara: son Lucci, Kaku y otros hombres de Iceburg. El Gobierno sabe que Robin lee los Poneglyph y cree que Iceburg tiene los planos de Plutón, un arma ancestral. Paulie dice que sus planos son falsos."
     },
     "244": {
-      "name": "Secret Bond! Iceburg and Franky!"
+      "name": "¡Un vínculo secreto! Iceburg y Franky",
+      "description": "Lucci le cuenta a Iceburg su hipótesis y Kaku le toma el pulso para ver si miente: su viejo amigo Cutty Flam es Franky, que tiene los planos de verdad. Los Sombrero de Paja y Paulie irrumpen en la habitación."
     },
     "245": {
-      "name": "Come Back, Robin! Showdown With CP9!"
+      "name": "¡Vuelve, Robin! ¡Enfrentamiento con el CP9!",
+      "description": "Luffy y los demás le piden a Robin que vuelva, pero ella se niega: con ellos no podría cumplir su «deseo». El CP9 los frena mientras Robin se marcha, y Lucci muestra su «transformación»."
     },
     "246": {
-      "name": "The Straw Hat Pirates Annihilated? The Menace of the Leopard Model!"
+      "name": "¿Aniquilados los Sombrero de Paja? ¡La amenaza del Modelo Leopardo!",
+      "description": "Lucci se convierte en leopardo con una fruta Zoan y derrota a la tripulación. El CP9 deja atados a Paulie e Iceburg en el edificio en llamas. En su escondite, Franky se emociona con la historia de Usopp y le habla de Tom."
     },
     "247": {
-      "name": "The Man Who Is Loved Even by His Ship! Usopp's Tears!"
+      "name": "¡El hombre al que hasta su barco quería! Las lágrimas de Usopp",
+      "description": "Franky intenta que Usopp acepte el estado del Going Merry. Usopp lo entiende, pero le cuenta cosas raras que le han pasado con el barco. Mientras, los capataces de Galley-La se ponen en marcha."
     },
     "248": {
-      "name": "Franky's Past! The Day the Sea Train First Ran"
+      "name": "¡El pasado de Franky! El día que arrancó el tren marino",
+      "description": "Los capataces encuentran el escondite de Franky. Un largo recuerdo muestra su pasado en Tom's Workers y cómo él e Iceburg ayudaron a construir el tren marino."
     },
     "249": {
-      "name": "Spandam's Scheme! The Day the Sea Train Shook"
+      "name": "¡La conspiración de Spandam! El día que tembló el tren marino",
+      "description": "Spandam, del CP5, quiere que condenen a Tom para quedarse con los planos. Unos barcos que construyó Franky atacan la ciudad y el astillero de Tom, e Iceburg le exige a Franky que asuma la culpa."
     },
     "250": {
-      "name": "The End of the Legendary Man! The Day the Sea Train Cried!"
+      "name": "¡El final del hombre legendario! El día que lloró el tren marino",
+      "description": "Tom le da a Franky su primer puñetazo por renegar de sus barcos y carga con la culpa para salvar a sus aprendices. Franky desfigura a Spandam, intenta parar con las manos el tren a Enies Lobby y acaba atropellado."
     },
     "251": {
-      "name": "The Truth Behind Her Betrayal! Robin’s Sorrowful Decision!"
+      "name": "¡La verdad de la traición! La triste decisión de Robin",
+      "description": "Chopper saca a Paulie e Iceburg del edificio en llamas. Iceburg le explica a Nami que Robin se entregó al Gobierno para que los demás salieran a salvo. Los capataces sueltan el Going Merry para que se hunda en el mar."
     },
     "252": {
-      "name": "The Steam Whistle Forces Friends Apart! The Sea Train Starts To Run"
+      "name": "El silbato que separa a los compañeros: arranca el tren marino",
+      "description": "Paulie limpia el nombre de los Sombrero de Paja ante la multitud y la pone a buscar al resto con Chopper. Nami corre a la estación del tren marino, pero Sanji llega antes que ella."
     },
     "253": {
-      "name": "Sanji Barges In! Sea Train Battle in the Storm!"
+      "name": "¡Sanji entra en acción! Batalla en el tren marino en plena tormenta",
+      "description": "Paulie salva a Nami cuando el Aqua Laguna inunda la estación, y una carta le dice que Sanji, Usopp y Franky van en el tren. Desde lo alto de la ciudad, Nami ve a Luffy atrapado donde golpeará primero la ola."
     },
     "254": {
-      "name": "Nami's Soul Cries Out! Straw Hat Luffy Makes a Comeback!"
+      "name": "¡El grito del alma de Nami! ¡Vuelve Luffy Sombrero de Paja!",
+      "description": "Nami llega hasta Luffy y le pide que se dé prisa antes de que Robin llegue a Enies Lobby. Chopper le lleva a Zoro su espada para salir de la chimenea, y Paulie los saca a todos de la ola gigante."
     },
     "255": {
-      "name": "Another Sea Train? Rocketman Charges Forth!"
+      "name": "¿Otro tren marino? ¡Sale el Rocketman!",
+      "description": "Sanji se abre paso por los vagones y encuentra a Usopp y a Franky. Kokoro e Iceburg prestan a Luffy el Rocketman, otro tren marino, y la Familia Franky se suma para rescatar a su jefe."
     },
     "256": {
-      "name": "Rescue Our Friends! A Bond Among Foes Sworn With Fists!"
+      "name": "¡A salvar a los compañeros! Un vínculo entre enemigos sellado con el puño",
+      "description": "El Rocketman sale al mar y Luffy evita que Chimney salga volando. Iceburg recuerda su reencuentro con Franky, y los Sombrero de Paja, la Familia Franky y Galley-La se alían."
     },
     "257": {
-      "name": "Smash the Wave! Luffy and Zoro Use the Strongest Combo!"
+      "name": "¡A romper la ola! El combo más fuerte de Luffy y Zoro",
+      "description": "Luffy y Zoro abren un túnel en la ola gigante con un golpe combinado y el Rocketman pasa sin daños. Sanji cuenta su situación al resto, y cuando los descubren aparece un tal Sogeking a rescatarlos."
     },
     "258": {
-      "name": "A Mysterious Man Appears?! His Name Is Sniperking!"
+      "name": "¿Un hombre misterioso? ¡Se llama Sogeking!",
+      "description": "Sogeking se presenta a lo grande. Sanji y Franky no se dejan engañar por el disfraz, pero le siguen el juego, sueltan los dos últimos vagones y avanzan. En el Rocketman, Nami enseña el arma que le mejoró Usopp."
     },
     "259": {
-      "name": "Showdown Between Cooks! Sanji vs. Ramen Kenpo"
+      "name": "¡Duelo de cocineros! ¡Sanji vs. el Ramen Kenpo!",
+      "description": "Sanji se queda a pelear contra Wanze y su Ramen Kenpo mientras Franky y Usopp siguen adelante. Franky se enfrenta a Nero, la comadreja del CP9, y Sogeking llega hasta Robin."
     },
     "260": {
-      "name": "Rooftop Duel! Franky vs. Nero"
+      "name": "¡Duelo en el tejado! ¡Franky vs. Nero!",
+      "description": "Nero descubre que la espalda es el punto débil de Franky, que se tumba para protegerla y luego saca su forma de centauro. Sogeking le dice a Robin que la tripulación sabe por qué se fue, y Zoro corta los vagones sueltos."
     },
     "261": {
-      "name": "Clash! Demon-Slasher Zoro vs. Ship-Slasher T-Bone!"
+      "name": "¡Choque! ¡Zoro el Cortademonios vs. T-Bone el Cortabarcos!",
+      "description": "Zoro vence en poco tiempo al capitán T-Bone y vuelve al Rocketman. En el Puffing Tom, Sanji derrota a Wanze y Franky acaba con Nero, y los dos se plantan ante el resto del CP9."
     },
     "262": {
-      "name": "Scramble Over Robin! A Cunning Plan by Sniperking!!"
+      "name": "¡La lucha por Robin! ¡El ingenioso plan de Sogeking!",
+      "description": "Sogeking se deja ver, se reúne con Sanji y Franky ante el CP9 y, tras una cortina de humo, escapan con Robin en un vagón suelto. Blueno lo arrastra de vuelta y Franky acaba en el vagón enemigo."
     },
     "263": {
-      "name": "The Judicial Island! Full View of Enies Lobby!"
+      "name": "¡La isla judicial! ¡Enies Lobby al descubierto!",
+      "description": "Robin se va con Blueno por voluntad propia y se cuenta parte de su pasado con el Buster Call. La rana Yokozuna saca de la vía al Rocketman, pero luego se une al grupo. El CP9, Franky y Robin llegan a Enies Lobby."
     }
   },
   "events": {

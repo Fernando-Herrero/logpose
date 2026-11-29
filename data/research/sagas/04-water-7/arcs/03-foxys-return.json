@@ -25,7 +25,14 @@
     {
       "number": 225,
       "title": {
-        "en": "Proud Man! Silver Fox Foxy!"
+        "es": "¡Un hombre orgulloso! Foxy el Zorro Plateado",
+        "en": "Proud Man! Silver Fox Foxy!",
+        "ja": "誇り高き男！銀ギツネのフォクシー"
+      },
+      "summary": {
+        "es": "Luffy rescata de una tormenta a Foxy, Hamburg y Porche. Al volver al Sexy Foxy, lo encuentran en manos de un nuevo capitán, y Foxy acepta un Davy Back Fight para recuperar su barco.",
+        "en": "Luffy rescues Foxy, Hamburg and Porche from a storm. Back at the Sexy Foxy, they find a new captain in charge, and Foxy accepts a Davy Back Fight to win back his ship and crew.",
+        "ja": "嵐からフォクシー、ハンバーグ、ポルチェを救ったルフィ。セクシーフォクシー号は新船長に乗っ取られており、フォクシーは取り戻すためデービーバックに挑む。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -46,7 +53,14 @@
     {
       "number": 226,
       "title": {
-        "en": "The Guy Who's the Closest To Invincible? And the Most Dangerous Man!"
+        "es": "¿El más cerca de ser invencible? ¡Y el hombre más peligroso!",
+        "en": "The Guy Who's the Closest To Invincible? And the Most Dangerous Man!",
+        "ja": "最も無敵に近い奴？と最も危険な男！"
+      },
+      "summary": {
+        "es": "Foxy recupera a su tripulación y atrapa a los Sombrero de Paja, pero Luffy y Nami lo vencen y su gente lo acepta de vuelta. En la siguiente isla, Robin reconoce a un marine: Aokiji.",
+        "en": "Foxy wins back his crew and captures the Straw Hats, but Luffy and Nami beat him and his crew welcomes him back. On the next island, Robin recognizes a Marine: Aokiji.",
+        "ja": "一味を取り戻したフォクシーは麦わらの一味を捕らえるが、ルフィとナミに敗れる。次の島でロビンは知っている海兵、青キジと再会する。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -80,6 +94,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide",
       "field": "episodes[].adaptsChapters (adaptsChapters reconstruido de memoria sobre One Piece Wiki (Cloudflare bloqueó la descarga); reparto aproximado ±1 capítulo)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_225",
+      "field": "episodes.title.ja (caja del episodio), episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

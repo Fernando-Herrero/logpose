@@ -25,7 +25,14 @@
     {
       "number": 229,
       "title": {
-        "en": "The Dashing Sea Train and the City of Water: Water Seven!"
+        "es": "El tren marino a toda velocidad y la ciudad del agua, Water 7",
+        "en": "The Dashing Sea Train and the City of Water: Water Seven!",
+        "ja": "疾走海列車と水の都ウォーターセブン"
+      },
+      "summary": {
+        "es": "El Going Merry casi choca con un tren marino. La tripulación conoce a la anciana Kokoro y a su nieta Chimney, que les dan un mapa de Water 7, y Luffy, Nami y Usopp se mueven en Yagara.",
+        "en": "The Going Merry barely avoids a Sea Train. The crew meets old Kokoro and her granddaughter Chimney, who give them a map to Water 7, and Luffy, Nami and Usopp get around on Yagara.",
+        "ja": "海列車とぶつかりかけたメリー号。ココロ婆さんと孫のチムニーから地図をもらい、ルフィ、ナミ、ウソップはヤガラに乗って町へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -53,7 +60,14 @@
     {
       "number": 230,
       "title": {
-        "en": "Adventure in the City on the Water! Head to the Mammoth Shipbuilding Plant!"
+        "es": "¡Aventura en la ciudad sobre el agua! Rumbo al gran astillero",
+        "en": "Adventure in the City on the Water! Head to the Mammoth Shipbuilding Plant!",
+        "ja": "水上都市の冒険！目指せ巨大造船工場"
+      },
+      "summary": {
+        "es": "Luffy, Nami y Usopp recorren los canales de Water 7 y se enteran de que los carpinteros de Galley-La han dado una paliza a unos piratas. Chopper pierde a Robin y unos desconocidos amenazan a Zoro.",
+        "en": "Luffy, Nami and Usopp ride through Water 7's canals and learn that Galley-La's shipwrights beat up some pirates. Chopper loses Robin, and strangers threaten Zoro on the ship.",
+        "ja": "水路を進むルフィたちは、海賊を叩きのめしたガレーラカンパニーの職人たちを知る。チョッパーはロビンを見失い、船のゾロに怪しい連中が迫る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -81,7 +95,14 @@
     {
       "number": 231,
       "title": {
-        "en": "The Franky Family and Iceburg!"
+        "es": "La Familia Franky y el señor Iceburg",
+        "en": "The Franky Family and Iceburg!",
+        "ja": "フランキー一家とアイスバーグさん"
+      },
+      "summary": {
+        "es": "Los que atacan a Zoro son la Familia Franky, que no puede con él. Luffy cambia el oro por dinero y conoce a Kaku, capataz de Galley-La. Mientras habla con Iceburg, la Familia Franky roba dos maletines.",
+        "en": "Zoro's attackers turn out to be the Franky Family, who are no match for him. Luffy trades the gold for cash and meets Galley-La foreman Kaku, and while he talks with Iceburg, the Franky Family steals two cases.",
+        "ja": "ゾロを襲ったのはフランキー一家だったが歯が立たない。ルフィは黄金を換金し職長カクと出会う。アイスバーグと話す間に、一家が金の入ったカバン2つを奪う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -109,7 +130,14 @@
     {
       "number": 232,
       "title": {
-        "en": "Galley-La Company! A Grand Sight: Dock #1!"
+        "es": "¡Galley-La Company! El espectacular Dique 1",
+        "en": "Galley-La Company! A Grand Sight: Dock #1!",
+        "ja": "ガレーラカンパニー！壮観一番ドック"
+      },
+      "summary": {
+        "es": "Paulie aparece huyendo de sus acreedores. Kalifa les enseña el Dique 1 y la Familia Franky asalta a Usopp para quitarle el dinero. Kaku vuelve del Going Merry: la quilla no tiene arreglo.",
+        "en": "Paulie debuts while running from debt collectors. Kalifa shows the trio around Dock 1, and the Franky Family mugs Usopp for the money. Kaku returns from the Going Merry: its keel is beyond repair.",
+        "ja": "借金取りから逃げるパウリーが登場。カリファが1番ドックを案内する間に、ウソップはフランキー一家に金を奪われる。カクはメリー号の竜骨はもう直らないと告げる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -137,7 +165,14 @@
     {
       "number": 233,
       "title": {
-        "en": "Pirate Abduction Incident! A Pirate Ship That Can Only Await Her End!"
+        "es": "Un secuestro pirata y un barco que solo espera la muerte",
+        "en": "Pirate Abduction Incident! A Pirate Ship That Can Only Await Her End!",
+        "ja": "海賊誘拐事件と死を待つだけの海賊船"
+      },
+      "summary": {
+        "es": "Luffy se niega a creer que el Going Merry no tenga arreglo, y descubren que Usopp ha desaparecido y los maletines están vacíos. Nami encuentra a Usopp malherido, pero él va solo a la Franky House.",
+        "en": "Luffy refuses to believe the Going Merry can't be fixed, then they find Usopp missing and the returned cases empty. Nami finds Usopp badly hurt, but he heads to the Franky House alone.",
+        "ja": "メリー号が直らないと信じないルフィ。ウソップは消え、戻ったカバンは空だった。傷だらけのウソップを見つけたナミが助けを呼ぶ間に、彼は一人でフランキーハウスへ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -165,7 +200,14 @@
     {
       "number": 234,
       "title": {
-        "en": "Rescuing Our Friend! Raid on the Franky House!"
+        "es": "¡A rescatar a un compañero! Asalto a la Franky House",
+        "en": "Rescuing Our Friend! Raid on the Franky House!",
+        "ja": "仲間救出！殴りこみフランキーハウス"
+      },
+      "summary": {
+        "es": "Luffy, Sanji, Zoro y Chopper siguen el rastro de sangre de Usopp hasta la Franky House y arrasan con la banda, pero Franky ya se ha ido con el dinero. Luffy decide despedirse del Merry.",
+        "en": "Luffy, Sanji, Zoro and Chopper follow Usopp's trail of blood to the Franky House and tear through the gang, but Franky has already left with the money. Luffy decides to say goodbye to the Merry.",
+        "ja": "ウソップの血の跡を追った4人はフランキーハウスで一家を蹴散らすが、フランキーは金と共に不在。ルフィはメリー号との別れを決める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -193,7 +235,14 @@
     {
       "number": 235,
       "title": {
-        "en": "Big Fight Under the Moon! The Pirate Flag Flutters With Sorrow!"
+        "es": "¡Una pelea bajo la luna! La bandera pirata ondea con tristeza",
+        "en": "Big Fight Under the Moon! The Pirate Flag Flutters With Sorrow!",
+        "ja": "月下の大喧嘩！哀しみに翻る海賊旗！"
+      },
+      "summary": {
+        "es": "Luffy le dice a Usopp que el Going Merry ya no tiene arreglo y que buscarán otro barco. Usopp lo siente como una traición al barco, deja la tripulación y reta a Luffy a un duelo por el Merry.",
+        "en": "Luffy finally tells Usopp the Going Merry can't be repaired and that he'll get a new ship. Usopp sees it as betraying the ship, quits the crew and challenges Luffy to a duel for the Merry.",
+        "ja": "メリー号は直らず新しい船にすると告げるルフィ。船を見捨てるのかと怒ったウソップは一味を抜け、メリー号を賭けて決闘を挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -221,7 +270,14 @@
     {
       "number": 236,
       "title": {
-        "en": "Luffy vs. Usopp! Collision of Two Men's Pride!"
+        "es": "¡Luffy vs. Usopp! Choca el orgullo de dos hombres",
+        "en": "Luffy vs. Usopp! Collision of Two Men's Pride!",
+        "ja": "ルフィvsウソップ！ぶつかる男の意地"
+      },
+      "summary": {
+        "es": "Herido, Usopp lucha como nunca, mientras Luffy recuerda lo buenos amigos que han sido en el mismo barco. Al final, Luffy lo derrota y la tripulación deja atrás a Usopp y al Merry.",
+        "en": "Though hurt, Usopp fights harder than ever, while Luffy remembers their time as friends on the same ship. In the end Luffy beats him, and the crew leaves Usopp and the ship behind.",
+        "ja": "傷ついたウソップはかつてない力で戦い、ルフィは共に航海した日々を思い出す。勝ったルフィたちはウソップとメリー号を残して去る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -250,7 +306,14 @@
     {
       "number": 237,
       "title": {
-        "en": "Severe Shock Hits the City of Water! Iceburg Targeted!"
+        "es": "¡Sacudida en la ciudad del agua! ¡Van a por Iceburg!",
+        "en": "Severe Shock Hits the City of Water! Iceburg Targeted!",
+        "ja": "激震水の都！狙われたアイスバーグ！"
+      },
+      "summary": {
+        "es": "Ya en un hotel, Nami trae una noticia urgente: han disparado a Iceburg. Sanji y Chopper se enteran de que llega el Aqua Laguna. Luffy y Nami van a ver a Iceburg, y Franky aparece buscando venganza.",
+        "en": "At their hotel, Nami brings urgent news: Iceburg has been shot. Sanji and Chopper learn that the Aqua Laguna is coming. Luffy and Nami go to check on Iceburg, and Franky shows up for revenge.",
+        "ja": "ホテルの一味にナミが急報、アイスバーグが撃たれた。サンジとチョッパーはアクア・ラグナの接近を知る。ルフィたちが向かう先にフランキーが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -278,7 +341,14 @@
     {
       "number": 238,
       "title": {
-        "en": "Gum-Gum Human vs. Fire-Breathing Cyborg!"
+        "es": "¡El hombre de goma contra el cyborg que escupe fuego!",
+        "en": "Gum-Gum Human vs. Fire-Breathing Cyborg!",
+        "ja": "ゴムゴム人間VS火を吹く改造人間"
+      },
+      "summary": {
+        "es": "Luffy pelea contra Franky delante del hospital. Dentro, Iceburg despierta y recuerda haber visto a Robin y a un hombre alto antes del disparo. Galley-La los separa y acusa a los Sombrero de Paja.",
+        "en": "Luffy fights Franky outside the hospital. Inside, Iceburg wakes and recalls seeing Robin and a tall man before he was shot. Galley-La breaks up the fight and accuses the Straw Hats of the crime.",
+        "ja": "病院の外でルフィとフランキーが激突。目覚めたアイスバーグは撃たれる前にロビンと大男を見たと思い出す。ガレーラは麦わらの一味を犯人と疑う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -306,7 +376,14 @@
     {
       "number": 239,
       "title": {
-        "en": "The Straw Hat Pirates Are the Culprits? The Protectors of the City of Water!"
+        "es": "¿Los culpables, los Sombrero de Paja? Los guardaespaldas de la ciudad del agua",
+        "en": "The Straw Hat Pirates Are the Culprits? The Protectors of the City of Water!",
+        "ja": "犯人は麦わら海賊団？水の都の用心棒"
+      },
+      "summary": {
+        "es": "Galley-La va a por Luffy: Robin y un enmascarado atacaron a Iceburg. Sanji y Chopper corren a avisar a Usopp del Aqua Laguna, y Luffy arma lío para ver a Iceburg, que quiere ver a Robin una vez más.",
+        "en": "Galley-La turns on Luffy, saying Robin and a masked man attacked Iceburg. Sanji and Chopper rush to warn Usopp about the Aqua Laguna, and Luffy causes chaos to reach Iceburg, who wants to see Robin once more.",
+        "ja": "ロビンと仮面の男が社長を襲ったとガレーラはルフィに挑む。サンジとチョッパーはウソップにアクア・ラグナを知らせに走り、ルフィは騒ぎを起こしてアイスバーグに会う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -334,7 +411,14 @@
     {
       "number": 240,
       "title": {
-        "en": "Eternal Farewell? Nico Robin: The Woman Who Draws Darkness!"
+        "es": "¿Adiós para siempre? Nico Robin, la mujer que arrastra la oscuridad",
+        "en": "Eternal Farewell? Nico Robin: The Woman Who Draws Darkness!",
+        "ja": "永遠の別れ？闇を引く女ニコ・ロビン"
+      },
+      "summary": {
+        "es": "En un bar, Franky y Kokoro hablan de quién disparó a Iceburg, y Robin se reúne con alguien del CP9. Sanji y Chopper la encuentran y ella lo confiesa: fue ella, y quiere dejar la tripulación.",
+        "en": "In a bar, Franky and Kokoro discuss who shot Iceburg, while Robin meets someone from CP9. Sanji and Chopper find her, and she confirms their fears: she did it, and she's leaving the crew.",
+        "ja": "酒場でフランキーとココロが犯人を語る頃、ロビンはCP9の者と会う。見つけたサンジとチョッパーに、ロビンは自分の仕業だと認め一味との別れを告げる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -362,7 +446,14 @@
     {
       "number": 241,
       "title": {
-        "en": "Capture Robin! The Determination of the Straw Hats!"
+        "es": "¡Atrapad a Robin! La decisión de los Sombrero de Paja",
+        "en": "Capture Robin! The Determination of the Straw Hats!",
+        "ja": "ロビンを捕まえろ！麦わら一味の決意"
+      },
+      "summary": {
+        "es": "Chopper vuelve sin Sanji y cuenta lo ocurrido, y Luffy decide atrapar a Robin para saber la verdad. Usopp intenta reforzar el Merry contra el Aqua Laguna, y Franky quiere secuestrarlo para hacer salir a Luffy.",
+        "en": "Chopper returns without Sanji and tells the others what happened, and Luffy decides they must catch Robin to learn the truth. Usopp patches the Merry against the Aqua Laguna, while Franky plans to grab him to lure Luffy out.",
+        "ja": "サンジ抜きで戻ったチョッパーの話を聞き、ルフィは真相を知るためロビンを捕まえると決める。ウソップはメリー号を補強し、フランキーは彼をさらおうとする。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -390,7 +481,14 @@
     {
       "number": 242,
       "title": {
-        "en": "Cannon Fire Is the Signal! CP9 Goes Into Action!"
+        "es": "¡La señal es un cañonazo! El CP9 se pone en marcha",
+        "en": "Cannon Fire Is the Signal! CP9 Goes Into Action!",
+        "ja": "合図は砲撃と共に！動き出したCP9"
+      },
+      "summary": {
+        "es": "La tripulación corre a Galley-La mientras Robin y el CP9 asaltan la sede. Le dicen a Iceburg que culparon a los piratas a propósito: buscan unos planos. Luffy se queda atrapado lejos de los demás.",
+        "en": "The crew rushes to Galley-La as Robin and CP9 raid it. They tell Iceburg they framed the pirates on purpose; their real target is a set of blueprints. Luffy gets stuck in a building, apart from the others.",
+        "ja": "一味がガレーラへ急ぐ中、ロビンとCP9が本社を襲撃。罪を海賊に着せたのは計画通りで、狙いは設計図だと明かす。ルフィは仲間とはぐれる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -418,7 +516,14 @@
     {
       "number": 243,
       "title": {
-        "en": "CP9 Takes Off Their Masks! Their Shocking True Faces!"
+        "es": "¡El CP9 se quita la máscara! Sus sorprendentes rostros",
+        "en": "CP9 Takes Off Their Masks! Their Shocking True Faces!",
+        "ja": "仮面を取ったCP9！その驚きの素顔"
+      },
+      "summary": {
+        "es": "El CP9 se desenmascara: son Lucci, Kaku y otros hombres de Iceburg. El Gobierno sabe que Robin lee los Poneglyph y cree que Iceburg tiene los planos de Plutón, un arma ancestral. Paulie dice que sus planos son falsos.",
+        "en": "CP9 unmask: Lucci, Kaku and others close to Iceburg. The Government knows Robin can read Poneglyphs and believes Iceburg holds the blueprints to Pluton, an Ancient Weapon. Paulie tells CP9 his blueprints are fake.",
+        "ja": "仮面を外したCP9はルッチやカクらアイスバーグの部下だった。狙いは古代兵器プルトンの設計図。縛られたパウリーは持っていた設計図は偽物だと言う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -446,7 +551,14 @@
     {
       "number": 244,
       "title": {
-        "en": "Secret Bond! Iceburg and Franky!"
+        "es": "¡Un vínculo secreto! Iceburg y Franky",
+        "en": "Secret Bond! Iceburg and Franky!",
+        "ja": "秘めた絆！アイスバーグとフランキー"
+      },
+      "summary": {
+        "es": "Lucci le cuenta a Iceburg su hipótesis y Kaku le toma el pulso para ver si miente: su viejo amigo Cutty Flam es Franky, que tiene los planos de verdad. Los Sombrero de Paja y Paulie irrumpen en la habitación.",
+        "en": "Lucci lays out his theory while Kaku checks Iceburg's pulse for lies: his old friend Cutty Flam is Franky, who holds the real blueprints. The Straw Hats and Paulie burst into the room.",
+        "ja": "ルッチの推理をカクが脈で確かめる。アイスバーグの旧友カティ・フラムこそフランキーで、本物の設計図を持つ。そこへ一味とパウリーが踏み込む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -474,7 +586,14 @@
     {
       "number": 245,
       "title": {
-        "en": "Come Back, Robin! Showdown With CP9!"
+        "es": "¡Vuelve, Robin! ¡Enfrentamiento con el CP9!",
+        "en": "Come Back, Robin! Showdown With CP9!",
+        "ja": "帰って来いロビン！CP9との対決！"
+      },
+      "summary": {
+        "es": "Luffy y los demás le piden a Robin que vuelva, pero ella se niega: con ellos no podría cumplir su «deseo». El CP9 los frena mientras Robin se marcha, y Lucci muestra su «transformación».",
+        "en": "Luffy and the others beg Robin to come back, but she refuses: she can't fulfill her \"wish\" if she stays. CP9 holds them back as Robin leaves, and Lucci reveals his \"transformation.\"",
+        "ja": "戻れと叫ぶ一味に、ロビンは一緒では「願い」が叶わないと拒む。CP9が一味を阻む間にロビンは去り、ルッチが変身を見せる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -502,7 +621,14 @@
     {
       "number": 246,
       "title": {
-        "en": "The Straw Hat Pirates Annihilated? The Menace of the Leopard Model!"
+        "es": "¿Aniquilados los Sombrero de Paja? ¡La amenaza del Modelo Leopardo!",
+        "en": "The Straw Hat Pirates Annihilated? The Menace of the Leopard Model!",
+        "ja": "麦わら海賊団全滅？モデル豹の脅威！"
+      },
+      "summary": {
+        "es": "Lucci se convierte en leopardo con una fruta Zoan y derrota a la tripulación. El CP9 deja atados a Paulie e Iceburg en el edificio en llamas. En su escondite, Franky se emociona con la historia de Usopp y le habla de Tom.",
+        "en": "Lucci's Zoan fruit turns him into a leopard, and he quickly takes the crew down. CP9 leaves Paulie and Iceburg tied up in the burning building. In his hideout, Franky is moved by Usopp's story and tells him about Tom.",
+        "ja": "ネコネコの実モデル豹のルッチが一味を一蹴。CP9は燃える屋敷にパウリーとアイスバーグを縛って去る。隠れ家ではウソップの話に心を打たれたフランキーがトムのことを語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -530,7 +656,14 @@
     {
       "number": 247,
       "title": {
-        "en": "The Man Who Is Loved Even by His Ship! Usopp's Tears!"
+        "es": "¡El hombre al que hasta su barco quería! Las lágrimas de Usopp",
+        "en": "The Man Who Is Loved Even by His Ship! Usopp's Tears!",
+        "ja": "船からも愛された男！ウソップの涙！"
+      },
+      "summary": {
+        "es": "Franky intenta que Usopp acepte el estado del Going Merry. Usopp lo entiende, pero le cuenta cosas raras que le han pasado con el barco. Mientras, los capataces de Galley-La se ponen en marcha.",
+        "en": "Franky tries to make Usopp accept the state of the Going Merry. Usopp understands, but describes strange things that have happened with the ship lately. Meanwhile, Galley-La's foremen are on the move.",
+        "ja": "メリー号の状態を受け入れさせようとするフランキー。ウソップは理解しつつも、最近船に起きた不思議な出来事を語る。一方、ガレーラの職長たちが動き出す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -559,7 +692,14 @@
     {
       "number": 248,
       "title": {
-        "en": "Franky's Past! The Day the Sea Train First Ran"
+        "es": "¡El pasado de Franky! El día que arrancó el tren marino",
+        "en": "Franky's Past! The Day the Sea Train First Ran",
+        "ja": "フランキーの過去！海列車が走った日"
+      },
+      "summary": {
+        "es": "Los capataces encuentran el escondite de Franky. Un largo recuerdo muestra su pasado en Tom's Workers y cómo él e Iceburg ayudaron a construir el tren marino.",
+        "en": "The foremen find Franky's hidden room. A long flashback shows his past with Tom's Workers and how he and Iceburg helped build the Sea Train.",
+        "ja": "職長たちがフランキーの隠れ家を見つける。回想で語られるトムズワーカーズ時代と、アイスバーグと共に海列車を作った日々。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -588,7 +728,14 @@
     {
       "number": 249,
       "title": {
-        "en": "Spandam's Scheme! The Day the Sea Train Shook"
+        "es": "¡La conspiración de Spandam! El día que tembló el tren marino",
+        "en": "Spandam's Scheme! The Day the Sea Train Shook",
+        "ja": "スパンダムの陰謀！海列車が揺れた日"
+      },
+      "summary": {
+        "es": "Spandam, del CP5, quiere que condenen a Tom para quedarse con los planos. Unos barcos que construyó Franky atacan la ciudad y el astillero de Tom, e Iceburg le exige a Franky que asuma la culpa.",
+        "en": "Spandam of CP5 wants Tom found guilty so he can seize the blueprints. Battleships Franky built attack the town and Tom's shipyard, and Iceburg tells Franky he has to take responsibility.",
+        "ja": "設計図を狙うCP5のスパンダムはトムを有罪にしようと企む。フランキーが造った船が町と造船所を襲い、アイスバーグは責任を取れとフランキーに迫る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -616,7 +763,14 @@
     {
       "number": 250,
       "title": {
-        "en": "The End of the Legendary Man! The Day the Sea Train Cried!"
+        "es": "¡El final del hombre legendario! El día que lloró el tren marino",
+        "en": "The End of the Legendary Man! The Day the Sea Train Cried!",
+        "ja": "伝説の男の最期！海列車が泣いた日"
+      },
+      "summary": {
+        "es": "Tom le da a Franky su primer puñetazo por renegar de sus barcos y carga con la culpa para salvar a sus aprendices. Franky desfigura a Spandam, intenta parar con las manos el tren a Enies Lobby y acaba atropellado.",
+        "en": "Tom punches Franky for the first time for disowning his ships, and takes the blame to spare his apprentices. Franky disfigures Spandam, tries to stop the train to Enies Lobby barehanded and gets run over.",
+        "ja": "自分の船を見捨てたフランキーをトムは初めて殴り、弟子を守るため罪を背負う。スパンダムを傷つけたフランキーはエニエス・ロビー行きの海列車を素手で止めようとして轢かれる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -645,7 +799,14 @@
     {
       "number": 251,
       "title": {
-        "en": "The Truth Behind Her Betrayal! Robin’s Sorrowful Decision!"
+        "es": "¡La verdad de la traición! La triste decisión de Robin",
+        "en": "The Truth Behind Her Betrayal! Robin’s Sorrowful Decision!",
+        "ja": "裏切りの真相！ロビンの哀しき決意！"
+      },
+      "summary": {
+        "es": "Chopper saca a Paulie e Iceburg del edificio en llamas. Iceburg le explica a Nami que Robin se entregó al Gobierno para que los demás salieran a salvo. Los capataces sueltan el Going Merry para que se hunda en el mar.",
+        "en": "Chopper carries Paulie and Iceburg out of the burning building. Iceburg tells Nami that Robin gave herself up to the Government so the rest of the crew could leave safely. The foremen set the Going Merry adrift to sink.",
+        "ja": "チョッパーは燃える屋敷からパウリーとアイスバーグを救い出す。ロビンは仲間を無事に逃がすため政府に身を差し出したとアイスバーグがナミに明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -673,7 +834,14 @@
     {
       "number": 252,
       "title": {
-        "en": "The Steam Whistle Forces Friends Apart! The Sea Train Starts To Run"
+        "es": "El silbato que separa a los compañeros: arranca el tren marino",
+        "en": "The Steam Whistle Forces Friends Apart! The Sea Train Starts To Run",
+        "ja": "仲間を引き離す汽笛！走り出す海列車"
+      },
+      "summary": {
+        "es": "Paulie limpia el nombre de los Sombrero de Paja ante la multitud y la pone a buscar al resto con Chopper. Nami corre a la estación del tren marino, pero Sanji llega antes que ella.",
+        "en": "Paulie clears the Straw Hats' name before the mob and sends them with Chopper to find the rest. Nami races to the Sea Train station, where Sanji gets to the train ahead of her.",
+        "ja": "パウリーは群衆に一味の無実を告げ、チョッパーと仲間探しをさせる。ナミは駅へ急ぐが、海列車にはサンジが先に向かっていた。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -701,7 +869,14 @@
     {
       "number": 253,
       "title": {
-        "en": "Sanji Barges In! Sea Train Battle in the Storm!"
+        "es": "¡Sanji entra en acción! Batalla en el tren marino en plena tormenta",
+        "en": "Sanji Barges In! Sea Train Battle in the Storm!",
+        "ja": "サンジ突入！嵐の中の海列車バトル！"
+      },
+      "summary": {
+        "es": "Paulie salva a Nami cuando el Aqua Laguna inunda la estación, y una carta le dice que Sanji, Usopp y Franky van en el tren. Desde lo alto de la ciudad, Nami ve a Luffy atrapado donde golpeará primero la ola.",
+        "en": "Paulie saves Nami when the Aqua Laguna floods the station, and a letter tells her Sanji, Usopp and Franky are on the train. From high in the city, Nami spots Luffy stuck where the wave will strike first.",
+        "ja": "アクア・ラグナが駅をのみ込み、パウリーがナミを救う。サンジの手紙で彼とウソップ、フランキーが列車にいると知る。ナミは波が最初に来る裏町に挟まったルフィを見つける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -729,7 +904,14 @@
     {
       "number": 254,
       "title": {
-        "en": "Nami's Soul Cries Out! Straw Hat Luffy Makes a Comeback!"
+        "es": "¡El grito del alma de Nami! ¡Vuelve Luffy Sombrero de Paja!",
+        "en": "Nami's Soul Cries Out! Straw Hat Luffy Makes a Comeback!",
+        "ja": "ナミ魂の叫び！麦わらのルフィ復活！"
+      },
+      "summary": {
+        "es": "Nami llega hasta Luffy y le pide que se dé prisa antes de que Robin llegue a Enies Lobby. Chopper le lleva a Zoro su espada para salir de la chimenea, y Paulie los saca a todos de la ola gigante.",
+        "en": "Nami reaches Luffy and urges him to hurry before Robin gets to Enies Lobby. Chopper brings Zoro his sword to escape the chimney, and Paulie pulls them all clear of the giant wave.",
+        "ja": "ナミはロビンがエニエス・ロビーに着く前にと叫ぶ。チョッパーは煙突のゾロに刀を届け、パウリーが皆をアクア・ラグナの大波から引き上げる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -757,7 +939,14 @@
     {
       "number": 255,
       "title": {
-        "en": "Another Sea Train? Rocketman Charges Forth!"
+        "es": "¿Otro tren marino? ¡Sale el Rocketman!",
+        "en": "Another Sea Train? Rocketman Charges Forth!",
+        "ja": "もう一つの海列車？ロケットマン出撃"
+      },
+      "summary": {
+        "es": "Sanji se abre paso por los vagones y encuentra a Usopp y a Franky. Kokoro e Iceburg prestan a Luffy el Rocketman, otro tren marino, y la Familia Franky se suma para rescatar a su jefe.",
+        "en": "Sanji fights through another car and finds Usopp and Franky. Kokoro and Iceburg lend the Straw Hats the Rocketman, another Sea Train, and the Franky Family joins them to save their boss.",
+        "ja": "サンジは車両を突破しウソップとフランキーを見つける。ココロとアイスバーグは一味にもう一台の海列車ロケットマンを貸し、フランキー一家も同行する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -785,7 +974,14 @@
     {
       "number": 256,
       "title": {
-        "en": "Rescue Our Friends! A Bond Among Foes Sworn With Fists!"
+        "es": "¡A salvar a los compañeros! Un vínculo entre enemigos sellado con el puño",
+        "en": "Rescue Our Friends! A Bond Among Foes Sworn With Fists!",
+        "ja": "仲間を救え！拳に誓った敵同士の絆！"
+      },
+      "summary": {
+        "es": "El Rocketman sale al mar y Luffy evita que Chimney salga volando. Iceburg recuerda su reencuentro con Franky, y los Sombrero de Paja, la Familia Franky y Galley-La se alían.",
+        "en": "The Rocketman reaches the sea and Luffy saves Chimney from being blown off. Iceburg recalls meeting Franky again, and the Straw Hats, the Franky Family and Galley-La join forces.",
+        "ja": "海へ出たロケットマンで、ルフィは飛ばされかけたチムニーを救う。アイスバーグはフランキーとの再会を思い出し、一味とフランキー一家とガレーラが手を組む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -813,7 +1009,14 @@
     {
       "number": 257,
       "title": {
-        "en": "Smash the Wave! Luffy and Zoro Use the Strongest Combo!"
+        "es": "¡A romper la ola! El combo más fuerte de Luffy y Zoro",
+        "en": "Smash the Wave! Luffy and Zoro Use the Strongest Combo!",
+        "ja": "波を砕け！ルフィとゾロの最強合体技"
+      },
+      "summary": {
+        "es": "Luffy y Zoro abren un túnel en la ola gigante con un golpe combinado y el Rocketman pasa sin daños. Sanji cuenta su situación al resto, y cuando los descubren aparece un tal Sogeking a rescatarlos.",
+        "en": "Luffy and Zoro blast a hole through the tidal wave with a combined attack, and the Rocketman passes unharmed. Sanji updates the crew, and when he and Franky are spotted, a man named Sogeking comes to the rescue.",
+        "ja": "ルフィとゾロの合体技で大波に穴が開き、ロケットマンは無事に通過。電話で状況を伝えたサンジとフランキーが見つかると、そげキングが助けに現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -841,7 +1044,14 @@
     {
       "number": 258,
       "title": {
-        "en": "A Mysterious Man Appears?! His Name Is Sniperking!"
+        "es": "¿Un hombre misterioso? ¡Se llama Sogeking!",
+        "en": "A Mysterious Man Appears?! His Name Is Sniperking!",
+        "ja": "謎の男登場！？その名はそげキング！"
+      },
+      "summary": {
+        "es": "Sogeking se presenta a lo grande. Sanji y Franky no se dejan engañar por el disfraz, pero le siguen el juego, sueltan los dos últimos vagones y avanzan. En el Rocketman, Nami enseña el arma que le mejoró Usopp.",
+        "en": "Sogeking makes his grand entrance. Sanji and Franky see through the costume but play along, detach the last two cars and fight on. On the Rocketman, Nami shows off the weapon Usopp upgraded for her.",
+        "ja": "そげキング参上。サンジとフランキーは正体に気づきつつも話を合わせ、最後尾の車両を切り離して進む。ロケットマンではナミがウソップに改良してもらった武器を見せる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -869,7 +1079,14 @@
     {
       "number": 259,
       "title": {
-        "en": "Showdown Between Cooks! Sanji vs. Ramen Kenpo"
+        "es": "¡Duelo de cocineros! ¡Sanji vs. el Ramen Kenpo!",
+        "en": "Showdown Between Cooks! Sanji vs. Ramen Kenpo",
+        "ja": "コック対決！サンジVSラーメン拳法"
+      },
+      "summary": {
+        "es": "Sanji se queda a pelear contra Wanze y su Ramen Kenpo mientras Franky y Usopp siguen adelante. Franky se enfrenta a Nero, la comadreja del CP9, y Sogeking llega hasta Robin.",
+        "en": "Sanji stays to fight Wanze and his Ramen Kenpo while Franky and Usopp push ahead. Franky takes on Nero, CP9's \"Weasel,\" and Sogeking reaches Robin.",
+        "ja": "サンジはワンゼのラーメン拳法を相手に残り、フランキーとウソップは先へ。フランキーはCP9のネロと戦い、そげキングはロビンのもとへ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -897,7 +1114,14 @@
     {
       "number": 260,
       "title": {
-        "en": "Rooftop Duel! Franky vs. Nero"
+        "es": "¡Duelo en el tejado! ¡Franky vs. Nero!",
+        "en": "Rooftop Duel! Franky vs. Nero",
+        "ja": "屋根の上の決闘！フランキーVSネロ"
+      },
+      "summary": {
+        "es": "Nero descubre que la espalda es el punto débil de Franky, que se tumba para protegerla y luego saca su forma de centauro. Sogeking le dice a Robin que la tripulación sabe por qué se fue, y Zoro corta los vagones sueltos.",
+        "en": "Nero learns Franky's weak spot is his back, so Franky lies flat, then rises in his Centaur form. Sogeking tells Robin the crew knows why she left, and Zoro slices through the discarded cars in the Rocketman's path.",
+        "ja": "背中が弱点と見抜かれたフランキーは寝そべって守り、セントウルフォームで反撃。そげキングはロビンに一味は真相を知っていると伝え、ゾロは線路上の車両を斬る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -925,7 +1149,14 @@
     {
       "number": 261,
       "title": {
-        "en": "Clash! Demon-Slasher Zoro vs. Ship-Slasher T-Bone!"
+        "es": "¡Choque! ¡Zoro el Cortademonios vs. T-Bone el Cortabarcos!",
+        "en": "Clash! Demon-Slasher Zoro vs. Ship-Slasher T-Bone!",
+        "ja": "激突！鬼斬りゾロVS船斬りTボーン"
+      },
+      "summary": {
+        "es": "Zoro vence en poco tiempo al capitán T-Bone y vuelve al Rocketman. En el Puffing Tom, Sanji derrota a Wanze y Franky acaba con Nero, y los dos se plantan ante el resto del CP9.",
+        "en": "Zoro beats \"Ship Cutter\" T-Bone in a short fight and rejoins the Rocketman. On the Puffing Tom, Sanji defeats Wanze and Franky finishes off Nero, and both stand ready to face the rest of CP9.",
+        "ja": "ゾロは船斬りTボーンを短い戦いで倒しロケットマンへ戻る。パッフィング・トム号ではサンジがワンゼを、フランキーがネロを倒し、残るCP9に立ち向かう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -953,7 +1184,14 @@
     {
       "number": 262,
       "title": {
-        "en": "Scramble Over Robin! A Cunning Plan by Sniperking!!"
+        "es": "¡La lucha por Robin! ¡El ingenioso plan de Sogeking!",
+        "en": "Scramble Over Robin! A Cunning Plan by Sniperking!!",
+        "ja": "ロビン争奪戦！そげキングの奇策！！"
+      },
+      "summary": {
+        "es": "Sogeking se deja ver, se reúne con Sanji y Franky ante el CP9 y, tras una cortina de humo, escapan con Robin en un vagón suelto. Blueno lo arrastra de vuelta y Franky acaba en el vagón enemigo.",
+        "en": "Sogeking reveals himself, joins Sanji and Franky before CP9 and, behind a smokescreen, they flee with Robin in a detached car. Blueno pulls it back, and Franky ends up on the enemy's car.",
+        "ja": "姿を現したそげキングはサンジ、フランキーと合流し、煙幕でロビンを連れ車両ごと逃げる。だがブルーノが車両を引き戻し、フランキーは敵側に取り残される。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -981,7 +1219,14 @@
     {
       "number": 263,
       "title": {
-        "en": "The Judicial Island! Full View of Enies Lobby!"
+        "es": "¡La isla judicial! ¡Enies Lobby al descubierto!",
+        "en": "The Judicial Island! Full View of Enies Lobby!",
+        "ja": "司法の島！エニエス・ロビーの全貌！"
+      },
+      "summary": {
+        "es": "Robin se va con Blueno por voluntad propia y se cuenta parte de su pasado con el Buster Call. La rana Yokozuna saca de la vía al Rocketman, pero luego se une al grupo. El CP9, Franky y Robin llegan a Enies Lobby.",
+        "en": "Robin willingly follows Blueno, and part of her past with the Buster Call comes out. Yokozuna the frog knocks the Rocketman off the rails but then joins them. CP9, Franky and Robin reach Enies Lobby.",
+        "ja": "ロビンは自らブルーノに従い、バスターコールにまつわる過去が語られる。カエルのヨコヅナはロケットマンを脱線させるが仲間に加わる。CP9とロビンはエニエス・ロビーに着く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1218,6 +1463,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide",
       "field": "episodes[].adaptsChapters (adaptsChapters reconstruido de memoria sobre One Piece Wiki (Cloudflare bloqueó la descarga); reparto aproximado ±1 capítulo)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_229",
+      "field": "episodes.title.ja (caja del episodio), episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

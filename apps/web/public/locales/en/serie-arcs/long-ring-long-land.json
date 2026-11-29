@@ -1,49 +1,64 @@
 {
   "episodes": {
     "207": {
-      "name": "Great Adventure in Long Ring Long Land!"
+      "name": "Great Adventure in Long Ring Long Land!",
+      "description": "Fleeing a giant wave, the crew meets a mysterious pirate ship and lands on an island of strangely long animals. The Foxy Pirates seize the Going Merry."
     },
     "208": {
-      "name": "A Davy Back With the Foxy Pirates!"
+      "name": "A Davy Back With the Foxy Pirates!",
+      "description": "Tonjit reunites with his horse just before Captain Foxy and his men show up and challenge Luffy to a Davy Back Fight, a pirate contest where crewmates are the prize."
     },
     "209": {
-      "name": "Round 1! One Lap of the Donut Race!"
+      "name": "Round 1! One Lap of the Donut Race!",
+      "description": "The first Davy Back Fight round is a race around the island in tiny boats. Zoro and Chopper's boat is knocked out."
     },
     "210": {
-      "name": "Silver Fox Foxy! The Merciless Interference!"
+      "name": "Silver Fox Foxy! The Merciless Interference!",
+      "description": "Only the boats of Luffy, Nami and Porche are left. Foxy reveals his Devil Fruit power, Porche wins and picks Chopper from the crew. The second round is about to begin."
     },
     "211": {
-      "name": "Round 2! Shoot It Into the Groggy Ring!"
+      "name": "Round 2! Shoot It Into the Groggy Ring!",
+      "description": "Sanji and Zoro face the Groggy Monsters in a ball game. The monsters cheat with weapons while the referee looks away, and after a beating the two agree to work together for ten seconds."
     },
     "212": {
-      "name": "A Barrage of Red Cards in Groggy Ring!"
+      "name": "A Barrage of Red Cards in Groggy Ring!",
+      "description": "Bickering rivals Sanji and Zoro beat the opposing team by working together for a few seconds. Luffy picks Tonjit's horse, Shelly, instead of taking Chopper back."
     },
     "213": {
-      "name": "Round 3! The Round-and-Round Roller Race!"
+      "name": "Round 3! The Round-and-Round Roller Race!",
+      "description": "The Straw Hats face Foxy in a roller-skate race around a giant ring, and Luffy can't get the hang of skating."
     },
     "214": {
-      "name": "A Seriously Heated Race! Into the Final Round!"
+      "name": "A Seriously Heated Race! Into the Final Round!",
+      "description": "On the final lap, the Straw Hats stop Foxy's dirty tricks and win the roller race."
     },
     "215": {
-      "name": "Screaming-Hot Bombardment! Pirate Dodgeball!"
+      "name": "Screaming-Hot Bombardment! Pirate Dodgeball!",
+      "description": "With the win, Luffy takes Chopper back, but foolishly accepts another challenge from Foxy: a game of dodgeball."
     },
     "216": {
-      "name": "Showdown on the Cliff! Red Light, Green Light!"
+      "name": "Showdown on the Cliff! Red Light, Green Light!",
+      "description": "This time Foxy sets his sights on Robin for her Devil Fruit power. The next game is a race to the top of the island."
     },
     "217": {
-      "name": "The Captains Square Off! The Final Combat Round!"
+      "name": "The Captains Square Off! The Final Combat Round!",
+      "description": "With Chopper lost to Foxy again, Luffy and Foxy face off in the last game: a brawl aboard Foxy's ship."
     },
     "218": {
-      "name": "Full-Blast Slow-Slow Onslaught vs. Invulnerable Luffy!"
+      "name": "Full-Blast Slow-Slow Onslaught vs. Invulnerable Luffy!",
+      "description": "The fight turns against Luffy, who can't see through Foxy's disguises, and the battle moves inside Foxy's ship."
     },
     "219": {
-      "name": "Epic, Heated Combat! The Fateful Final Conclusion!"
+      "name": "Epic, Heated Combat! The Fateful Final Conclusion!",
+      "description": "Luffy finally beats Foxy by turning his own power against him. With their crewmates back, the Straw Hats set sail in search of a shipwright."
     },
     "227": {
-      "name": "Navy Headquarters Admiral Aokiji! The Ferocity of an Ultimate Powerhouse!"
+      "name": "Navy Headquarters Admiral Aokiji! The Ferocity of an Ultimate Powerhouse!",
+      "description": "Admiral Aokiji seems incredibly lazy, yet he freezes the sea so some stranded villagers can leave the island. When he moves to capture Robin, Luffy, Sanji and Zoro attack, but they're no match."
     },
     "228": {
-      "name": "Duel Between Rubber and Ice! Luffy vs. Aokiji!"
+      "name": "Duel Between Rubber and Ice! Luffy vs. Aokiji!",
+      "description": "Luffy insists on fighting Aokiji alone so the crew can save the frozen Robin. They survive the encounter with the Admiral and continue their journey to Water 7."
     }
   },
   "events": {

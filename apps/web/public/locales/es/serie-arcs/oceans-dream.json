@@ -1,19 +1,24 @@
 {
   "episodes": {
     "220": {
-      "name": "Was It Lost? Stolen? Who Are You?"
+      "name": "¿Lo has perdido? ¿Te lo han robado? ¿Quién eres?",
+      "description": "Una figura misteriosa roba de noche los recuerdos de la tripulación. Por la mañana solo Robin recuerda sus aventuras, y no consigue evitar que Nami y Zoro se vayan cada uno por su lado."
     },
     "221": {
-      "name": "A Mysterious Boy With a Horn and Robin's Deduction!"
+      "name": "¡El chico misterioso de la flauta y la deducción de Robin!",
+      "description": "Robin deduce que solo perdieron la memoria los que dormían. Recuerdan a un chico que tocaba una flauta y, cuando Luffy lo encuentra de noche y pelea con él, recupera la memoria."
     },
     "222": {
-      "name": "Now, Let's Get Back Our Memories! The Pirate Crew Lands on the Island!"
+      "name": "¡A recuperar los recuerdos! Desembarco en la isla",
+      "description": "Sin memoria, Usopp, Chopper y Sanji no saben qué hacían en el Going Merry. Usopp construye una balsa, llegan a la isla y se reencuentran con Nami. El chico misterioso va a por Zoro."
     },
     "223": {
-      "name": "Zoro Bares His Fangs! A Savage Animal Stands in the Way!"
+      "name": "¡Zoro enseña los colmillos! ¡La bestia que corta el paso!",
+      "description": "De camino al Palacio del Dios del Mar, el grupo de Robin se topa con un Zoro hechizado y Luffy se queda a frenarlo. Atrapan al chico, pero el verdadero ladrón de recuerdos era su caballito de mar."
     },
     "224": {
-      "name": "The Last Counterattack by the Memory Thief Who Reveals His True Colors!"
+      "name": "¡El ladrón de recuerdos muestra su verdadera cara y contraataca!",
+      "description": "Luffy pelea de igual a igual con Zoro mientras el caballito de mar distrae a todos con ilusiones de sus recuerdos. Luffy lo derrota y devuelve la memoria, pero la gente del pueblo los toma por los ladrones."
     }
   },
   "events": {

@@ -1,109 +1,144 @@
 {
   "episodes": {
     "229": {
-      "name": "The Dashing Sea Train and the City of Water: Water Seven!"
+      "name": "疾走海列車と水の都ウォーターセブン",
+      "description": "海列車とぶつかりかけたメリー号。ココロ婆さんと孫のチムニーから地図をもらい、ルフィ、ナミ、ウソップはヤガラに乗って町へ。"
     },
     "230": {
-      "name": "Adventure in the City on the Water! Head to the Mammoth Shipbuilding Plant!"
+      "name": "水上都市の冒険！目指せ巨大造船工場",
+      "description": "水路を進むルフィたちは、海賊を叩きのめしたガレーラカンパニーの職人たちを知る。チョッパーはロビンを見失い、船のゾロに怪しい連中が迫る。"
     },
     "231": {
-      "name": "The Franky Family and Iceburg!"
+      "name": "フランキー一家とアイスバーグさん",
+      "description": "ゾロを襲ったのはフランキー一家だったが歯が立たない。ルフィは黄金を換金し職長カクと出会う。アイスバーグと話す間に、一家が金の入ったカバン2つを奪う。"
     },
     "232": {
-      "name": "Galley-La Company! A Grand Sight: Dock #1!"
+      "name": "ガレーラカンパニー！壮観一番ドック",
+      "description": "借金取りから逃げるパウリーが登場。カリファが1番ドックを案内する間に、ウソップはフランキー一家に金を奪われる。カクはメリー号の竜骨はもう直らないと告げる。"
     },
     "233": {
-      "name": "Pirate Abduction Incident! A Pirate Ship That Can Only Await Her End!"
+      "name": "海賊誘拐事件と死を待つだけの海賊船",
+      "description": "メリー号が直らないと信じないルフィ。ウソップは消え、戻ったカバンは空だった。傷だらけのウソップを見つけたナミが助けを呼ぶ間に、彼は一人でフランキーハウスへ。"
     },
     "234": {
-      "name": "Rescuing Our Friend! Raid on the Franky House!"
+      "name": "仲間救出！殴りこみフランキーハウス",
+      "description": "ウソップの血の跡を追った4人はフランキーハウスで一家を蹴散らすが、フランキーは金と共に不在。ルフィはメリー号との別れを決める。"
     },
     "235": {
-      "name": "Big Fight Under the Moon! The Pirate Flag Flutters With Sorrow!"
+      "name": "月下の大喧嘩！哀しみに翻る海賊旗！",
+      "description": "メリー号は直らず新しい船にすると告げるルフィ。船を見捨てるのかと怒ったウソップは一味を抜け、メリー号を賭けて決闘を挑む。"
     },
     "236": {
-      "name": "Luffy vs. Usopp! Collision of Two Men's Pride!"
+      "name": "ルフィvsウソップ！ぶつかる男の意地",
+      "description": "傷ついたウソップはかつてない力で戦い、ルフィは共に航海した日々を思い出す。勝ったルフィたちはウソップとメリー号を残して去る。"
     },
     "237": {
-      "name": "Severe Shock Hits the City of Water! Iceburg Targeted!"
+      "name": "激震水の都！狙われたアイスバーグ！",
+      "description": "ホテルの一味にナミが急報、アイスバーグが撃たれた。サンジとチョッパーはアクア・ラグナの接近を知る。ルフィたちが向かう先にフランキーが現れる。"
     },
     "238": {
-      "name": "Gum-Gum Human vs. Fire-Breathing Cyborg!"
+      "name": "ゴムゴム人間VS火を吹く改造人間",
+      "description": "病院の外でルフィとフランキーが激突。目覚めたアイスバーグは撃たれる前にロビンと大男を見たと思い出す。ガレーラは麦わらの一味を犯人と疑う。"
     },
     "239": {
-      "name": "The Straw Hat Pirates Are the Culprits? The Protectors of the City of Water!"
+      "name": "犯人は麦わら海賊団？水の都の用心棒",
+      "description": "ロビンと仮面の男が社長を襲ったとガレーラはルフィに挑む。サンジとチョッパーはウソップにアクア・ラグナを知らせに走り、ルフィは騒ぎを起こしてアイスバーグに会う。"
     },
     "240": {
-      "name": "Eternal Farewell? Nico Robin: The Woman Who Draws Darkness!"
+      "name": "永遠の別れ？闇を引く女ニコ・ロビン",
+      "description": "酒場でフランキーとココロが犯人を語る頃、ロビンはCP9の者と会う。見つけたサンジとチョッパーに、ロビンは自分の仕業だと認め一味との別れを告げる。"
     },
     "241": {
-      "name": "Capture Robin! The Determination of the Straw Hats!"
+      "name": "ロビンを捕まえろ！麦わら一味の決意",
+      "description": "サンジ抜きで戻ったチョッパーの話を聞き、ルフィは真相を知るためロビンを捕まえると決める。ウソップはメリー号を補強し、フランキーは彼をさらおうとする。"
     },
     "242": {
-      "name": "Cannon Fire Is the Signal! CP9 Goes Into Action!"
+      "name": "合図は砲撃と共に！動き出したCP9",
+      "description": "一味がガレーラへ急ぐ中、ロビンとCP9が本社を襲撃。罪を海賊に着せたのは計画通りで、狙いは設計図だと明かす。ルフィは仲間とはぐれる。"
     },
     "243": {
-      "name": "CP9 Takes Off Their Masks! Their Shocking True Faces!"
+      "name": "仮面を取ったCP9！その驚きの素顔",
+      "description": "仮面を外したCP9はルッチやカクらアイスバーグの部下だった。狙いは古代兵器プルトンの設計図。縛られたパウリーは持っていた設計図は偽物だと言う。"
     },
     "244": {
-      "name": "Secret Bond! Iceburg and Franky!"
+      "name": "秘めた絆！アイスバーグとフランキー",
+      "description": "ルッチの推理をカクが脈で確かめる。アイスバーグの旧友カティ・フラムこそフランキーで、本物の設計図を持つ。そこへ一味とパウリーが踏み込む。"
     },
     "245": {
-      "name": "Come Back, Robin! Showdown With CP9!"
+      "name": "帰って来いロビン！CP9との対決！",
+      "description": "戻れと叫ぶ一味に、ロビンは一緒では「願い」が叶わないと拒む。CP9が一味を阻む間にロビンは去り、ルッチが変身を見せる。"
     },
     "246": {
-      "name": "The Straw Hat Pirates Annihilated? The Menace of the Leopard Model!"
+      "name": "麦わら海賊団全滅？モデル豹の脅威！",
+      "description": "ネコネコの実モデル豹のルッチが一味を一蹴。CP9は燃える屋敷にパウリーとアイスバーグを縛って去る。隠れ家ではウソップの話に心を打たれたフランキーがトムのことを語る。"
     },
     "247": {
-      "name": "The Man Who Is Loved Even by His Ship! Usopp's Tears!"
+      "name": "船からも愛された男！ウソップの涙！",
+      "description": "メリー号の状態を受け入れさせようとするフランキー。ウソップは理解しつつも、最近船に起きた不思議な出来事を語る。一方、ガレーラの職長たちが動き出す。"
     },
     "248": {
-      "name": "Franky's Past! The Day the Sea Train First Ran"
+      "name": "フランキーの過去！海列車が走った日",
+      "description": "職長たちがフランキーの隠れ家を見つける。回想で語られるトムズワーカーズ時代と、アイスバーグと共に海列車を作った日々。"
     },
     "249": {
-      "name": "Spandam's Scheme! The Day the Sea Train Shook"
+      "name": "スパンダムの陰謀！海列車が揺れた日",
+      "description": "設計図を狙うCP5のスパンダムはトムを有罪にしようと企む。フランキーが造った船が町と造船所を襲い、アイスバーグは責任を取れとフランキーに迫る。"
     },
     "250": {
-      "name": "The End of the Legendary Man! The Day the Sea Train Cried!"
+      "name": "伝説の男の最期！海列車が泣いた日",
+      "description": "自分の船を見捨てたフランキーをトムは初めて殴り、弟子を守るため罪を背負う。スパンダムを傷つけたフランキーはエニエス・ロビー行きの海列車を素手で止めようとして轢かれる。"
     },
     "251": {
-      "name": "The Truth Behind Her Betrayal! Robin’s Sorrowful Decision!"
+      "name": "裏切りの真相！ロビンの哀しき決意！",
+      "description": "チョッパーは燃える屋敷からパウリーとアイスバーグを救い出す。ロビンは仲間を無事に逃がすため政府に身を差し出したとアイスバーグがナミに明かす。"
     },
     "252": {
-      "name": "The Steam Whistle Forces Friends Apart! The Sea Train Starts To Run"
+      "name": "仲間を引き離す汽笛！走り出す海列車",
+      "description": "パウリーは群衆に一味の無実を告げ、チョッパーと仲間探しをさせる。ナミは駅へ急ぐが、海列車にはサンジが先に向かっていた。"
     },
     "253": {
-      "name": "Sanji Barges In! Sea Train Battle in the Storm!"
+      "name": "サンジ突入！嵐の中の海列車バトル！",
+      "description": "アクア・ラグナが駅をのみ込み、パウリーがナミを救う。サンジの手紙で彼とウソップ、フランキーが列車にいると知る。ナミは波が最初に来る裏町に挟まったルフィを見つける。"
     },
     "254": {
-      "name": "Nami's Soul Cries Out! Straw Hat Luffy Makes a Comeback!"
+      "name": "ナミ魂の叫び！麦わらのルフィ復活！",
+      "description": "ナミはロビンがエニエス・ロビーに着く前にと叫ぶ。チョッパーは煙突のゾロに刀を届け、パウリーが皆をアクア・ラグナの大波から引き上げる。"
     },
     "255": {
-      "name": "Another Sea Train? Rocketman Charges Forth!"
+      "name": "もう一つの海列車？ロケットマン出撃",
+      "description": "サンジは車両を突破しウソップとフランキーを見つける。ココロとアイスバーグは一味にもう一台の海列車ロケットマンを貸し、フランキー一家も同行する。"
     },
     "256": {
-      "name": "Rescue Our Friends! A Bond Among Foes Sworn With Fists!"
+      "name": "仲間を救え！拳に誓った敵同士の絆！",
+      "description": "海へ出たロケットマンで、ルフィは飛ばされかけたチムニーを救う。アイスバーグはフランキーとの再会を思い出し、一味とフランキー一家とガレーラが手を組む。"
     },
     "257": {
-      "name": "Smash the Wave! Luffy and Zoro Use the Strongest Combo!"
+      "name": "波を砕け！ルフィとゾロの最強合体技",
+      "description": "ルフィとゾロの合体技で大波に穴が開き、ロケットマンは無事に通過。電話で状況を伝えたサンジとフランキーが見つかると、そげキングが助けに現れる。"
     },
     "258": {
-      "name": "A Mysterious Man Appears?! His Name Is Sniperking!"
+      "name": "謎の男登場！？その名はそげキング！",
+      "description": "そげキング参上。サンジとフランキーは正体に気づきつつも話を合わせ、最後尾の車両を切り離して進む。ロケットマンではナミがウソップに改良してもらった武器を見せる。"
     },
     "259": {
-      "name": "Showdown Between Cooks! Sanji vs. Ramen Kenpo"
+      "name": "コック対決！サンジVSラーメン拳法",
+      "description": "サンジはワンゼのラーメン拳法を相手に残り、フランキーとウソップは先へ。フランキーはCP9のネロと戦い、そげキングはロビンのもとへ。"
     },
     "260": {
-      "name": "Rooftop Duel! Franky vs. Nero"
+      "name": "屋根の上の決闘！フランキーVSネロ",
+      "description": "背中が弱点と見抜かれたフランキーは寝そべって守り、セントウルフォームで反撃。そげキングはロビンに一味は真相を知っていると伝え、ゾロは線路上の車両を斬る。"
     },
     "261": {
-      "name": "Clash! Demon-Slasher Zoro vs. Ship-Slasher T-Bone!"
+      "name": "激突！鬼斬りゾロVS船斬りTボーン",
+      "description": "ゾロは船斬りTボーンを短い戦いで倒しロケットマンへ戻る。パッフィング・トム号ではサンジがワンゼを、フランキーがネロを倒し、残るCP9に立ち向かう。"
     },
     "262": {
-      "name": "Scramble Over Robin! A Cunning Plan by Sniperking!!"
+      "name": "ロビン争奪戦！そげキングの奇策！！",
+      "description": "姿を現したそげキングはサンジ、フランキーと合流し、煙幕でロビンを連れ車両ごと逃げる。だがブルーノが車両を引き戻し、フランキーは敵側に取り残される。"
     },
     "263": {
-      "name": "The Judicial Island! Full View of Enies Lobby!"
+      "name": "司法の島！エニエス・ロビーの全貌！",
+      "description": "ロビンは自らブルーノに従い、バスターコールにまつわる過去が語られる。カエルのヨコヅナはロケットマンを脱線させるが仲間に加わる。CP9とロビンはエニエス・ロビーに着く。"
     }
   },
   "events": {

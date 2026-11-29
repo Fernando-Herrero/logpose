@@ -1,49 +1,64 @@
 {
   "episodes": {
     "207": {
-      "name": "Great Adventure in Long Ring Long Land!"
+      "name": "ロングリングロングランドの大冒険！",
+      "description": "大波から逃れた一味は謎の海賊船に遭遇し、胴長の動物が住む島へ。メリー号はフォクシー海賊団に捕まる。"
     },
     "208": {
-      "name": "A Davy Back With the Foxy Pirates!"
+      "name": "フォクシー海賊団とデービーバック！",
+      "description": "馬と再会したトンジットのもとにフォクシー一味が現れ、仲間を賭けて奪い合うデービーバックファイトをルフィに挑む。"
     },
     "209": {
-      "name": "Round 1! One Lap of the Donut Race!"
+      "name": "第一回戦！ぐるり一周ドーナツレース",
+      "description": "デービーバックファイト第一回戦は小舟で島を一周するレース。ゾロとチョッパーの舟は脱落する。"
     },
     "210": {
-      "name": "Silver Fox Foxy! The Merciless Interference!"
+      "name": "銀ギツネのフォクシー！猛烈妨害攻勢",
+      "description": "残るはルフィ、ナミ、ポルチェの舟。フォクシーが悪魔の実の能力を見せ、勝ったポルチェはチョッパーを指名する。"
     },
     "211": {
-      "name": "Round 2! Shoot It Into the Groggy Ring!"
+      "name": "第二回戦！ブチ込めグロッキーリング",
+      "description": "サンジとゾロはグロッキーモンスターズと球技で対決。武器を使う反則も審判は見逃す。痛めつけられた二人は10秒だけ協力すると決める。"
     },
     "212": {
-      "name": "A Barrage of Red Cards in Groggy Ring!"
+      "name": "レッドカード連発！グロッキーリング",
+      "description": "言い争いばかりのサンジとゾロが数秒の連携で相手を倒す。ルフィはチョッパーではなくトンジットの馬シェリーを選ぶ。"
     },
     "213": {
-      "name": "Round 3! The Round-and-Round Roller Race!"
+      "name": "第三回戦！ぐるぐるローラーレース！",
+      "description": "巨大なリングを回るローラースケートのレースでフォクシーと対決。ルフィはうまく滑れない。"
     },
     "214": {
-      "name": "A Seriously Heated Race! Into the Final Round!"
+      "name": "白熱爆走レース！最終ラウンド突入！",
+      "description": "最終周でフォクシーの汚い妨害を止め、一味はローラーレースに勝つ。"
     },
     "215": {
-      "name": "Screaming-Hot Bombardment! Pirate Dodgeball!"
+      "name": "うなる熱球剛球！海賊ドッジボール！",
+      "description": "勝利でチョッパーを取り戻したルフィだが、フォクシーの新たな挑戦、海賊ドッジボールを軽々しく受けてしまう。"
     },
     "216": {
-      "name": "Showdown on the Cliff! Red Light, Green Light!"
+      "name": "断崖の決戦！だるまさんがころんだ！",
+      "description": "今度のフォクシーの狙いは悪魔の実の能力者ロビン。次の勝負は島の頂上を目指す競争だ。"
     },
     "217": {
-      "name": "The Captains Square Off! The Final Combat Round!"
+      "name": "キャプテン対決！最終戦コンバット！",
+      "description": "チョッパーを再び奪われたルフィは、フォクシーの船上で行う最終戦、コンバットに挑む。"
     },
     "218": {
-      "name": "Full-Blast Slow-Slow Onslaught vs. Invulnerable Luffy!"
+      "name": "全開ノロノロ攻撃VS不死身のルフィ",
+      "description": "不利な戦いが続くルフィはフォクシーの変装を見抜けず、戦いは船内へ。"
     },
     "219": {
-      "name": "Epic, Heated Combat! The Fateful Final Conclusion!"
+      "name": "壮絶熱闘コンバット！運命の最終決着",
+      "description": "ルフィは能力を逆手に取ってついにフォクシーを倒す。仲間を取り戻した一味は船大工を探して出航。"
     },
     "227": {
-      "name": "Navy Headquarters Admiral Aokiji! The Ferocity of an Ultimate Powerhouse!"
+      "name": "海軍本部大将青キジ！最高戦力の脅威",
+      "description": "怠け者に見える大将青キジは海を凍らせて島民を逃がす。ロビンを狙う彼にルフィ、サンジ、ゾロが挑むが歯が立たない。"
     },
     "228": {
-      "name": "Duel Between Rubber and Ice! Luffy vs. Aokiji!"
+      "name": "ゴムと氷の一騎打ち！ルフィVS青キジ",
+      "description": "ルフィは凍ったロビンを仲間に救わせるため、一人で青キジに挑む。一味はなんとか生き延び、ウォーターセブンへ。"
     }
   },
   "events": {

@@ -1,49 +1,64 @@
 {
   "episodes": {
     "207": {
-      "name": "Great Adventure in Long Ring Long Land!"
+      "name": "¡La gran aventura en Long Ring Long Land!",
+      "description": "Huyendo de una ola gigante, la tripulación se cruza con un barco pirata misterioso y llega a una isla de animales extrañamente alargados. Los Piratas de Foxy se apoderan del Going Merry."
     },
     "208": {
-      "name": "A Davy Back With the Foxy Pirates!"
+      "name": "¡Los Piratas de Foxy y el Davy Back!",
+      "description": "Tonjit se reencuentra con su caballo, pero el capitán Foxy y sus hombres aparecen y retan a Luffy a un Davy Back Fight, un juego entre piratas en el que se apuestan miembros de la tripulación."
     },
     "209": {
-      "name": "Round 1! One Lap of the Donut Race!"
+      "name": "¡Primera ronda! La Donut Race alrededor de la isla",
+      "description": "La primera prueba del Davy Back Fight es una carrera en barcas alrededor de la isla. La barca de Zoro y Chopper queda eliminada."
     },
     "210": {
-      "name": "Silver Fox Foxy! The Merciless Interference!"
+      "name": "¡Foxy el Zorro Plateado! Un sabotaje feroz",
+      "description": "Solo quedan las barcas de Luffy, Nami y Porche. Foxy muestra el poder de su fruta del diablo, Porche gana y elige quedarse con Chopper. Empieza la segunda ronda."
     },
     "211": {
-      "name": "Round 2! Shoot It Into the Groggy Ring!"
+      "name": "¡Segunda ronda! ¡A machacar en el Groggy Ring!",
+      "description": "Sanji y Zoro juegan a la pelota contra los Groggy Monsters, que hacen trampas con armas mientras el árbitro mira a otro lado. Tras recibir una paliza, aceptan colaborar diez segundos."
     },
     "212": {
-      "name": "A Barrage of Red Cards in Groggy Ring!"
+      "name": "¡Tarjetas rojas a montones! El Groggy Ring",
+      "description": "Sanji y Zoro, que no paran de discutir, derrotan al otro equipo trabajando juntos unos segundos. Luffy elige a Shelly, la yegua de Tonjit, en vez de recuperar a Chopper."
     },
     "213": {
-      "name": "Round 3! The Round-and-Round Roller Race!"
+      "name": "¡Tercera ronda! ¡Carrera de patines en círculo!",
+      "description": "Los Sombrero de Paja compiten contra Foxy en una carrera en patines alrededor de un aro gigante. Luffy no consigue aprender a patinar."
     },
     "214": {
-      "name": "A Seriously Heated Race! Into the Final Round!"
+      "name": "¡Una carrera al rojo vivo! ¡Llega la última vuelta!",
+      "description": "En la última vuelta, los Sombrero de Paja frenan las trampas sucias de Foxy y ganan la carrera de patines."
     },
     "215": {
-      "name": "Screaming-Hot Bombardment! Pirate Dodgeball!"
+      "name": "¡Bolas que rugen! ¡Balón prisionero pirata!",
+      "description": "Con la victoria, Luffy recupera a Chopper, pero acepta sin pensarlo otro reto de Foxy: un partido de balón prisionero."
     },
     "216": {
-      "name": "Showdown on the Cliff! Red Light, Green Light!"
+      "name": "¡Duelo en el acantilado! ¡Un, dos, tres, pollito inglés!",
+      "description": "Esta vez Foxy pone sus ojos en Robin por su fruta del diablo. La siguiente prueba es una carrera hasta lo alto de la isla."
     },
     "217": {
-      "name": "The Captains Square Off! The Final Combat Round!"
+      "name": "¡Duelo de capitanes! ¡El combate final!",
+      "description": "Chopper vuelve a estar en manos de Foxy. Luffy y Foxy se enfrentan en la última prueba: un combate a puñetazos a bordo del barco de Foxy."
     },
     "218": {
-      "name": "Full-Blast Slow-Slow Onslaught vs. Invulnerable Luffy!"
+      "name": "¡Noro Noro a tope contra el indestructible Luffy!",
+      "description": "El combate se complica para Luffy, que no entiende los disfraces de Foxy, y la pelea sigue dentro de su barco."
     },
     "219": {
-      "name": "Epic, Heated Combat! The Fateful Final Conclusion!"
+      "name": "¡Un combate feroz! ¡El desenlace del destino!",
+      "description": "Luffy derrota por fin a Foxy volviendo su poder contra él. Con sus compañeros recuperados, la tripulación zarpa en busca de un carpintero de barcos."
     },
     "227": {
-      "name": "Navy Headquarters Admiral Aokiji! The Ferocity of an Ultimate Powerhouse!"
+      "name": "¡Aokiji, almirante de la Marina! La amenaza de su mayor fuerza",
+      "description": "El almirante Aokiji parece un vago, pero congela el mar para que unos vecinos atrapados salgan de la isla. Cuando va a por Robin, Luffy, Sanji y Zoro lo atacan sin conseguir nada."
     },
     "228": {
-      "name": "Duel Between Rubber and Ice! Luffy vs. Aokiji!"
+      "name": "¡Duelo entre goma y hielo! ¡Luffy vs. Aokiji!",
+      "description": "Luffy se empeña en luchar solo contra Aokiji para que la tripulación salve a Robin, que está congelada. Sobreviven al encuentro con el almirante y siguen rumbo a Water 7."
     }
   },
   "events": {

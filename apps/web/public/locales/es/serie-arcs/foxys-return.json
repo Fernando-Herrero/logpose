@@ -1,10 +1,12 @@
 {
   "episodes": {
     "225": {
-      "name": "Proud Man! Silver Fox Foxy!"
+      "name": "¡Un hombre orgulloso! Foxy el Zorro Plateado",
+      "description": "Luffy rescata de una tormenta a Foxy, Hamburg y Porche. Al volver al Sexy Foxy, lo encuentran en manos de un nuevo capitán, y Foxy acepta un Davy Back Fight para recuperar su barco."
     },
     "226": {
-      "name": "The Guy Who's the Closest To Invincible? And the Most Dangerous Man!"
+      "name": "¿El más cerca de ser invencible? ¡Y el hombre más peligroso!",
+      "description": "Foxy recupera a su tripulación y atrapa a los Sombrero de Paja, pero Luffy y Nami lo vencen y su gente lo acepta de vuelta. En la siguiente isla, Robin reconoce a un marine: Aokiji."
     }
   },
   "events": {},

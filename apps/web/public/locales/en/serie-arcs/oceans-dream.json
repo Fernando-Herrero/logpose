@@ -1,19 +1,24 @@
 {
   "episodes": {
     "220": {
-      "name": "Was It Lost? Stolen? Who Are You?"
+      "name": "Was It Lost? Stolen? Who Are You?",
+      "description": "A mysterious figure steals the crew's memories in the night. By morning only Robin remembers their adventures, and she can't stop Nami and Zoro from going their separate ways."
     },
     "221": {
-      "name": "A Mysterious Boy With a Horn and Robin's Deduction!"
+      "name": "A Mysterious Boy With a Horn and Robin's Deduction!",
+      "description": "Robin deduces that only those who were asleep lost their memories. They recall a boy playing a flute, and when Luffy finds and fights him that night, his memory comes back."
     },
     "222": {
-      "name": "Now, Let's Get Back Our Memories! The Pirate Crew Lands on the Island!"
+      "name": "Now, Let's Get Back Our Memories! The Pirate Crew Lands on the Island!",
+      "description": "Without their memories, Usopp, Chopper and Sanji wonder why they're on the Going Merry. Usopp builds a raft, they reach the island and find Nami, while the mysterious boy targets Zoro."
     },
     "223": {
-      "name": "Zoro Bares His Fangs! A Savage Animal Stands in the Way!"
+      "name": "Zoro Bares His Fangs! A Savage Animal Stands in the Way!",
+      "description": "On the way to the Palace of the Sea God, Robin's group runs into an entranced Zoro, and Luffy stays behind to hold him off. They catch the boy, but the real memory thief was his seahorse."
     },
     "224": {
-      "name": "The Last Counterattack by the Memory Thief Who Reveals His True Colors!"
+      "name": "The Last Counterattack by the Memory Thief Who Reveals His True Colors!",
+      "description": "Luffy fights Zoro to a standstill as the seahorse distracts everyone with illusions from their memories. Luffy beats it and returns everyone's memories, but the villagers think the crew are the thieves."
     }
   },
   "events": {

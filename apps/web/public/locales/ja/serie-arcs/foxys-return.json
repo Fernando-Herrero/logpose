@@ -1,10 +1,12 @@
 {
   "episodes": {
     "225": {
-      "name": "Proud Man! Silver Fox Foxy!"
+      "name": "誇り高き男！銀ギツネのフォクシー",
+      "description": "嵐からフォクシー、ハンバーグ、ポルチェを救ったルフィ。セクシーフォクシー号は新船長に乗っ取られており、フォクシーは取り戻すためデービーバックに挑む。"
     },
     "226": {
-      "name": "The Guy Who's the Closest To Invincible? And the Most Dangerous Man!"
+      "name": "最も無敵に近い奴？と最も危険な男！",
+      "description": "一味を取り戻したフォクシーは麦わらの一味を捕らえるが、ルフィとナミに敗れる。次の島でロビンは知っている海兵、青キジと再会する。"
     }
   },
   "events": {},

@@ -25,7 +25,14 @@
     {
       "number": 207,
       "title": {
-        "en": "Great Adventure in Long Ring Long Land!"
+        "es": "¡La gran aventura en Long Ring Long Land!",
+        "en": "Great Adventure in Long Ring Long Land!",
+        "ja": "ロングリングロングランドの大冒険！"
+      },
+      "summary": {
+        "es": "Huyendo de una ola gigante, la tripulación se cruza con un barco pirata misterioso y llega a una isla de animales extrañamente alargados. Los Piratas de Foxy se apoderan del Going Merry.",
+        "en": "Fleeing a giant wave, the crew meets a mysterious pirate ship and lands on an island of strangely long animals. The Foxy Pirates seize the Going Merry.",
+        "ja": "大波から逃れた一味は謎の海賊船に遭遇し、胴長の動物が住む島へ。メリー号はフォクシー海賊団に捕まる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -49,7 +56,14 @@
     {
       "number": 208,
       "title": {
-        "en": "A Davy Back With the Foxy Pirates!"
+        "es": "¡Los Piratas de Foxy y el Davy Back!",
+        "en": "A Davy Back With the Foxy Pirates!",
+        "ja": "フォクシー海賊団とデービーバック！"
+      },
+      "summary": {
+        "es": "Tonjit se reencuentra con su caballo, pero el capitán Foxy y sus hombres aparecen y retan a Luffy a un Davy Back Fight, un juego entre piratas en el que se apuestan miembros de la tripulación.",
+        "en": "Tonjit reunites with his horse just before Captain Foxy and his men show up and challenge Luffy to a Davy Back Fight, a pirate contest where crewmates are the prize.",
+        "ja": "馬と再会したトンジットのもとにフォクシー一味が現れ、仲間を賭けて奪い合うデービーバックファイトをルフィに挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -72,7 +86,14 @@
     {
       "number": 209,
       "title": {
-        "en": "Round 1! One Lap of the Donut Race!"
+        "es": "¡Primera ronda! La Donut Race alrededor de la isla",
+        "en": "Round 1! One Lap of the Donut Race!",
+        "ja": "第一回戦！ぐるり一周ドーナツレース"
+      },
+      "summary": {
+        "es": "La primera prueba del Davy Back Fight es una carrera en barcas alrededor de la isla. La barca de Zoro y Chopper queda eliminada.",
+        "en": "The first Davy Back Fight round is a race around the island in tiny boats. Zoro and Chopper's boat is knocked out.",
+        "ja": "デービーバックファイト第一回戦は小舟で島を一周するレース。ゾロとチョッパーの舟は脱落する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -96,7 +117,14 @@
     {
       "number": 210,
       "title": {
-        "en": "Silver Fox Foxy! The Merciless Interference!"
+        "es": "¡Foxy el Zorro Plateado! Un sabotaje feroz",
+        "en": "Silver Fox Foxy! The Merciless Interference!",
+        "ja": "銀ギツネのフォクシー！猛烈妨害攻勢"
+      },
+      "summary": {
+        "es": "Solo quedan las barcas de Luffy, Nami y Porche. Foxy muestra el poder de su fruta del diablo, Porche gana y elige quedarse con Chopper. Empieza la segunda ronda.",
+        "en": "Only the boats of Luffy, Nami and Porche are left. Foxy reveals his Devil Fruit power, Porche wins and picks Chopper from the crew. The second round is about to begin.",
+        "ja": "残るはルフィ、ナミ、ポルチェの舟。フォクシーが悪魔の実の能力を見せ、勝ったポルチェはチョッパーを指名する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -120,7 +148,14 @@
     {
       "number": 211,
       "title": {
-        "en": "Round 2! Shoot It Into the Groggy Ring!"
+        "es": "¡Segunda ronda! ¡A machacar en el Groggy Ring!",
+        "en": "Round 2! Shoot It Into the Groggy Ring!",
+        "ja": "第二回戦！ブチ込めグロッキーリング"
+      },
+      "summary": {
+        "es": "Sanji y Zoro juegan a la pelota contra los Groggy Monsters, que hacen trampas con armas mientras el árbitro mira a otro lado. Tras recibir una paliza, aceptan colaborar diez segundos.",
+        "en": "Sanji and Zoro face the Groggy Monsters in a ball game. The monsters cheat with weapons while the referee looks away, and after a beating the two agree to work together for ten seconds.",
+        "ja": "サンジとゾロはグロッキーモンスターズと球技で対決。武器を使う反則も審判は見逃す。痛めつけられた二人は10秒だけ協力すると決める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -144,7 +179,14 @@
     {
       "number": 212,
       "title": {
-        "en": "A Barrage of Red Cards in Groggy Ring!"
+        "es": "¡Tarjetas rojas a montones! El Groggy Ring",
+        "en": "A Barrage of Red Cards in Groggy Ring!",
+        "ja": "レッドカード連発！グロッキーリング"
+      },
+      "summary": {
+        "es": "Sanji y Zoro, que no paran de discutir, derrotan al otro equipo trabajando juntos unos segundos. Luffy elige a Shelly, la yegua de Tonjit, en vez de recuperar a Chopper.",
+        "en": "Bickering rivals Sanji and Zoro beat the opposing team by working together for a few seconds. Luffy picks Tonjit's horse, Shelly, instead of taking Chopper back.",
+        "ja": "言い争いばかりのサンジとゾロが数秒の連携で相手を倒す。ルフィはチョッパーではなくトンジットの馬シェリーを選ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -168,7 +210,14 @@
     {
       "number": 213,
       "title": {
-        "en": "Round 3! The Round-and-Round Roller Race!"
+        "es": "¡Tercera ronda! ¡Carrera de patines en círculo!",
+        "en": "Round 3! The Round-and-Round Roller Race!",
+        "ja": "第三回戦！ぐるぐるローラーレース！"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja compiten contra Foxy en una carrera en patines alrededor de un aro gigante. Luffy no consigue aprender a patinar.",
+        "en": "The Straw Hats face Foxy in a roller-skate race around a giant ring, and Luffy can't get the hang of skating.",
+        "ja": "巨大なリングを回るローラースケートのレースでフォクシーと対決。ルフィはうまく滑れない。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -189,7 +238,14 @@
     {
       "number": 214,
       "title": {
-        "en": "A Seriously Heated Race! Into the Final Round!"
+        "es": "¡Una carrera al rojo vivo! ¡Llega la última vuelta!",
+        "en": "A Seriously Heated Race! Into the Final Round!",
+        "ja": "白熱爆走レース！最終ラウンド突入！"
+      },
+      "summary": {
+        "es": "En la última vuelta, los Sombrero de Paja frenan las trampas sucias de Foxy y ganan la carrera de patines.",
+        "en": "On the final lap, the Straw Hats stop Foxy's dirty tricks and win the roller race.",
+        "ja": "最終周でフォクシーの汚い妨害を止め、一味はローラーレースに勝つ。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -210,7 +266,14 @@
     {
       "number": 215,
       "title": {
-        "en": "Screaming-Hot Bombardment! Pirate Dodgeball!"
+        "es": "¡Bolas que rugen! ¡Balón prisionero pirata!",
+        "en": "Screaming-Hot Bombardment! Pirate Dodgeball!",
+        "ja": "うなる熱球剛球！海賊ドッジボール！"
+      },
+      "summary": {
+        "es": "Con la victoria, Luffy recupera a Chopper, pero acepta sin pensarlo otro reto de Foxy: un partido de balón prisionero.",
+        "en": "With the win, Luffy takes Chopper back, but foolishly accepts another challenge from Foxy: a game of dodgeball.",
+        "ja": "勝利でチョッパーを取り戻したルフィだが、フォクシーの新たな挑戦、海賊ドッジボールを軽々しく受けてしまう。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -231,7 +294,14 @@
     {
       "number": 216,
       "title": {
-        "en": "Showdown on the Cliff! Red Light, Green Light!"
+        "es": "¡Duelo en el acantilado! ¡Un, dos, tres, pollito inglés!",
+        "en": "Showdown on the Cliff! Red Light, Green Light!",
+        "ja": "断崖の決戦！だるまさんがころんだ！"
+      },
+      "summary": {
+        "es": "Esta vez Foxy pone sus ojos en Robin por su fruta del diablo. La siguiente prueba es una carrera hasta lo alto de la isla.",
+        "en": "This time Foxy sets his sights on Robin for her Devil Fruit power. The next game is a race to the top of the island.",
+        "ja": "今度のフォクシーの狙いは悪魔の実の能力者ロビン。次の勝負は島の頂上を目指す競争だ。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -252,7 +322,14 @@
     {
       "number": 217,
       "title": {
-        "en": "The Captains Square Off! The Final Combat Round!"
+        "es": "¡Duelo de capitanes! ¡El combate final!",
+        "en": "The Captains Square Off! The Final Combat Round!",
+        "ja": "キャプテン対決！最終戦コンバット！"
+      },
+      "summary": {
+        "es": "Chopper vuelve a estar en manos de Foxy. Luffy y Foxy se enfrentan en la última prueba: un combate a puñetazos a bordo del barco de Foxy.",
+        "en": "With Chopper lost to Foxy again, Luffy and Foxy face off in the last game: a brawl aboard Foxy's ship.",
+        "ja": "チョッパーを再び奪われたルフィは、フォクシーの船上で行う最終戦、コンバットに挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -276,7 +353,14 @@
     {
       "number": 218,
       "title": {
-        "en": "Full-Blast Slow-Slow Onslaught vs. Invulnerable Luffy!"
+        "es": "¡Noro Noro a tope contra el indestructible Luffy!",
+        "en": "Full-Blast Slow-Slow Onslaught vs. Invulnerable Luffy!",
+        "ja": "全開ノロノロ攻撃VS不死身のルフィ"
+      },
+      "summary": {
+        "es": "El combate se complica para Luffy, que no entiende los disfraces de Foxy, y la pelea sigue dentro de su barco.",
+        "en": "The fight turns against Luffy, who can't see through Foxy's disguises, and the battle moves inside Foxy's ship.",
+        "ja": "不利な戦いが続くルフィはフォクシーの変装を見抜けず、戦いは船内へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -301,7 +385,14 @@
     {
       "number": 219,
       "title": {
-        "en": "Epic, Heated Combat! The Fateful Final Conclusion!"
+        "es": "¡Un combate feroz! ¡El desenlace del destino!",
+        "en": "Epic, Heated Combat! The Fateful Final Conclusion!",
+        "ja": "壮絶熱闘コンバット！運命の最終決着"
+      },
+      "summary": {
+        "es": "Luffy derrota por fin a Foxy volviendo su poder contra él. Con sus compañeros recuperados, la tripulación zarpa en busca de un carpintero de barcos.",
+        "en": "Luffy finally beats Foxy by turning his own power against him. With their crewmates back, the Straw Hats set sail in search of a shipwright.",
+        "ja": "ルフィは能力を逆手に取ってついにフォクシーを倒す。仲間を取り戻した一味は船大工を探して出航。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -326,7 +417,14 @@
     {
       "number": 227,
       "title": {
-        "en": "Navy Headquarters Admiral Aokiji! The Ferocity of an Ultimate Powerhouse!"
+        "es": "¡Aokiji, almirante de la Marina! La amenaza de su mayor fuerza",
+        "en": "Navy Headquarters Admiral Aokiji! The Ferocity of an Ultimate Powerhouse!",
+        "ja": "海軍本部大将青キジ！最高戦力の脅威"
+      },
+      "summary": {
+        "es": "El almirante Aokiji parece un vago, pero congela el mar para que unos vecinos atrapados salgan de la isla. Cuando va a por Robin, Luffy, Sanji y Zoro lo atacan sin conseguir nada.",
+        "en": "Admiral Aokiji seems incredibly lazy, yet he freezes the sea so some stranded villagers can leave the island. When he moves to capture Robin, Luffy, Sanji and Zoro attack, but they're no match.",
+        "ja": "怠け者に見える大将青キジは海を凍らせて島民を逃がす。ロビンを狙う彼にルフィ、サンジ、ゾロが挑むが歯が立たない。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -350,7 +448,14 @@
     {
       "number": 228,
       "title": {
-        "en": "Duel Between Rubber and Ice! Luffy vs. Aokiji!"
+        "es": "¡Duelo entre goma y hielo! ¡Luffy vs. Aokiji!",
+        "en": "Duel Between Rubber and Ice! Luffy vs. Aokiji!",
+        "ja": "ゴムと氷の一騎打ち！ルフィVS青キジ"
+      },
+      "summary": {
+        "es": "Luffy se empeña en luchar solo contra Aokiji para que la tripulación salve a Robin, que está congelada. Sobreviven al encuentro con el almirante y siguen rumbo a Water 7.",
+        "en": "Luffy insists on fighting Aokiji alone so the crew can save the frozen Robin. They survive the encounter with the Admiral and continue their journey to Water 7.",
+        "ja": "ルフィは凍ったロビンを仲間に救わせるため、一人で青キジに挑む。一味はなんとか生き延び、ウォーターセブンへ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -456,6 +561,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide",
       "field": "episodes[].adaptsChapters (adaptsChapters reconstruido de memoria sobre One Piece Wiki (Cloudflare bloqueó la descarga); reparto aproximado ±1 capítulo)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_207",
+      "field": "episodes.title.ja (caja del episodio), episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

@@ -1,19 +1,24 @@
 {
   "episodes": {
     "220": {
-      "name": "Was It Lost? Stolen? Who Are You?"
+      "name": "失った？奪われた？おまえはだれだ？",
+      "description": "夜に謎の影が一味の記憶を奪う。朝、冒険を覚えているのはロビンだけ。ナミとゾロは別々に去ってしまう。"
     },
     "221": {
-      "name": "A Mysterious Boy With a Horn and Robin's Deduction!"
+      "name": "笛を抱いた謎の少年とロビンの推理！",
+      "description": "眠っていた者だけが記憶を失ったとロビンは推理。笛の少年を見つけたルフィは戦いの最中に記憶を取り戻す。"
     },
     "222": {
-      "name": "Now, Let's Get Back Our Memories! The Pirate Crew Lands on the Island!"
+      "name": "いざ記憶を奪還せよ！海賊団島に上陸",
+      "description": "記憶のないウソップ、チョッパー、サンジはいかだで島へ渡りナミと再会。謎の少年はゾロに狙いを定める。"
     },
     "223": {
-      "name": "Zoro Bares His Fangs! A Savage Animal Stands in the Way!"
+      "name": "牙をむくゾロ！立ちはだかった野獣！",
+      "description": "海神の宮殿へ向かうロビンたちの前に操られたゾロ。ルフィが相手をする。記憶を奪っていたのは少年ではなくタツノオトシゴだった。"
     },
     "224": {
-      "name": "The Last Counterattack by the Memory Thief Who Reveals His True Colors!"
+      "name": "本性を現した記憶泥棒の最後の逆襲！",
+      "description": "ゾロと互角に戦うルフィ。タツノオトシゴは記憶の幻で惑わすが、ルフィが倒して記憶を戻す。だが町の人々は一味を泥棒と思い込む。"
     }
   },
   "events": {

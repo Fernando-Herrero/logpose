@@ -21,7 +21,14 @@
     {
       "number": 220,
       "title": {
-        "en": "Was It Lost? Stolen? Who Are You?"
+        "es": "¿Lo has perdido? ¿Te lo han robado? ¿Quién eres?",
+        "en": "Was It Lost? Stolen? Who Are You?",
+        "ja": "失った？奪われた？おまえはだれだ？"
+      },
+      "summary": {
+        "es": "Una figura misteriosa roba de noche los recuerdos de la tripulación. Por la mañana solo Robin recuerda sus aventuras, y no consigue evitar que Nami y Zoro se vayan cada uno por su lado.",
+        "en": "A mysterious figure steals the crew's memories in the night. By morning only Robin remembers their adventures, and she can't stop Nami and Zoro from going their separate ways.",
+        "ja": "夜に謎の影が一味の記憶を奪う。朝、冒険を覚えているのはロビンだけ。ナミとゾロは別々に去ってしまう。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -41,7 +48,14 @@
     {
       "number": 221,
       "title": {
-        "en": "A Mysterious Boy With a Horn and Robin's Deduction!"
+        "es": "¡El chico misterioso de la flauta y la deducción de Robin!",
+        "en": "A Mysterious Boy With a Horn and Robin's Deduction!",
+        "ja": "笛を抱いた謎の少年とロビンの推理！"
+      },
+      "summary": {
+        "es": "Robin deduce que solo perdieron la memoria los que dormían. Recuerdan a un chico que tocaba una flauta y, cuando Luffy lo encuentra de noche y pelea con él, recupera la memoria.",
+        "en": "Robin deduces that only those who were asleep lost their memories. They recall a boy playing a flute, and when Luffy finds and fights him that night, his memory comes back.",
+        "ja": "眠っていた者だけが記憶を失ったとロビンは推理。笛の少年を見つけたルフィは戦いの最中に記憶を取り戻す。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -61,7 +75,14 @@
     {
       "number": 222,
       "title": {
-        "en": "Now, Let's Get Back Our Memories! The Pirate Crew Lands on the Island!"
+        "es": "¡A recuperar los recuerdos! Desembarco en la isla",
+        "en": "Now, Let's Get Back Our Memories! The Pirate Crew Lands on the Island!",
+        "ja": "いざ記憶を奪還せよ！海賊団島に上陸"
+      },
+      "summary": {
+        "es": "Sin memoria, Usopp, Chopper y Sanji no saben qué hacían en el Going Merry. Usopp construye una balsa, llegan a la isla y se reencuentran con Nami. El chico misterioso va a por Zoro.",
+        "en": "Without their memories, Usopp, Chopper and Sanji wonder why they're on the Going Merry. Usopp builds a raft, they reach the island and find Nami, while the mysterious boy targets Zoro.",
+        "ja": "記憶のないウソップ、チョッパー、サンジはいかだで島へ渡りナミと再会。謎の少年はゾロに狙いを定める。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -81,7 +102,14 @@
     {
       "number": 223,
       "title": {
-        "en": "Zoro Bares His Fangs! A Savage Animal Stands in the Way!"
+        "es": "¡Zoro enseña los colmillos! ¡La bestia que corta el paso!",
+        "en": "Zoro Bares His Fangs! A Savage Animal Stands in the Way!",
+        "ja": "牙をむくゾロ！立ちはだかった野獣！"
+      },
+      "summary": {
+        "es": "De camino al Palacio del Dios del Mar, el grupo de Robin se topa con un Zoro hechizado y Luffy se queda a frenarlo. Atrapan al chico, pero el verdadero ladrón de recuerdos era su caballito de mar.",
+        "en": "On the way to the Palace of the Sea God, Robin's group runs into an entranced Zoro, and Luffy stays behind to hold him off. They catch the boy, but the real memory thief was his seahorse.",
+        "ja": "海神の宮殿へ向かうロビンたちの前に操られたゾロ。ルフィが相手をする。記憶を奪っていたのは少年ではなくタツノオトシゴだった。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -101,7 +129,14 @@
     {
       "number": 224,
       "title": {
-        "en": "The Last Counterattack by the Memory Thief Who Reveals His True Colors!"
+        "es": "¡El ladrón de recuerdos muestra su verdadera cara y contraataca!",
+        "en": "The Last Counterattack by the Memory Thief Who Reveals His True Colors!",
+        "ja": "本性を現した記憶泥棒の最後の逆襲！"
+      },
+      "summary": {
+        "es": "Luffy pelea de igual a igual con Zoro mientras el caballito de mar distrae a todos con ilusiones de sus recuerdos. Luffy lo derrota y devuelve la memoria, pero la gente del pueblo los toma por los ladrones.",
+        "en": "Luffy fights Zoro to a standstill as the seahorse distracts everyone with illusions from their memories. Luffy beats it and returns everyone's memories, but the villagers think the crew are the thieves.",
+        "ja": "ゾロと互角に戦うルフィ。タツノオトシゴは記憶の幻で惑わすが、ルフィが倒して記憶を戻す。だが町の人々は一味を泥棒と思い込む。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -154,6 +189,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide",
       "field": "episodes[].adaptsChapters (adaptsChapters reconstruido de memoria sobre One Piece Wiki (Cloudflare bloqueó la descarga); reparto aproximado ±1 capítulo)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_220",
+      "field": "episodes.title.ja (caja del episodio), episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

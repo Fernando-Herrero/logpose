@@ -1,109 +1,144 @@
 {
   "episodes": {
     "229": {
-      "name": "The Dashing Sea Train and the City of Water: Water Seven!"
+      "name": "The Dashing Sea Train and the City of Water: Water Seven!",
+      "description": "The Going Merry barely avoids a Sea Train. The crew meets old Kokoro and her granddaughter Chimney, who give them a map to Water 7, and Luffy, Nami and Usopp get around on Yagara."
     },
     "230": {
-      "name": "Adventure in the City on the Water! Head to the Mammoth Shipbuilding Plant!"
+      "name": "Adventure in the City on the Water! Head to the Mammoth Shipbuilding Plant!",
+      "description": "Luffy, Nami and Usopp ride through Water 7's canals and learn that Galley-La's shipwrights beat up some pirates. Chopper loses Robin, and strangers threaten Zoro on the ship."
     },
     "231": {
-      "name": "The Franky Family and Iceburg!"
+      "name": "The Franky Family and Iceburg!",
+      "description": "Zoro's attackers turn out to be the Franky Family, who are no match for him. Luffy trades the gold for cash and meets Galley-La foreman Kaku, and while he talks with Iceburg, the Franky Family steals two cases."
     },
     "232": {
-      "name": "Galley-La Company! A Grand Sight: Dock #1!"
+      "name": "Galley-La Company! A Grand Sight: Dock #1!",
+      "description": "Paulie debuts while running from debt collectors. Kalifa shows the trio around Dock 1, and the Franky Family mugs Usopp for the money. Kaku returns from the Going Merry: its keel is beyond repair."
     },
     "233": {
-      "name": "Pirate Abduction Incident! A Pirate Ship That Can Only Await Her End!"
+      "name": "Pirate Abduction Incident! A Pirate Ship That Can Only Await Her End!",
+      "description": "Luffy refuses to believe the Going Merry can't be fixed, then they find Usopp missing and the returned cases empty. Nami finds Usopp badly hurt, but he heads to the Franky House alone."
     },
     "234": {
-      "name": "Rescuing Our Friend! Raid on the Franky House!"
+      "name": "Rescuing Our Friend! Raid on the Franky House!",
+      "description": "Luffy, Sanji, Zoro and Chopper follow Usopp's trail of blood to the Franky House and tear through the gang, but Franky has already left with the money. Luffy decides to say goodbye to the Merry."
     },
     "235": {
-      "name": "Big Fight Under the Moon! The Pirate Flag Flutters With Sorrow!"
+      "name": "Big Fight Under the Moon! The Pirate Flag Flutters With Sorrow!",
+      "description": "Luffy finally tells Usopp the Going Merry can't be repaired and that he'll get a new ship. Usopp sees it as betraying the ship, quits the crew and challenges Luffy to a duel for the Merry."
     },
     "236": {
-      "name": "Luffy vs. Usopp! Collision of Two Men's Pride!"
+      "name": "Luffy vs. Usopp! Collision of Two Men's Pride!",
+      "description": "Though hurt, Usopp fights harder than ever, while Luffy remembers their time as friends on the same ship. In the end Luffy beats him, and the crew leaves Usopp and the ship behind."
     },
     "237": {
-      "name": "Severe Shock Hits the City of Water! Iceburg Targeted!"
+      "name": "Severe Shock Hits the City of Water! Iceburg Targeted!",
+      "description": "At their hotel, Nami brings urgent news: Iceburg has been shot. Sanji and Chopper learn that the Aqua Laguna is coming. Luffy and Nami go to check on Iceburg, and Franky shows up for revenge."
     },
     "238": {
-      "name": "Gum-Gum Human vs. Fire-Breathing Cyborg!"
+      "name": "Gum-Gum Human vs. Fire-Breathing Cyborg!",
+      "description": "Luffy fights Franky outside the hospital. Inside, Iceburg wakes and recalls seeing Robin and a tall man before he was shot. Galley-La breaks up the fight and accuses the Straw Hats of the crime."
     },
     "239": {
-      "name": "The Straw Hat Pirates Are the Culprits? The Protectors of the City of Water!"
+      "name": "The Straw Hat Pirates Are the Culprits? The Protectors of the City of Water!",
+      "description": "Galley-La turns on Luffy, saying Robin and a masked man attacked Iceburg. Sanji and Chopper rush to warn Usopp about the Aqua Laguna, and Luffy causes chaos to reach Iceburg, who wants to see Robin once more."
     },
     "240": {
-      "name": "Eternal Farewell? Nico Robin: The Woman Who Draws Darkness!"
+      "name": "Eternal Farewell? Nico Robin: The Woman Who Draws Darkness!",
+      "description": "In a bar, Franky and Kokoro discuss who shot Iceburg, while Robin meets someone from CP9. Sanji and Chopper find her, and she confirms their fears: she did it, and she's leaving the crew."
     },
     "241": {
-      "name": "Capture Robin! The Determination of the Straw Hats!"
+      "name": "Capture Robin! The Determination of the Straw Hats!",
+      "description": "Chopper returns without Sanji and tells the others what happened, and Luffy decides they must catch Robin to learn the truth. Usopp patches the Merry against the Aqua Laguna, while Franky plans to grab him to lure Luffy out."
     },
     "242": {
-      "name": "Cannon Fire Is the Signal! CP9 Goes Into Action!"
+      "name": "Cannon Fire Is the Signal! CP9 Goes Into Action!",
+      "description": "The crew rushes to Galley-La as Robin and CP9 raid it. They tell Iceburg they framed the pirates on purpose; their real target is a set of blueprints. Luffy gets stuck in a building, apart from the others."
     },
     "243": {
-      "name": "CP9 Takes Off Their Masks! Their Shocking True Faces!"
+      "name": "CP9 Takes Off Their Masks! Their Shocking True Faces!",
+      "description": "CP9 unmask: Lucci, Kaku and others close to Iceburg. The Government knows Robin can read Poneglyphs and believes Iceburg holds the blueprints to Pluton, an Ancient Weapon. Paulie tells CP9 his blueprints are fake."
     },
     "244": {
-      "name": "Secret Bond! Iceburg and Franky!"
+      "name": "Secret Bond! Iceburg and Franky!",
+      "description": "Lucci lays out his theory while Kaku checks Iceburg's pulse for lies: his old friend Cutty Flam is Franky, who holds the real blueprints. The Straw Hats and Paulie burst into the room."
     },
     "245": {
-      "name": "Come Back, Robin! Showdown With CP9!"
+      "name": "Come Back, Robin! Showdown With CP9!",
+      "description": "Luffy and the others beg Robin to come back, but she refuses: she can't fulfill her \"wish\" if she stays. CP9 holds them back as Robin leaves, and Lucci reveals his \"transformation.\""
     },
     "246": {
-      "name": "The Straw Hat Pirates Annihilated? The Menace of the Leopard Model!"
+      "name": "The Straw Hat Pirates Annihilated? The Menace of the Leopard Model!",
+      "description": "Lucci's Zoan fruit turns him into a leopard, and he quickly takes the crew down. CP9 leaves Paulie and Iceburg tied up in the burning building. In his hideout, Franky is moved by Usopp's story and tells him about Tom."
     },
     "247": {
-      "name": "The Man Who Is Loved Even by His Ship! Usopp's Tears!"
+      "name": "The Man Who Is Loved Even by His Ship! Usopp's Tears!",
+      "description": "Franky tries to make Usopp accept the state of the Going Merry. Usopp understands, but describes strange things that have happened with the ship lately. Meanwhile, Galley-La's foremen are on the move."
     },
     "248": {
-      "name": "Franky's Past! The Day the Sea Train First Ran"
+      "name": "Franky's Past! The Day the Sea Train First Ran",
+      "description": "The foremen find Franky's hidden room. A long flashback shows his past with Tom's Workers and how he and Iceburg helped build the Sea Train."
     },
     "249": {
-      "name": "Spandam's Scheme! The Day the Sea Train Shook"
+      "name": "Spandam's Scheme! The Day the Sea Train Shook",
+      "description": "Spandam of CP5 wants Tom found guilty so he can seize the blueprints. Battleships Franky built attack the town and Tom's shipyard, and Iceburg tells Franky he has to take responsibility."
     },
     "250": {
-      "name": "The End of the Legendary Man! The Day the Sea Train Cried!"
+      "name": "The End of the Legendary Man! The Day the Sea Train Cried!",
+      "description": "Tom punches Franky for the first time for disowning his ships, and takes the blame to spare his apprentices. Franky disfigures Spandam, tries to stop the train to Enies Lobby barehanded and gets run over."
     },
     "251": {
-      "name": "The Truth Behind Her Betrayal! Robin’s Sorrowful Decision!"
+      "name": "The Truth Behind Her Betrayal! Robin’s Sorrowful Decision!",
+      "description": "Chopper carries Paulie and Iceburg out of the burning building. Iceburg tells Nami that Robin gave herself up to the Government so the rest of the crew could leave safely. The foremen set the Going Merry adrift to sink."
     },
     "252": {
-      "name": "The Steam Whistle Forces Friends Apart! The Sea Train Starts To Run"
+      "name": "The Steam Whistle Forces Friends Apart! The Sea Train Starts To Run",
+      "description": "Paulie clears the Straw Hats' name before the mob and sends them with Chopper to find the rest. Nami races to the Sea Train station, where Sanji gets to the train ahead of her."
     },
     "253": {
-      "name": "Sanji Barges In! Sea Train Battle in the Storm!"
+      "name": "Sanji Barges In! Sea Train Battle in the Storm!",
+      "description": "Paulie saves Nami when the Aqua Laguna floods the station, and a letter tells her Sanji, Usopp and Franky are on the train. From high in the city, Nami spots Luffy stuck where the wave will strike first."
     },
     "254": {
-      "name": "Nami's Soul Cries Out! Straw Hat Luffy Makes a Comeback!"
+      "name": "Nami's Soul Cries Out! Straw Hat Luffy Makes a Comeback!",
+      "description": "Nami reaches Luffy and urges him to hurry before Robin gets to Enies Lobby. Chopper brings Zoro his sword to escape the chimney, and Paulie pulls them all clear of the giant wave."
     },
     "255": {
-      "name": "Another Sea Train? Rocketman Charges Forth!"
+      "name": "Another Sea Train? Rocketman Charges Forth!",
+      "description": "Sanji fights through another car and finds Usopp and Franky. Kokoro and Iceburg lend the Straw Hats the Rocketman, another Sea Train, and the Franky Family joins them to save their boss."
     },
     "256": {
-      "name": "Rescue Our Friends! A Bond Among Foes Sworn With Fists!"
+      "name": "Rescue Our Friends! A Bond Among Foes Sworn With Fists!",
+      "description": "The Rocketman reaches the sea and Luffy saves Chimney from being blown off. Iceburg recalls meeting Franky again, and the Straw Hats, the Franky Family and Galley-La join forces."
     },
     "257": {
-      "name": "Smash the Wave! Luffy and Zoro Use the Strongest Combo!"
+      "name": "Smash the Wave! Luffy and Zoro Use the Strongest Combo!",
+      "description": "Luffy and Zoro blast a hole through the tidal wave with a combined attack, and the Rocketman passes unharmed. Sanji updates the crew, and when he and Franky are spotted, a man named Sogeking comes to the rescue."
     },
     "258": {
-      "name": "A Mysterious Man Appears?! His Name Is Sniperking!"
+      "name": "A Mysterious Man Appears?! His Name Is Sniperking!",
+      "description": "Sogeking makes his grand entrance. Sanji and Franky see through the costume but play along, detach the last two cars and fight on. On the Rocketman, Nami shows off the weapon Usopp upgraded for her."
     },
     "259": {
-      "name": "Showdown Between Cooks! Sanji vs. Ramen Kenpo"
+      "name": "Showdown Between Cooks! Sanji vs. Ramen Kenpo",
+      "description": "Sanji stays to fight Wanze and his Ramen Kenpo while Franky and Usopp push ahead. Franky takes on Nero, CP9's \"Weasel,\" and Sogeking reaches Robin."
     },
     "260": {
-      "name": "Rooftop Duel! Franky vs. Nero"
+      "name": "Rooftop Duel! Franky vs. Nero",
+      "description": "Nero learns Franky's weak spot is his back, so Franky lies flat, then rises in his Centaur form. Sogeking tells Robin the crew knows why she left, and Zoro slices through the discarded cars in the Rocketman's path."
     },
     "261": {
-      "name": "Clash! Demon-Slasher Zoro vs. Ship-Slasher T-Bone!"
+      "name": "Clash! Demon-Slasher Zoro vs. Ship-Slasher T-Bone!",
+      "description": "Zoro beats \"Ship Cutter\" T-Bone in a short fight and rejoins the Rocketman. On the Puffing Tom, Sanji defeats Wanze and Franky finishes off Nero, and both stand ready to face the rest of CP9."
     },
     "262": {
-      "name": "Scramble Over Robin! A Cunning Plan by Sniperking!!"
+      "name": "Scramble Over Robin! A Cunning Plan by Sniperking!!",
+      "description": "Sogeking reveals himself, joins Sanji and Franky before CP9 and, behind a smokescreen, they flee with Robin in a detached car. Blueno pulls it back, and Franky ends up on the enemy's car."
     },
     "263": {
-      "name": "The Judicial Island! Full View of Enies Lobby!"
+      "name": "The Judicial Island! Full View of Enies Lobby!",
+      "description": "Robin willingly follows Blueno, and part of her past with the Buster Call comes out. Yokozuna the frog knocks the Rocketman off the rails but then joins them. CP9, Franky and Robin reach Enies Lobby."
     }
   },
   "events": {

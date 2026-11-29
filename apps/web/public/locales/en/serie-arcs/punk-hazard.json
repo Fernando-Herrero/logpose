@@ -1,145 +1,192 @@
 {
   "episodes": {
     "579": {
-      "name": "Landing! The Burning Island, Punk Hazard"
+      "name": "Landing! The Burning Island, Punk Hazard",
+      "description": "A distress call leads Luffy, Zoro, Robin and Usopp to a volcanic island the Log Pose doesn't show. Everything is burning and they run into a dragon, while Smoker sets course for Punk Hazard."
     },
     "580": {
-      "name": "A Scorching Battle! Luffy vs. the Giant Dragon!"
+      "name": "A Scorching Battle! Luffy vs. the Giant Dragon!",
+      "description": "The dragon talks and breathes fire. Luffy brings it down and Zoro cuts off its head, and a pair of legs turns up on its back. Meanwhile, men in hazmat suits abduct Nami, Chopper, Franky and Sanji."
     },
     "581": {
-      "name": "The Crew is Confused! The Shocking Beheaded Samurai Appears!"
+      "name": "The Crew is Confused! The Shocking Beheaded Samurai Appears!",
+      "description": "The legs pulled from the dragon run off looking for a Warlord. Locked in a cell, Nami and the others find the living head of a samurai who was cut to pieces by one."
     },
     "582": {
-      "name": "Shock! The Secret of the Island is Finally Revealed"
+      "name": "Shock! The Secret of the Island is Finally Revealed",
+      "description": "The samurai hates pirates and is looking for his son. Franky blasts a hole in the wall and they escape into a room full of giant children, while Luffy and Robin fight some centaurs."
     },
     "583": {
-      "name": "Save the Children! The Crew Starts to Fight"
+      "name": "Save the Children! The Crew Starts to Fight",
+      "description": "The giant children play with Chopper and Franky, and Nami decides to stay and save them. Usopp builds a boat to cross to the frozen side of the island, and the samurai's torso attacks Brook."
     },
     "584": {
-      "name": "A Duel of Swordplay - Brook vs. the Mysterious Samurai Torso"
+      "name": "A Duel of Swordplay - Brook vs. the Mysterious Samurai Torso",
+      "description": "Brownbeard and his centaurs attack Luffy's group at the lake. Brook fights the samurai's sword-wielding torso, and Smoker's G-5 reaches the laboratory door, where Trafalgar Law appears."
     },
     "585": {
-      "name": "Shichibukai! Trafalgar Law"
+      "name": "Shichibukai! Trafalgar Law",
+      "description": "Nami and Chopper find a room with frozen people. Law, now a Warlord, lifts a Marine warship with his Room so G-5 can't leave, and he and Smoker get ready to fight."
     },
     "586": {
-      "name": "A Big Pinch - Luffy Sinks into the Cold Lake"
+      "name": "A Big Pinch - Luffy Sinks into the Cold Lake",
+      "description": "Brownbeard capsizes Luffy's boat and Brook saves them. Law swaps the hearts of Nami, Chopper, Franky and Sanji, who switch bodies, then wrecks G-5's ship and slices Tashigi in two."
     },
     "587": {
-      "name": "Clash! Law vs. Vice Admiral Smoker"
+      "name": "Clash! Law vs. Vice Admiral Smoker",
+      "description": "Smoker saves Tashigi and takes on Law. Luffy's group heads to the building riding the defeated Brownbeard, and Law beats Smoker by taking his heart."
     },
     "588": {
-      "name": "Reunion after Two Years! Luffy and Law"
+      "name": "Reunion after Two Years! Luffy and Law",
+      "description": "Luffy thanks Law for saving him at Marineford. Law swaps Tashigi's and Smoker's hearts, the samurai gets his legs back and reveals Law cut him up, and Law meets with Caesar Clown."
     },
     "589": {
-      "name": "Worst of the World - The Scary Scientist Caesar"
+      "name": "Worst of the World - The Scary Scientist Caesar",
+      "description": "G-5 suspects Caesar Clown is behind what's happening on the island and the missing children. Brownbeard says Caesar saved him, and Caesar kills a patient with gas, aiming to surpass Vegapunk."
     },
     "590": {
-      "name": "History's Strongest Collaboration vs. Glutton of the Sea"
+      "name": "History's Strongest Collaboration vs. Glutton of the Sea",
+      "description": "Crossover special with Toriko and Dragon Ball Z: Luffy, Toriko and Goku compete in a tournament for the world's finest meat, which turns out to be bait to lure an energy-draining Akami."
     },
     "591": {
-      "name": "Chopper Enraged - Master's Inhumane Experiments"
+      "name": "Chopper Enraged - Master's Inhumane Experiments",
+      "description": "Chopper discovers the children have been given a highly addictive drug and are in withdrawal. They attack the crew and Usopp puts them to sleep, while the Yeti Cool Brothers knock out Zoro, Sanji and Brook."
     },
     "592": {
-      "name": "To Annihilate the Crew! Legendary Assassins Attack!"
+      "name": "To Annihilate the Crew! Legendary Assassins Attack!",
+      "description": "Monet warns Caesar that Law has ties to Luffy. The Yeti Cool Brothers raid the cave, shoot Brownbeard and carry off Nami in Franky's body; Luffy fails to stop them."
     },
     "593": {
-      "name": "Save Nami! Luffy's Fight on the Snow Mountains"
+      "name": "Save Nami! Luffy's Fight on the Snow Mountains",
+      "description": "Luffy and Franky, in Chopper's body, chase the Yeti Cool Brothers to save Nami. Law shows up, defeats them and proposes an alliance to Luffy to take down one of the Four Emperors."
     },
     "594": {
-      "name": "Formed! The Luffy-Law Pirate Alliance!"
+      "name": "Formed! The Luffy-Law Pirate Alliance!",
+      "description": "Luffy accepts the alliance; Robin approves but warns of possible betrayal. The plan is to capture Caesar, who has the Gas-Gas Fruit and can only be beaten with Haki, and Smiley, a slime that leaks poison gas, appears."
     },
     "595": {
-      "name": "Capture Master - The Pirate Alliance's Operation Begins!"
+      "name": "Capture Master - The Pirate Alliance's Operation Begins!",
+      "description": "Zoro, Sanji and Brook recall being knocked out with a gas that makes people drunk, and find the samurai's head and legs frozen. Luffy, Franky and Robin suddenly turn up outside the laboratory."
     },
     "596": {
-      "name": "On the Verge of Annihilation - A Deadly Monster Comes Flying In"
+      "name": "On the Verge of Annihilation - A Deadly Monster Comes Flying In",
+      "description": "Luffy declares he will capture Caesar, Law takes on Monet and Chopper looks for an antidote for the children. Smiley reaches the snowy side of the island and Luffy grabs Caesar."
     },
     "597": {
-      "name": "An Intense Battle - Caesar Exercises His True Ability!"
+      "name": "An Intense Battle - Caesar Exercises His True Ability!",
+      "description": "Luffy turns out to be immune to Caesar's poison, but Caesar knocks him out with an unknown power, along with Robin, Franky, Tashigi and Smoker. A mysterious man confronts Law and brings him to his knees in pain."
     },
     "598": {
-      "name": "The Samurai Who Cuts Fire! Foxfire Kin'emon!"
+      "name": "The Samurai Who Cuts Fire! Foxfire Kin'emon!",
+      "description": "Vergo crushes Law's heart and beats him with a Haki-infused bamboo stick. Sanji rescues the samurai's torso from the lake, and the samurai introduces himself as Kin'emon, cuts fire and sets off to find his son Momonosuke."
     },
     "599": {
-      "name": "Shock! The Identity of the Mysterious Man Vergo!"
+      "name": "Shock! The Identity of the Mysterious Man Vergo!",
+      "description": "Vergo beats up Law. Caesar takes the children from Usopp and Nami, Smiley chases Zoro's group, and it's revealed that Vergo works for Joker, who is Doflamingo."
     },
     "600": {
-      "name": "Protect the Children! Master's Evil Hands Close in"
+      "name": "Protect the Children! Master's Evil Hands Close in",
+      "description": "Caesar suffocates Usopp, Nami and Brownbeard, who was demanding his crew back, and takes the children. He then sets up a broadcast of his weapon of mass destruction for the brokers, Kid among them."
     },
     "601": {
-      "name": "Shaking Up the New World - Caesar's Nightmarish Experiment"
+      "name": "Shaking Up the New World - Caesar's Nightmarish Experiment",
+      "description": "Mocha starts seeing Caesar's men as monsters. Caesar shows that Vergo has Law's heart, and on the broadcast Smiley swallows a giant candy that will turn it into Shinokuni."
     },
     "602": {
-      "name": "History's Worst Weapon of Mass Destruction! Shinokuni"
+      "name": "History's Worst Weapon of Mass Destruction! Shinokuni",
+      "description": "Smiley dies and becomes Shinokuni, a gas that petrifies anyone who breathes it and spreads across the island. A nearby apple turns into a Devil Fruit, and Law tells Luffy the plan is still on."
     },
     "603": {
-      "name": "The Counterattack Begins! Luffy and Law's Great Escape"
+      "name": "The Counterattack Begins! Luffy and Law's Great Escape",
+      "description": "Kid allies with Apoo and Hawkins. Law breaks free, having swapped the seastone cuffs for fakes, and frees the others; Zoro and Kin'emon cut the gate open so everyone can get in."
     },
     "604": {
-      "name": "Get to Building R! The Pirate Alliance's Great Advance!"
+      "name": "Get to Building R! The Pirate Alliance's Great Advance!",
+      "description": "G-5 seals the hole letting the gas in. Law explains that the only safe way out is passage R-66 in Building R, Smoker goes after Vergo and Luffy heads off after Caesar again."
     },
     "605": {
-      "name": "Tashigi's Tears - G-5's Desperate Breakthrough Plan"
+      "name": "Tashigi's Tears - G-5's Desperate Breakthrough Plan",
+      "description": "Caesar closes the passage between buildings A and B and lets the Shinokuni in. Most make it through the gate, but a few Marines stay behind so Tashigi can cross and are petrified."
     },
     "606": {
-      "name": "The Treacherous Vice Admiral! 'Demon Bamboo' Vergo"
+      "name": "The Treacherous Vice Admiral! 'Demon Bamboo' Vergo",
+      "description": "Vergo, G-5's Vice Admiral, attacks his own men and strikes down Tashigi, and Sanji comes to her rescue. Chopper finds Mocha and asks for her help to stop the children eating more candy."
     },
     "607": {
-      "name": "Heated Fierce Battle - Luffy vs. Caesar"
+      "name": "Heated Fierce Battle - Luffy vs. Caesar",
+      "description": "Luffy reaches Caesar and punches him. Caesar tries to drain his oxygen, but Luffy holds on with Gear Second and Haki. Sanji and Vergo flee the gas, and Monet joins the fight to cover Caesar."
     },
     "608": {
-      "name": "The Mastermind in the Shadows! Doflamingo Moves!"
+      "name": "The Mastermind in the Shadows! Doflamingo Moves!",
+      "description": "Law enters the SAD Room. Vergo talks with Doflamingo about Law, Monet shows Luffy her power, and Kin'emon and Brook cut down the small dragon, which turns out to be Momonosuke."
     },
     "609": {
-      "name": "Luffy's Freezing to Death!? The Terrifying Snow Woman, Monet!"
+      "name": "Luffy's Freezing to Death!? The Terrifying Snow Woman, Monet!",
+      "description": "Chopper can't hold back the children without hurting them. Monet nearly freezes Luffy, who falls into the garbage room, and Vergo is about to kill Law when Smoker shows up."
     },
     "610": {
-      "name": "Clashing Fists! The Battle of Two Vice Admirals"
+      "name": "Clashing Fists! The Battle of Two Vice Admirals",
+      "description": "Smoker and Vergo fight in the SAD Room. Caesar claims the explosion four years ago was Vegapunk's doing, though it was really him, and Luffy meets a small dragon that can talk."
     },
     "611": {
-      "name": "A Small Dragon! Momonosuke Appears"
+      "name": "A Small Dragon! Momonosuke Appears",
+      "description": "Momonosuke refused Caesar's candy and, starving, ate a Devil Fruit that turned him into a dragon. Usopp, Brook and Kin'emon look for seastone cuffs, and Zoro protects his crewmates from Monet."
     },
     "612": {
-      "name": "A Deadly Fight in a Blizzard -  The Straw Hats vs. the Snow Woman"
+      "name": "A Deadly Fight in a Blizzard - The Straw Hats vs. the Snow Woman",
+      "description": "We learn how Mocha and Sind reached Punk Hazard and Caesar took them in. Mocha runs off with the candy, Zoro protects Nami, Chopper and Robin from Monet, and Tashigi stays to fight beside him."
     },
     "613": {
-      "name": "Secret Technique Blasts! Zoro's Strongest One-Sword Style!"
+      "name": "Secret Technique Blasts! Zoro's Strongest One-Sword Style!",
+      "description": "Luffy climbs up the garbage chute carrying Momonosuke. Monet nearly breaks Tashigi's shoulder, Zoro splits her in half with a one-sword technique and Tashigi finishes her off."
     },
     "614": {
-      "name": "I'll Protect My Friends! Mocha's Desperate Escape"
+      "name": "I'll Protect My Friends! Mocha's Desperate Escape",
+      "description": "Mocha runs off with the candy, ready to eat it herself so the other children won't. Zoro and Tashigi escape the gas, and Luffy and Momonosuke get out of the chute and demand to know where Caesar is."
     },
     "615": {
-      "name": "Brownbeard in Grief! Luffy's Furious Blow"
+      "name": "Brownbeard in Grief! Luffy's Furious Blow",
+      "description": "Caesar tells Brownbeard his whole crew died from the gas and orders his men to shoot him. Luffy arrives and hits him, and Caesar reveals that Doflamingo produces SMILE, artificial fruits for Kaido's army."
     },
     "616": {
-      "name": "Shocking Conclusion! Smoker vs. Vergo!"
+      "name": "Shocking Conclusion! Smoker vs. Vergo!",
+      "description": "Vergo defeats Smoker, but before falling Smoker returns Law's heart. Law slices Vergo in half along with the SAD Room and part of the island, and warns Doflamingo that a new era is coming."
     },
     "617": {
-      "name": "Caesar's Defeat! The Strongest Grizzly Magnum"
+      "name": "Caesar's Defeat! The Strongest Grizzly Magnum",
+      "description": "The crew convinces the children to keep running. Caesar fuses with the gas, swallows his men and becomes huge, but Luffy defeats him with Grizzly Magnum and sends him flying."
     },
     "618": {
-      "name": "Raid! The Assassins from Dressrosa"
+      "name": "Raid! The Assassins from Dressrosa",
+      "description": "Caesar is sent flying out of the facility. Everyone reaches Building R-66 to leave, while Baby 5 and Buffalo of the Donquixote Pirates try to rescue him and Franky spots them from the SAD tanker."
     },
     "619": {
-      "name": "Running Wild! Invincible General Franky"
+      "name": "Running Wild! Invincible General Franky",
+      "description": "Franky takes on Baby 5 and Buffalo. Everyone regroups in Building R, Momonosuke sees his father petrified, and Doflamingo asks Monet, still alive, to blow up the island."
     },
     "620": {
-      "name": "A Critical Situation! Punk Hazard Explodes"
+      "name": "A Critical Situation! Punk Hazard Explodes",
+      "description": "Caesar stabs the heart he thinks is Smoker's, but it was Monet's, since Law had swapped them, and she collapses before triggering the self-destruct. Doflamingo decides to fly to Punk Hazard himself."
     },
     "621": {
-      "name": "Capture Caesar - General Cannon Blasts"
+      "name": "Capture Caesar - General Cannon Blasts",
+      "description": "Franky knocks down Baby 5 and Buffalo with his General Cannon, but they flee with Caesar. Usopp and Nami stop them and capture Caesar, while Doflamingo flies toward the island and a man on a penguin looks for the way."
     },
     "622": {
-      "name": "A Touching Reunion! Momonosuke and Kin'emon"
+      "name": "A Touching Reunion! Momonosuke and Kin'emon",
+      "description": "Kin'emon was alive, Law removes the drug from the children and Tashigi takes charge of them. Everyone eats together, and Law reveals his goal is to defeat Kaido; Luffy wants to beat all Four Emperors."
     },
     "623": {
-      "name": "It's Time to Say Goodbye - Leaving Punk Hazard!"
+      "name": "It's Time to Say Goodbye - Leaving Punk Hazard!",
+      "description": "Law puts their chances of defeating Kaido at 30%. The Straw Hats part ways with G-5 and the children, and over Den Den Mushi Law demands that Doflamingo quit the Warlords in exchange for Caesar."
     },
     "624": {
-      "name": "The G-5 Wiped Out! Doflamingo's Sudden Attack!"
+      "name": "The G-5 Wiped Out! Doflamingo's Sudden Attack!",
+      "description": "The Straw Hats, Kin'emon, Momonosuke and Law set course for Dressrosa. On Punk Hazard, Doflamingo attacks G-5 and badly wounds Smoker, and a mysterious man appears."
     },
     "625": {
-      "name": "Intense! Aokiji vs. Doflamingo"
+      "name": "Intense! Aokiji vs. Doflamingo",
+      "description": "Kuzan freezes Doflamingo to stop him from killing Smoker, and Doflamingo leaves without a fight. On the Sunny, Kin'emon accuses Zoro of defiling Ryuma's grave to take Shusui."
     }
   },
   "events": {

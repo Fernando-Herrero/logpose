@@ -21,8 +21,14 @@
     {
       "number": 626,
       "title": {
+        "es": "¡Caesar desaparece! La alianza pirata sale al ataque",
         "en": "Caesar Goes Missing! The Pirate Alliance Makes a Sortie",
         "ja": "消えたシーザー！海賊同盟出撃"
+      },
+      "summary": {
+        "es": "Lejos ya de Punk Hazard, los Sombrero de Paja temen la vuelta de Doflamingo, pero Caesar desaparece y les espera otro enemigo cuyo poder podría acabar con ellos.",
+        "en": "With Punk Hazard far behind, the Straw Hats fear Doflamingo's return, but Caesar goes missing and another foe lies in wait whose powers could be their downfall.",
+        "ja": "パンクハザードを離れた一味からシーザーが消える。待ち受けるのは恐るべき能力の敵だった。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -50,8 +56,14 @@
     {
       "number": 627,
       "title": {
+        "es": "¿¡Luffy muere en el mar!? La alianza pirata se rompe",
         "en": "Luffy Dies at Sea!? The Pirate Alliance Comes Apart",
         "ja": "ルフィ海に死す!? 海賊同盟崩壊"
+      },
+      "summary": {
+        "es": "Breed quiere convertir a todos los humanos en animales con frutas artificiales. Obliga a Luffy y a Law a pelear entre ellos, y al final un dugongo luchador los tira por la borda.",
+        "en": "Breed wants to turn every human into an animal with artificial fruits. He forces Luffy and Law to fight each other, and in the end a kung-fu dugong knocks them overboard.",
+        "ja": "ブリードは人間を動物に変えようとする。ルフィとローを戦わせ、クンフージュゴンが二人を海へ落とす。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -68,8 +80,14 @@
     {
       "number": 628,
       "title": {
+        "es": "¡Un gran giro! ¡Estalla el puño de hierro furioso de Luffy!",
         "en": "A Major Turnaround! Luffy's Angry Iron Fist Strikes",
         "ja": "大逆転！炸裂ルフィ怒りの鉄拳"
+      },
+      "summary": {
+        "es": "Law descubre que la fruta de Breed solo funciona si la víctima oye su voz. Breed se usa el poder a sí mismo, pero pierde el control de los animales, y Luffy y el dugongo lo tumban. Doflamingo deja los Señores de la Guerra.",
+        "en": "Law figures out that Breed's fruit only works if the victim hears his voice. Breed uses his power on himself but loses control of the animals, and Luffy and the dugong knock him out. Doflamingo quits the Warlords.",
+        "ja": "ブリードの能力は声を聞かせる必要があった。ルフィとジュゴンが彼を倒し、ドフラミンゴ七武海脱退の報が届く。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -136,6 +154,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Caesar_Retrieval_Arc",
       "field": "arc"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_626",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

@@ -1,16 +1,20 @@
 {
   "episodes": {
     "575": {
-      "name": "Z's Ambition Arc - The Little Giant Lily!"
+      "name": "Arco de la ambición de Z: ¡Lily, la pequeña gigante!",
+      "description": "En un mar del Nuevo Mundo lleno de espejismos y con un clima disparatado, la comida del Sunny empieza a desaparecer delante de sus narices, y Luffy se empeña en pillar al ladrón."
     },
     "576": {
-      "name": "Z's Ambition Arc - The Mysterious Strongest Army Appears!"
+      "name": "Arco de la ambición de Z: ¡Aparece un misterioso ejército, el más fuerte!",
+      "description": "Nami traza un plan para rescatar a Panz Fry, el padre de Lily. Lo consiguen, pero el vicealmirante Momonga ataca a Luffy y Shuzo, antiguo marine, se mete en la pelea y tira a Luffy al mar."
     },
     "577": {
-      "name": "Z's Ambition Arc - A Desperate Big Escape Strategy!"
+      "name": "Arco de la ambición de Z: ¡Un desesperado plan de gran fuga!",
+      "description": "Luffy y Zoro se enfrentan a Shuzo y Momonga, y la tripulación escapa con un Coup de Burst. Shuzo derrota a Momonga y prepara a sus propios hombres como torpedos contra la isla."
     },
     "578": {
-      "name": "Z's Ambition Arc - Luffy vs. Shuzo!"
+      "name": "Arco de la ambición de Z: ¡Luffy vs. Shuzo!",
+      "description": "Lily se mete dentro de Luffy y lo convierte en gigante con su poder, y juntos derrotan a Shuzo y su alpaca. Lo celebran con la comida de Panz Fry, mientras Z se prepara para atacar el Nuevo Mundo."
     }
   },
   "events": {

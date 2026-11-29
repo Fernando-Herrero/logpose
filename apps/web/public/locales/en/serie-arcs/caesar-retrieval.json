@@ -1,13 +1,16 @@
 {
   "episodes": {
     "626": {
-      "name": "Caesar Goes Missing! The Pirate Alliance Makes a Sortie"
+      "name": "Caesar Goes Missing! The Pirate Alliance Makes a Sortie",
+      "description": "With Punk Hazard far behind, the Straw Hats fear Doflamingo's return, but Caesar goes missing and another foe lies in wait whose powers could be their downfall."
     },
     "627": {
-      "name": "Luffy Dies at Sea!? The Pirate Alliance Comes Apart"
+      "name": "Luffy Dies at Sea!? The Pirate Alliance Comes Apart",
+      "description": "Breed wants to turn every human into an animal with artificial fruits. He forces Luffy and Law to fight each other, and in the end a kung-fu dugong knocks them overboard."
     },
     "628": {
-      "name": "A Major Turnaround! Luffy's Angry Iron Fist Strikes"
+      "name": "A Major Turnaround! Luffy's Angry Iron Fist Strikes",
+      "description": "Law figures out that Breed's fruit only works if the victim hears his voice. Breed uses his power on himself but loses control of the animals, and Luffy and the dugong knock him out. Doflamingo quits the Warlords."
     }
   },
   "events": {

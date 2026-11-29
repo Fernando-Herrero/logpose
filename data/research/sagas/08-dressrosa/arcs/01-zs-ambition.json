@@ -22,9 +22,15 @@
     {
       "number": 575,
       "title": {
+        "es": "Arco de la ambición de Z: ¡Lily, la pequeña gigante!",
         "en": "Z's Ambition Arc - The Little Giant Lily!",
         "ja": "Zの野望編 小さな巨人リリー！",
         "enOfficial": "Z's Ambition! Lily the Little Giant!"
+      },
+      "summary": {
+        "es": "En un mar del Nuevo Mundo lleno de espejismos y con un clima disparatado, la comida del Sunny empieza a desaparecer delante de sus narices, y Luffy se empeña en pillar al ladrón.",
+        "en": "In a New World sea full of mirages and wild weather, the Sunny's food starts vanishing right under their noses, and Luffy is determined to catch the thief.",
+        "ja": "蜃気楼と異常気象の海で、サニー号の食料が次々と消える。ルフィは犯人を捕まえようとする。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -47,9 +53,15 @@
     {
       "number": 576,
       "title": {
+        "es": "Arco de la ambición de Z: ¡Aparece un misterioso ejército, el más fuerte!",
         "en": "Z's Ambition Arc - The Mysterious Strongest Army Appears!",
         "ja": "Zの野望編 謎の最強軍団登場！",
         "enOfficial": "Z's Ambition! A Dark and Powerful Army!"
+      },
+      "summary": {
+        "es": "Nami traza un plan para rescatar a Panz Fry, el padre de Lily. Lo consiguen, pero el vicealmirante Momonga ataca a Luffy y Shuzo, antiguo marine, se mete en la pelea y tira a Luffy al mar.",
+        "en": "Nami draws up a plan to rescue Panz Fry, Lily's father. They succeed, but Vice Admiral Momonga attacks Luffy, and Shuzo, a former Marine, joins the fight and kicks Luffy into the sea.",
+        "ja": "リリーの父パンズ・フライを救出するが、モモンガ中将と元海兵シューゾが襲いかかる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -72,9 +84,15 @@
     {
       "number": 577,
       "title": {
+        "es": "Arco de la ambición de Z: ¡Un desesperado plan de gran fuga!",
         "en": "Z's Ambition Arc - A Desperate Big Escape Strategy!",
         "ja": "Zの野望編 決死の大脱出作戦！",
         "enOfficial": "Z's Ambition! A Great and Desperate Escape Plan!"
+      },
+      "summary": {
+        "es": "Luffy y Zoro se enfrentan a Shuzo y Momonga, y la tripulación escapa con un Coup de Burst. Shuzo derrota a Momonga y prepara a sus propios hombres como torpedos contra la isla.",
+        "en": "Luffy and Zoro take on Shuzo and Momonga, and the crew escapes with a Coup de Burst. Shuzo defeats Momonga and gets ready to fire his own men as torpedoes at the island.",
+        "ja": "クー・ド・バーストで脱出する一味。モモンガを倒したシューゾは部下を魚雷にして島を狙う。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -97,9 +115,15 @@
     {
       "number": 578,
       "title": {
+        "es": "Arco de la ambición de Z: ¡Luffy vs. Shuzo!",
         "en": "Z's Ambition Arc - Luffy vs. Shuzo!",
         "ja": "Zの野望編 ルフィVSシューゾ！",
         "enOfficial": "Z's Ambition! Luffy vs. Shuzo!"
+      },
+      "summary": {
+        "es": "Lily se mete dentro de Luffy y lo convierte en gigante con su poder, y juntos derrotan a Shuzo y su alpaca. Lo celebran con la comida de Panz Fry, mientras Z se prepara para atacar el Nuevo Mundo.",
+        "en": "Lily gets inside Luffy and turns him into a giant with her power, and together they defeat Shuzo and his alpaca. They celebrate with Panz Fry's food, while Z prepares to strike the New World.",
+        "ja": "リリーの力で巨大化したルフィがシューゾを倒す。パンズ・フライの料理を味わい、ゼットは動き出す。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -158,6 +182,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Z%27s_Ambition_Arc",
       "field": "arc"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_575",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

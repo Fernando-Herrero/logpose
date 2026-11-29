@@ -1,13 +1,16 @@
 {
   "episodes": {
     "626": {
-      "name": "Caesar Goes Missing! The Pirate Alliance Makes a Sortie"
+      "name": "¡Caesar desaparece! La alianza pirata sale al ataque",
+      "description": "Lejos ya de Punk Hazard, los Sombrero de Paja temen la vuelta de Doflamingo, pero Caesar desaparece y les espera otro enemigo cuyo poder podría acabar con ellos."
     },
     "627": {
-      "name": "Luffy Dies at Sea!? The Pirate Alliance Comes Apart"
+      "name": "¿¡Luffy muere en el mar!? La alianza pirata se rompe",
+      "description": "Breed quiere convertir a todos los humanos en animales con frutas artificiales. Obliga a Luffy y a Law a pelear entre ellos, y al final un dugongo luchador los tira por la borda."
     },
     "628": {
-      "name": "A Major Turnaround! Luffy's Angry Iron Fist Strikes"
+      "name": "¡Un gran giro! ¡Estalla el puño de hierro furioso de Luffy!",
+      "description": "Law descubre que la fruta de Breed solo funciona si la víctima oye su voz. Breed se usa el poder a sí mismo, pero pierde el control de los animales, y Luffy y el dugongo lo tumban. Doflamingo deja los Señores de la Guerra."
     }
   },
   "events": {

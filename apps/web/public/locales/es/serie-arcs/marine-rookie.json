@@ -1,13 +1,16 @@
 {
   "episodes": {
     "780": {
-      "name": "A Hungry Front - Luffy and the Marine Rookies!"
+      "name": "¡Frente del hambre! ¡Luffy y los novatos de la Marina!",
+      "description": "Hambrientos, Luffy, Nami, Chopper y Carrot se disfrazan de marines y entran en una base para comer. Allí llega el capitán Grount, que se reencuentra con Bonham y Zappa. Los descubren y Grount quiere pelear."
     },
     "781": {
-      "name": "The Persistent Trio — The Great Pursuit for the Straw Hats!"
+      "name": "¡El trío implacable! ¡Gran persecución de los Sombrero de Paja!",
+      "description": "Grount, Bonham y Zappa persiguen a Luffy, Carrot, Nami y Chopper hasta el almacén de comida. El grupo los supera y corre a la costa, pero allí los espera el vicealmirante Prodi."
     },
     "782": {
-      "name": "Fist of the Devil — Showdown! Luffy vs. Grount"
+      "name": "El puño del diablo: ¡duelo final! ¡Luffy vs. Grount!",
+      "description": "Luffy derrota a Prodi, Bonham y Zappa. Grount libera su enorme brazo de gorila y lucha con todo, pero Luffy acaba venciéndolo. Ya en el Sunny, el grupo se come en diez minutos la comida del cuartel."
     }
   },
   "events": {

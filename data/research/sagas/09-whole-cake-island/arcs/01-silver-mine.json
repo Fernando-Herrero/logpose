@@ -21,8 +21,14 @@
     {
       "number": 747,
       "title": {
+        "es": "¡La fortaleza de plata! La gran aventura de Luffy y Bartolomeo",
         "en": "The Silver Fortress — The Great Adventures of Luffy and Bart",
         "ja": "銀の要塞 ルフィとバルト大冒険"
+      },
+      "summary": {
+        "es": "Desire y los Piratas Sweet capturan a Luffy y Bartolomeo y los llevan a Silver Mine. Bill encierra a Luffy en una bola de plata, pero Bartolomeo lo saca y caen a una sima junto a Desire.",
+        "en": "Desire and the Sweet Pirates capture Luffy and Bartolomeo and take them to Silver Mine. Bill traps Luffy in a silver ball, but Bartolomeo frees him and they fall into a chasm with Desire.",
+        "ja": "ルフィとバルトロメオが捕まりシルバーマインへ。銀の玉に閉じ込められたルフィをバルトが助け、谷底へ落ちる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -44,8 +50,14 @@
     {
       "number": 748,
       "title": {
+        "es": "¡Laberinto subterráneo! Luffy vs. el Hombre Vagoneta",
         "en": "An Underground Labyrinth — Luffy vs Mine Cart Man",
         "ja": "地下迷宮 ルフィ対トロッコ人間"
+      },
+      "summary": {
+        "es": "En las minas, Aveyron ataca a Luffy, Bartolomeo y también a Desire. Caen más abajo y encuentran a piratas esclavizados por Bill. Luffy y Bartolomeo derrotan a Aveyron y Bill manda sepultar la mina.",
+        "en": "In the mines, Aveyron attacks Luffy, Bartolomeo and even Desire. They fall deeper and find pirates enslaved by Bill. Luffy and Bartolomeo defeat Aveyron, and Bill orders the mine buried.",
+        "ja": "地下でアベロンに襲われ、ビルに奴隷にされた海賊たちと出会う。ルフィとバルトはアベロンを倒す。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -60,8 +72,14 @@
     {
       "number": 749,
       "title": {
+        "es": "¡Duelo de espadas al rojo vivo! ¡Por fin aparecen Law y Zoro!",
         "en": "The Sword Technique Heats Up! Law and Zoro Finally Appear!",
         "ja": "剣技白熱 ロー・ゾロ遂に見参！"
+      },
+      "summary": {
+        "es": "Peseta y sus hombres atacan a Luffy y los mineros mientras huyen. Kin'emon los ayuda a escapar y Zoro derrota a Peseta. Bill se planta ante Luffy y confiesa que fue él quien aniquiló a la tripulación de Desire.",
+        "en": "Peseta and his men attack Luffy and the miners as they flee. Kin'emon helps them escape and Zoro defeats Peseta. Bill confronts Luffy and admits he was the one who wiped out Desire's crew.",
+        "ja": "ペセタの襲撃を錦えもんとゾロが退ける。ビルが現れ、デザイアの一味を滅ぼしたのは自分だと明かす。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -82,8 +100,14 @@
     {
       "number": 750,
       "title": {
+        "es": "¡Situación desesperada! ¡Luffy lucha en un calor extremo!",
         "en": "A Desperate Situation - Luffy Fights a Battle in Extreme Heat",
         "ja": "絶対絶命 ルフィ極限の灼熱決戦"
+      },
+      "summary": {
+        "es": "Bill se traga montañas de mineral, se vuelve gigante y suelta metal fundido que destroza Silver Mine. Luffy y Bartolomeo lo derrotan y todos huyen mientras la isla se hunde. Gild Tesoro recibe la noticia.",
+        "en": "Bill swallows tons of ore, turns giant and spews molten metal that wrecks Silver Mine. Luffy and Bartolomeo defeat him and everyone escapes as the island sinks. Gild Tesoro hears the news.",
+        "ja": "鉱石を食べ巨大化したビルをルフィとバルトが倒し、沈む島から脱出。その報せがテゾーロに届く。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -148,6 +172,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Chapter_903",
       "field": "events (bounties, raid suit)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_747",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

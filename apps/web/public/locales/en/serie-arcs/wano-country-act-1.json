@@ -1,76 +1,100 @@
 {
   "episodes": {
     "890": {
-      "name": "Marco! The Keeper of Whitebeard's Last Memento!"
+      "name": "Marco! The Keeper of Whitebeard's Last Memento!",
+      "description": "Nekomamushi and the Guardians reach Whitebeard's home island and find Marco working as a doctor in a hidden village. Marco tells them about Whitebeard's childhood and why he can't leave."
     },
     "891": {
-      "name": "Climbing Up a Waterfall! A Great Journey Through the Land of Wano's Sea Zone!"
+      "name": "Climbing Up a Waterfall! A Great Journey Through the Land of Wano's Sea Zone!",
+      "description": "Luffy's group reaches the dangerous sea around Wano and faces a waterfall. Luffy uses giant carp to pull the ship up, but a whirlpool at the top drags him underwater."
     },
     "892": {
-      "name": "The Land of Wano! To the Samurai Country where Cherry Blossoms Flutter!"
+      "name": "The Land of Wano! To the Samurai Country where Cherry Blossoms Flutter!",
+      "description": "Zoro, Usopp, Franky and Robin live incognito in Wano. Zoro is arrested for murders and sentenced to seppuku, but he realizes the magistrate is guilty and attacks him. Luffy washes up on a beach."
     },
     "893": {
-      "name": "Otama Appears! Luffy vs. Kaido's Army!"
+      "name": "Otama Appears! Luffy vs. Kaido's Army!",
+      "description": "Zoro gets his swords back, wrecks the magistrate's house and becomes a wanted man. On Kuri Beach, Luffy beats two Beasts Pirates and frees Otama, who tames the baboon Hihimaru."
     },
     "894": {
-      "name": "He'll Come! The Legend of Ace in the Land of Wano!"
+      "name": "He'll Come! The Legend of Ace in the Land of Wano!",
+      "description": "Otama takes Luffy to her master Hitetsu's home and falls ill from tainted water. She was waiting for Ace to return, and Luffy tells them he is dead. Hawkins sets out to look into the incident."
     },
     "897": {
-      "name": "Save Otama! Straw Hat, Bounding through the Wasteland!"
+      "name": "Save Otama! Straw Hat, Bounding through the Wasteland!",
+      "description": "Luffy and Komachiyo leave Hitetsu to take Otama to a doctor. In a wasteland, Zoro saves a woman from two Beasts Pirates and reunites with Luffy, but Hawkins confronts them."
     },
     "898": {
-      "name": "The Headliner! Hawkins the Magician Appears!"
+      "name": "The Headliner! Hawkins the Magician Appears!",
+      "description": "Luffy and Zoro fight Basil Hawkins' men until he steps in and shows his powers. Komachiyo grabs them both and runs, but Hawkins gives chase."
     },
     "899": {
-      "name": "Defeat is Inevitable! The Strawman's Fierce Attack!"
+      "name": "Defeat is Inevitable! The Strawman's Fierce Attack!",
+      "description": "Hawkins chases the group with his Strawman, but Zoro holds it off and defeats it. Once safe, Tsuru comes out of Komachiyo's tail and invites them to her teahouse in Okobore to cure Otama."
     },
     "900": {
-      "name": "The Greatest Day of My Life! Otama and Her Sweet Red-bean Soup!"
+      "name": "The Greatest Day of My Life! Otama and Her Sweet Red-bean Soup!",
+      "description": "Tsuru gives Otama a tea that cures her, and they feed her. But Batman, a SMILE user, attacks them, and Gazelleman kidnaps Otama."
     },
     "901": {
-      "name": "Charging into the Enemy's Territory! Bakura Town - Where Officials Thrive!"
+      "name": "Charging into the Enemy's Territory! Bakura Town - Where Officials Thrive!",
+      "description": "Gazelleman takes Otama to Bakura, a town full of Kaido's men, and hands her to Holed'em, who pinches her cheek to test her power. Luffy and Zoro go after her, and Kiku reveals she is a samurai."
     },
     "902": {
-      "name": "The Yokozuna Appears! The Invincible Urashima Goes After Okiku!"
+      "name": "The Yokozuna Appears! The Invincible Urashima Goes After Okiku!",
+      "description": "Luffy, Zoro, Kiku and Komachiyo enter Bakura. Urashima's men drag Kiku into the ring, and she rejects him by cutting off his topknot. Enraged, Urashima attacks her, but Luffy steps in."
     },
     "903": {
-      "name": "A Climatic Sumo Battle! Straw Hat vs. the Strongest Ever Yokozuna!"
+      "name": "A Climatic Sumo Battle! Straw Hat vs. the Strongest Ever Yokozuna!",
+      "description": "Luffy faces Urashima in a sumo bout. As Holed'em tries to tear Otama's cheek off, Luffy sends Urashima crashing into his residence."
     },
     "904": {
-      "name": "Luffy Rages! Rescue Otama from Danger!"
+      "name": "Luffy Rages! Rescue Otama from Danger!",
+      "description": "Luffy, Zoro and Kiku fight back against the Beasts Pirates and their samurai allies. Luffy calls out Holed'em, who approaches holding Otama hostage."
     },
     "905": {
-      "name": "Taking Back Otama! A Fierce Fight Against Holed'em!"
+      "name": "Taking Back Otama! A Fierce Fight Against Holed'em!",
+      "description": "Speed arrives in Bakura with food, and Law stops Hawkins. Luffy rescues Otama and defeats Holed'em, while Komachiyo carries Zoro and Kiku out of town."
     },
     "906": {
-      "name": "Duel! The Magician and the Surgeon of Death!"
+      "name": "Duel! The Magician and the Surgeon of Death!",
+      "description": "Luffy flees with Otama, who tames Speed, and they catch up with Zoro, Kiku and Komachiyo and the stolen food cart. Law fights Hawkins, jumps on the cart and scolds Zoro."
     },
     "908": {
-      "name": "The Coming of the Treasure Ship! Luffytaro Returns the Favor!"
+      "name": "The Coming of the Treasure Ship! Luffytaro Returns the Favor!",
+      "description": "Luffy's group delivers the stolen food to Okobore, and Luffy gives the residents clean water. After parting with Otama and Speed, Law takes them to the ruins of Oden Castle."
     },
     "909": {
-      "name": "Mysterious Grave Markers! A Reunion at the Ruins of Oden Castle!"
+      "name": "Mysterious Grave Markers! A Reunion at the Ruins of Oden Castle!",
+      "description": "Zoro splits off to fight a tiger. At the ruins, before the Kozuki graves, Luffy reunites with Kin'emon, Momonosuke and his crew. Kin'emon reveals that he and others came from the past."
     },
     "910": {
-      "name": "A Legendary Samurai! The Man Who Roger Admired!"
+      "name": "A Legendary Samurai! The Man Who Roger Admired!",
+      "description": "Kin'emon tells of the past: how Kozuki Oden brought order to Kuri, the day he died, and how Toki sent Momonosuke and his retainers to the future."
     },
     "911": {
-      "name": "Bringing Down the Emperor of the Sea! A Secret Raid Operation Begins!"
+      "name": "Bringing Down the Emperor of the Sea! A Secret Raid Operation Begins!",
+      "description": "Kin'emon tells how he got separated from Raizo, Kanjuro and Momonosuke, then lays out his plan for the decisive battle on Onigashima. Each of Luffy's group gets a role."
     },
     "912": {
-      "name": "The Strongest Man in the World! Shutenmaru, the Thieves Brigade Chief!"
+      "name": "The Strongest Man in the World! Shutenmaru, the Thieves Brigade Chief!",
+      "description": "While Usopp seeks allies, Shutenmaru and the Mt. Atama Thieves loot Okobore. Jack arrives and fights him, but they are interrupted when Kaido flies in as a dragon."
     },
     "913": {
-      "name": "Everyone is Annihilated! Kaido's Furious Blast Breath!"
+      "name": "Everyone is Annihilated! Kaido's Furious Blast Breath!",
+      "description": "A drunk Kaido flies over Okobore as a dragon, threatening Shutenmaru and the town. Luffy, Law, Kin'emon and Kiku rush to help, but Kaido wipes out the ruins of Oden Castle in one attack."
     },
     "914": {
-      "name": "Finally Clashing! The Ferocious Luffy vs. Kaido!"
+      "name": "Finally Clashing! The Ferocious Luffy vs. Kaido!",
+      "description": "Right after Kaido wipes out Oden Castle, Luffy throws himself at him with everything he has, and a fierce battle begins."
     },
     "915": {
-      "name": "Destructive! One Shot, One Kill - Thunder Bagua!"
+      "name": "Destructive! One Shot, One Kill - Thunder Bagua!",
+      "description": "Luffy keeps fighting Kaido with everything he has, but Kaido defeats him with a single blow."
     },
     "916": {
-      "name": "A Living Hell! Luffy, Humiliated in the Great Mine!"
+      "name": "A Living Hell! Luffy, Humiliated in the Great Mine!",
+      "description": "Luffy is sent to the prison in Udon, where he meets Kid again. Kiku finds out her comrades escaped the destruction, and Inuarashi finds Otama alive."
     }
   },
   "events": {

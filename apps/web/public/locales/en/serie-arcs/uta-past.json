@@ -1,10 +1,12 @@
 {
   "episodes": {
     "1029": {
-      "name": "A Faint Memory! Luffy and Red-Haired's Daughter Uta!"
+      "name": "A Faint Memory! Luffy and Red-Haired's Daughter Uta!",
+      "description": "Special episode: young Luffy meets Shanks and Uta for the first time, and the two children start becoming friends through rivalry and contests."
     },
     "1030": {
-      "name": "A Pledge for the Next Genesis! Luffy and Uta!"
+      "name": "A Pledge for the Next Genesis! Luffy and Uta!",
+      "description": "Shanks leaves on a trip and Uta does not come back, leaving Luffy shocked. At the same time, Elegia is mysteriously destroyed, seemingly by Shanks."
     }
   },
   "events": {},

@@ -21,8 +21,14 @@
     {
       "number": 1029,
       "title": {
+        "es": "¡Un recuerdo lejano! Luffy y Uta, la hija del Pelirrojo",
         "en": "A Faint Memory! Luffy and Red-Haired's Daughter Uta!",
-        "ja": "<small>映画連動エピソード</small><br />淡い記憶 ルフィと赤髪の娘ウタ"
+        "ja": "淡い記憶 ルフィと赤髪の娘ウタ"
+      },
+      "summary": {
+        "es": "Episodio especial: Luffy, de niño, conoce a Shanks y a Uta, y los dos empiezan a hacerse amigos entre piques y competiciones.",
+        "en": "Special episode: young Luffy meets Shanks and Uta for the first time, and the two children start becoming friends through rivalry and contests.",
+        "ja": "幼いルフィはシャンクスとその娘ウタに出会い、競い合いながら友情を育んでいく。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -44,8 +50,14 @@
     {
       "number": 1030,
       "title": {
+        "es": "¡Un juramento por la nueva era! Luffy y Uta",
         "en": "A Pledge for the Next Genesis! Luffy and Uta!",
-        "ja": "<small>映画連動エピソード</small><br />新時代の誓い！ルフィとウタ"
+        "ja": "新時代の誓い！ルフィとウタ"
+      },
+      "summary": {
+        "es": "Shanks se marcha de viaje y Uta no vuelve con él, lo que deja a Luffy en shock. A la vez, la isla de Elegia queda destruida de forma misteriosa, al parecer por culpa de Shanks.",
+        "en": "Shanks leaves on a trip and Uta does not come back, leaving Luffy shocked. At the same time, Elegia is mysteriously destroyed, seemingly by Shanks.",
+        "ja": "航海から戻ったシャンクスの船にウタの姿はなく、ルフィは驚く。エレジアは謎の壊滅を遂げていた。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -80,6 +92,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_1029",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

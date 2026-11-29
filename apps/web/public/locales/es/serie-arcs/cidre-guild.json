@@ -1,10 +1,12 @@
 {
   "episodes": {
     "895": {
-      "name": "Side Story! The World's Greatest Bounty Hunter, Cidre!"
+      "name": "Especial: ¡Cidre, el mejor cazarrecompensas del mundo!",
+      "description": "Los cazarrecompensas de Cidre emboscan a los Sombrero de Paja en el mar. En una isla de agua con gas, Luffy se separa, se reencuentra con Boa Hancock y llega a la guarida del Cidre Guild."
     },
     "896": {
-      "name": "Side Story! Clash! Luffy vs. the King of Carbonation!"
+      "name": "Especial: ¡Duelo final! ¡Luffy vs. el Rey del Gas!",
+      "description": "Hancock petrifica a Ginger y Guarana, y Luffy vence a Cidre pese a su equipo más potente. Consiguen una invitación al Festival de los Piratas y zarpan a la isla Delta a por el tesoro de Roger."
     }
   },
   "events": {},

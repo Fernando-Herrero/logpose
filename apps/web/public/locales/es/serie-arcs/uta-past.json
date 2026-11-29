@@ -1,10 +1,12 @@
 {
   "episodes": {
     "1029": {
-      "name": "A Faint Memory! Luffy and Red-Haired's Daughter Uta!"
+      "name": "¡Un recuerdo lejano! Luffy y Uta, la hija del Pelirrojo",
+      "description": "Episodio especial: Luffy, de niño, conoce a Shanks y a Uta, y los dos empiezan a hacerse amigos entre piques y competiciones."
     },
     "1030": {
-      "name": "A Pledge for the Next Genesis! Luffy and Uta!"
+      "name": "¡Un juramento por la nueva era! Luffy y Uta",
+      "description": "Shanks se marcha de viaje y Uta no vuelve con él, lo que deja a Luffy en shock. A la vez, la isla de Elegia queda destruida de forma misteriosa, al parecer por culpa de Shanks."
     }
   },
   "events": {},

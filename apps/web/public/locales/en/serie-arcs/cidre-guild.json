@@ -1,10 +1,12 @@
 {
   "episodes": {
     "895": {
-      "name": "Side Story! The World's Greatest Bounty Hunter, Cidre!"
+      "name": "Side Story! The World's Greatest Bounty Hunter, Cidre!",
+      "description": "Cidre's bounty hunters ambush the Straw Hats at sea. On an island of carbonated water, Luffy splits off, meets Boa Hancock again and reaches the Cidre Guild's stronghold."
     },
     "896": {
-      "name": "Side Story! Clash! Luffy vs. the King of Carbonation!"
+      "name": "Side Story! Clash! Luffy vs. the King of Carbonation!",
+      "description": "Hancock turns Ginger and Guarana to stone, and Luffy beats Cidre despite his strongest rig. They get an invitation to the Pirates Festival and sail to Delta Island for Roger's treasure."
     }
   },
   "events": {},

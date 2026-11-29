@@ -16,8 +16,14 @@
     {
       "number": 907,
       "title": {
+        "es": "Romance Dawn",
         "en": "Romance Dawn",
-        "ja": "{{Ruby|ROMANCE DAWN|ロマンスドーン}}"
+        "ja": "ROMANCE DAWN"
+      },
+      "summary": {
+        "es": "Un Luffy de otra realidad navega solo cuando un pájaro extraño choca con su barca. Arriba ve un gran barco donde tienen presa a Ann, cuyo compañero es ese pájaro, perseguido por su sangre mágica.",
+        "en": "A Luffy from another reality is sailing alone when a strange bird crashes into his boat. Above, a giant ship holds Ann captive; the bird is her lifelong companion, hunted for its magic blood.",
+        "ja": "別世界のルフィの小舟に鳥が落ちてくる。巨大船に囚われた少女アンと、魔法の血を狙われる鳥の物語。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -40,6 +46,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_907",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

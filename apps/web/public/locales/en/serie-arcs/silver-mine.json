@@ -1,16 +1,20 @@
 {
   "episodes": {
     "747": {
-      "name": "The Silver Fortress — The Great Adventures of Luffy and Bart"
+      "name": "The Silver Fortress — The Great Adventures of Luffy and Bart",
+      "description": "Desire and the Sweet Pirates capture Luffy and Bartolomeo and take them to Silver Mine. Bill traps Luffy in a silver ball, but Bartolomeo frees him and they fall into a chasm with Desire."
     },
     "748": {
-      "name": "An Underground Labyrinth — Luffy vs Mine Cart Man"
+      "name": "An Underground Labyrinth — Luffy vs Mine Cart Man",
+      "description": "In the mines, Aveyron attacks Luffy, Bartolomeo and even Desire. They fall deeper and find pirates enslaved by Bill. Luffy and Bartolomeo defeat Aveyron, and Bill orders the mine buried."
     },
     "749": {
-      "name": "The Sword Technique Heats Up! Law and Zoro Finally Appear!"
+      "name": "The Sword Technique Heats Up! Law and Zoro Finally Appear!",
+      "description": "Peseta and his men attack Luffy and the miners as they flee. Kin'emon helps them escape and Zoro defeats Peseta. Bill confronts Luffy and admits he was the one who wiped out Desire's crew."
     },
     "750": {
-      "name": "A Desperate Situation - Luffy Fights a Battle in Extreme Heat"
+      "name": "A Desperate Situation - Luffy Fights a Battle in Extreme Heat",
+      "description": "Bill swallows tons of ore, turns giant and spews molten metal that wrecks Silver Mine. Luffy and Bartolomeo defeat him and everyone escapes as the island sinks. Gild Tesoro hears the news."
     }
   },
   "events": {

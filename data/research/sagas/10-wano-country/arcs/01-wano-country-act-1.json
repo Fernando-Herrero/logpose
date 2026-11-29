@@ -25,8 +25,14 @@
     {
       "number": 890,
       "title": {
+        "es": "¡Marco! ¡El guardián del último recuerdo de Barbablanca!",
         "en": "Marco! The Keeper of Whitebeard's Last Memento!",
         "ja": "マルコ! 白ひげの形見の守護者"
+      },
+      "summary": {
+        "es": "Nekomamushi y los Guardianes llegan a la isla natal de Barbablanca y encuentran a Marco, que trabaja de médico en una aldea escondida. Marco le habla de la infancia de Barbablanca y de por qué no se va.",
+        "en": "Nekomamushi and the Guardians reach Whitebeard's home island and find Marco working as a doctor in a hidden village. Marco tells them about Whitebeard's childhood and why he can't leave.",
+        "ja": "ネコマムシは白ひげの故郷で医者をするマルコに会う。マルコは白ひげの過去と島に残る理由を語る。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -49,8 +55,14 @@
     {
       "number": 891,
       "title": {
+        "es": "¡Subiendo una cascada! ¡Una gran travesía por los mares de Wano!",
         "en": "Climbing Up a Waterfall! A Great Journey Through the Land of Wano's Sea Zone!",
         "ja": "滝登り! ワノ国の海域大航海!"
+      },
+      "summary": {
+        "es": "El grupo de Luffy llega al peligroso mar que rodea Wano y topa con una cascada. Luffy usa las carpas gigantes para subir el barco, pero arriba les espera un remolino que lo arrastra al agua.",
+        "en": "Luffy's group reaches the dangerous sea around Wano and faces a waterfall. Luffy uses giant carp to pull the ship up, but a whirlpool at the top drags him underwater.",
+        "ja": "ルフィ達はワノ国近海の滝に挑む。巨大な鯉で船を引き上げるが、渦潮に呑まれルフィが沈む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -84,8 +96,14 @@
     {
       "number": 892,
       "title": {
+        "es": "¡El país de Wano! ¡Rumbo a la tierra de samuráis donde vuelan los cerezos!",
         "en": "The Land of Wano! To the Samurai Country where Cherry Blossoms Flutter!",
         "ja": "ワノ国! 桜舞うサムライの国へ"
+      },
+      "summary": {
+        "es": "Zoro, Usopp, Franky y Robin viven de incógnito en Wano. Zoro es detenido por unos asesinatos y condenado al seppuku, pero deduce que el culpable es el magistrado y lo ataca. Luffy aparece en una playa.",
+        "en": "Zoro, Usopp, Franky and Robin live incognito in Wano. Zoro is arrested for murders and sentenced to seppuku, but he realizes the magistrate is guilty and attacks him. Luffy washes up on a beach.",
+        "ja": "ワノ国に潜むゾロは辻斬りの罪で切腹を命じられるが、真犯人の奉行を斬る。ルフィは浜に漂着。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -111,8 +129,14 @@
     {
       "number": 893,
       "title": {
+        "es": "¡Aparece Otama! ¡Luffy vs. el ejército de Kaido!",
         "en": "Otama Appears! Luffy vs. Kaido's Army!",
         "ja": "お玉登場 ルフィVSカイドウ軍!"
+      },
+      "summary": {
+        "es": "Zoro recupera sus espadas, destroza la casa del magistrado y pasa a ser un fugitivo. En la playa de Kuri, Luffy derrota a dos Piratas Bestia y libera a Otama, que amansa al babuino Hihimaru.",
+        "en": "Zoro gets his swords back, wrecks the magistrate's house and becomes a wanted man. On Kuri Beach, Luffy beats two Beasts Pirates and frees Otama, who tames the baboon Hihimaru.",
+        "ja": "ゾロはお尋ね者に。九里ヶ浜でルフィは百獣海賊団を倒しお玉を救う。お玉は狒々丸を手懐ける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -144,8 +168,14 @@
     {
       "number": 894,
       "title": {
+        "es": "¡Vendrá seguro! ¡La leyenda de Ace en el país de Wano!",
         "en": "He'll Come! The Legend of Ace in the Land of Wano!",
         "ja": "必ず来る ワノ国のエース伝説!"
+      },
+      "summary": {
+        "es": "Otama lleva a Luffy a casa de su maestro Hitetsu y enferma por beber agua contaminada. Esperaba la vuelta de Ace, y Luffy les cuenta que ha muerto. Hawkins se dispone a investigar lo de Kuri.",
+        "en": "Otama takes Luffy to her master Hitetsu's home and falls ill from tainted water. She was waiting for Ace to return, and Luffy tells them he is dead. Hawkins sets out to look into the incident.",
+        "ja": "お玉は飛徹の家でルフィをもてなすが倒れる。エースを待つお玉に、ルフィは彼の死を告げる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -167,8 +197,14 @@
     {
       "number": 897,
       "title": {
+        "es": "¡Salvad a Otama! ¡Sombrero de Paja cruza el páramo!",
         "en": "Save Otama! Straw Hat, Bounding through the Wasteland!",
         "ja": "お玉救え 麦わら荒野を駆ける!"
+      },
+      "summary": {
+        "es": "Luffy y Komachiyo dejan a Hitetsu para llevar a Otama a un médico. En un páramo, Zoro salva a una mujer de dos Piratas Bestia y se reencuentra con Luffy, pero Hawkins les sale al paso.",
+        "en": "Luffy and Komachiyo leave Hitetsu to take Otama to a doctor. In a wasteland, Zoro saves a woman from two Beasts Pirates and reunites with Luffy, but Hawkins confronts them.",
+        "ja": "ルフィはお玉を医者へ運ぶ。荒野でゾロと再会するが、ホーキンスが立ちはだかる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -188,8 +224,14 @@
     {
       "number": 898,
       "title": {
+        "es": "¡El plato fuerte! ¡Aparece Hawkins el Mago!",
         "en": "The Headliner! Hawkins the Magician Appears!",
         "ja": "真打ち! 魔術師ホーキンス登場"
+      },
+      "summary": {
+        "es": "Luffy y Zoro se enfrentan a los hombres de Basil Hawkins hasta que él mismo interviene y muestra sus poderes. Komachiyo agarra a los dos y huye, pero Hawkins los persigue.",
+        "en": "Luffy and Zoro fight Basil Hawkins' men until he steps in and shows his powers. Komachiyo grabs them both and runs, but Hawkins gives chase.",
+        "ja": "ルフィとゾロはホーキンスの部下と戦う。本人が能力を見せ、こまちよは二人を連れて逃げる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -209,8 +251,14 @@
     {
       "number": 899,
       "title": {
+        "es": "¡Derrota asegurada! ¡El feroz ataque del Strawman!",
         "en": "Defeat is Inevitable! The Strawman's Fierce Attack!",
         "ja": "敗北確定 ストローマンの猛攻!"
+      },
+      "summary": {
+        "es": "Hawkins persigue al grupo con su Strawman, pero Zoro lo frena y lo derrota. Ya a salvo, Tsuru sale de la cola de Komachiyo y los invita a su casa de té de Okobore para curar a Otama.",
+        "en": "Hawkins chases the group with his Strawman, but Zoro holds it off and defeats it. Once safe, Tsuru comes out of Komachiyo's tail and invites them to her teahouse in Okobore to cure Otama.",
+        "ja": "ゾロがストローマンを倒し逃げ切る。おつるが現れ、お玉を救うため茶屋へ招く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -233,8 +281,14 @@
     {
       "number": 900,
       "title": {
+        "es": "¡El mejor día de mi vida! ¡Otama y su sopa dulce de judías rojas!",
         "en": "The Greatest Day of My Life! Otama and Her Sweet Red-bean Soup!",
         "ja": "最高の日 お玉初めてのおしるこ"
+      },
+      "summary": {
+        "es": "Tsuru le da a Otama un té que la cura y le dan de comer. Pero Batman, un usuario de SMILE, los ataca y Gazelleman rapta a Otama.",
+        "en": "Tsuru gives Otama a tea that cures her, and they feed her. But Batman, a SMILE user, attacks them, and Gazelleman kidnaps Otama.",
+        "ja": "おつるの茶でお玉は回復しおしるこを味わう。だがバットマンが襲い、ガゼルマンがお玉をさらう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -255,8 +309,14 @@
     {
       "number": 901,
       "title": {
+        "es": "¡Al asalto del territorio enemigo! ¡Bakura, el pueblo de los funcionarios!",
         "en": "Charging into the Enemy's Territory! Bakura Town - Where Officials Thrive!",
         "ja": "敵陣突入 役人はびこる博羅町!"
+      },
+      "summary": {
+        "es": "Gazelleman lleva a Otama a Bakura, pueblo lleno de hombres de Kaido, y se la entrega a Holed'em, que quiere probar su poder pellizcándole la mejilla. Luffy y Zoro van tras ella y Kiku revela que es samurái.",
+        "en": "Gazelleman takes Otama to Bakura, a town full of Kaido's men, and hands her to Holed'em, who pinches her cheek to test her power. Luffy and Zoro go after her, and Kiku reveals she is a samurai.",
+        "ja": "お玉は博羅町のホールデムのもとへ。追うルフィとゾロの前で、お菊が侍だと明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -278,8 +338,14 @@
     {
       "number": 902,
       "title": {
+        "es": "¡Aparece el yokozuna! ¡El invencible Urashima va a por Okiku!",
         "en": "The Yokozuna Appears! The Invincible Urashima Goes After Okiku!",
         "ja": "横綱登場 お菊狙う無敵の浦島!"
+      },
+      "summary": {
+        "es": "Luffy, Zoro, Kiku y Komachiyo entran en Bakura. Los hombres de Urashima llevan a Kiku al ring y ella lo rechaza cortándole el moño. Furioso, Urashima la ataca, pero Luffy se interpone.",
+        "en": "Luffy, Zoro, Kiku and Komachiyo enter Bakura. Urashima's men drag Kiku into the ring, and she rejects him by cutting off his topknot. Enraged, Urashima attacks her, but Luffy steps in.",
+        "ja": "博羅町に入った一行。お菊は浦島の髷を斬って拒み、怒る浦島の前にルフィが立つ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -298,8 +364,14 @@
     {
       "number": 903,
       "title": {
+        "es": "¡Duelo de sumo decisivo! ¡Sombrero de Paja vs. el yokozuna más fuerte!",
         "en": "A Climatic Sumo Battle! Straw Hat vs. the Strongest Ever Yokozuna!",
         "ja": "相撲決戦 麦わらVS最強の横綱!"
+      },
+      "summary": {
+        "es": "Luffy se mide con Urashima en un combate de sumo. Mientras Holed'em intenta arrancarle la mejilla a Otama, Luffy lanza a Urashima contra su residencia.",
+        "en": "Luffy faces Urashima in a sumo bout. As Holed'em tries to tear Otama's cheek off, Luffy sends Urashima crashing into his residence.",
+        "ja": "ルフィは浦島と相撲で勝負。ホールデムがお玉を苦しめる中、浦島を屋敷へ吹き飛ばす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -319,8 +391,14 @@
     {
       "number": 904,
       "title": {
+        "es": "¡Luffy, furioso! ¡Salvad a Otama del peligro!",
         "en": "Luffy Rages! Rescue Otama from Danger!",
         "ja": "ルフィ激怒 ピンチのお玉を救え!"
+      },
+      "summary": {
+        "es": "Luffy, Zoro y Kiku plantan cara a los Piratas Bestia y a los samuráis que los apoyan. Luffy llama a gritos a Holed'em, que se acerca usando a Otama como rehén.",
+        "en": "Luffy, Zoro and Kiku fight back against the Beasts Pirates and their samurai allies. Luffy calls out Holed'em, who approaches holding Otama hostage.",
+        "ja": "ルフィ達は百獣海賊団と侍を相手に暴れる。ホールデムはお玉を人質に姿を見せる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -343,8 +421,14 @@
     {
       "number": 905,
       "title": {
+        "es": "¡Otama, rescatada! ¡Feroz combate contra Holed'em!",
         "en": "Taking Back Otama! A Fierce Fight Against Holed'em!",
         "ja": "お玉奪還 激闘! ホールデム戦!"
+      },
+      "summary": {
+        "es": "Speed llega a Bakura con comida y Law frena a Hawkins. Luffy rescata a Otama y derrota a Holed'em, mientras Komachiyo saca a Zoro y Kiku del pueblo.",
+        "en": "Speed arrives in Bakura with food, and Law stops Hawkins. Luffy rescues Otama and defeats Holed'em, while Komachiyo carries Zoro and Kiku out of town.",
+        "ja": "ローがホーキンスを止める。ルフィはお玉を救いホールデムを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -369,8 +453,14 @@
     {
       "number": 906,
       "title": {
+        "es": "¡Duelo! ¡El Mago contra el Cirujano de la Muerte!",
         "en": "Duel! The Magician and the Surgeon of Death!",
         "ja": "一騎打ち 魔術師と死の外科医!"
+      },
+      "summary": {
+        "es": "Luffy huye con Otama, que amansa a Speed, y alcanzan a Zoro, Kiku y Komachiyo con el carro de comida robado. Law pelea con Hawkins, salta al carro y riñe a Zoro por lo que han hecho.",
+        "en": "Luffy flees with Otama, who tames Speed, and they catch up with Zoro, Kiku and Komachiyo and the stolen food cart. Law fights Hawkins, jumps on the cart and scolds Zoro.",
+        "ja": "お玉がスピードを手懐ける。ローはホーキンスと戦い、荷車に飛び乗りゾロを叱る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -393,8 +483,14 @@
     {
       "number": 908,
       "title": {
+        "es": "¡Llega el barco del tesoro! ¡Luffytaro devuelve el favor!",
         "en": "The Coming of the Treasure Ship! Luffytaro Returns the Favor!",
         "ja": "宝船到来 ルフィ太郎の恩返し!"
+      },
+      "summary": {
+        "es": "El grupo de Luffy reparte la comida robada en Okobore y Luffy da agua limpia a sus vecinos. Tras despedirse de Otama y Speed, Law los lleva a las ruinas del castillo de Oden.",
+        "en": "Luffy's group delivers the stolen food to Okobore, and Luffy gives the residents clean water. After parting with Otama and Speed, Law takes them to the ruins of Oden Castle.",
+        "ja": "盗んだ食料をおこぼれ町に届ける。お玉と別れ、ローは一行をおでん城跡へ案内する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -417,8 +513,14 @@
     {
       "number": 909,
       "title": {
+        "es": "¡Misteriosas lápidas! ¡Reencuentro en las ruinas del castillo de Oden!",
         "en": "Mysterious Grave Markers! A Reunion at the Ruins of Oden Castle!",
         "ja": "謎の墓標 おでん城跡での再会!"
+      },
+      "summary": {
+        "es": "Zoro se separa para pelear con un tigre. En las ruinas, ante las tumbas de los Kozuki, Luffy se reúne con Kin'emon, Momonosuke y su tripulación. Kin'emon revela que él y otros vienen del pasado.",
+        "en": "Zoro splits off to fight a tiger. At the ruins, before the Kozuki graves, Luffy reunites with Kin'emon, Momonosuke and his crew. Kin'emon reveals that he and others came from the past.",
+        "ja": "おでん城跡でルフィは錦えもん達と再会。錦えもんは自分たちが過去から来たと明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -454,8 +556,14 @@
     {
       "number": 910,
       "title": {
+        "es": "¡Un samurái legendario! ¡El hombre al que admiraba Roger!",
         "en": "A Legendary Samurai! The Man Who Roger Admired!",
         "ja": "伝説の侍 ロジャーが惚れた男!"
+      },
+      "summary": {
+        "es": "Kin'emon cuenta el pasado: cómo Kozuki Oden puso orden en Kuri, el día de su muerte y cómo Toki envió al futuro a Momonosuke y a sus vasallos.",
+        "en": "Kin'emon tells of the past: how Kozuki Oden brought order to Kuri, the day he died, and how Toki sent Momonosuke and his retainers to the future.",
+        "ja": "錦えもんは光月おでんの過去と最期、トキが皆を未来へ送ったことを語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -495,8 +603,14 @@
     {
       "number": 911,
       "title": {
+        "es": "¡A por el Emperador! ¡Empieza la operación secreta de asalto!",
         "en": "Bringing Down the Emperor of the Sea! A Secret Raid Operation Begins!",
         "ja": "打倒四皇 極秘討ち入り作戦発動"
+      },
+      "summary": {
+        "es": "Kin'emon cuenta cómo se separó de Raizo, Kanjuro y Momonosuke, y expone su plan para la batalla decisiva en Onigashima. Cada miembro del grupo de Luffy recibe su papel.",
+        "en": "Kin'emon tells how he got separated from Raizo, Kanjuro and Momonosuke, then lays out his plan for the decisive battle on Onigashima. Each of Luffy's group gets a role.",
+        "ja": "錦えもんは鬼ヶ島決戦の作戦を明かし、ルフィ達はそれぞれの役目を任される。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -537,8 +651,14 @@
     {
       "number": 912,
       "title": {
+        "es": "¡El hombre más fuerte del mundo! ¡Shutenmaru, jefe de los ladrones!",
         "en": "The Strongest Man in the World! Shutenmaru, the Thieves Brigade Chief!",
         "ja": "最強の男 盗賊団棟梁・酒天丸!"
+      },
+      "summary": {
+        "es": "Mientras Usopp busca aliados, Shutenmaru y los ladrones del monte Atama saquean Okobore. Jack llega y se enfrenta a él, pero la pelea se corta cuando aparece Kaido volando en forma de dragón.",
+        "en": "While Usopp seeks allies, Shutenmaru and the Mt. Atama Thieves loot Okobore. Jack arrives and fights him, but they are interrupted when Kaido flies in as a dragon.",
+        "ja": "酒天丸がおこぼれ町を荒らし、ジャックと激突。そこへ龍の姿のカイドウが飛来する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -575,8 +695,14 @@
     {
       "number": 913,
       "title": {
+        "es": "¡Todos aniquilados! ¡El furioso Blast Breath de Kaido!",
         "en": "Everyone is Annihilated! Kaido's Furious Blast Breath!",
         "ja": "全員消滅 カイドウ怒りのボロブレス!"
+      },
+      "summary": {
+        "es": "Un Kaido borracho sobrevuela Okobore como dragón y amenaza a Shutenmaru y al pueblo. Luffy, Law, Kin'emon y Kiku corren a ayudar, pero Kaido destruye las ruinas del castillo de Oden de un solo ataque.",
+        "en": "A drunk Kaido flies over Okobore as a dragon, threatening Shutenmaru and the town. Luffy, Law, Kin'emon and Kiku rush to help, but Kaido wipes out the ruins of Oden Castle in one attack.",
+        "ja": "酔ったカイドウが町を脅かす。ルフィ達が駆けつけるが、おでん城跡は一撃で消し飛ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -610,8 +736,14 @@
     {
       "number": 914,
       "title": {
+        "es": "¡Por fin chocan! ¡Luffy, desatado, vs. Kaido!",
         "en": "Finally Clashing! The Ferocious Luffy vs. Kaido!",
         "ja": "遂に激突 猛攻ルフィVSカイドウ"
+      },
+      "summary": {
+        "es": "Justo después de que Kaido arrase el castillo de Oden, Luffy se lanza a por él con todas sus fuerzas y empieza un combate feroz.",
+        "en": "Right after Kaido wipes out Oden Castle, Luffy throws himself at him with everything he has, and a fierce battle begins.",
+        "ja": "おでん城を消されたルフィは怒り、カイドウに全力で挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -639,8 +771,14 @@
     {
       "number": 915,
       "title": {
+        "es": "¡Destructivo! ¡Un solo golpe: Thunder Bagua!",
         "en": "Destructive! One Shot, One Kill - Thunder Bagua!",
         "ja": "破壊的! 一撃必殺の雷鳴八卦!"
+      },
+      "summary": {
+        "es": "Luffy sigue peleando contra Kaido con todo, pero Kaido lo derrota de un único golpe.",
+        "en": "Luffy keeps fighting Kaido with everything he has, but Kaido defeats him with a single blow.",
+        "ja": "ルフィは全力で戦うが、カイドウの雷鳴八卦の一撃に倒れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -662,8 +800,14 @@
     {
       "number": 916,
       "title": {
+        "es": "¡Un infierno en vida! ¡Luffy, humillado en la gran mina!",
         "en": "A Living Hell! Luffy, Humiliated in the Great Mine!",
         "ja": "生き地獄 ルフィ屈辱の大採掘場"
+      },
+      "summary": {
+        "es": "Luffy acaba en la prisión de Udon, donde se reencuentra con Kid. Kiku descubre que sus compañeros escaparon de la destrucción, e Inuarashi encuentra a Otama con vida.",
+        "en": "Luffy is sent to the prison in Udon, where he meets Kid again. Kiku finds out her comrades escaped the destruction, and Inuarashi finds Otama alive.",
+        "ja": "ルフィは兎丼の囚人採掘場へ送られ、キッドと再会。仲間は無事で、お玉も生きていた。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -781,6 +925,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Wano_Country_Arc#Acts",
       "field": "episodeRange (actos oficiales; interludios ep 917 -> acto 2, 957 -> acto 2, 958 -> acto 3; rellenos 895-896, 907, 1029-1030 en arcos aparte)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_890",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

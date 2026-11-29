@@ -1,76 +1,100 @@
 {
   "episodes": {
     "890": {
-      "name": "Marco! The Keeper of Whitebeard's Last Memento!"
+      "name": "¡Marco! ¡El guardián del último recuerdo de Barbablanca!",
+      "description": "Nekomamushi y los Guardianes llegan a la isla natal de Barbablanca y encuentran a Marco, que trabaja de médico en una aldea escondida. Marco le habla de la infancia de Barbablanca y de por qué no se va."
     },
     "891": {
-      "name": "Climbing Up a Waterfall! A Great Journey Through the Land of Wano's Sea Zone!"
+      "name": "¡Subiendo una cascada! ¡Una gran travesía por los mares de Wano!",
+      "description": "El grupo de Luffy llega al peligroso mar que rodea Wano y topa con una cascada. Luffy usa las carpas gigantes para subir el barco, pero arriba les espera un remolino que lo arrastra al agua."
     },
     "892": {
-      "name": "The Land of Wano! To the Samurai Country where Cherry Blossoms Flutter!"
+      "name": "¡El país de Wano! ¡Rumbo a la tierra de samuráis donde vuelan los cerezos!",
+      "description": "Zoro, Usopp, Franky y Robin viven de incógnito en Wano. Zoro es detenido por unos asesinatos y condenado al seppuku, pero deduce que el culpable es el magistrado y lo ataca. Luffy aparece en una playa."
     },
     "893": {
-      "name": "Otama Appears! Luffy vs. Kaido's Army!"
+      "name": "¡Aparece Otama! ¡Luffy vs. el ejército de Kaido!",
+      "description": "Zoro recupera sus espadas, destroza la casa del magistrado y pasa a ser un fugitivo. En la playa de Kuri, Luffy derrota a dos Piratas Bestia y libera a Otama, que amansa al babuino Hihimaru."
     },
     "894": {
-      "name": "He'll Come! The Legend of Ace in the Land of Wano!"
+      "name": "¡Vendrá seguro! ¡La leyenda de Ace en el país de Wano!",
+      "description": "Otama lleva a Luffy a casa de su maestro Hitetsu y enferma por beber agua contaminada. Esperaba la vuelta de Ace, y Luffy les cuenta que ha muerto. Hawkins se dispone a investigar lo de Kuri."
     },
     "897": {
-      "name": "Save Otama! Straw Hat, Bounding through the Wasteland!"
+      "name": "¡Salvad a Otama! ¡Sombrero de Paja cruza el páramo!",
+      "description": "Luffy y Komachiyo dejan a Hitetsu para llevar a Otama a un médico. En un páramo, Zoro salva a una mujer de dos Piratas Bestia y se reencuentra con Luffy, pero Hawkins les sale al paso."
     },
     "898": {
-      "name": "The Headliner! Hawkins the Magician Appears!"
+      "name": "¡El plato fuerte! ¡Aparece Hawkins el Mago!",
+      "description": "Luffy y Zoro se enfrentan a los hombres de Basil Hawkins hasta que él mismo interviene y muestra sus poderes. Komachiyo agarra a los dos y huye, pero Hawkins los persigue."
     },
     "899": {
-      "name": "Defeat is Inevitable! The Strawman's Fierce Attack!"
+      "name": "¡Derrota asegurada! ¡El feroz ataque del Strawman!",
+      "description": "Hawkins persigue al grupo con su Strawman, pero Zoro lo frena y lo derrota. Ya a salvo, Tsuru sale de la cola de Komachiyo y los invita a su casa de té de Okobore para curar a Otama."
     },
     "900": {
-      "name": "The Greatest Day of My Life! Otama and Her Sweet Red-bean Soup!"
+      "name": "¡El mejor día de mi vida! ¡Otama y su sopa dulce de judías rojas!",
+      "description": "Tsuru le da a Otama un té que la cura y le dan de comer. Pero Batman, un usuario de SMILE, los ataca y Gazelleman rapta a Otama."
     },
     "901": {
-      "name": "Charging into the Enemy's Territory! Bakura Town - Where Officials Thrive!"
+      "name": "¡Al asalto del territorio enemigo! ¡Bakura, el pueblo de los funcionarios!",
+      "description": "Gazelleman lleva a Otama a Bakura, pueblo lleno de hombres de Kaido, y se la entrega a Holed'em, que quiere probar su poder pellizcándole la mejilla. Luffy y Zoro van tras ella y Kiku revela que es samurái."
     },
     "902": {
-      "name": "The Yokozuna Appears! The Invincible Urashima Goes After Okiku!"
+      "name": "¡Aparece el yokozuna! ¡El invencible Urashima va a por Okiku!",
+      "description": "Luffy, Zoro, Kiku y Komachiyo entran en Bakura. Los hombres de Urashima llevan a Kiku al ring y ella lo rechaza cortándole el moño. Furioso, Urashima la ataca, pero Luffy se interpone."
     },
     "903": {
-      "name": "A Climatic Sumo Battle! Straw Hat vs. the Strongest Ever Yokozuna!"
+      "name": "¡Duelo de sumo decisivo! ¡Sombrero de Paja vs. el yokozuna más fuerte!",
+      "description": "Luffy se mide con Urashima en un combate de sumo. Mientras Holed'em intenta arrancarle la mejilla a Otama, Luffy lanza a Urashima contra su residencia."
     },
     "904": {
-      "name": "Luffy Rages! Rescue Otama from Danger!"
+      "name": "¡Luffy, furioso! ¡Salvad a Otama del peligro!",
+      "description": "Luffy, Zoro y Kiku plantan cara a los Piratas Bestia y a los samuráis que los apoyan. Luffy llama a gritos a Holed'em, que se acerca usando a Otama como rehén."
     },
     "905": {
-      "name": "Taking Back Otama! A Fierce Fight Against Holed'em!"
+      "name": "¡Otama, rescatada! ¡Feroz combate contra Holed'em!",
+      "description": "Speed llega a Bakura con comida y Law frena a Hawkins. Luffy rescata a Otama y derrota a Holed'em, mientras Komachiyo saca a Zoro y Kiku del pueblo."
     },
     "906": {
-      "name": "Duel! The Magician and the Surgeon of Death!"
+      "name": "¡Duelo! ¡El Mago contra el Cirujano de la Muerte!",
+      "description": "Luffy huye con Otama, que amansa a Speed, y alcanzan a Zoro, Kiku y Komachiyo con el carro de comida robado. Law pelea con Hawkins, salta al carro y riñe a Zoro por lo que han hecho."
     },
     "908": {
-      "name": "The Coming of the Treasure Ship! Luffytaro Returns the Favor!"
+      "name": "¡Llega el barco del tesoro! ¡Luffytaro devuelve el favor!",
+      "description": "El grupo de Luffy reparte la comida robada en Okobore y Luffy da agua limpia a sus vecinos. Tras despedirse de Otama y Speed, Law los lleva a las ruinas del castillo de Oden."
     },
     "909": {
-      "name": "Mysterious Grave Markers! A Reunion at the Ruins of Oden Castle!"
+      "name": "¡Misteriosas lápidas! ¡Reencuentro en las ruinas del castillo de Oden!",
+      "description": "Zoro se separa para pelear con un tigre. En las ruinas, ante las tumbas de los Kozuki, Luffy se reúne con Kin'emon, Momonosuke y su tripulación. Kin'emon revela que él y otros vienen del pasado."
     },
     "910": {
-      "name": "A Legendary Samurai! The Man Who Roger Admired!"
+      "name": "¡Un samurái legendario! ¡El hombre al que admiraba Roger!",
+      "description": "Kin'emon cuenta el pasado: cómo Kozuki Oden puso orden en Kuri, el día de su muerte y cómo Toki envió al futuro a Momonosuke y a sus vasallos."
     },
     "911": {
-      "name": "Bringing Down the Emperor of the Sea! A Secret Raid Operation Begins!"
+      "name": "¡A por el Emperador! ¡Empieza la operación secreta de asalto!",
+      "description": "Kin'emon cuenta cómo se separó de Raizo, Kanjuro y Momonosuke, y expone su plan para la batalla decisiva en Onigashima. Cada miembro del grupo de Luffy recibe su papel."
     },
     "912": {
-      "name": "The Strongest Man in the World! Shutenmaru, the Thieves Brigade Chief!"
+      "name": "¡El hombre más fuerte del mundo! ¡Shutenmaru, jefe de los ladrones!",
+      "description": "Mientras Usopp busca aliados, Shutenmaru y los ladrones del monte Atama saquean Okobore. Jack llega y se enfrenta a él, pero la pelea se corta cuando aparece Kaido volando en forma de dragón."
     },
     "913": {
-      "name": "Everyone is Annihilated! Kaido's Furious Blast Breath!"
+      "name": "¡Todos aniquilados! ¡El furioso Blast Breath de Kaido!",
+      "description": "Un Kaido borracho sobrevuela Okobore como dragón y amenaza a Shutenmaru y al pueblo. Luffy, Law, Kin'emon y Kiku corren a ayudar, pero Kaido destruye las ruinas del castillo de Oden de un solo ataque."
     },
     "914": {
-      "name": "Finally Clashing! The Ferocious Luffy vs. Kaido!"
+      "name": "¡Por fin chocan! ¡Luffy, desatado, vs. Kaido!",
+      "description": "Justo después de que Kaido arrase el castillo de Oden, Luffy se lanza a por él con todas sus fuerzas y empieza un combate feroz."
     },
     "915": {
-      "name": "Destructive! One Shot, One Kill - Thunder Bagua!"
+      "name": "¡Destructivo! ¡Un solo golpe: Thunder Bagua!",
+      "description": "Luffy sigue peleando contra Kaido con todo, pero Kaido lo derrota de un único golpe."
     },
     "916": {
-      "name": "A Living Hell! Luffy, Humiliated in the Great Mine!"
+      "name": "¡Un infierno en vida! ¡Luffy, humillado en la gran mina!",
+      "description": "Luffy acaba en la prisión de Udon, donde se reencuentra con Kid. Kiku descubre que sus compañeros escaparon de la destrucción, e Inuarashi encuentra a Otama con vida."
     }
   },
   "events": {

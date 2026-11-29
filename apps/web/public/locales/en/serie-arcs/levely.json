@@ -1,40 +1,52 @@
 {
   "episodes": {
     "878": {
-      "name": "The World is Stunned - The Fifth Emperor of the Sea Emerges!"
+      "name": "The World is Stunned - The Fifth Emperor of the Sea Emerges!",
+      "description": "Makino and Shanks remember Luffy as they read about Totto Land. Neptune places Fish-Man Island under his protection. Sanji rejects Niji's Raid Suit, and the new bounties mark Luffy as the Fifth Emperor."
     },
     "879": {
-      "name": "To the Levely - The Straw Hats' Sworn Allies Come Together"
+      "name": "To the Levely - The Straw Hats' Sworn Allies Come Together",
+      "description": "Koby and Helmeppo save the royals of Dressrosa and Prodence from pirates. Koby recalls how Luffy changed his life. The Four Emperors react to the news, and Luffy's bounty rises to 1.5 billion."
     },
     "880": {
-      "name": "Sabo Goes into Action - All the Captains of the Revolutionary Army Appear!"
+      "name": "Sabo Goes into Action - All the Captains of the Revolutionary Army Appear!",
+      "description": "The Peachbeard Pirates raid the Lulusia Kingdom, but Morley, Belo Betty, Lindbergh and Karasu defeat them. Sabo, Dragon and Koala wait on Momoiro to declare war on the Celestial Dragons."
     },
     "881": {
-      "name": "Going into Action - The Implacable New Fleet Admiral Sakazuki"
+      "name": "Going into Action - The Implacable New Fleet Admiral Sakazuki",
+      "description": "At New Marineford, Sakazuki learns Fujitora has gone to Mary Geoise and orders Ryokugyu to bring him back. Sengoku recalls what happened two years ago at Impel Down and Marineford."
     },
     "882": {
-      "name": "The Summit War - The Inherited Will of the Pirate King"
+      "name": "The Summit War - The Inherited Will of the Pirate King",
+      "description": "Sengoku keeps recalling the Summit War and Whitebeard's fall. The royals, Shirahoshi among them, keep arriving for the Levely, and Fujitora talks with Admiral Ryokugyu."
     },
     "883": {
-      "name": "One Step Forward for Her Dream - Shirahoshi Goes Out in the Sun!"
+      "name": "One Step Forward for Her Dream - Shirahoshi Goes Out in the Sun!",
+      "description": "King Sterry of Goa meets Garp and the Fish-Man Island delegation. Shirahoshi sees the surface world and the sunlight for the first time."
     },
     "884": {
-      "name": "I Miss Him - Vivi and Rebecca's Sentiments"
+      "name": "I Miss Him - Vivi and Rebecca's Sentiments",
+      "description": "The Neptune family reaches Mary Geoise and Pangaea Castle with the other royals. Shirahoshi overhears Vivi and Rebecca talking about Luffy and goes to meet them."
     },
     "885": {
-      "name": "In the Dark Recesses of the Holyland - A Mysterious Giant Straw Hat"
+      "name": "In the Dark Recesses of the Holyland - A Mysterious Giant Straw Hat",
+      "description": "Vivi, Rebecca and Shirahoshi keep talking about Luffy. Sai greets Rebecca and Leo, and Vivi runs into Wapol before meeting Dalton and Kureha. Someone enters a room holding a giant straw hat."
     },
     "886": {
-      "name": "The Holy Land in Tumult - The Targeted Princess Shirahoshi!"
+      "name": "The Holy Land in Tumult - The Targeted Princess Shirahoshi!",
+      "description": "Sterry sees the Empty Throne and longs to sit on it. Charlos tries to take Shirahoshi by force under CP0's protection, but Mjosgard knocks him out before Neptune can strike."
     },
     "887": {
-      "name": "On the Verge - The Two Emperors Targeting Luffy"
+      "name": "On the Verge - The Two Emperors Targeting Luffy",
+      "description": "Big Mom tells Kaido she is heading to Wano for Luffy's head, and Kaido objects since he has his own grudge. At the Red Port, Garp talks with Gion, Hina and Tokikake."
     },
     "888": {
-      "name": "Sabo Gets Angry - Tragedy of the Revolutionary Army Officer Kuma"
+      "name": "Sabo Gets Angry - Tragedy of the Revolutionary Army Officer Kuma",
+      "description": "Mjosgard promises to protect Shirahoshi. Bonney, disguised as Queen Conney, sneaks into the Celestial Dragons' domain. Rosward shows off his slave Kuma, and Sabo plans to free him."
     },
     "889": {
-      "name": "Finally, It Starts - The Conspiracy-filled Levely!"
+      "name": "Finally, It Starts - The Conspiracy-filled Levely!",
+      "description": "Sabo and his comrades lay out their plan as the royals gather in Pangaea Castle to open the Levely. The Five Elders hold a secret meeting with the mysterious Imu."
     }
   },
   "events": {

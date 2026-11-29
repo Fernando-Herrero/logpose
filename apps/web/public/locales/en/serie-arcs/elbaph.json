@@ -1,79 +1,104 @@
 {
   "episodes": {
     "1156": {
-      "name": "The Long-Sought Elbaph! The Big Reunion Banquet"
+      "name": "The Long-Sought Elbaph! The Big Reunion Banquet",
+      "description": "Blackbeard returns furious to Hachinosu and learns of Garp's capture. The Red Hair Pirates spare Bartolomeo but sink his ship. The next morning, the Sunny has vanished with six Straw Hats aboard."
     },
     "1157": {
-      "name": "Nami in a Fix! An Adventure in Block Kingdom"
+      "name": "Nami in a Fix! An Adventure in Block Kingdom",
+      "description": "Nami wakes in a strange castle, is chased by a giant porcupine and sees Usopp caught by a huge cat. With Zeus she saves him, and Luffy, Zoro and Sanji, just as lost, defeat the cat turned lion."
     },
     "1158": {
-      "name": "A Quest in the Land of Mystery! The Secret of the Sun God"
+      "name": "A Quest in the Land of Mystery! The Secret of the Sun God",
+      "description": "A man tells them they are in the Land of Gods ruled by the Sun God, but they find it is a giant diorama. They rescue Chopper and, with blueprints and an Iscat, plan their escape from the Sun God."
     },
     "1159": {
-      "name": "Destroy the Miniature Garden - Escape Block Kingdom"
+      "name": "Destroy the Miniature Garden - Escape Block Kingdom",
+      "description": "Nami memorizes the blueprints and leads the escape. The Sun God turns out to be one of the New Giant Warrior Pirates. Nami strikes him with Zeus, and Luffy breaks the wall with Gear Fourth to get out."
     },
     "1160": {
-      "name": "An Encounter on a Snowfield - Loki, the Accursed Prince"
+      "name": "An Encounter on a Snowfield - Loki, the Accursed Prince",
+      "description": "The giants stop searching and head for Elbaph. Luffy's group crosses a suspension bridge and hears intruders get arrested. Luffy leaps down, meets Loki and learns he is in Elbaph."
     },
     "1161": {
-      "name": "A Dangerous Deal! Loki of the Underworld and Luffy"
+      "name": "A Dangerous Deal! Loki of the Underworld and Luffy",
+      "description": "Loki knows Shanks but will only talk if Luffy frees him. Road chases Zoro's group, with Gerd and Goldberg in pursuit. Brook helps Robin prepare to see Saul, who is reported to have collapsed."
     },
     "1162": {
-      "name": "A Gargantuan Wave of Emotion - The Dreamlike Scenery of Elbaph"
+      "name": "A Gargantuan Wave of Emotion - The Dreamlike Scenery of Elbaph",
+      "description": "Luffy joins Gerd and Goldberg against Road, whom Zoro and Sanji have already trapped. They then reunite with Hajrudin, Dorry, Brogy and the others. Louis Arnote's narration warns not to stay long in Elbaph."
     },
     "1163": {
-      "name": "I Want You to Praise Me - The Reunion of Robin and Saul"
+      "name": "I Want You to Praise Me - The Reunion of Robin and Saul",
+      "description": "Gerd takes the Straw Hats to Saul. Robin recalls why she kept living after Ohara and hears Saul is unconscious, but realizes he is faking as before. When he wakes, they share a tearful reunion."
     },
     "1164": {
-      "name": "Saul's Resolve - The Inherited Will of Ohara"
+      "name": "Saul's Resolve - The Inherited Will of Ohara",
+      "description": "Luffy and Lilith introduce themselves to Saul, and the group splits up. Robin learns Ohara's books are in the Owl Library, and Luffy and Usopp that children no longer train as warriors. Two intruders reach the castle."
     },
     "1165": {
-      "name": "A Welcome with Friends' Cups and Intruders Seeking Loki"
+      "name": "A Welcome with Friends' Cups and Intruders Seeking Loki",
+      "description": "At the school, Colon, the only child who wants to be a warrior, challenges Luffy. At the banquet the Straw Hats are honored, and Elbaph's leader Jarul arrives. At Aurust Castle, the intruders torture the guards."
     },
     "1166": {
-      "name": "Encountering Loki - Gunko of the Knights of God"
+      "name": "Encountering Loki - Gunko of the Knights of God",
+      "description": "Luffy hears of Loki's crimes and, to learn what he knows of Shanks, heads to the castle with Zoro, Nami and Road for the keys. Loki refuses to join the Knights of God, and Gunko kills a giant wolf."
     },
     "1167": {
-      "name": "Shamrock Appears - Commander of the Knights of God"
+      "name": "Shamrock Appears - Commander of the Knights of God",
+      "description": "At Aurust Castle, Road tells them about the late King Harald and that Hajrudin is his son. Meanwhile, Gunko attacks Loki, and her companion takes over: he looks just like Shanks."
     },
     "1168": {
-      "name": "Ancient History - The Harley Passed Down by Elbaph"
+      "name": "Ancient History - The Harley Passed Down by Elbaph",
+      "description": "Shamrock reveals to Loki he is Shanks' twin and strikes him down. Luffy can't believe what he hears about Shanks. Robin, Chopper and Franky learn of the Harley, with the legends of Joy Boy and a prophecy."
     },
     "1169": {
-      "name": "The Legend Lurking in Elbaph - The Identity of the Mountain-Eater"
+      "name": "The Legend Lurking in Elbaph - The Identity of the Mountain-Eater",
+      "description": "In the castle they meet the mysterious Mr. Ya, Ripley's husband and Colon's father. Sanji's group learns he is Scopper Gaban of the Roger Pirates. Gaban leads Luffy to the key and challenges him for it."
     },
     "1170": {
-      "name": "Get the Key! Luffy vs. Scopper Gaban"
+      "name": "Get the Key! Luffy vs. Scopper Gaban",
+      "description": "Gaban dodges all of Luffy and Zoro's attacks, but facing Gear Fifth he hands over the key and leaves. Shamrock returns to Mary Geoise and tasks Gunko, Sommers and Killingham with kidnapping the giant children."
     },
     "1171": {
-      "name": "The Heinous Sinner - Loki of the Underworld Freed?!"
+      "name": "The Heinous Sinner - Loki of the Underworld Freed?!",
+      "description": "Nami and Road take the injured guards to the village, and Gerd grows suspicious. Luffy and Zoro find Loki wounded, and Zoro leaves one Seastone cuff on. The New Giant Warrior Pirates arrive as Loki wakes."
     },
     "1172": {
-      "name": "Monsters Appear in Elbaph - 'What I Fear Most'"
+      "name": "Monsters Appear in Elbaph - 'What I Fear Most'",
+      "description": "The Knights of God attack the school: monsters appear and the children sleepwalk toward their ship. Ange realizes the monsters are their nightmares. Loki demands the last cuff be removed and starts a fire."
     },
     "1173": {
-      "name": "A Nightmarish Game - The Dark Plot of the Knights of God"
+      "name": "A Nightmarish Game - The Dark Plot of the Knights of God",
+      "description": "Invisible vines stop Saul from halting the children, who walk toward the fire. Luffy knocks Loki down, and when Hajrudin tries to avenge their father, Loki reveals he never meant to kill him."
     },
     "1174": {
-      "name": "Save the Children! The Elbaph Warriors Rise Up"
+      "name": "Save the Children! The Elbaph Warriors Rise Up",
+      "description": "Nami warns Jarul about the intruders, but he refuses the Straw Hats' help. With Colon, they set out to find them. Saul fails again, and Dorry, Brogy and Gaban arrive to stop the monsters."
     },
     "1175": {
-      "name": "Elbaph in Flames! Jinbe's Shoulder Throw Explodes!"
+      "name": "Elbaph in Flames! Jinbe's Shoulder Throw Explodes!",
+      "description": "Loki eats to recover and tells them about the Knights of God; he too had someone he admired who wouldn't take him along. Jinbe helps put out the fire, but Gunko attacks to seize Colon."
     },
     "1176": {
-      "name": "The Threat of the Arrow-Arrow Fruit - Gunko vs. the Straw Hats"
+      "name": "The Threat of the Arrow-Arrow Fruit - Gunko vs. the Straw Hats",
+      "description": "Gunko overpowers Nami's group and captures Colon, while Franky and Ripley get Lilith and Bonney to safety. Killingham seizes Elbaph's Den Den Mushi, and Sommers beats Saul, who hides Robin and Chopper."
     },
     "1177": {
-      "name": "A Despicable Hostage Game - Sommers's Brazen Demands"
+      "name": "A Despicable Hostage Game - Sommers's Brazen Demands",
+      "description": "With Nami's group captured, Sommers reveals himself, and the giants' ship is destroyed. Killingham forces Ange to identify the children, and Sommers orders Jarul to destroy the school and library."
     },
     "1178": {
-      "name": "Protect History and the Future - Robin and Gaban Go on the Attack"
+      "name": "Protect History and the Future - Robin and Gaban Go on the Attack",
+      "description": "The Knights pick Ronja as the first victim if Jarul doesn't give in. Robin fights Sommers and tries to send him to the Underworld, but is captured. Gaban saves her as Jarul reluctantly yields."
     },
     "1179": {
-      "name": "One Do-or-Die Second - Gaban vs. the Knights of God"
+      "name": "One Do-or-Die Second - Gaban vs. the Knights of God",
+      "description": "Gaban easily defeats Sommers and goes after the children. Colon calls him father, and Gunko takes the boy hostage, so Gaban yields. When Gunko recognizes Brook, Imu takes control of her body."
     },
     "1180": {
-      "name": "Elbaph in Despair - Diabolical Covenant, 'Domi Reversi'"
+      "name": "Elbaph in Despair - Diabolical Covenant, 'Domi Reversi'",
+      "description": "Imu decides Dorry and Brogy will fill Elbaph's throne, empty since Harald's death, and turns them and other giants into demons. He orders them to kill Jarul, who refuses to flee."
     }
   },
   "events": {

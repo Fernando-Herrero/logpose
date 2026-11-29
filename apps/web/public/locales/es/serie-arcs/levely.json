@@ -1,40 +1,52 @@
 {
   "episodes": {
     "878": {
-      "name": "The World is Stunned - The Fifth Emperor of the Sea Emerges!"
+      "name": "¡El mundo, atónito! ¡Aparece el Quinto Emperador!",
+      "description": "Makino y Shanks recuerdan a Luffy al leer lo de Totto Land. Neptune pone la isla Gyojin bajo su protección. Sanji rechaza el Raid Suit de Niji y las nuevas recompensas señalan a Luffy como Quinto Emperador."
     },
     "879": {
-      "name": "To the Levely - The Straw Hats' Sworn Allies Come Together"
+      "name": "Rumbo al Levely: ¡se reúnen los aliados de los Sombrero de Paja!",
+      "description": "Koby y Helmeppo salvan a los reyes de Dressrosa y Prodence de unos piratas. Koby recuerda cómo Luffy le cambió la vida. Los Cuatro Emperadores reaccionan a la noticia y Luffy ya vale 1500 millones."
     },
     "880": {
-      "name": "Sabo Goes into Action - All the Captains of the Revolutionary Army Appear!"
+      "name": "¡Sabo entra en acción! ¡Aparecen todos los comandantes del Ejército Revolucionario!",
+      "description": "Los Piratas de Peachbeard asaltan el reino de Lulusia, pero Morley, Belo Betty, Lindbergh y Karasu los derrotan. Sabo, Dragon y Koala esperan en Momoiro para declarar la guerra a los Dragones Celestiales."
     },
     "881": {
-      "name": "Going into Action - The Implacable New Fleet Admiral Sakazuki"
+      "name": "En marcha: ¡el implacable nuevo almirante de flota Sakazuki!",
+      "description": "En el nuevo Marineford, Sakazuki descubre que Fujitora se ha ido a Mary Geoise y manda a Ryokugyu a traerlo de vuelta. Sengoku recuerda lo ocurrido hace dos años en Impel Down y Marineford."
     },
     "882": {
-      "name": "The Summit War - The Inherited Will of the Pirate King"
+      "name": "La Guerra en la Cumbre: ¡la voluntad heredada del Rey de los Piratas!",
+      "description": "Sengoku sigue recordando la Guerra en la Cumbre y la caída de Barbablanca. Los reyes, entre ellos Shirahoshi, siguen llegando al Levely, y Fujitora habla con el almirante Ryokugyu."
     },
     "883": {
-      "name": "One Step Forward for Her Dream - Shirahoshi Goes Out in the Sun!"
+      "name": "Un paso hacia su sueño: ¡Shirahoshi sale al sol!",
+      "description": "El rey Sterry de Goa conoce a Garp y a la comitiva de la isla Gyojin. Shirahoshi ve por primera vez el mundo de la superficie y la luz del sol."
     },
     "884": {
-      "name": "I Miss Him - Vivi and Rebecca's Sentiments"
+      "name": "Quiero verle: ¡lo que sienten Vivi y Rebecca!",
+      "description": "La familia Neptune llega a Mary Geoise y al castillo de Pangea con el resto de reyes. Shirahoshi oye a Vivi y Rebecca hablar de Luffy y se acerca a conocerlas."
     },
     "885": {
-      "name": "In the Dark Recesses of the Holyland - A Mysterious Giant Straw Hat"
+      "name": "Lo oscuro de Tierra Santa: ¡un misterioso sombrero de paja gigante!",
+      "description": "Vivi, Rebecca y Shirahoshi siguen hablando de Luffy. Sai saluda a Rebecca y a Leo, y Vivi se cruza con Wapol antes de ver a Dalton y Kureha. Alguien entra en una sala con un enorme sombrero de paja."
     },
     "886": {
-      "name": "The Holy Land in Tumult - The Targeted Princess Shirahoshi!"
+      "name": "¡Revuelo en Tierra Santa! ¡La princesa Shirahoshi, en el punto de mira!",
+      "description": "Sterry ve el Trono Vacío y sueña con sentarse en él. Charlos intenta llevarse a Shirahoshi por la fuerza protegido por el CP0, pero Mjosgard lo noquea antes de que Neptune ataque."
     },
     "887": {
-      "name": "On the Verge - The Two Emperors Targeting Luffy"
+      "name": "Al borde del choque: ¡dos Emperadores van a por Luffy!",
+      "description": "Big Mom avisa a Kaido de que irá a Wano a por la cabeza de Luffy, y Kaido se opone porque también tiene cuentas con él. En el Red Port, Garp charla con Gion, Hina y Tokikake."
     },
     "888": {
-      "name": "Sabo Gets Angry - Tragedy of the Revolutionary Army Officer Kuma"
+      "name": "¡Sabo se enfada! ¡La tragedia de Kuma, oficial del Ejército Revolucionario!",
+      "description": "Mjosgard promete proteger a Shirahoshi. Bonney, disfrazada de la reina Conney, se cuela en el territorio de los Dragones Celestiales. Rosward presenta a su esclavo Kuma y Sabo planea liberarlo."
     },
     "889": {
-      "name": "Finally, It Starts - The Conspiracy-filled Levely!"
+      "name": "¡Por fin empieza! ¡El Levely lleno de conspiraciones!",
+      "description": "Sabo y los suyos trazan su plan mientras los reyes se reúnen en el castillo de Pangea para abrir el Levely. Los Cinco Ancianos celebran una reunión secreta con el misterioso Imu."
     }
   },
   "events": {

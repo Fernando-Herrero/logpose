@@ -1,289 +1,384 @@
 {
   "episodes": {
     "783": {
-      "name": "Sanji’s Homecoming! Into Big Mom’s Territory!"
+      "name": "¡Sanji vuelve a casa! ¡Hacia el territorio de Big Mom!",
+      "description": "Sanji viaja en el Queen Mama Chanter hacia el territorio de Big Mom. Vito le enseña una foto de Pudding, pero Sanji dice que no se casará. Chiffon impide que Gotti lo maltrate. El grupo de Luffy pasa hambre."
     },
     "784": {
-      "name": "0 and 4 — A Confrontation with Germa 66!"
+      "name": "El 0 y el 4: ¡encuentro con Germa 66!",
+      "description": "Luffy se come un pez gigante venenoso y se desploma. En un barco de Germa 66, Yonji, hermano de Sanji, se niega a darles un antídoto, pero su hermana Reiju lo echa por la borda y salta al Sunny."
     },
     "785": {
-      "name": "The Deadly Poison Crisis — Luffy and Reiju!"
+      "name": "Veneno mortal: ¡Luffy y Reiju!",
+      "description": "Brook explica que los Vinsmoke reinaban en el North Blue. Reiju le saca el veneno a Luffy con un beso y acuerda callar el encuentro. Aladine avisa a Jinbe. Luffy y Chopper llegan a un pueblo de chocolate."
     },
     "786": {
-      "name": "Totto Land! Emperor \"Big Mom\" Appears"
+      "name": "¡Totto Land! Aparece la Emperatriz Big Mom",
+      "description": "En la isla Cacao, todo de chocolate, Luffy y Chopper se comen un café entero. Su dueña, Pudding, los libra de la detención, pero Luffy se delata. En Whole Cake Island, Big Mom prepara la fiesta del té."
     },
     "787": {
-      "name": "The Emperor’s Daughter — Sanji’s Fiancée \"Pudding\""
+      "name": "La hija de la Emperatriz: Pudding, la prometida de Sanji",
+      "description": "Pudding habla al grupo de la familia Charlotte y se ofrece a ayudarles en secreto. Sanji llega al Reino Germa y sus hermanos mayores llegan a la isla Broc Coli. Pekoms desaparece dejando un aviso."
     },
     "788": {
-      "name": "A Massive Attack! Mom's Hunger Pangs"
+      "name": "¡Gran avance! El antojo de Mamá",
+      "description": "Los hermanos de Sanji acaban en cuatro horas una guerra de dos años. Luffy vence a dos ciempiés gigantes y Pedro admite que ya estuvo allí. Big Mom, con antojo de croquembouche, arrasa Sweet City."
     },
     "789": {
-      "name": "The Capital Crumbles!? Big Mom and Jinbe"
+      "name": "¿¡Cae la capital!? Big Mom y Jinbe",
+      "description": "Big Mom mata a su hijo Moscato en pleno arrebato, hasta que Jinbe la calma con croquembouches y le pide dejar su tripulación. Mientras, el grupo de Luffy cruza una corriente de zumos."
     },
     "790": {
-      "name": "The Emperor's Castle — Arrival on Whole Cake Island"
+      "name": "El castillo de la Emperatriz: llegada a Whole Cake Island",
+      "description": "Praline advierte a Jinbe de que nadie sale vivo de la tripulación de Big Mom, que saca una ruleta para decidir qué perderá. Pedro cuenta que viajó con Pekoms buscando Poneglyphs y que perdió aquí."
     },
     "791": {
-      "name": "The Forest of Sweets! Luffy vs. Luffy"
+      "name": "¡El bosque de las golosinas! Luffy vs. Luffy",
+      "description": "Pedro y Brook se infiltran buscando el Road Poneglyph. El resto desembarca y persigue a un Sanji que siempre huye hasta un bosque de dulces. Allí, Luffy se topa con una copia suya que imita cada golpe."
     },
     "792": {
-      "name": "Mom's Assassin - Luffy and the Seducing Woods!"
+      "name": "El asesino de Mamá: ¡Luffy y el Bosque de la Seducción!",
+      "description": "Nami, Chopper y Carrot huyen del conejo Randolph y encuentran a un hombre enterrado hasta el cuello. Todo el bosque está vivo. Sanji se pelea con Yonji, y el Luffy que va con el grupo resulta ser falso."
     },
     "793": {
-      "name": "The Seafaring Nation — Judge the King of Germa"
+      "name": "La nación que surca el mar: Judge, rey de Germa",
+      "description": "El Reino Germa llega a Whole Cake Island. Judge, padre de Sanji, lo reta a un duelo y Sanji le planta cara mientras recuerda los abusos de sus hermanos de niño. Luffy busca solo a sus compañeros."
     },
     "794": {
-      "name": "A Showdown Between Father and Son — Judge vs. Sanji"
+      "name": "¡Duelo entre padre e hijo! Judge vs. Sanji",
+      "description": "Judge vence a Sanji con su tecnología y le pone unas esposas explosivas que amenazan sus manos de cocinero. Luffy ve a sus amigos con Sanji y Pudding, que no le hablan. Brook y Pedro ven a Jinbe en el periódico."
     },
     "795": {
-      "name": "Great Ambition — Big Mom and Caesar"
+      "name": "Una gran ambición: Big Mom y Caesar",
+      "description": "Brook y Pedro leen que Jinbe retira su petición y descubren que Big Mom sabe dónde está el grupo. Bege dispara a Pekoms al mar. Caesar le miente a Big Mom sobre la investigación del gigantismo."
     },
     "796": {
-      "name": "Kingdom of Souls — Mom’s Fearsome Power!"
+      "name": "El país de las almas: ¡el temible poder de Mamá!",
+      "description": "Nami cuenta que Brûlée metió a Carrot en el Mundo Espejo. El hombre enterrado explica que Big Mom da vida a todo con almas robadas a sus súbditos y que fue su marido. Big Mom envía a Cracker."
     },
     "797": {
-      "name": "A Top Executive! One of the Three Commanders \"Cracker\" Appears"
+      "name": "¡Un alto mando! Aparece Cracker, uno de los Tres Comandantes Dulces",
+      "description": "Cracker va a ejecutar a Pound, que pide ver a sus hijas Chiffon y Lola. Nami descubre que Lola es hija de Big Mom. Brûlée rompe el espejo con Chopper y Carrot, y Luffy frena a Cracker."
     },
     "798": {
-      "name": "An Enemy With 800 Million Bounty — Luffy vs. Thousand Arms Cracker"
+      "name": "Un enemigo de 800 millones: ¡Luffy vs. Cracker de los Mil Brazos!",
+      "description": "Cracker multiplica sus brazos y armas y supera a Luffy. Brûlée cuenta que otros Supernovas ya cayeron, como Urouge. Pound se rebela contra ella y Nami la devuelve al Mundo Espejo de un rayo."
     },
     "799": {
-      "name": "Full Force Showdown — Gear Fourth vs. Bisu Bisu Ability"
+      "name": "Combate a todo o nada: ¡Gear Fourth vs. el poder de la Bisu Bisu!",
+      "description": "Cracker dice que Sanji debería agradecer su boda y Luffy, furioso, activa el Gear Fourth y lo destroza. Pero era un muñeco de galleta: el auténtico Cracker crea muchos más. Brook y Pedro usan uno para colarse."
     },
     "800": {
-      "name": "1 and 2 — Assemble! The Vinsmoke Family"
+      "name": "El 1 y el 2: ¡reunión de la familia Vinsmoke!",
+      "description": "Luffy no da abasto con los soldados de galleta. Nami domina a los homies y Chopper y Carrot aprovechan el Mundo Espejo. Ichiji y Niji vuelven al Reino Germa y Sanji choca con Niji en la comida."
     },
     "801": {
-      "name": "The Benefactor's Life! Sanji and Owner Zeff!"
+      "name": "¡La vida de su benefactor! ¡Sanji y el chef Zeff!",
+      "description": "Sin Gear Fourth, Luffy se esconde diez minutos en el bosque. Judge amenaza con destruir el Baratie y matar a Zeff con una sola orden, y Sanji recuerda cómo Zeff dio su pierna por él."
     },
     "802": {
-      "name": "An Angry Sanji! The Secret of Germa 66!"
+      "name": "¡Sanji, furioso! ¡El secreto de Germa 66!",
+      "description": "Nami salva a Luffy con Kingbaum y los homies. Niji pega a Cosette por culpa de Sanji, y Yonji le enseña a este que los soldados de Germa son clones. Al ver a Niji, Sanji le da una patada en la cara."
     },
     "803": {
-      "name": "The Past that He Let Go of! Vinsmoke Sanji!"
+      "name": "¡El pasado que dejó atrás! Vinsmoke Sanji",
+      "description": "Luffy recupera el Haki y sorprende a Cracker. Por la amenaza sobre Zeff, Sanji deja que Niji lo apalee y recuerda su infancia: no tenía los poderes de sus hermanos y Judge lo encerró con una máscara de hierro."
     },
     "804": {
-      "name": "To East Blue - Sanji's Decision to Set Sail"
+      "name": "Hacia el East Blue: Sanji decide zarpar",
+      "description": "Sigue la historia de la infancia de Sanji. Con ayuda de Reiju escapa de su celda; Judge lo descubre fuera, pero lo deja marchar. Sanji sube al Orbit y deja atrás el Reino Germa."
     },
     "805": {
-      "name": "A Battle of Limits - Luffy and the Infinite Biscuits!"
+      "name": "Combate al límite: ¡Luffy y las galletas infinitas!",
+      "description": "Nami hace llover para ablandar los soldados de galleta y Luffy se los come durante horas, al borde de reventar. Brûlée persigue a Chopper y Carrot. Sanji le cuenta a Reiju que aprendió de Zeff a ser un caballero."
     },
     "806": {
-      "name": "Power of Fullness - New Gear Fourth Tankman!"
+      "name": "El poder de la saciedad: ¡el nuevo Gear Fourth Tankman!",
+      "description": "Hinchado de galletas, Luffy activa el Gear Fourth Tankman, absorbe a Cracker y lo dispara hasta Sweet City. Brûlée atrapa a Chopper y Carrot, y los Vinsmoke parten hacia el castillo de Big Mom."
     },
     "807": {
-      "name": "Saddest Duel - Luffy vs. Sanji Part 1"
+      "name": "El duelo más triste: Luffy vs. Sanji (1.ª parte)",
+      "description": "Sanji recuerda su huida, a Zeff y su entrada en la tripulación. Chopper y Carrot dicen a Luffy por dónde va Sanji. Luffy y Nami lo alcanzan, pero Sanji echa a Luffy de una patada y reniega de él."
     },
     "808": {
-      "name": "Saddest Duel - Luffy vs. Sanji Part 2"
+      "name": "El duelo más triste: Luffy vs. Sanji (2.ª parte)",
+      "description": "Sanji ataca a Luffy con Diable Jambe y Luffy no se defiende ni se va. Tras dejarlo inconsciente, Sanji vuelve con su familia. Luffy le grita que esperará allí sin comer, y Sanji rompe a llorar."
     },
     "809": {
-      "name": "A Storm of Revenge! An Enraged Army Comes to Attack!"
+      "name": "¡Tormenta de venganza! ¡Llega un ejército furioso!",
+      "description": "Big Mom desata una tormenta y manda un ejército a vengar a Cracker. Come con los Vinsmoke y Pudding cita en secreto a Sanji con una nota. Luffy, Nami y Kingbaum ven llegar el ejército, pero Luffy no se mueve."
     },
     "810": {
-      "name": "The End of the Adventure - Sanji's Resolute Proposal"
+      "name": "El fin de la aventura: la decidida propuesta de Sanji",
+      "description": "Luffy arrasa a los soldados de ajedrez, pero sufre con los oficiales hasta que Nami y Kingbaum vuelven y Nami los barre con un rayo. Sanji le dice a Pudding que se casará con ella mañana."
     },
     "811": {
-      "name": "I'll Wait Here - Luffy vs. the Enraged Army"
+      "name": "¡Te esperaré aquí! Luffy vs. el ejército enfurecido",
+      "description": "Chopper y Carrot caen ante sus propios reflejos en el Mundo Espejo. Sanji pacta con Big Mom casarse sin resistirse. Amande parte en dos a Kingbaum y Luffy, agotado, es derrotado y arrastrado con Nami."
     },
     "812": {
-      "name": "Infiltration Inside the Castle - Steal the Road Poneglyph"
+      "name": "Infiltración en el castillo: ¡robad el Road Poneglyph!",
+      "description": "Tamago pone a Smoothie a vigilar los Poneglyph. Brook y Pedro traman un plan. Brûlée captura a Chopper y Carrot. Luffy despierta atado con Nami dentro de un libro y desafía a Big Mom."
     },
     "813": {
-      "name": "Face-to-face - Luffy and Big Mom"
+      "name": "Cara a cara: Luffy y Big Mom",
+      "description": "Pedro prepara una distracción para que Brook ponga en marcha el plan. Luffy, encerrado en el libro, sigue provocando a Big Mom, y Pudding empieza a mostrar dudas."
     },
     "814": {
-      "name": "Shout of the Soul - Brook and Pedro's Lightning Operation"
+      "name": "¡El grito del alma! La operación relámpago de Brook y Pedro",
+      "description": "Brook se cuela en la Sala del Tesoro y vence a los soldados de ajedrez. Carrot y Chopper, en Monster Point, se rebelan en casa de Brûlée. Pudding visita a Luffy y Nami en la biblioteca."
     },
     "815": {
-      "name": "Farewell — Pudding’s Tears of Resolve"
+      "name": "Adiós: las lágrimas de determinación de Pudding",
+      "description": "Pudding cuenta a Luffy y Nami un plan secreto para frenar la boda. Chopper y Carrot derrotan a Brûlée. Brook copia los Poneglyph, pero Big Mom lo sorprende. Tamago se enfrenta a Pedro."
     },
     "816": {
-      "name": "The History of the Left Eye - Pedro vs. Baron Tamago"
+      "name": "La historia del ojo izquierdo: Pedro vs. el barón Tamago",
+      "description": "Luffy intenta liberarse del libro aunque se haga daño. Chopper y Carrot recorren el Mundo Espejo. Brook planta cara a Big Mom y se descubre el pasado de Pedro, que perdió un ojo frente a Tamago."
     },
     "817": {
-      "name": "Moist Cigarette! The Night Before Sanji's Wedding!"
+      "name": "¡Una colilla mojada! La víspera de la boda de Sanji",
+      "description": "Luffy intenta arrancarse las manos para escapar. Pudding les había contado que piensa matar a Sanji en la boda. Sanji la oye burlarse de él ante Reiju y tramar la muerte de los Vinsmoke, y se hunde."
     },
     "818": {
-      "name": "The Undaunted Soul - Brook vs. Big Mom"
+      "name": "El alma indomable: Brook vs. Big Mom",
+      "description": "Pudding borra los recuerdos de Reiju. Brook ataca a Big Mom, que lo machaca, pero él se levanta una y otra vez. Opera va a torturar a Nami cuando Jinbe irrumpe para salvarlos."
     },
     "819": {
-      "name": "Sora's Wish! Germa's Failure - Sanji!"
+      "name": "El deseo de Sora: ¡Sanji, el fracaso de Germa!",
+      "description": "Jinbe libera a Luffy y Nami en la Biblioteca de Prisioneros. Sanji cuenta a Reiju la verdad sobre Pudding, y ella le revela que su madre, Sora, dio la vida para que él conservara su humanidad."
     },
     "820": {
-      "name": "Sanji is Back - Luffy’s Great Flat-out Run Counterattack"
+      "name": "¡A por Sanji! La gran carrera del contraataque de Luffy",
+      "description": "Pedro vence al vizconde Hiyoko y prende una ristra de explosivos. Brook hiere a Prometheus, pero cae ante Big Mom. Luffy se escapa y derrota a Cadenza en su carrera hacia Sanji."
     },
     "821": {
-      "name": "The Chateau in Turmoil! Luffy, to the Rendezvous!"
+      "name": "¡Caos en el castillo! ¡Luffy, al lugar de la promesa!",
+      "description": "Chopper salva a Pedro de la explosión metiéndolo en el Mundo Espejo y encuentran a Nami y Jinbe. Luffy vence a Cabaletta, y Reiju lo esconde y le cuenta que Sanji ya sabe la verdad."
     },
     "822": {
-      "name": "The Decision to Part! Sanji and the Straw Hat Bento"
+      "name": "La decisión de despedirse: Sanji y el bento de Sombrero de Paja",
+      "description": "El equipo de rescate busca en el Mundo Espejo a Luffy, Sanji y Brook. Luffy, muerto de hambre, vence a sus rivales en Sweet City. Sanji acepta morir, pero patea a Bobbin para salvar su bento y huye."
     },
     "823": {
-      "name": "The Emperor Rolls Over - The Great Brook Rescue Mission!"
+      "name": "El Emperador se da la vuelta: ¡la gran operación de rescate de Brook!",
+      "description": "El equipo de rescate da con el espejo que lleva al dormitorio de Big Mom. Mientras duerme, intentan cambiar a Brook por otro esqueleto y lo logran al cuarto intento. Charlotte Counter embosca a Luffy."
     },
     "824": {
-      "name": "The Rendezvous! Luffy, a One-on-One at His Limit!"
+      "name": "¡El lugar de la promesa! Luffy, un duelo al límite",
+      "description": "Luffy, hambriento, no puede con Charlotte Counter. Brook revela que copió los Poneglyph y Jinbe habla de un complot contra la boda. Sanji llega al lugar de la cita y encuentra a Luffy inconsciente."
     },
     "825": {
-      "name": "Liar - Luffy and Sanji"
+      "name": "Mentiroso: Luffy y Sanji",
+      "description": "Luffy vence a Counter y cae rendido. Sanji llega y le da su bento. Luffy le pega para sacarle la verdad, y Sanji confiesa entre lágrimas que quiere volver. Luffy decide reventar la boda."
     },
     "826": {
-      "name": "Sanji Returns — Crash It! The Tea Party from Hell"
+      "name": "Sanji vuelve: ¡a reventarla! La fiesta del té del infierno",
+      "description": "El equipo de rescate contacta con Luffy y Sanji por un trozo de espejo. Jinbe cuenta el pasado de Bege y su plan para matar a Big Mom en la fiesta del té, y propone aliarse con él."
     },
     "827": {
-      "name": "A Secret Meeting! Luffy vs. The Fire Tank Pirates"
+      "name": "¡Reunión secreta! Luffy vs. los Piratas Fire Tank",
+      "description": "El equipo va al escondite de Bege y los Piratas del Sol vigilan a Pekoms. En el baño, Chiffon cuenta a Nami y Carrot que Lola huyó de su boda con Loki, príncipe de Elbaph. Luego se ven con Bege."
     },
     "828": {
-      "name": "The Deadly Pact! Luffy & Bege's Allied Forces"
+      "name": "¡Pacto mortal! La alianza de Luffy y Bege",
+      "description": "Luffy quiere pegar a Bege por lo de Pekoms, pero Jinbe los calma. Bege cuenta que ha reclutado a Caesar y explica su plan para matar a Big Mom. Luffy acepta hacer de cebo."
     },
     "829": {
-      "name": "Luffy’s Secret Plan — Just Before the Curtain Rises! The Conspired Wedding Ceremony"
+      "name": "Luffy actúa en la sombra: ¡a punto de empezar! La boda de la conspiración",
+      "description": "Los dos grupos repasan el plan y piensan huir con un espejo y Brûlée. Sanji vuelve al castillo para la boda. Los Piratas del Sol atan a Pekoms a una roca y llegan los invitados a la fiesta del té."
     },
     "830": {
-      "name": "Family Gathering — The Curtain Rises! The Tea Party from Hell"
+      "name": "Reunión familiar: ¡se alza el telón! La fiesta del té del infierno",
+      "description": "Llegan los emperadores del mundo criminal y los Vinsmoke entregan armas y trajes. Katakuri tumba a Jigra, y Daifuku y Oven frenan a unos asesinos. Big Mom aparece y empieza la fiesta del té."
     },
     "831": {
-      "name": "The Pretend Couple! Enter Sanji ♡ Pudding"
+      "name": "¡La pareja fingida! Entran Sanji ♡ Pudding",
+      "description": "Bege y Caesar ultiman el atentado. Big Mom recibe el retrato de Mother Carmel y anuncia que abrirá el Tamatebako de la isla Gyojin tras la boda. Sanji ensaya los votos sin fiarse de Pudding."
     },
     "832": {
-      "name": "The Kiss of Death! The Emperor Assassination Plan Begins!"
+      "name": "¡El beso de la muerte! ¡Empieza el plan para asesinar a un Emperador!",
+      "description": "Sanji y Pudding suben al altar sobre la tarta. Ella le muestra su tercer ojo y Sanji le dice que es precioso, y Pudding rompe a llorar. Katakuri intenta matar a Sanji y falla, y los Luffy salen de la tarta."
     },
     "833": {
-      "name": "Offering up a Sake Cup! Chivalrous Jinbe repays his debt!"
+      "name": "¡Devolver la copa de sake! Jinbe, hombre de honor, salda su deuda",
+      "description": "Los clones de Luffy siembran el caos y Katakuri lo frena cuando va a por la foto de Carmel. Jinbe lo salva y anuncia a Big Mom que deja su tripulación por los Sombrero de Paja. Brook rompe la foto."
     },
     "834": {
-      "name": "The Mission Failed!? Big Mom Pirates Counterattack!"
+      "name": "¿Ha fallado el plan? ¡Contraataque de los Piratas de Big Mom!",
+      "description": "Big Mom no grita al ver rota la foto de Carmel. Pudding no logra disparar a Sanji y Perospero atrapa a los Vinsmoke en caramelo. Brook ve que Big Mom está confusa y pide a Luffy que le enseñe la foto."
     },
     "835": {
-      "name": "Run Sanji! SOS Germa 66!"
+      "name": "¡Corre, Sanji! ¡SOS Germa 66!",
+      "description": "Luffy lleva los trozos de la foto hasta Big Mom pese a Katakuri. Su grito tumba a su familia y a su tripulación, y Sanji libera a los suyos. Bege, Vito y Gotti se preparan para matarla."
     },
     "836": {
-      "name": "The Mystery of Mama - The Island of Giants and the Little Beast"
+      "name": "El secreto de Mama: la isla de los gigantes y la pequeña bestia",
+      "description": "Hace 63 años, Linlin, con cinco años, queda abandonada en Elbaph y la acoge Carmel en su orfanato, la Casa de las Ovejas. En la fiesta del solsticio de invierno, en pleno ayuno, enloquece por la semla."
     },
     "837": {
-      "name": "Mama's Birthday - The Day that Carmel has disappeared"
+      "name": "El nacimiento de Mama: el día en que desapareció Carmel",
+      "description": "Linlin hiere de muerte a Jorul en su arrebato. Carmel se va de Elbaph con ella y pacta en secreto con Cipher Pol venderla al Gobierno Mundial. En su sexto cumpleaños, Carmel y los huérfanos desaparecen."
     },
     "838": {
-      "name": "Launchers Explosion! Big Mom Assassination Moment"
+      "name": "¡Estallan las armas! El momento del atentado contra Big Mom",
+      "description": "Un gigante y Streusen presenciaron lo ocurrido con Carmel, y Streusen se unió a Linlin para crear su país ideal. Hoy, el grito de Big Mom destruye los cohetes de Bege y el espejo para huir."
     },
     "839": {
-      "name": "Evil Army - Transformation! Germa 66"
+      "name": "Ejército del mal: ¡transformación! Germa 66",
+      "description": "Bege se convierte en la fortaleza Big Father para refugiar a la alianza. Los Vinsmoke se ponen los trajes y frenan a los Piratas de Big Mom. Perospero y Katakuri paran a Bege, y el grito lanza el Tamatebako."
     },
     "840": {
-      "name": "Cutting the Father-Son Relationship! Sanji and Judge!"
+      "name": "La ruptura entre padre e hijo: ¡Sanji y Judge!",
+      "description": "Dentro de la fortaleza, Bege planea huir volando con Caesar. Sanji le dice a Judge que salvó a su familia por Zeff y reniega de él. Judge promete no meterse en su vida y se ofrece a cubrir la huida."
     },
     "841": {
-      "name": "Tea Party Escape - Luffy VS Big Mom"
+      "name": "¡Huida de la fiesta del té! Luffy vs. Big Mom",
+      "description": "Caesar saca a Bege volando mientras los Vinsmoke los cubren. Big Mom derriba a Reiju, y Luffy y Sanji salen a protegerla. Luffy choca con Big Mom y se retira, y Judge cae enseguida ante ella."
     },
     "842": {
-      "name": "Execution Starts - Luffy Allied Army Annihilation !?"
+      "name": "¡Empieza la ejecución! ¿Aniquilación de la alianza de Luffy?",
+      "description": "Niji y Yonji se enfrentan a Big Mom e Ichiji a Katakuri, pero Brûlée detiene a Caesar. La alianza está acorralada cuando el Tamatebako cae al fondo del castillo, estalla y todo empieza a hundirse."
     },
     "843": {
-      "name": "The Castle Collapsed - Straw Hat Pirates Begins Great Escape"
+      "name": "Se derrumba el castillo: ¡empieza la gran huida de los Sombrero de Paja!",
+      "description": "Al desplomarse el castillo, todos escapan y Streusen lo convierte en tarta. Bege devuelve a Caesar su corazón y rompe la alianza. Big Mom, con antojo de tarta de boda, lo arrasa todo."
     },
     "844": {
-      "name": "The Spear of Elbaph - Onslaught! The Flying Big Mom"
+      "name": "¡La lanza de Elbaph! El asalto de una Big Mom voladora",
+      "description": "Perospero dice a Big Mom que los Sombrero de Paja tienen una tarta de repuesto y ella sale tras ellos. Pudding explica su plan. Los Vinsmoke luchan en Germa, y Luffy y los suyos huyen a lomos de Kingbaum."
     },
     "845": {
-      "name": "Pudding’s Resolve Blazes - The Seducing Woods"
+      "name": "La determinación de Pudding: ¡arde el Bosque de la Seducción!",
+      "description": "Big Mom ataca sin piedad mientras Kingbaum lleva al equipo al Bosque de la Seducción. Nami gana a Zeus dándole nubes de tormenta, pero Prometheus prende fuego a Kingbaum. Pudding pide ayuda a Chiffon."
     },
     "846": {
-      "name": "The Thunder’s Counterattack - Nami and the Stormy Zeus"
+      "name": "El contraataque del trueno: Nami y Zeus, la nube de tormenta",
+      "description": "Chopper y Brook vuelven al Thousand Sunny en el Shark Submerge. En el bosque, Luffy y los suyos huyen a pie y vencen a una patrulla. Con Big Mom encima, Nami lanza contra ella un rayo enorme de Zeus."
     },
     "847": {
-      "name": "A Coincidental Reunion - Sanji and the Evil Pudding in Love"
+      "name": "Un reencuentro casual: Sanji y la malvada Pudding enamorada",
+      "description": "Chopper y Brook encuentran el Sunny tomado por los Piratas de Big Mom y luchan por él. Chiffon se separa de Bege para ayudar a Pudding. Big Mom aguanta el rayo y Pudding se lleva a Sanji del bosque."
     },
     "848": {
-      "name": "Protecting the Sunny - Fierce Battle! Chopper and Brook"
+      "name": "¡Proteged el Sunny! La dura batalla de Chopper y Brook",
+      "description": "Pudding frena a los árboles para ayudar a Luffy y parte con Sanji y Chiffon hacia la isla Cacao. Perospero atrapa en caramelo a Chopper y Brook en el Sunny, y el grupo de Luffy llega a la costa."
     },
     "849": {
-      "name": "Before the Dawn - Guardians Leader Pedro"
+      "name": "Antes del amanecer: Pedro, líder de los Guardianes",
+      "description": "Luffy llega al Sunny y se enfrenta a Katakuri mientras los demás preparan la huida. Perospero atrapa el barco en caramelo y Pedro lucha contra él. Superado, Pedro hace estallar la dinamita que lleva encima."
     },
     "850": {
-      "name": "I Will Definitely Return! Luffy’s Life-Risking Departure"
+      "name": "¡Volveré sin falta! Luffy zarpa jugándose la vida",
+      "description": "La explosión de Pedro libera a Chopper, Brook y el Sunny. Carrot ataca furiosa a Katakuri sin éxito. El Sunny escapa con un Coup de Burst y Luffy arrastra a Katakuri al Mundo Espejo para luchar."
     },
     "851": {
-      "name": "The Man with a Bounty of Billion - The Strongest Sweet Commander, Katakuri"
+      "name": "El hombre de los mil millones: Katakuri, el comandante dulce más fuerte",
+      "description": "En el Mundo Espejo empieza el duro combate entre Luffy y Katakuri. En el Sunny lloran a Pedro hasta que Jinbe les pide centrarse en salir de Totto Land. Big Mom los persigue y Sanji se acerca a la isla Cacao."
     },
     "852": {
-      "name": "A Hard Battle Starts - Luffy vs. Katakuri"
+      "name": "Empieza la dura batalla: Luffy vs. Katakuri",
+      "description": "Sanji, Pudding y Chiffon llegan a la isla Cacao y empiezan una nueva tarta de boda con ayuda de los WCI 31. En el Mundo Espejo, Katakuri domina a Luffy. Brûlée despierta y preparan el ataque al Sunny."
     },
     "853": {
-      "name": "The Green Room - An Invincible Helmsman, Jinbe"
+      "name": "Dentro de la ola: Jinbe, el timonel invencible",
+      "description": "Mascarpone y Joscarpone disparan flechas de fuego al Sunny a través de un espejo. Luffy, acorralado por Katakuri, pide romper todos los espejos. El Sunny se topa con una ola gigante con Big Mom y Perospero."
     },
     "854": {
-      "name": "The Menacing Mogura — Luffy’s Silent Fight!"
+      "name": "La amenaza de Mogura: ¡la lucha silenciosa de Luffy!",
+      "description": "El Sunny rompe sus espejos y queda con Luffy en verse en la isla Cacao a la una. Brûlée lo oye, pero Big Mom va a la isla Nuts. Katakuri saca su tridente Mogura y Luffy no logra tocarlo."
     },
     "855": {
-      "name": "The End of the Deadly Battle!? Katakuri's Awakening in Anger"
+      "name": "¿Fin del combate a muerte? El despertar furioso de Katakuri",
+      "description": "Bege huye de Custard y Germa 66 aplasta a los invasores de su reino. Luffy cansa a Katakuri esquivando sus golpes, pero este usa su despertar para frenar el Gear Fourth y lo sepulta en mochi."
     },
     "856": {
-      "name": "The Forbidden Secret - Katakuri's Merienda"
+      "name": "El secreto prohibido: la merienda de Katakuri",
+      "description": "Creyéndose vencedor, Katakuri merienda a solas en su santuario. Luffy sale del mochi, rompe el santuario y deja su cara a la vista. Katakuri mata a los cocineros, y Luffy le acierta y activa el Gear Fourth."
     },
     "857": {
-      "name": "Luffy Fights Back - The Invincible Katakuri's Weak Point!"
+      "name": "¡Luffy contraataca! El punto débil del invencible Katakuri",
+      "description": "Con el Gear Fourth, Luffy hiere a Katakuri, pero este recupera la calma. En la isla Cacao, Pound busca a Chiffon y Oven lo ataca. Brûlée cuenta a Pudding por Den Den Mushi el plan de los Sombrero de Paja."
     },
     "858": {
-      "name": "Another Crisis! Gear Fourth vs. Muso Donuts"
+      "name": "¡Otra crisis! Gear Fourth vs. Muso Donuts",
+      "description": "Katakuri vuelve al ataque y Luffy huye al acabarse el Gear Fourth. Usa a Brûlée para salir del Mundo Espejo a la isla Nuts, donde Big Mom arrasa. En Cacao, Sanji, Pudding y Chiffon casi acaban la tarta."
     },
     "859": {
-      "name": "The Rebellious Daughter, Chiffon - Sanji's Big Plan for Transporting the Cake"
+      "name": "Chiffon, la hija rebelde: ¡el gran plan de Sanji para llevar la tarta!",
+      "description": "Sanji, Pudding y Chiffon salen de la fábrica con la tarta para terminarla en el mar, pero Oven les corta el paso para castigar a Chiffon. Los Piratas Fire Tank van hacia la isla y Luffy busca un espejo en Nuts."
     },
     "860": {
-      "name": "A Man's Way of Life - Bege and Luffy's Determination as Captains"
+      "name": "Así vive un hombre: la determinación de los capitanes Bege y Luffy",
+      "description": "Bege dispara a Oven, que tenía a Chiffon como rehén, y su Nostra Castello avanza por tierra. Sanji sube la tarta al barco. Luffy escapa de Big Mom y decide pulir su Haki luchando contra Katakuri."
     },
     "861": {
-      "name": "The Cake Sank?! Sanji and Bege's Getaway Battle!"
+      "name": "¿Se hunde la tarta? ¡La batalla de huida de Sanji y Bege!",
+      "description": "Sanji sube la tarta al Nostra Castello, que arrolla a Oven. Oven hierve el mar, pero Pound lo ataca, felicita a Chiffon por su boda y cae. Luffy vuelve al Mundo Espejo y la flota de Big Mom rodea el Sunny."
     },
     "862": {
-      "name": "Sulong - Carrot's Big Mystic Transformation"
+      "name": "Sulong: la gran transformación mística de Carrot",
+      "description": "Luffy retoma el combate con Katakuri para fortalecer su Haki. La flota de Big Mom acorrala al Sunny frente a la de Daifuku, pero Carrot usa la luna llena para transformarse en Sulong y arrasa con ellos."
     },
     "863": {
-      "name": "Break Through - The Straw Hats' Mighty Sea Battle!"
+      "name": "¡Abríos paso! La gran batalla naval de los Sombrero de Paja",
+      "description": "Perospero descubre que la tarta va en el barco de Bege, y Sanji prohíbe a Bege envenenarla. Carrot hunde la flota de Daifuku y el Sunny se adelanta, pero Big Mom salta al barco con Zeus, Prometheus y Napoleon."
     },
     "864": {
-      "name": "Finally, They Clash - Emperor vs. Straw Hats"
+      "name": "Por fin chocan: Emperador vs. Sombrero de Paja",
+      "description": "Luffy lucha por mejorar su Haki de observación ante Katakuri. Big Mom sube al Thousand Sunny y la cosa se pone fea hasta que Jinbe la echa del barco. Ella sigue atacando y la tripulación se une para defenderlo."
     },
     "865": {
-      "name": "Dark King's Direct Precepts - The Battle Against Katakuri Turns Around"
+      "name": "Las enseñanzas del Rey Oscuro: ¡el combate contra Katakuri da un vuelco!",
+      "description": "Flampe observa el combate y planea ganarse a Katakuri. Recordando el entrenamiento de Rayleigh, Luffy empieza a ver el futuro. En el mar capturan a Zeus, pero Big Mom los sigue a lomos de Prometheus."
     },
     "866": {
-      "name": "Finally He Returns - Sanji, the Man Who'll Stop the Emperor"
+      "name": "Por fin vuelve: Sanji, el hombre que frenará a un Emperador",
+      "description": "Luffy, malherido, sigue decidido a vencer a Katakuri. Big Mom agranda a Prometheus con su alma, pero al oler la tarta del Nostra Castello se va tras Bege. Sanji vuelve al Sunny, rumbo a la isla Cacao."
     },
     "867": {
-      "name": "Lurking in the Darkness - An Assassin Targeting Luffy!"
+      "name": "Al acecho en la oscuridad: ¡un asesino va a por Luffy!",
+      "description": "Sanji avisa de que los Piratas de Big Mom saben que Luffy irá a la isla Cacao, donde Oven le prepara una trampa. En el Mundo Espejo, Flampe interviene a escondidas en el combate y Luffy acaba gravemente herido."
     },
     "868": {
-      "name": "One Man's Determination - Katakuri's Deadly Big Fight"
+      "name": "La determinación de un hombre: Katakuri se lo juega todo",
+      "description": "Katakuri descubre a Flampe y se apuñala para compensar la herida que ella causó a Luffy. Ambos tumban a su grupo con el Haki del Rey y siguen de igual a igual. Smoothie ataca al Sunny."
     },
     "869": {
-      "name": "Wake Up - Kenbunshoku Able to Top The Strongest!"
+      "name": "¡Despierta! Un Haki de observación capaz de superar al más fuerte",
+      "description": "Sanji y Pudding se preparan para colarse en la isla Cacao, vigilada por miles de hombres de Oven. Luffy ya ve el futuro y golpea a Katakuri. A una hora de la cita, activa el Gear Fourth Snakeman."
     },
     "870": {
-      "name": "A Fist of Divine Speed - Another Gear Fourth Application Activated!"
+      "name": "Puños a velocidad divina: ¡se activa un nuevo Gear Fourth!",
+      "description": "Sanji y Pudding se cuelan en Chocolat Town sin que nadie los vea. El Snakeman de Luffy acelera sus puños y les cambia el rumbo. Katakuri responde con todo y ambos se lanzan los golpes definitivos."
     },
     "871": {
-      "name": "Finally, It's Over - The Climax of the Intense Fight against Katakuri"
+      "name": "Por fin termina: el desenlace del feroz combate contra Katakuri",
+      "description": "Sanji y Pudding recuerdan lo vivido juntos antes de separarse. Bege lleva la tarta hacia Funwari con Big Mom detrás. Luffy vence a Katakuri, y Pekoms aparece con Brûlée para ayudarle a escapar por Pedro."
     },
     "872": {
-      "name": "A Desperate Situation - The Iron-Tight Entrapment of Luffy!"
+      "name": "Situación desesperada: ¡el cerco infranqueable a Luffy!",
+      "description": "El Sunny llega a la isla Cacao. Pekoms se transforma en Sulong para distraer al ejército de Oven y Sanji se une a Luffy, pero acaban rodeados. Entonces Germa ataca y llegan Ichiji, Niji, Yonji y Reiju."
     },
     "873": {
-      "name": "Pulling Back from the Brink - The Formidable Reinforcements Germa!"
+      "name": "¡Salvados en el último momento! Germa, los refuerzos más poderosos",
+      "description": "Los Vinsmoke luchan contra el ejército de Oven para cubrir a Sanji y Luffy. Brûlée revela que Luffy venció a Katakuri. Pese a la furia del ejército, Sanji y Luffy escapan volando hacia el Sunny."
     },
     "874": {
-      "name": "The Last Hope - The Sun Pirates Emerge"
+      "name": "La última esperanza: ¡aparecen los Piratas del Sol!",
+      "description": "Bege deja la tarta en la isla Funwari. Sanji y Luffy vuelven al Sunny y la flota de Germa frena a los perseguidores, pero otra flota enorme les cierra el paso. Llegan los Piratas del Sol a apoyar a Jinbe."
     },
     "875": {
-      "name": "A Captivating Flavor - Sanji's Cake of Happiness"
+      "name": "Un sabor cautivador: la tarta de la felicidad de Sanji",
+      "description": "Big Mom prueba la tarta de Sanji, se llena de felicidad y se le pasa el antojo. Los Piratas del Sol abren paso al Sunny, pero Oven hierve el mar. El Queen Mama Chanter ataca y deja restos en llamas tras el Sunny."
     },
     "876": {
-      "name": "The Man of Humanity and Justice - Jinbe, a Desperate Massive Ocean Current"
+      "name": "El hombre de honor y lealtad: ¡la gran corriente desesperada de Jinbe!",
+      "description": "Wadatsumi había cambiado el Sunny por el barco de los Piratas del Sol. Al verlos superados, Luffy deja a Jinbe volver con ellos y quedan en verse en Wano. Jinbe y los suyos crean una corriente para que el Sunny huya."
     },
     "877": {
-      "name": "The Parting Time - Pudding's Last Wish"
+      "name": "La hora de la despedida: el último deseo de Pudding",
+      "description": "Sanji se entera de la muerte de Pedro al salir de Totto Land, y Pudding llora recordándolo. Brûlée cura a Katakuri y recuerda por qué creó su imagen invencible. Big Mom corta la retirada de Jinbe y Germa 66."
     }
   },
   "events": {

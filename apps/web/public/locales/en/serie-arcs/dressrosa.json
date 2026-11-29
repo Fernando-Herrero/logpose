@@ -1,358 +1,476 @@
 {
   "episodes": {
     "629": {
-      "name": "Startling! The Big News Shakes Up the New World"
+      "name": "Startling! The Big News Shakes Up the New World",
+      "description": "The world learns Doflamingo has quit the Seven Warlords of the Sea. Luffy challenges him by Den Den Mushi, Akainu sends Fujitora, and Doflamingo shows off Ace's Mera Mera no Mi."
     },
     "630": {
-      "name": "Adventure! The Country of Love and Passion, Dressrosa"
+      "name": "Adventure! The Country of Love and Passion, Dressrosa",
+      "description": "The Straw Hats reach Dressrosa with Law and split into three groups. Luffy, Zoro, Sanji, Franky and Kin'emon head into town and see thugs cheating a blind old man who is gambling."
     },
     "631": {
-      "name": "Full of Enthusiasm - Corrida Colosseum"
+      "name": "Full of Enthusiasm - Corrida Colosseum",
+      "description": "The blind old man crushes the thugs with a gravity power. Fairies steal Shusui and Zoro gives chase. Luffy and Franky learn of the Corrida Colosseum, whose prize is the Mera Mera no Mi."
     },
     "632": {
-      "name": "A Dangerous Love - Dancing Girl Violet"
+      "name": "A Dangerous Love - Dancing Girl Violet",
+      "description": "Sanji meets Violet, a beautiful dancer who asks for his help. Meanwhile, Luffy and Franky reach the colosseum to win the Mera Mera no Mi and run into a one-legged toy soldier."
     },
     "633": {
-      "name": "A Formidable, Unknown Warrior! Lucy Appears"
+      "name": "A Formidable, Unknown Warrior! Lucy Appears",
+      "description": "Luffy enters the tournament as Lucy to hide his identity and knocks out Spartan. Franky asks the toy soldier about the factory. At the end, Cavendish shows up."
     },
     "634": {
-      "name": "The Pirate Prince Cavendish"
+      "name": "The Pirate Prince Cavendish",
+      "description": "Cavendish, not recognizing Luffy, tells him he wants to kill the Supernovas for stealing his fame. Rebecca tells him the legend of Kyros, and Blackbeard's Burgess wins Block A."
     },
     "635": {
-      "name": "The Fateful Reunion - Bellamy the Hyena"
+      "name": "The Fateful Reunion - Bellamy the Hyena",
+      "description": "Luffy runs into Bellamy again at the colosseum. Law's group learns about Green Bit, and on the Sunny the four guarding the ship hear noises inside."
     },
     "636": {
-      "name": "Supernova! Bartolomeo the Cannibal"
+      "name": "Supernova! Bartolomeo the Cannibal",
+      "description": "Block B begins. Bartolomeo taunts the crowd and Dagama forms an alliance to protect King Elizabello II. Chinjao asks about Garp, exposing Luffy to Cavendish."
     },
     "637": {
-      "name": "Big Names Duke It Out! The Heated Block B Battle!"
+      "name": "Big Names Duke It Out! The Heated Block B Battle!",
+      "description": "Chinjao and Cavendish attack Luffy, who insists he is Lucy and ends up hiding under the stands. Only 30 fighters remain in the ring as Bellamy keeps knocking out rivals."
     },
     "638": {
-      "name": "A Deadly Blow! The Astonishing King Punch"
+      "name": "A Deadly Blow! The Astonishing King Punch",
+      "description": "Dagama betrays his allies and Blue Gilly knocks him out of the ring. Bellamy struggles against Bartolomeo, and Elizabello II unleashes his King Punch, shaking the whole ring."
     },
     "639": {
-      "name": "The Fighting Fish Strike! Break through the Deadly Iron Bridge"
+      "name": "The Fighting Fish Strike! Break through the Deadly Iron Bridge",
+      "description": "Bartolomeo wins Block B and hears Bellamy call Luffy Straw Hat. Law, Usopp and Robin cross the iron bridge to Green Bit, dodging the Fighting Fish."
     },
     "640": {
-      "name": "Adventure! The Island of Fairies, Green Bit"
+      "name": "Adventure! The Island of Fairies, Green Bit",
+      "description": "On Green Bit, Robin catches the thieves robbing some Marines: they are dwarves. Zoro catches Wicca, the dwarf who stole his sword, and carries her injured to the flower field."
     },
     "641": {
-      "name": "The Unknown World - The Tontatta Kingdom"
+      "name": "The Unknown World - The Tontatta Kingdom",
+      "description": "The dwarves capture Robin and free her as soon as she promises not to hurt them. Violet saves Sanji from her men and warns him of Doflamingo's deception. Block C begins at the colosseum."
     },
     "642": {
-      "name": "The Stratagem of the Century - Doflamingo Makes His Move!"
+      "name": "The Stratagem of the Century - Doflamingo Makes His Move!",
+      "description": "Sanji learns the truth about what happened before they arrived and tells Law to flee Green Bit. It is too late: Doflamingo and Fujitora reach the exchange point with the Marines."
     },
     "643": {
-      "name": "Shaking Heaven and Earth! Admiral Fujitora's Power"
+      "name": "Shaking Heaven and Earth! Admiral Fujitora's Power",
+      "description": "Law holds off Fujitora and Doflamingo. Luffy tames the fighting bull in the colosseum. The dwarves call Noland their hero, and Usopp lies that he is his descendant."
     },
     "644": {
-      "name": "A Blow of Anger! A Giant vs. Lucy"
+      "name": "A Blow of Anger! A Giant vs. Lucy",
+      "description": "Giolla turns the Sunny and its crew into art to take Momonosuke. Bellamy is ordered to kill Luffy. The giant Hajrudin crushes Ucy, and Luffy answers with a Haki punch."
     },
     "645": {
-      "name": "Destruction Cannon Blasts! Lucy in Trouble"
+      "name": "Destruction Cannon Blasts! Lucy in Trouble",
+      "description": "Block C heats up: Ideo, Ango, the Funk Brothers, Chinjao, Sai, Boo and Lucy are still standing, and the crowd is stunned by their techniques."
     },
     "646": {
-      "name": "The Legendary Pirate - Don Chinjao!"
+      "name": "The Legendary Pirate - Don Chinjao!",
+      "description": "Lucy takes on Ango, and Sai defeats Kelly Funk. On the Sunny, the crew keeps fighting Giolla. In the end only Lucy and Chinjao remain, clashing with Haki."
     },
     "647": {
-      "name": "Light and Shadow - Darkness behind Dressrosa!"
+      "name": "Light and Shadow - Darkness behind Dressrosa!",
+      "description": "Chinjao demands answers from Luffy about what Garp did to him. No losers ever leave the colosseum. The toy soldier tells Franky the island's toys were once forgotten humans."
     },
     "648": {
-      "name": "Making a Sortie - The Legendary Hero Usoland"
+      "name": "Making a Sortie - The Legendary Hero Usoland",
+      "description": "Usopp and Robin set out with the dwarves to rescue 500 comrades. Franky sees the toys' alliance with the dwarves. Giolla turns Nami's Clima-Tact into art, and Law barely holds off Doflamingo."
     },
     "649": {
-      "name": "The Fierce Battle Coming to the End - Lucy vs. Chinjao"
+      "name": "The Fierce Battle Coming to the End - Lucy vs. Chinjao",
+      "description": "Chinjao recalls how Garp flattened his drill head and with it his fame. Luffy lands a Haki punch that restores the drill, and Lucy wins Block C."
     },
     "650": {
-      "name": "Luffy and the Gladiator of Fate - Rebecca"
+      "name": "Luffy and the Gladiator of Fate - Rebecca",
+      "description": "Cavendish attacks Luffy, Bartolomeo reveals he is his fan and Chinjao thanks him. Rebecca buys him food. Luffy overhears Burgess with Blackbeard and swears he won't get Ace's fruit."
     },
     "651": {
-      "name": "Protect You to the End! Rebecca and the Toy Soldier"
+      "name": "Protect You to the End! Rebecca and the Toy Soldier",
+      "description": "Rebecca recalls her mother's death and how the toy soldier raised her and taught her to fight. When she enters the ring, the crowd boos her for being the former king's granddaughter."
     },
     "652": {
-      "name": "The Last and Bloodiest Block - Block D Battle Begins"
+      "name": "The Last and Bloodiest Block - Block D Battle Begins",
+      "description": "Cavendish silences the crowd booing Rebecca, who beats five rivals. Doflamingo and Fujitora defeat Law. Violet warns Sanji, Zoro and Kin'emon that the Sunny has been taken to Green Bit."
     },
     "653": {
-      "name": "A Decisive Battle! Giolla vs. the Straw Hats"
+      "name": "A Decisive Battle! Giolla vs. the Straw Hats",
+      "description": "Doflamingo tells Law his family ruled Dressrosa before the Riku Family. On the Sunny, Brook tricks Giolla into returning his sword and defeats her, undoing her art."
     },
     "654": {
-      "name": "Beautiful Sword! Cavendish of the White Horse"
+      "name": "Beautiful Sword! Cavendish of the White Horse",
+      "description": "Cavendish defeats Gardoa in Block D. Doflamingo confirms he was a Celestial Dragon. Law escapes Fujitora's gravity with Caesar, and Sanji stops Doflamingo before he reaches the Sunny."
     },
     "655": {
-      "name": "A Big Clash! Sanji vs. Doflamingo"
+      "name": "A Big Clash! Sanji vs. Doflamingo",
+      "description": "Doflamingo defeats Sanji, but Law rescues him and both return to the Sunny. Law orders the crew to sail to Zou with Caesar, while he stays on the bridge to face Doflamingo alone."
     },
     "656": {
-      "name": "Rebecca's Special Attack! Back-to-the-Water Sword Dance"
+      "name": "Rebecca's Special Attack! Back-to-the-Water Sword Dance",
+      "description": "Law and Doflamingo fight on the bridge as the Sunny heads for Zou. Bartolomeo agrees to find Luffy for Zoro's autograph. Rebecca pushes rivals out without hurting them until Logan arrives."
     },
     "657": {
-      "name": "The Most Violent Fighter! Logan vs. Rebecca"
+      "name": "The Most Violent Fighter! Logan vs. Rebecca",
+      "description": "Sai drops into an underground chamber where losers and toys end up. Logan grabs Rebecca to crush her bones, but Acilia helps her and Rebecca throws him out of the ring."
     },
     "658": {
-      "name": "A Big Surprise! A True Identity of the Toy Soldier!"
+      "name": "A Big Surprise! A True Identity of the Toy Soldier!",
+      "description": "Ricky reveals he is Riku Doldo III, former king of Dressrosa and Rebecca's grandfather. Trebol turns Sai into a toy. Gancho tells how the Donquixotes enslaved the dwarves 800 years ago."
     },
     "659": {
-      "name": "A Horrible Past! The Secret of Dressrosa"
+      "name": "A Horrible Past! The Secret of Dressrosa",
+      "description": "The toy soldier tells how King Riku fell: ten years ago Doflamingo demanded 10 billion berries, then controlled him with his strings to make him attack his own people."
     },
     "660": {
-      "name": "A Nightmare! The Tragic Night of Dressrosa"
+      "name": "A Nightmare! The Tragic Night of Dressrosa",
+      "description": "Doflamingo seizes the castle, takes Princess Viola hostage and poses as a savior after defeating the king. Riku is alive only because Viola agreed to serve Doflamingo in exchange for his life."
     },
     "661": {
-      "name": "A Showdown Between the Warlords - Law vs. Doflamingo"
+      "name": "A Showdown Between the Warlords - Law vs. Doflamingo",
+      "description": "Dellinger attacks Bellamy on Doflamingo's orders. On the bridge, Doflamingo overpowers Law and already knows of Violet's betrayal. The Marines suspect that Lucy is Luffy."
     },
     "662": {
-      "name": "Two Great Rivals Meet Each Other! Straw Hat and Heavenly Yaksha"
+      "name": "Two Great Rivals Meet Each Other! Straw Hat and Heavenly Yaksha",
+      "description": "Doflamingo shoots Law in public and says Law used to be his subordinate. Fujitora sends Zoro underground, and Luffy can't get past the Seastone bars. They take Law to the palace."
     },
     "663": {
-      "name": "Luffy Astonished - The Man Who Inherits Ace's Will"
+      "name": "Luffy Astonished - The Man Who Inherits Ace's Will",
+      "description": "Bartolomeo saves Bellamy from Dellinger. The soldier explains Operation SOP to defeat Sugar. Luffy meets Sabo, gives him his disguise so he can win the Mera Mera no Mi, and leaves the colosseum."
     },
     "664": {
-      "name": "Operation SOP Starts - Usoland Charges Forth"
+      "name": "Operation SOP Starts - Usoland Charges Forth",
+      "description": "Franky causes a ruckus outside the Toy House and faces Señor Pink. The rest take a secret tunnel to the underground port beneath the palace, where Trebol guards Sugar."
     },
     "665": {
-      "name": "A Burning Passion - Rebecca vs. Suleiman"
+      "name": "A Burning Passion - Rebecca vs. Suleiman",
+      "description": "About 30 fighters remain in Block D, and Rebecca faces Suleiman. The toy soldier leaves Usopp in command and hijacks the port's lift to go after Doflamingo."
     },
     "666": {
-      "name": "Winner Decided!? A Surprising Result of Block D"
+      "name": "Winner Decided!? A Surprising Result of Block D",
+      "description": "Rebecca wins Block D. Only she saw a sleeping Cavendish turn into Hakuba and cut everyone down at lightning speed. Usopp and Robin enter the underground port, and Luffy meets Viola."
     },
     "667": {
-      "name": "The Admiral's Decision — Fujitora vs. Doflamingo"
+      "name": "The Admiral's Decision — Fujitora vs. Doflamingo",
+      "description": "Viola leads Luffy's group to a secret lift. The Marines interrupt Franky and Señor Pink's fight. Fujitora tells Doflamingo he wants to abolish the Seven Warlords of the Sea."
     },
     "668": {
-      "name": "The Final Round Starts - Diamante the Hero Shows Up"
+      "name": "The Final Round Starts - Diamante the Hero Shows Up",
+      "description": "Burgess, Bartolomeo, Lucy, Rebecca and Diamante enter the final. Meanwhile, Luffy, Zoro, Kin'emon and Viola storm the rampart tower, and Doflamingo wonders why Luffy is there."
     },
     "669": {
-      "name": "A Moving Castle! Executive Officer Pica Rises Up"
+      "name": "A Moving Castle! Executive Officer Pica Rises Up",
+      "description": "Luffy, Zoro and Viola climb the castle and meet Pica and his stone power. Sugar turns Cavendish into a toy. Leo shows the Tatababasco grape they plan to use to knock Sugar out."
     },
     "670": {
-      "name": "Dragon Claw Strikes! Lucy's Intimidating Attack!"
+      "name": "Dragon Claw Strikes! Lucy's Intimidating Attack!",
+      "description": "Burgess attacks the crowd. Lucy rides the fish carrying the fruit and breaks Diamante's sword with his pipe. Lao G stops the toy soldier, and Zoro stays behind to fight Pica."
     },
     "671": {
-      "name": "Defeat Sugar - The Dwarf Soldiers Charge!"
+      "name": "Defeat Sugar - The Dwarf Soldiers Charge!",
+      "description": "Leo slips the Tatababasco grape into Sugar's bowl, but she spots it and turns the attacking dwarves into toys. Trebol hurls a ship at the tower to break it open."
     },
     "672": {
-      "name": "The Last Light — The Secret of Our Commander!"
+      "name": "The Last Light — The Secret of Our Commander!",
+      "description": "The captured dwarves give away Usoland. Lao G kicks the soldier out of the lift, and Sabo asks Bartolomeo to protect Rebecca. Leo reveals the soldier was the first toy and is the legendary Kyros."
     },
     "673": {
-      "name": "The Rupture Human — Gladius Blows Up Big Time!"
+      "name": "The Rupture Human — Gladius Blows Up Big Time!",
+      "description": "The toy soldier faces Gladius, and Luffy saves him just before he is blown up. Trebol stops another attempt to poison Sugar, and she turns Robin into a toy."
     },
     "674": {
-      "name": "Liar Usoland on the Run!"
+      "name": "Liar Usoland on the Run!",
+      "description": "Usopp flees the port after the dwarves' defeat, but they keep trusting Usoland. Hearing Trebol stomp on them, he returns, confesses he lied and is the Straw Hats' sniper, and attacks him."
     },
     "675": {
-      "name": "A Fateful Encounter — Kyros and King Riku"
+      "name": "A Fateful Encounter — Kyros and King Riku",
+      "description": "Kyros recalls his life: from gladiator he becomes captain of King Riku's guard, marries his daughter Scarlett and Rebecca is born. Their happiness ends the night Doflamingo attacks Dressrosa."
     },
     "676": {
-      "name": "The Operation Failed! Hero Usoland Dies!?"
+      "name": "The Operation Failed! Hero Usoland Dies!?",
+      "description": "Kyros cuts off his leg to attack Doflamingo, but Sugar turns him into a toy. He sees Scarlett killed and looks after Rebecca. Usopp falls to Trebol, and his face after eating the grape makes Sugar faint."
     },
     "677": {
-      "name": "The Legend is Back! Kyros' All-out Blow"
+      "name": "The Legend is Back! Kyros' All-out Blow",
+      "description": "With Sugar unconscious, the toys turn back into humans and everyone remembers who they were. People rise against Doflamingo, and Kyros, finally remembered, cuts off his head in the palace."
     },
     "678": {
-      "name": "The Fire Fist Strikes! The Power of the Mera Mera no Mi Returns"
+      "name": "The Fire Fist Strikes! The Power of the Mera Mera no Mi Returns",
+      "description": "Rebecca remembers her father. Sabo wrecks the colosseum with Dragon's Breath, eats the Mera Mera no Mi and burns a hole down to the port. Usopp, hailed as a god, tells them to destroy the factory."
     },
     "679": {
-      "name": "Dashing onto the Scene - The Chief of Staff of the Revolutionary Army, Sabo!"
+      "name": "Dashing onto the Scene - The Chief of Staff of the Revolutionary Army, Sabo!",
+      "description": "Sabo reveals himself and explains the Revolutionary Army wants to stop the arms trade. Kyros beats Buffalo and Baby 5, but Doflamingo is still alive and decides to use the Birdcage."
     },
     "680": {
-      "name": "The Devil's Trap — A Dressrosa Extermination Plan"
+      "name": "The Devil's Trap — A Dressrosa Extermination Plan",
+      "description": "Doflamingo seals the island in the Birdcage and his strings force people to attack each other. Pica raises the palace and the flower field. Doflamingo announces a game: kill him, or those he will name."
     },
     "681": {
-      "name": "The 500 Million Man — The Target is Usoland!"
+      "name": "The 500 Million Man — The Target is Usoland!",
+      "description": "Doflamingo puts bounties on the Straw Hats and their allies, with Usopp's the highest. Everyone splits up, and when Rebecca asks Luffy about her father, he promises to beat Doflamingo."
     },
     "682": {
-      "name": "Breaking through Enemy Lines - Luffy and Zoro Launch the Counter-Attack"
+      "name": "Breaking through Enemy Lines - Luffy and Zoro Launch the Counter-Attack",
+      "description": "Robin heads for the palace. Luffy and Law argue about what to do as the Marines try to restrain people controlled by the strings. Luffy, Zoro and Law land and are confronted by Fujitora."
     },
     "683": {
-      "name": "With a Rumbling of the Ground - The God of Destruction, Giant Pica Descends"
+      "name": "With a Rumbling of the Ground - The God of Destruction, Giant Pica Descends",
+      "description": "Luffy and Zoro face Fujitora. Pica kills his own men for laughing at his voice. He rises from the ground as a huge golem, Luffy laughs at him, and Pica sends him flying with a punch."
     },
     "684": {
-      "name": "Gathering into a Powerful Front! Luffy and a Group of Brutal Warriors!"
+      "name": "Gathering into a Powerful Front! Luffy and a Group of Brutal Warriors!",
+      "description": "Luffy and Law survive Pica's punch. The colosseum fighters find them and thank them for “God Usopp”. They argue over who will kill Doflamingo, then join forces against Pica."
     },
     "685": {
-      "name": "Steady Progress! Luffy's Army vs. Pica!"
+      "name": "Steady Progress! Luffy's Army vs. Pica!",
+      "description": "Chinjao and Elizabello II smash one of Pica's arms. Luffy rides Ucy up and knocks off its head with a Grizzly Magnum, but Pica controls it from inside, and Zoro stays to duel him."
     },
     "686": {
-      "name": "A Shocking Confession! Law's Soulful Vow!"
+      "name": "A Shocking Confession! Law's Soulful Vow!",
+      "description": "Law tells Luffy that thirteen years ago Doflamingo killed Corazon, his benefactor and Doflamingo's brother. Viola and Leo convince Riku to trust the pirates. Franky clashes with Señor Pink again."
     },
     "687": {
-      "name": "A Big Collision! Chief of Staff Sabo vs. Admiral Fujitora"
+      "name": "A Big Collision! Chief of Staff Sabo vs. Admiral Fujitora",
+      "description": "Sabo holds off the Marines as Luffy's group reaches the castle's first level. Fujitora's meteorite causes more damage than expected, and Sabo walks out of the fire after beating Bastille."
     },
     "688": {
-      "name": "A Desperate Situation - Luffy Gets Caught in a Trap!"
+      "name": "A Desperate Situation - Luffy Gets Caught in a Trap!",
+      "description": "Luffy rides Ucy toward the palace and takes a shortcut through a tunnel. Robin sends Leo, Rebecca and Bartolomeo with the key to Law's handcuffs. At the end of the tunnel, Doflamingo is waiting."
     },
     "689": {
-      "name": "A Great Escape! Luffy's Tide-turning Elephant Gun"
+      "name": "A Great Escape! Luffy's Tide-turning Elephant Gun",
+      "description": "The Doflamingo in the trap is a string clone, and Kelly Funk has betrayed them. Luffy punches through the roof and escapes with Law. Franky faces Senor Pink and Sabo keeps fighting Fujitora."
     },
     "690": {
-      "name": "A United Front - Luffy's Breakthrough to the Victory"
+      "name": "A United Front - Luffy's Breakthrough to the Victory",
+      "description": "The Donquixote officers hold back the Corrida Colosseum gladiators. Cavendish carries Luffy and Law, Kyros joins them, and the gladiators set pride aside to clear the way. In the factory, the dwarves rebel."
     },
     "691": {
-      "name": "The Second Samurai — Evening Shower Kanjuro Appears"
+      "name": "The Second Samurai — Evening Shower Kanjuro Appears",
+      "description": "Kin'emon finds Kanjuro hiding in the scrap heap. Kanjuro draws a sparrow to fly them to the surface and ladders for the trapped citizens. On the third level, giant nutcrackers block Luffy's path."
     },
     "692": {
-      "name": "A Hard-Fought Battle Against Pica - Zoro's Deadly Attack!"
+      "name": "A Hard-Fought Battle Against Pica - Zoro's Deadly Attack!",
+      "description": "Robin's group asks Zoro to beat Pica so they can reach the fourth level. Pica tries to crush them with the statue's arm, but Zoro wounds him and vows to become the world's greatest swordsman."
     },
     "693": {
-      "name": "The Little People's Princess - Captive Mansherry"
+      "name": "The Little People's Princess - Captive Mansherry",
+      "description": "Franky uses Kyuin as a hammer against Senor Pink, then kisses her, leaving her speechless. Kin'emon and Kanjuro join Viola and Usopp. Maujii warns Leo that Princess Mansherry is not in the factory."
     },
     "694": {
-      "name": "Invincible! A Gruesome Army of Headcracker Dolls"
+      "name": "Invincible! A Gruesome Army of Headcracker Dolls",
+      "description": "Viola finds Mansherry's cell. The nutcrackers won't go down and Farul gets hurt. Sugar wakes up seeking revenge and Usopp decides to snipe her. Gladius knocks down Robin and Bartolomeo, and Rebecca presses on."
     },
     "695": {
-      "name": "Risking Their Lives! Luffy is the Trump Card for Victory"
+      "name": "Risking Their Lives! Luffy is the Trump Card for Victory",
+      "description": "Rebecca reaches the flower field and runs into Diamante, her mother's killer. Bartolomeo blocks Gladius with a barrier, turns it into a staircase and takes a hit to protect Luffy."
     },
     "696": {
-      "name": "A Tearful Reunion — Rebecca and Kyros!"
+      "name": "A Tearful Reunion — Rebecca and Kyros!",
+      "description": "Diamante overwhelms Rebecca, but Kyros arrives in time to face him. Rebecca gives Luffy the handcuff key and Law destroys a nutcracker. Luffy and Law enter the palace as Sugar heads for them."
     },
     "697": {
-      "name": "One Shot One Kill - The Man Who Will Save Dressrosa"
+      "name": "One Shot One Kill - The Man Who Will Save Dressrosa",
+      "description": "With Viola's sight and a shot drawn by Kanjuro, Usopp attempts an impossible shot at Sugar as the mob closes in. Sugar sees his face and faints. Luffy and Law reach Doflamingo."
     },
     "698": {
-      "name": "Anger Erupts - Luffy and Law's Ultimate Stratagem"
+      "name": "Anger Erupts - Luffy and Law's Ultimate Stratagem",
+      "description": "Sugar falls and the toys turn back into people. Doflamingo uses Bellamy as a shield and taunts Luffy. He recalls what happened 13 years ago and attacks Law. Luffy and Law strike back together."
     },
     "699": {
-      "name": "A Noble Family - The True Identity of Doflamingo!"
+      "name": "A Noble Family - The True Identity of Doflamingo!",
+      "description": "Koala scolds Sabo for fighting an admiral. Riku asks the people to trust Luffy. Doflamingo pierces Law with his strings, binds Luffy and reveals his past: he was born into a Celestial Dragon family."
     },
     "700": {
-      "name": "The Ultimate Power - The Secret of the Ope Ope no Mi!"
+      "name": "The Ultimate Power - The Secret of the Ope Ope no Mi!",
+      "description": "Doflamingo says he blackmails the World Government with a national treasure they want hidden. He reveals the Ope Ope Fruit can grant eternal life at the cost of the user's own. Law recalls his past in the crew."
     },
     "701": {
-      "name": "Sad Memories - Law the Boy from the White City!"
+      "name": "Sad Memories - Law the Boy from the White City!",
+      "description": "Law remembers Flevance, the White City. The amber lead that made it rich causes a deadly disease, and neighboring countries destroy it. Law loses his parents and his sister Lami, and escapes full of hatred."
     },
     "702": {
-      "name": "A Celestial Dragon! Doffy's Stormy Past"
+      "name": "A Celestial Dragon! Doffy's Stormy Past",
+      "description": "Doflamingo dreams of his past: his family leaves Mary Geoise, people hunt them and his mother dies. Law joins the crew and trains. Corazon, who can actually speak, warns him to stay away from his brother."
     },
     "703": {
-      "name": "A Rocky Road - Law and Corazon's Journey of Life"
+      "name": "A Rocky Road - Law and Corazon's Journey of Life",
+      "description": "Corazon tells Law about the D. and his plan against his brother. Law threatens to expose him but keeps quiet. Rosinante takes him from hospital to hospital to cure him, but every attempt fails."
     },
     "704": {
-      "name": "The Time is Ticking Down! Seize the Ope Ope no Mi!"
+      "name": "The Time is Ticking Down! Seize the Ope Ope no Mi!",
+      "description": "Rosinante learns Doflamingo wants the Ope Ope Fruit and decides to steal it to cure Law. Three days before the deal with the Marines, he sneaks into the Barrels Pirates' hideout and steals it, but is caught and shot."
     },
     "705": {
-      "name": "The Moment of Resolution - Corazon's Farewell Smile!"
+      "name": "The Moment of Resolution - Corazon's Farewell Smile!",
+      "description": "Corazon makes Law eat the Ope Ope Fruit and gives him a message for the Marines, but Law hands it to Vergo, who beats them both. Doflamingo reaches Minion Island and traps it in his Birdcage."
     },
     "706": {
-      "name": "Advance, Law - The Kindhearted Man's Final Fight!"
+      "name": "Advance, Law - The Kindhearted Man's Final Fight!",
+      "description": "Doflamingo recalls killing his father as a child and confronts Rosinante over his betrayal. Corazon makes him believe Law has already fled. Doflamingo kills his brother, unaware his crew is carrying Law away in hiding."
     },
     "707": {
-      "name": "To Be Free! Law's Injection Shot Blasts"
+      "name": "To Be Free! Law's Injection Shot Blasts",
+      "description": "Law tells Doflamingo he is also a D., and the enraged Doflamingo wrecks the palace roof. Kyros fights Diamante and the gladiators struggle against the officers. Law pierces Doflamingo with his Injection Shot."
     },
     "708": {
-      "name": "An Intense Battle - Law vs. Doflamingo"
+      "name": "An Intense Battle - Law vs. Doflamingo",
+      "description": "Law fights to avenge Corazon, but Doflamingo cuts off his right arm. Pica grows to fill the King's Plateau and Orlumbus helps Zoro. Luffy gets past Bellamy, beats the string clone and saves Law."
     },
     "709": {
-      "name": "A Decisive Battle Against the Executives - Proud Hajrudin"
+      "name": "A Decisive Battle Against the Executives - Proud Hajrudin",
+      "description": "Doflamingo releases Bellamy, who recalls his past with him and Luffy and chooses to fight anyway. Pica crashes the gladiators' fight with the officers. Ideo lands a hit on Dellinger and Hajrudin defeats Machvise."
     },
     "710": {
-      "name": "The Battle of Love - The New Leader Sai vs. Baby 5"
+      "name": "The Battle of Love - The New Leader Sai vs. Baby 5",
+      "description": "Luffy and Bellamy keep fighting. Baby 5 falls for Sai and stops fighting. Lao G defeats Chinjao, but Sai, now head of the Happo Navy, beats him with the technique inherited from his grandfather."
     },
     "711": {
-      "name": "The Man's Pride - Bellamy's Last Charge!"
+      "name": "The Man's Pride - Bellamy's Last Charge!",
+      "description": "Luffy tries to convince Bellamy to stop before he kills himself, but he keeps attacking. Meanwhile, Doflamingo and Trebol defeat Law, and Gladius attacks Cavendish."
     },
     "712": {
-      "name": "Storm and Stress - Hakuba vs. Dellinger"
+      "name": "Storm and Stress - Hakuba vs. Dellinger",
+      "description": "Bartolomeo saves Cavendish from Gladius's blast and knocks him down with Barrier Bulls. Dellinger beats Ideo, but Hakuba, Cavendish's other self, tears him apart and goes after Robin."
     },
     "713": {
-      "name": "Bari-Bari - Homage God Fist Strikes!"
+      "name": "Bari-Bari - Homage God Fist Strikes!",
+      "description": "Gladius bursts the cliff to finish Robin and Cavendish, but he carries her to safety with Hakuba's speed. Bartolomeo defeats Gladius with a tribute to Luffy, and Robin shields Rebecca from Diamante."
     },
     "714": {
-      "name": "The Healing Princess — Save Mansherry!"
+      "name": "The Healing Princess — Save Mansherry!",
+      "description": "Giolla tries to use Mansherry's healing power on the fallen Donquixote officers, but Leo defeats her and frees the princess. Luffy keeps fighting Bellamy."
     },
     "715": {
-      "name": "The Manly Duel — Senor's Elegy of Love"
+      "name": "The Manly Duel — Senor's Elegy of Love",
+      "description": "Leo, Mansherry and Kabu escape the palace. Franky withstands Senor Pink's ultimate move and defeats him. Senor Pink remembers his wife Russian, his son Gimlet, and why he dresses like a baby."
     },
     "716": {
-      "name": "Stardust of Death - Diamante's Storm of Vicious Attacks"
+      "name": "Stardust of Death - Diamante's Storm of Vicious Attacks",
+      "description": "Franky leads the dwarves to attack the SMILE Factory before collapsing. Kyros endures Diamante's Death Enjambre and tells Rebecca not to stain her hands with blood."
     },
     "717": {
-      "name": "Trueno Bastardo! Kyros' Furious Strike!"
+      "name": "Trueno Bastardo! Kyros' Furious Strike!",
+      "description": "Kyros continues his grueling fight with Diamante and finally defeats him. As the people celebrate, Pica abandons his duel with Zoro to go after Kyros."
     },
     "718": {
-      "name": "Moving Across the Ground! The Giant Statue Pica's Surprise Maneuver!"
+      "name": "Moving Across the Ground! The Giant Statue Pica's Surprise Maneuver!",
+      "description": "Luffy keeps fighting Bellamy. Pica advances in his giant stone body toward the King's Plateau to kill Riku Doldo III, and Zoro has to come up with a plan to stop him."
     },
     "719": {
-      "name": "A Decisive Battle in Midair - Zoro's New Special Secret Technique Blasts!"
+      "name": "A Decisive Battle in Midair - Zoro's New Special Secret Technique Blasts!",
+      "description": "Pica reaches the King's Plateau and attacks it. With Orlumbus's help, Zoro slices apart his stone body and cuts him down with Sanzen Sekai."
     },
     "720": {
-      "name": "So Long! Bellamy's Farewell Blow!"
+      "name": "So Long! Bellamy's Farewell Blow!",
+      "description": "Everyone reacts to Pica's defeat. Kyros asks Mansherry to heal those who need it more, and the dwarves destroy the SMILE Factory. Luffy floors Bellamy with one blow and screams Doflamingo's name."
     },
     "721": {
-      "name": "Law Dies - Luffy's Raging Onslaught!"
+      "name": "Law Dies - Luffy's Raging Onslaught!",
+      "description": "Earlier, Doflamingo and Trebol beat Law, who mocks the offer to perform the Perennial Youth Operation and is shot repeatedly. Luffy returns to the rooftop to attack Doflamingo, and the Birdcage starts shrinking."
     },
     "722": {
-      "name": "A Blade of Tenacity - The Gamma Knife Counterattack!"
+      "name": "A Blade of Tenacity - The Gamma Knife Counterattack!",
+      "description": "Doflamingo shrinks the Birdcage and people flee in panic. Law swaps places with Luffy and lands his Gamma Knife, bringing Doflamingo to his knees. Law explains how he cheated death and prepares to avenge Corazon."
     },
     "723": {
-      "name": "A Collision of Haki - Luffy vs. Doflamingo"
+      "name": "A Collision of Haki - Luffy vs. Doflamingo",
+      "description": "Law finishes Doflamingo with Counter Shock, but he patches himself up with his strings and attacks. Luffy stops him and the two clash with Conqueror's Haki. Trebol recalls finding the young Doflamingo."
     },
     "724": {
-      "name": "Unassailable - The Stunning Secret of Trebol"
+      "name": "Unassailable - The Stunning Secret of Trebol",
+      "description": "Trebol pins down Luffy and Law and tells how the four officers raised Doflamingo. Law defeats him and Trebol sets off a huge explosion. Luffy brings Law to Robin, but Doflamingo attacks her."
     },
     "725": {
-      "name": "Anger Erupts - I Will Take Everything upon Myself"
+      "name": "Anger Erupts - I Will Take Everything upon Myself",
+      "description": "Cavendish stops Doflamingo's attack on Robin. Luffy asks him to take everyone away, but Law wakes up and stays to watch. With the Birdcage closing in, a furious Luffy activates Gear Fourth."
     },
     "726": {
-      "name": "Gear 4! The Phenomenal Boundman!"
+      "name": "Gear 4! The Phenomenal Boundman!",
+      "description": "With Gear Fourth, Luffy's torso balloons and he can't stop bouncing. Doflamingo laughs, but Luffy punches him down into the city and pummels him, bending his punches and absorbing his attacks."
     },
     "727": {
-      "name": "A Massive Counterattack! Doflamingo's Awakening!"
+      "name": "A Massive Counterattack! Doflamingo's Awakening!",
+      "description": "Zoro, Kin'emon and Kanjuro go to stop the Birdcage. Doflamingo reveals his Devil Fruit has awakened and turns his surroundings into string to overwhelm Luffy. Riku urges the people to trust Luffy."
     },
     "728": {
-      "name": "Luffy! An All-Out Leo Bazooka!"
+      "name": "Luffy! An All-Out Leo Bazooka!",
+      "description": "Luffy slams Doflamingo into the palace plateau, but he stays conscious. Gear Fourth runs out before the final blow, leaving Luffy unable to move. Doflamingo and Jesus Burgess, who wants his fruit, close in."
     },
     "729": {
-      "name": "Kaen Ryuo - Protect Luffy's Life"
+      "name": "Kaen Ryuo - Protect Luffy's Life",
+      "description": "Luffy needs ten minutes to recover his Haki, so Gatz and the Corrida Colosseum gladiators come to protect him. Burgess ambushes them, but Sabo arrives to fight him. Doflamingo crushes those trying to stall him."
     },
     "730": {
-      "name": "Tears of Miracles - Mansherry's Fight!"
+      "name": "Tears of Miracles - Mansherry's Fight!",
+      "description": "Zoro, Franky, the samurai and the dwarves try to stop the Birdcage, but Doflamingo speeds it up to lure Luffy out. Mansherry flies over Dressrosa, healing everyone for a while. Luffy needs four minutes; the cage, three."
     },
     "731": {
-      "name": "As Long as We Breathe - Stop the Deadly Birdcage!"
+      "name": "As Long as We Breathe - Stop the Deadly Birdcage!",
+      "description": "Marines and citizens join forces against the Birdcage and briefly halt it. Viola confronts Doflamingo, who pins her down and controls Rebecca to attack her aunt. Luffy has 60 seconds to go."
     },
     "732": {
-      "name": "Dead or Alive — A Fateful Countdown"
+      "name": "Dead or Alive — A Fateful Countdown",
+      "description": "Gatz tells all of Dressrosa that Luffy will return and defeat Doflamingo in one blow. Doflamingo impales him and forces Rebecca to attack Viola, but Luffy regains his Haki, blocks the blow and faces him again."
     },
     "733": {
-      "name": "Attack on a Celestial - Luffy's King Kong Gun of Anger"
+      "name": "Attack on a Celestial - Luffy's King Kong Gun of Anger",
+      "description": "Doflamingo attacks relentlessly with his strings and takes control of Luffy, who breaks free with Gear Fourth. Luffy soars up, enlarges his fist even more, smashes Doflamingo's defenses and drives him into the ground."
     },
     "734": {
-      "name": "To Be Free! Dressrosa's Delight!"
+      "name": "To Be Free! Dressrosa's Delight!",
+      "description": "Dressrosa celebrates Doflamingo's defeat as the Birdcage vanishes. Luffy passes out, the people remember their suffering, and Kyros sheds human tears for the first time in ten years."
     },
     "735": {
-      "name": "The Unheard-of - Admiral Fujitora's Surprising Decision!"
+      "name": "The Unheard-of - Admiral Fujitora's Surprising Decision!",
+      "description": "Sabo burns Burgess when he brings up Ace. The Marines arrest the Donquixote Pirates. The people beg Riku to return to the throne, and Fujitora kneels before him to apologize on behalf of the World Government."
     },
     "736": {
-      "name": "Sending a Shock Wave - The Worst Generation Goes Into Action!"
+      "name": "Sending a Shock Wave - The Worst Generation Goes Into Action!",
+      "description": "The Straw Hats reunite and Kyros disbands the Tontatta army. Doflamingo's fall shocks Sakazuki, the Five Elders and the whole world. Kid, Apoo and Hawkins are glad Luffy and Law are going after Kaido."
     },
     "737": {
-      "name": "The Birth of the Legend - The Adventures of the Revolutionary Warrior Sabo!"
+      "name": "The Birth of the Legend - The Adventures of the Revolutionary Warrior Sabo!",
+      "description": "The Straw Hats, Law, Bellamy and the samurai rest at Kyros's house. Sabo arrives, reveals he is Luffy's brother and warns that CP0 is searching for them. He tells of his past with Luffy and Ace and what came after."
     },
     "738": {
-      "name": "The Brothers' Bond - The Untold Story Behind Luffy and Sabo's Reunion"
+      "name": "The Brothers' Bond - The Untold Story Behind Luffy and Sabo's Reunion",
+      "description": "Sabo explains he regained his memory on hearing of Ace's death and entered the tournament for the Flame-Flame Fruit. He gives the Straw Hats Luffy's Vivre Card. Fujitora's dice say no arrests tonight."
     },
     "739": {
-      "name": "The Strongest Creature - Emperor - Kaidou of the Beasts"
+      "name": "The Strongest Creature - Emperor - Kaidou of the Beasts",
+      "description": "Kyros shares a drink with Zoro in gratitude. The Thousand Sunny reaches a mysterious island, where Sanji defeats the pirate Sheepshead. Kaido falls from a sky island onto Kid's base and declares he wants a great war."
     },
     "740": {
-      "name": "Fujitora Takes Action - The Complete Siege of the Straw Hats"
+      "name": "Fujitora Takes Action - The Complete Siege of the Straw Hats",
+      "description": "Sengoku and Tsuru arrive. Mansherry heals the wounded with blood the Marines donate. Kyros claims Rebecca is a distant prince's daughter. Tsuru rolls a six on Fujitora's die and the Marines move in."
     },
     "741": {
-      "name": "A State of Emergency - Rebecca Is Kidnapped!"
+      "name": "A State of Emergency - Rebecca Is Kidnapped!",
+      "description": "The Marines surround Kyros's house and the pirates escape, but Luffy splits off. The gladiators clear his way to the palace, where he asks Rebecca if she accepts losing Kyros and, hearing no, takes her away."
     },
     "742": {
-      "name": "The Bond Between Father and Daughter - Kyros and Rebecca!"
+      "name": "The Bond Between Father and Daughter - Kyros and Rebecca!",
+      "description": "Rebecca confronts Kyros for abandoning her and says she wants to be with him despite his past; they reconcile. Law talks with Sengoku about Rosinante and reveals he is the boy he died for."
     },
     "743": {
-      "name": "Men's Pride - Luffy vs. Fujitora, Head-to-Head"
+      "name": "Men's Pride - Luffy vs. Fujitora, Head-to-Head",
+      "description": "Sengoku tells Law the best way to honor Rosinante is to keep living. Fujitora lifts Dressrosa's rubble to drop it on the pirates, but Luffy attacks him, calling out each move, and ends up thrown into the coastline."
     },
     "744": {
-      "name": "No Way Out - Admiral Fujitora's Ruthless Pursuit!"
+      "name": "No Way Out - Admiral Fujitora's Ruthless Pursuit!",
+      "description": "The pirates flee to their ships as Fujitora readies his rain of rubble. The citizens chase them, pretending to avenge Rebecca, so Fujitora can't drop it. On the Yonta Maria, seven captains ask to serve under Luffy."
     },
     "745": {
-      "name": "Sons' Cups - Straw Hat Fleet is Formed!"
+      "name": "Sons' Cups - Straw Hat Fleet is Formed!",
+      "description": "Luffy refuses subordinates because he wants to be free, but Cavendish, Bartolomeo, Sai, Ideo, Leo, Hajrudin and Orlumbus pledge loyalty anyway. Fujitora sinks an attacking pirate alliance, and they celebrate."
     },
     "746": {
-      "name": "The Numerous Rivals Struggle Amongst Themselves - The Raging Monsters of the New World"
+      "name": "The Numerous Rivals Struggle Amongst Themselves - The Raging Monsters of the New World",
+      "description": "Rob Lucci's CP0 finds no weapons on Dressrosa. Humans and dwarves begin to coexist. Jack moves to attack the convoy holding Doflamingo, and Bartolomeo shows the Straw Hats their new bounties."
     }
   },
   "events": {

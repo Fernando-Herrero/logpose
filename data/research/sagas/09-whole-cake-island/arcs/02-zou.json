@@ -188,8 +188,14 @@
     {
       "number": 751,
       "title": {
+        "es": "¡Empieza una nueva aventura! ¡Llegada a la isla misteriosa de Zou!",
         "en": "The Start of a New Adventure - Arrival at the Mysterious Island, 'Zou'!",
         "ja": "冒険開幕 幻の島「ゾウ」到着！"
+      },
+      "summary": {
+        "es": "Bartolomeo cuenta cómo se unió cada miembro a los Sombrero de Paja. Kizaru oye hablar de Edward Weevil, nuevo Señor de la Guerra. Una semana después, entre la niebla, aparece Zou: un elefante gigantesco.",
+        "en": "Bartolomeo recounts how each member joined the Straw Hats. Kizaru is briefed on Edward Weevil, the new Warlord. A week later, through the fog, Zou appears: a colossal elephant.",
+        "ja": "バルトが一味の仲間入りを語る。黄猿は新七武海ウィーブルの報告を聞く。霧の中に巨象ゾウが現れる。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -215,8 +221,14 @@
     {
       "number": 752,
       "title": {
+        "es": "El nuevo Señor de la Guerra: ¡llega el hijo del legendario Barbablanca!",
         "en": "The New Warlord - Son of the Legendary Whitebeard Arrives",
         "ja": "新七武海 伝説・白ひげの息子登場"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja encuentran el Thousand Sunny vacío en Zou. Burgess se cuela en Baltigo y llama a Barbanegra. Weevil y su madre Buckin van a por Luffy para dar con Marco. Buggy pierde a sus gigantes.",
+        "en": "The Straw Hats find the Thousand Sunny empty at Zou. Burgess sneaks into Baltigo and calls in Blackbeard. Weevil and his mother Buckin hunt Luffy to find Marco. Buggy loses his giants.",
+        "ja": "ゾウにサニー号を発見。バージェスがバルティゴに潜入。ウィーブルと母バッキンがルフィを狙う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -246,8 +258,14 @@
     {
       "number": 753,
       "title": {
+        "es": "¡Escalada a muerte! ¡Una gran aventura a lomos del elefante gigante!",
         "en": "A Deadly Elephant Climb - A Great Adventure on the Back of the Giant Elephant!",
         "ja": "決死の登象 巨象の背の大冒険!"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja y Law suben a Zou en el dragón de Kanjuro, aunque un mono tira a Kin'emon y Kanjuro. Arriba, en la ciudad destrozada de Mokomo, la mink Carrot los ataca y aparece Wanda con ropa de Nami.",
+        "en": "The Straw Hats and Law climb Zou on Kanjuro's dragon, though a monkey knocks off Kin'emon and Kanjuro. Up top, in the wrecked Mokomo Dukedom, the mink Carrot attacks them and Wanda shows up in Nami's clothes.",
+        "ja": "龍で象を登るが錦えもんとカン十郎が落下。モコモ公国でキャロットに襲われ、ナミの服を着たワンダが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -275,8 +293,14 @@
     {
       "number": 754,
       "title": {
+        "es": "¡Empieza la batalla! ¡Luffy vs. la tribu Mink!",
         "en": "Battle Starts! Luffy vs. the Mink Tribe!",
         "ja": "戦闘開始 ルフィＶＳミンク族！"
+      },
+      "summary": {
+        "es": "Carrot y Wanda corren a frenar a Luffy antes de que entre en el Bosque de la Ballena, donde choca con los Guardianes Roddy y Blackback. Wanda cuenta que Jack arrasó la ciudad de Kurau.",
+        "en": "Carrot and Wanda rush to stop Luffy before he enters the Whale Forest, where he clashes with the Guardians Roddy and Blackback. Wanda reveals that Jack ravaged Kurau City.",
+        "ja": "クジラの森に入ったルフィがロディらと衝突。ワンダはくらうの町を壊したのはジャックだと明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -300,8 +324,14 @@
     {
       "number": 755,
       "title": {
+        "es": "¡Garchu! ¡La tripulación del Sombrero de Paja vuelve a reunirse!",
         "en": "Garchu! The Straw Hat Crew Reunites",
         "ja": "ガルチュー！麦わらの一味再集結"
+      },
+      "summary": {
+        "es": "Zunesha echa agua sobre Zou y al dibujo de Kanjuro se le corre la tinta. Los Sombrero de Paja llegan a la Fortaleza del Vientre Derecho, donde los minks los reciben con cariño, y se reencuentran con Nami y Chopper.",
+        "en": "Zunesha sprays water over Zou and Kanjuro's drawing melts. The Straw Hats reach the Right Belly Fortress, where the minks greet them warmly, and reunite with Nami and Chopper.",
+        "ja": "ズニーシャの水浴びで大混乱。右腹の砦でミンク族に歓迎され、ナミとチョッパーと再会。ナミが泣き出す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -329,8 +359,14 @@
     {
       "number": 756,
       "title": {
+        "es": "¡Empieza el contraataque! ¡Los Piratas del Sombrero Rizado entran en acción!",
         "en": "The Counterattack Begins! The Curly Hat Pirates moves out!",
-        "ja": "反撃開始  ぐるわらの一味大活躍！"
+        "ja": "反撃開始 ぐるわらの一味大活躍！"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja se reencuentran con Brook y Nami cuenta cómo escaparon de los Piratas de Big Mom. Wanda explica que ayudaron a salvar Zou. El duque Inuarashi despierta del coma.",
+        "en": "The Straw Hats reunite with Brook, and Nami explains how they escaped the Big Mom Pirates. Wanda says they helped save Zou. Duke Inuarashi wakes from his coma.",
+        "ja": "ブルックと再会し、ナミがビッグ・マム海賊団から逃れた話をする。イヌアラシ公爵が目を覚ます。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -361,8 +397,14 @@
     {
       "number": 757,
       "title": {
+        "es": "¡Llega la amenaza! ¡Jack, de los Piratas Bestia!",
         "en": "An Incoming Threat - Jack of the Beasts Pirates!",
         "ja": "脅威襲来 百獣海賊団ジャック！"
+      },
+      "summary": {
+        "es": "Law se reúne con su tripulación en el Bosque de la Ballena. Wanda cuenta que hace 17 días Jack asaltó la ciudad de Kurau buscando al ninja Raizo y que los minks se defendieron.",
+        "en": "Law reunites with his crew in the Whale Forest. Wanda recounts how, 17 days ago, Jack raided Kurau City looking for the ninja Raizo and the minks fought back.",
+        "ja": "ローが仲間と再会。17日前、雷ぞうを探すジャックがくらうの町を襲い、ミンク族が応戦した話を聞く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -387,8 +429,14 @@
     {
       "number": 758,
       "title": {
+        "es": "El rey del día: ¡aparece el duque Inuarashi!",
         "en": "Ruler of Day - Enter Duke Inuarashi!",
         "ja": "昼の王 イヌアラシ公爵登場！"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja conocen al duque Inuarashi y a Shishilian. Al caer la noche, cuando todos duermen, Wanda cuenta cómo Inuarashi y los Mosqueteros se enfrentaron a Jack.",
+        "en": "The Straw Hats meet Duke Inuarashi and Shishilian. At nightfall, as everyone sleeps, Wanda tells how Inuarashi and the Musketeers fought Jack.",
+        "ja": "イヌアラシ公爵とシシリアンに会う。夜、ワンダがイヌアラシと銃士隊のジャックとの戦いを語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -415,8 +463,14 @@
     {
       "number": 759,
       "title": {
+        "es": "El rey de la noche: ¡aparece Nekomamushi!",
         "en": "Ruler of Night - Nekomamushi Appears",
         "ja": "夜の王 ネコマムシの旦那見参"
+      },
+      "summary": {
+        "es": "En el recuerdo, Inuarashi y Jack luchan igualados. A las seis de la tarde llegan los Guardianes de Nekomamushi, que golpea a Jack con tanta fuerza que lo devuelve a forma humana.",
+        "en": "In the flashback, Inuarashi and Jack fight evenly. At six in the evening, Nekomamushi's Guardians arrive, and he hits Jack so hard that he reverts to human form.",
+        "ja": "イヌアラシとジャックは互角。夕方6時、ネコマムシ率いるガーディアンズが現れ、ジャックに一撃を与える。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -442,8 +496,14 @@
     {
       "number": 760,
       "title": {
+        "es": "¡Destrucción de la capital! ¡Los Piratas del Sombrero Rizado desembarcan!",
         "en": "Destruction of the Capital - Curly Hat Pirates Arrive on Land!",
         "ja": "首都壊滅 ぐるわらの一味上陸！"
+      },
+      "summary": {
+        "es": "Tras cinco días de lucha, Jack somete a los minks con un gas venenoso y crucifica a sus líderes. Se marcha para rescatar a Doflamingo. Al día siguiente llegan Sanji, Nami, Chopper, Brook y Momonosuke.",
+        "en": "After five days of fighting, Jack subdues the minks with poison gas and crucifies their leaders. He leaves to rescue Doflamingo. The next day, Sanji, Nami, Chopper, Brook and Momonosuke arrive.",
+        "ja": "5日目、ジャックは毒ガスでミンク族を制圧し磔に。ドフラミンゴ救出へ去った翌日、サンジたちが上陸する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -470,8 +530,14 @@
     {
       "number": 761,
       "title": {
+        "es": "¡Contra reloj! ¡El vínculo de los minks y la tripulación!",
         "en": "Race Against Time - The Bond of the Minks and the Crew!",
         "ja": "刻限迫る ミンク族と一味の絆！"
+      },
+      "summary": {
+        "es": "Sanji salva a Nami, Brook y Momonosuke de Sheepshead y los Piratas Bestia huyen de Zou. Caesar neutraliza su gas Koro, y él y Chopper preparan el antídoto que salva a la tribu Mink.",
+        "en": "Sanji saves Nami, Brook and Momonosuke from Sheepshead and the Beasts Pirates flee Zou. Caesar neutralises his Koro gas, and he and Chopper make the antidote that saves the Mink Tribe.",
+        "ja": "サンジがシープスヘッドからナミたちを救う。チョッパーとシーザーが解毒剤を作り、ミンク族を救う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -496,8 +562,14 @@
     {
       "number": 762,
       "title": {
+        "es": "El granuja vuelve a casa: el asesino de la Emperatriz Big Mom",
         "en": "The Rascal Returns Home - Emperor Big Mom's Assassin",
         "ja": "悪童帰郷 四皇ビッグマムの刺客"
+      },
+      "summary": {
+        "es": "Brook cuenta que Pekoms y Capone Bege llegaron a Zou, la tierra de Pekoms. Agradecido, Pekoms dice que fallará su misión contra los Sombrero de Paja, y Bege lo acribilla por la espalda.",
+        "en": "Brook explains that Pekoms and Capone Bege came to Zou, Pekoms' homeland. Grateful, Pekoms says he will fail his mission against the Straw Hats, and Bege riddles him with bullets from behind.",
+        "ja": "ペコムズとベッジがゾウへ。一味に感謝したペコムズは任務を放棄すると言い、ベッジに背後から撃たれる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -523,8 +595,14 @@
     {
       "number": 763,
       "title": {
+        "es": "La verdad de su desaparición: ¡la sorprendente invitación de Sanji!",
         "en": "The Truth Behind His Disappearance - Sanji's Shocking Invitation",
         "ja": "失踪の真実 サンジ驚愕の招待状"
+      },
+      "summary": {
+        "es": "Bege atrapa a Nami, Chopper y Caesar dentro de su cuerpo-fortaleza. Le entrega a Sanji, tercer hijo de los Vinsmoke, una invitación para casarse con Pudding, hija de Big Mom. Vito le susurra algo que lo deja helado.",
+        "en": "Bege traps Nami, Chopper and Caesar inside his fortress body. He hands Sanji, third son of the Vinsmokes, an invitation to marry Pudding, Big Mom's daughter. Vito whispers something that stuns him.",
+        "ja": "ベッジはナミたちを体内に捕らえ、ヴィンスモーク家の三男サンジにプリンとの結婚の招待状を渡す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -549,8 +627,14 @@
     {
       "number": 764,
       "title": {
+        "es": "¡A mis colegas! ¡La carta de despedida de Sanji!",
         "en": "To My Buds! Sanji's Farewell Note!",
         "ja": "野郎共へ サンジ別れの置手紙"
+      },
+      "summary": {
+        "es": "Sanji escribe una carta, saca a Nami, Chopper y Brook del cuerpo de Bege y se va con él y con Caesar para proteger a sus amigos. Ya en el presente, Luffy decide ir a buscar a Sanji y preguntarle qué pasa.",
+        "en": "Sanji writes a letter, throws Nami, Chopper and Brook out of Bege's body and leaves with him and Caesar to protect his friends. Back in the present, Luffy decides to find Sanji and ask him what's going on.",
+        "ja": "サンジは置手紙を残し仲間を逃がして、ベッジと共にゾウを去る。ルフィはサンジに会って話を聞くと決める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -580,8 +664,14 @@
     {
       "number": 765,
       "title": {
+        "es": "Vamos a ver a Nekomamushi",
         "en": "Let's Go See Master Nekomamushi",
         "ja": "ネコマムシの旦那に会いに行こう"
+      },
+      "summary": {
+        "es": "Camino del Bosque de la Ballena, el grupo se enfrenta a unos insectos chupasangre. Conocen a Pedro y a Nekomamushi. Pekoms les cuenta que la familia de Sanji dirige el ejército Germa 66.",
+        "en": "On the way to the Whale Forest, the group fights off bloodsucking insects. They meet Pedro and Nekomamushi. Pekoms tells them Sanji's family leads the army Germa 66.",
+        "ja": "クジラの森でペドロとネコマムシに会う。ペコムズはサンジの家族がジェルマ66を率いると明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -610,8 +700,14 @@
     {
       "number": 766,
       "title": {
+        "es": "¡Luffy decide! ¡Sanji, a punto de dejar la tripulación!",
         "en": "Luffy's Decision - Sanji on the Brink of Quitting!",
         "ja": "ルフィ決断 サンジ脱退の危機！"
+      },
+      "summary": {
+        "es": "Pekoms advierte que Big Mom no dejará que Sanji vuelva. Luffy decide ir a su territorio a preguntarle si quiere casarse. Law le recuerda que Kaido sabe dónde está Zou, y los Guardianes montan una fiesta.",
+        "en": "Pekoms warns that Big Mom won't let Sanji return. Luffy decides to go to her territory to ask him if he wants to marry. Law reminds him Kaido knows where Zou is, and the Guardians throw a party.",
+        "ja": "ルフィはサンジに結婚の意思を聞きにビッグ・マムの縄張りへ行くと決意。ローはカイドウの脅威を語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -644,8 +740,14 @@
     {
       "number": 767,
       "title": {
+        "es": "¡Situación explosiva! ¡El perro, el gato y los samuráis!",
         "en": "A Volatile Situation - The Dog and the Cat and the Samurai!",
         "ja": "一触即発 イヌとネコと侍！"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja intentan esconder a Kin'emon y Kanjuro de los minks. Inuarashi y Nekomamushi se ven, se insultan y sacan las armas, hasta que los samuráis salen a detener la pelea.",
+        "en": "The Straw Hats try to hide Kin'emon and Kanjuro from the minks. Inuarashi and Nekomamushi meet, trade insults and draw their weapons, until the samurai step in to stop the fight.",
+        "ja": "一味は侍を隠そうとする。イヌアラシとネコマムシが罵り合い刃を交えるが、侍たちが止めに入る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -676,8 +778,14 @@
     {
       "number": 768,
       "title": {
+        "es": "¡El tercero! ¡Aparece el ninja Raizo de la Niebla!",
         "en": "The Third One! Raizo of the Mist, the Ninja, Appears!",
         "ja": "三人目! 忍者・霧の雷ぞう登場！"
+      },
+      "summary": {
+        "es": "Momonosuke es el heredero de los Kozuki, no el hijo de Kin'emon. Inuarashi y Nekomamushi se inclinan ante él y firman una tregua. Llevan al grupo a ver a Raizo, encadenado a un Poneglyph rojo.",
+        "en": "Momonosuke is the Kozuki heir, not Kin'emon's son. Inuarashi and Nekomamushi bow to him and make a truce. They take the group to see Raizo, chained to a red Poneglyph.",
+        "ja": "モモの助は光月家の跡取りと判明。犬猫は休戦し、一味を赤い歴史の本文に繋がれた雷ぞうのもとへ案内する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -712,8 +820,14 @@
     {
       "number": 769,
       "title": {
+        "es": "¡Una piedra roja! ¡La guía hacia el One Piece!",
         "en": "A Red Stone! A Guide to the One Piece",
         "ja": "赤い石! “ひとつなぎの大秘宝”への道標"
+      },
+      "summary": {
+        "es": "Liberan a Raizo, que hace técnicas ninja para los chicos. Robin traduce el Poneglyph rojo: es un Road Poneglyph, uno de cuatro. Uniendo las cuatro islas que señalan se encuentra Laugh Tale.",
+        "en": "Raizo is freed and shows off ninja techniques for the guys. Robin translates the red Poneglyph: it's a Road Poneglyph, one of four. Connecting the four islands they mark leads to Laugh Tale.",
+        "ja": "雷ぞうが解放され忍術を披露。ロビンが赤い石を読む。4つのロード歴史の本文を結べばラフテルが分かる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -744,8 +858,14 @@
     {
       "number": 770,
       "title": {
+        "es": "El secreto del País de Wano: el clan Kozuki y el Poneglyph",
         "en": "The Secret of Wano Country — The Kouzuki Clan and the Poneglyph",
         "ja": "ワノ国の秘密 光月家と歴史の本文"
+      },
+      "summary": {
+        "es": "Dos Road Poneglyph los tienen Big Mom y Kaido. Los Kozuki tallaron los Poneglyph hace siglos. Kin'emon cuenta entre lágrimas que Kaido y el shogun ejecutaron a Oden, el padre de Momonosuke.",
+        "en": "Big Mom and Kaido hold two of the Road Poneglyphs. The Kozuki family carved the Poneglyphs centuries ago. Kin'emon tearfully reveals that Kaido and the shogun executed Oden, Momonosuke's father.",
+        "ja": "ロード歴史の本文の2つは四皇が持つ。光月家が石を作り、おでんはカイドウと将軍に処刑されたと知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -777,8 +897,14 @@
     {
       "number": 771,
       "title": {
+        "es": "Promesa de hombres: Luffy y Kozuki Momonosuke",
         "en": "A Man’s Vow — Luffy and Kouzuki Momonosuke",
         "ja": "男の誓い ルフィと光月モモの助"
+      },
+      "summary": {
+        "es": "Robin deduce que Oden conocía el Siglo Vacío. Los samuráis piden ayuda contra Kaido y Luffy solo acepta cuando se lo pide el propio Momonosuke. Nace la alianza Ninja-Pirata-Mink-Samurái.",
+        "en": "Robin deduces that Oden knew about the Void Century. The samurai ask for help against Kaido, and Luffy only agrees when Momonosuke himself asks. The Ninja-Pirate-Mink-Samurai Alliance is born.",
+        "ja": "侍たちがカイドウ打倒の助力を頼む。モモの助自身の願いでルフィが応じ、忍者海賊ミンク侍同盟が結成。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -808,8 +934,14 @@
     {
       "number": 772,
       "title": {
+        "es": "¡El viaje legendario! ¡El perro, el gato y el Rey de los Piratas!",
         "en": "The Legendary Journey! The Dog and the Cat and the Pirate King!",
         "ja": "伝説の航海 イヌとネコと海賊王！"
+      },
+      "summary": {
+        "es": "Luffy quiere rescatar a Sanji antes de luchar contra Kaido. Jack vuelve a Zou dispuesto a atacar al propio Zunesha. Inuarashi y Nekomamushi cuentan sus viajes con Oden junto a Barbablanca y Roger.",
+        "en": "Luffy wants to rescue Sanji before fighting Kaido. Jack returns to Zou intending to attack Zunesha itself. Inuarashi and Nekomamushi tell of their voyages with Oden alongside Whitebeard and Roger.",
+        "ja": "ジャックはズニーシャを直接狙う。イヌアラシとネコマムシがおでんと白ひげ、ロジャーとの航海を語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -846,8 +978,14 @@
     {
       "number": 773,
       "title": {
+        "es": "Vuelve la pesadilla: ¡el ataque del inmortal Jack!",
         "en": "Returning Nightmare - Assault of the Invulnerable Jack",
         "ja": "悪夢再び 不死身のジャック強襲"
+      },
+      "summary": {
+        "es": "La alianza oye hablar de la guerra entre Marco y Barbanegra y se divide: unos irán a Whole Cake Island a por Sanji, otros a Wano y otros se quedarán en Zou. Durante la fiesta, Jack ataca.",
+        "en": "The alliance hears about the war between Marco and Blackbeard and splits up: some will go to Whole Cake Island for Sanji, others to Wano, and others will stay on Zou. During the feast, Jack attacks.",
+        "ja": "同盟はサンジ奪還、ワノ国、ゾウ防衛に分かれることに。宴の最中、ジャックがゾウを襲撃する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -884,8 +1022,14 @@
     {
       "number": 774,
       "title": {
+        "es": "La defensa de Zou: ¡Luffy y Zunesha!",
         "en": "Defensive Battle of Zou - Luffy and Zunisha!",
         "ja": "ゾウ防衛戦 ルフィとズニーシャ！"
+      },
+      "summary": {
+        "es": "Luffy y Momonosuke oyen la voz de Zunesha, que no puede actuar sin una orden. Momonosuke le ordena atacar y el elefante barre la flota de Jack de un trompazo. Apoo informa a Kaido.",
+        "en": "Luffy and Momonosuke hear Zunesha's voice; it cannot act without an order. Momonosuke commands it to attack, and the elephant wipes out Jack's fleet with one swing of its trunk. Apoo reports to Kaido.",
+        "ja": "ルフィとモモの助にズニーシャの声が届く。モモの助の命令で巨象は鼻の一振りでジャックの艦隊を壊滅させる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -922,8 +1066,14 @@
     {
       "number": 775,
       "title": {
+        "es": "¡Salvad al elefante gigante! ¡Operación de rescate del Sombrero de Paja!",
         "en": "Save the Giant Elephant - The Straw Hats Rescue Operation!",
         "ja": "巨象を救え 麦わら救急大作戦!"
+      },
+      "summary": {
+        "es": "Las heridas de Zunesha pueden tumbarlo, y los Sombrero de Paja lo curan en plena supercélula tormentosa. Luffy prepara el viaje al territorio de Big Mom y Pedro, Wanda y Carrot quieren acompañarlo.",
+        "en": "Zunesha's wounds could bring it down, and the Straw Hats treat them in the middle of a supercell storm. Luffy packs for Big Mom's territory, and Pedro, Wanda and Carrot want to come along.",
+        "ja": "一味は嵐の中でズニーシャの傷を治療。ルフィはビッグ・マムの海へ旅支度をし、ペドロたちが同行を望む。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -954,8 +1104,14 @@
     {
       "number": 776,
       "title": {
+        "es": "Bajando del elefante: ¡zarpan para recuperar a Sanji!",
         "en": "Descending the Elephant — Setting Sail for Sanji’s Retrieval!",
         "ja": "別れの下象 サンジ奪還の船出！"
+      },
+      "summary": {
+        "es": "La alianza se divide en cuatro grupos que se reunirán en Wano. Usopp le da a Nami un Clima-Tact mejorado y Pedro se une al grupo de Luffy, que zarpa hacia Totto Land. En Arabasta, Vivi se prepara para el Levely.",
+        "en": "The alliance splits into four groups that will meet again in Wano. Usopp gives Nami an upgraded Clima-Tact and Pedro joins Luffy's group, which sets sail for Totto Land. In Arabasta, Vivi gets ready for the Levely.",
+        "ja": "同盟は4組に分かれる。ナミは新天候棒を得て、ペドロと共にルフィ組は万国へ出航。ビビは世界会議へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -991,8 +1147,14 @@
     {
       "number": 777,
       "title": {
+        "es": "Hacia el Levely: la princesa Vivi y la princesa Shirahoshi",
         "en": "To the Levely - Princess Vivi and Princess Shirahoshi",
         "ja": "世界会議へ 王女ビビとしらほし姫"
+      },
+      "summary": {
+        "es": "Los reyes del mundo viajan al Levely. Vivi recuerda su aventura con los Sombrero de Paja, Sterry se aloja en Loguetown y Shirahoshi se anima a ir con la petición de Otohime. Carrot aparece en el Sunny.",
+        "en": "Rulers around the world head for the Levely. Vivi recalls her adventure with the Straw Hats, Sterry stays in Loguetown and Shirahoshi agrees to go with Otohime's petition. Carrot turns up on the Sunny.",
+        "ja": "各国の王が世界会議へ。ビビは一味を思い出し、しらほしはオトヒメの署名を携え出発。船にキャロットが現れる。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -1019,8 +1181,14 @@
     {
       "number": 778,
       "title": {
+        "es": "Hacia el Levely: Rebecca y el Reino de Sakura",
         "en": "To the Levely - Rebecca and the Sakura Kingdom",
         "ja": "世界会議へ レベッカとサクラ王国"
+      },
+      "summary": {
+        "es": "El grupo decide llevarse a Carrot, que se coló en el Sunny. En el Reino de Sakura, Kureha acompañará a Dalton al Levely, Wapol trama contra Dalton y en Dressrosa Viola invita a Rebecca.",
+        "en": "The group decides to take Carrot along after she stowed away on the Sunny. In the Sakura Kingdom, Kureha will join Dalton at the Levely, Wapol schemes against Dalton and in Dressrosa Viola invites Rebecca.",
+        "ja": "キャロットの同行が決まる。くれははドルトンと世界会議へ、ワポルは陰謀を企み、ヴィオラはレベッカを誘う。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -1046,8 +1214,14 @@
     {
       "number": 779,
       "title": {
+        "es": "Kaido vuelve: ¡amenaza sobre la Peor Generación!",
         "en": "Kaido Returns - The Worst Generation Threatened!",
         "ja": "カイドウ再び 脅威迫る最悪の世代！"
+      },
+      "summary": {
+        "es": "Luffy ve por primera vez la cara de su padre Dragon en el periódico, que habla del ataque a Baltigo. Una explosión en la cocina los deja sin comida. Kaido jura vengarse y ya tiene preso a Eustass Kid.",
+        "en": "Luffy sees his father Dragon's face for the first time in the paper, which reports the attack on Baltigo. A kitchen explosion leaves them without food. Kaido vows revenge and already holds Eustass Kid.",
+        "ja": "ルフィは新聞で父ドラゴンの顔を初めて見る。台所の爆発で食料が尽きる。カイドウはキッドを捕らえていた。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1249,6 +1423,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes[775].canon: anime canon (original), marcado filler"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_751",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

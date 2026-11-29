@@ -25,8 +25,14 @@
     {
       "number": 917,
       "title": {
+        "es": "¡Tierra Santa, sacudida! ¡Barbanegra, el Emperador, se ríe!",
         "en": "The Holyland in Tumult! Emperor of the Sea Blackbeard Cackles!",
         "ja": "聖地激動 不敵に笑う四皇黒ひげ"
+      },
+      "summary": {
+        "es": "Perona lee que Gecko Moria sigue vivo y deja la isla Kuraigana para buscarlo. Moria ataca Hachinosu con su ejército zombi en busca de Absalom, y descubre que los Piratas de Barbanegra lo han matado.",
+        "en": "Perona reads that Gecko Moria is alive and leaves Kuraigana Island to find him. Moria attacks Hachinosu with his zombie army looking for Absalom, only to learn the Blackbeard Pirates killed him.",
+        "ja": "ペローナはモリアの生存を知り旅立つ。モリアはハチノスを襲うが、アブサロムは殺されていた。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -49,8 +55,14 @@
     {
       "number": 918,
       "title": {
+        "es": "¡En marcha! ¡El plan especial para derrotar a Kaido!",
         "en": "It's On! The Special Operation to Bring Down Kaido!",
         "ja": "動き出す 打倒カイドウ大計画!"
+      },
+      "summary": {
+        "es": "Inuarashi se enfrenta a Shutenmaru, que se niega a unirse a la operación de Kin'emon. Sanji y los demás buscan reclutas para la batalla.",
+        "en": "Inuarashi clashes with Shutenmaru, who refuses to join Kin'emon's operation. Sanji and the others look for recruits.",
+        "ja": "イヌアラシは協力を拒む酒天丸と激突。サンジ達は仲間集めに奔走する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -93,8 +105,14 @@
     {
       "number": 919,
       "title": {
+        "es": "¡A lo bestia! ¡Los prisioneros Luffy y Kid!",
         "en": "Rampage! The Prisoners - Luffy and Kid!",
         "ja": "大暴れ! 囚人ルフィとキッド!"
+      },
+      "summary": {
+        "es": "Nami y Shinobu cumplen su misión en la Capital de las Flores y el puesto de soba de Sanji triunfa. En Udon, Dobon se enfada porque Luffy y Kid comen demasiado, y los dos tumban al subdirector.",
+        "en": "Nami and Shinobu finish their task in the Flower Capital, and Sanji's soba stand thrives. In Udon, Dobon gets angry at Luffy and Kid for eating too much, and the pair beat the vice warden.",
+        "ja": "サンジのそば屋は大繁盛。兎丼ではルフィとキッドが大食いし、副看守長を倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -116,8 +134,14 @@
     {
       "number": 920,
       "title": {
+        "es": "¡Todo un éxito! ¡La soba especial de Sanji!",
         "en": "A Great Sensation! Sanji's Special Soba!",
         "ja": "大評判! サンジの十八番そば!"
+      },
+      "summary": {
+        "es": "Sanji se enfrenta a unos matones que le estropean el negocio de soba y descubre que uno de sus clientes tiene amigos muy poderosos.",
+        "en": "Sanji takes on some thugs who disrupt his soba business and learns that one of his customers has friends in high places.",
+        "ja": "サンジはそば屋を荒らすゴロツキと対決し、ある客の大物とのつながりを知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -143,8 +167,14 @@
     {
       "number": 921,
       "title": {
+        "es": "¡Lujo y esplendor! ¡Komurasaki, la mujer más bella de Wano!",
         "en": "Luxurious and Gorgeous! Wano's Most Beautiful Woman - Komurasaki!",
         "ja": "豪華絢爛 ワノ国一の美女・小紫"
+      },
+      "summary": {
+        "es": "Komurasaki, la cortesana más famosa de Wano, desfila hacia el palacio, pero un plan de venganza amenaza la procesión.",
+        "en": "Komurasaki, Wano's most famous courtesan, parades toward the palace, but a revenge plot threatens the procession.",
+        "ja": "ワノ国一の花魁・小紫が城へ向かうが、復讐の企みが行列を脅かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -172,8 +202,14 @@
     {
       "number": 922,
       "title": {
+        "es": "¡Una historia de honor! ¡El viaje de Zoro y Tonoyasu!",
         "en": "A Tale of Chivalry! Zoro and Tonoyasu's Little Trip!",
         "ja": "任侠伝! ゾロとトの康二人旅!"
+      },
+      "summary": {
+        "es": "Zoro va a una casa de apuestas con Tonoyasu y tras una pelea acaban en el pueblo de Ebisu. La alianza roba armas y comida, Franky busca los planos de Kaido y el CP0 intenta negociar con Orochi.",
+        "en": "Zoro visits a gambling house with Tonoyasu, and after a brawl they end up in Ebisu Town. The alliance steals weapons and food, Franky hunts for Kaido's blueprints, and CP0 tries to deal with Orochi.",
+        "ja": "ゾロはトの康と賭場へ行き、えびす町へ。同盟は武器を盗み、CP0はオロチと交渉する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -205,8 +241,14 @@
     {
       "number": 923,
       "title": {
+        "es": "¡Estado de emergencia! ¡Big Mom se acerca!",
         "en": "A State of Emergency! Big Mom Closes in!",
         "ja": "緊急事態 ビッグ・マム大接近!"
+      },
+      "summary": {
+        "es": "Empieza el banquete de Orochi y Robin, Shinobu, Nami y Brook se cuelan en el palacio. En Udon, Kid cuenta cómo perdió el brazo. Page One y Drake llegan a por Sanji y la flota de Big Mom se acerca a Wano.",
+        "en": "Orochi's banquet starts as Robin, Shinobu, Nami and Brook sneak into the palace. In Udon, Kid explains how he lost his arm. Page One and Drake come for Sanji, and Big Mom's fleet nears Wano.",
+        "ja": "オロチの宴にロビン達が潜入。キッドは腕を失った経緯を語る。ビッグ・マムがワノ国に迫る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -242,8 +284,14 @@
     {
       "number": 924,
       "title": {
+        "es": "¡La capital, alborotada! ¡Un nuevo asesino va a por Sanji!",
         "en": "The Capital in an Uproar! Another Assassin Targets Sanji!",
         "ja": "都騒然! サンジ狙う新たな刺客"
+      },
+      "summary": {
+        "es": "Los subordinados de Kaido intentan frenar a los Piratas de Big Mom antes de que lleguen a Wano. En la Capital de las Flores, Page One ataca todos los puestos de soba buscando a Sanji.",
+        "en": "Kaido's subordinates try to stop the Big Mom Pirates before they reach Wano. In the Flower Capital, Page One attacks every soba stall searching for Sanji.",
+        "ja": "カイドウの部下がビッグ・マム海賊団を阻む。花の都ではページワンがサンジを探しそば屋を襲う。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -278,8 +326,14 @@
     {
       "number": 925,
       "title": {
+        "es": "¡En plena acción! ¡El justiciero Soba Mask!",
         "en": "Dashing! The Righteous Soba Mask!",
         "ja": "大活躍! 正義のおそばマスク!"
+      },
+      "summary": {
+        "es": "Sanji se enfrenta a Page One con el Raid Suit puesto y demuestra lo que puede hacer. En el castillo del shogun, Robin busca información hasta que la descubren los Oniwabanshu de Orochi.",
+        "en": "Sanji faces Page One wearing his Raid Suit and shows off what it can do. In the shogun's castle, Robin snoops for information until the Orochi Oniwabanshu confront her.",
+        "ja": "サンジはレイドスーツでページワンと戦う。城で探るロビンの前にお庭番衆が現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -309,8 +363,14 @@
     {
       "number": 926,
       "title": {
+        "es": "¡Situación desesperada! ¡Los temibles Oniwabanshu de Orochi!",
         "en": "A Desperate Situation! Orochi's Menacing Oniwabanshu!",
         "ja": "絶体絶命 脅威のオロチお庭番衆"
+      },
+      "summary": {
+        "es": "Los ninjas de Orochi atrapan a Robin, pero ella escapa con su fruta del diablo. Mientras, Chopper y los suyos encuentran a Big Mom varada en la playa tras su choque con King: ha perdido la memoria.",
+        "en": "Orochi's ninjas catch Robin, but she escapes with her Devil Fruit. Meanwhile, Chopper and the others find Big Mom washed ashore after her clash with King: she has lost her memory.",
+        "ja": "ロビンは能力でお庭番衆から逃れる。チョッパー達は記憶を失ったビッグ・マムを見つける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -339,8 +399,14 @@
     {
       "number": 927,
       "title": {
+        "es": "¡Caos total! ¡Orochi, el shogun serpiente!",
         "en": "Pandemonium! The Monster Snake, Shogun Orochi!",
         "ja": "修羅場! 怒れる大蛇 将軍オロチ"
+      },
+      "summary": {
+        "es": "En la playa de Kuri, Chopper le da un nombre falso a Big Mom, que no recuerda nada. En el palacio, Komurasaki desafía a Orochi y este se desata furioso por la mansión.",
+        "en": "On Kuri Beach, Chopper gives the amnesiac Big Mom a fake name. At the palace, Komurasaki defies Orochi, and he goes on a furious rampage through the mansion.",
+        "ja": "チョッパーは記憶を失ったビッグ・マムに偽名を与える。小紫に逆らわれたオロチが暴れ出す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -375,8 +441,14 @@
     {
       "number": 928,
       "title": {
+        "es": "¡Cae la flor! ¡El final de la mujer más bella de Wano!",
         "en": "The Flower Falls! The Final Moment of the Most Beautiful Woman in the Land of Wano!",
         "ja": "花散る! ワノ国一の美女の最期"
+      },
+      "summary": {
+        "es": "Kyoshiro abate a Komurasaki y Nami tumba a Orochi con Zeus. En Okobore, el grupo de Chopper convence a Big Mom para viajar con ellos a Udon.",
+        "en": "Kyoshiro cuts down Komurasaki, and Nami knocks out Orochi with Zeus. In Okobore, Chopper's group convinces Big Mom to travel with them to Udon.",
+        "ja": "狂死郎が小紫を斬り、ナミはゼウスでオロチを倒す。チョッパー達はビッグ・マムと兎丼へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -405,8 +477,14 @@
     {
       "number": 929,
       "title": {
+        "es": "¡Un lazo entre prisioneros! ¡Luffy y el viejo Hyo!",
         "en": "The Bond Between Prisoners! Luffy and Old Man Hyo!",
         "ja": "囚人の絆 ルフィとヒョウじい!"
+      },
+      "summary": {
+        "es": "Kanjuro se reúne con Shinobu y los suyos en Ringo. Law se entera del funeral de Komurasaki y de la fuga de Kid. En Udon, Hyogoro intenta usar los vales de comida de Luffy y Daifugo lo maltrata.",
+        "en": "Kanjuro meets Shinobu's group in Ringo. Law learns of Komurasaki's funeral and Kid's escape. In Udon, Hyogoro tries to use the meal tickets Luffy gave him, and Daifugo torments him.",
+        "ja": "ローは小紫の葬儀とキッドの脱獄を知る。兎丼ではヒョウ五郎がダイフゴーに虐げられる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -446,8 +524,14 @@
     {
       "number": 930,
       "title": {
+        "es": "¡Una estrella del cartel! ¡Aparece Queen la Plaga!",
         "en": "A Lead Performer! Queen the Plague Emerges!",
         "ja": "大看板! 疫災のクイーン現る!"
+      },
+      "summary": {
+        "es": "Luffy patea a Daifugo para defender a Hyogoro y pelea con los guardias hasta que Babanuki le dispara un cañonazo. Raizo roba unas llaves y, con la llegada de Queen, Luffy intenta huir con Hyogoro.",
+        "en": "Luffy kicks Daifugo to defend Hyogoro and fights the guards until Babanuki fires a cannon at him. Raizo steals some keys, and as Queen arrives, Luffy tries to escape with Hyogoro.",
+        "ja": "ルフィはヒョウ五郎を守りダイフゴーを蹴る。雷ぞうは鍵を盗み、クイーンが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -468,8 +552,14 @@
     {
       "number": 931,
       "title": {
+        "es": "¡A trepar! ¡La desesperada huida de Luffy!",
         "en": "Climb Up! Luffy's Desperate Escape!",
         "ja": "よじ登れ ルフィ決死の逃走劇!"
+      },
+      "summary": {
+        "es": "Luffy y Hyo no logran escalar el muro y los obligan a un combate de sumo a muerte. Raizo encuentra a Kawamatsu en la prisión y el grupo de Nami habla de Hyogoro.",
+        "en": "Luffy and Hyo fail to climb the wall and are forced into a deadly sumo match. Raizo finds Kawamatsu in the prison, and Nami's group discusses Hyogoro.",
+        "ja": "ルフィとヒョウじいは壁を登れず死の相撲へ。雷ぞうは牢で河松を見つける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -501,8 +591,14 @@
     {
       "number": 932,
       "title": {
+        "es": "¿Vivo o muerto? ¡El Sumo Inferno de Queen!",
         "en": "Dead or Alive! Queen's Sumo Inferno!",
-        "ja": "生か死か クイーンの大相撲{{Ruby|地獄|インフェルノ}}"
+        "ja": "生か死か クイーンの大相撲地獄"
+      },
+      "summary": {
+        "es": "Empieza el Sumo Inferno y Luffy tumba a sus rivales. En unos baños de la Capital de las Flores, Sanji se pelea con Drake y Hawkins y huye con Shinobu, Robin y Nami. Zoro encuentra a quien se llevó Shusui.",
+        "en": "The Sumo Inferno begins, and Luffy easily beats his opponents. At a Flower Capital bathhouse, Sanji scuffles with Drake and Hawkins and flees with Shinobu, Robin and Nami. Zoro finds Shusui's thief.",
+        "ja": "ルフィは大相撲インフェルノで圧勝。サンジは湯屋で仲間と逃走し、ゾロは秋水の持ち主と対峙。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -529,8 +625,14 @@
     {
       "number": 933,
       "title": {
+        "es": "¡Gyukimaru! ¡Zoro, en duelo en el puente de los salteadores!",
         "en": "Gyukimaru! Zoro Fights a Duel on Bandit's Bridge!",
         "ja": "牛鬼丸! ゾロおいはぎ橋の決闘"
+      },
+      "summary": {
+        "es": "Luffy vence a los Pleasures y Queen le manda a los Gifters. En el puente Oihagi, Zoro pelea con Gyukimaru por Shusui hasta que una mujer y Toko piden ayuda: las persigue el asesino Kamazo.",
+        "en": "Luffy beats the Pleasures, and Queen sends in the Gifters. On Oihagi Bridge, Zoro fights Gyukimaru for Shusui until a woman and Toko beg for help, chased by the assassin Kamazo.",
+        "ja": "ゾロはおいはぎ橋で牛鬼丸と戦うが、釜ぞうに追われる女とトコが現れ、守るため刀を抜く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -559,8 +661,14 @@
     {
       "number": 934,
       "title": {
+        "es": "¡Gran remontada! ¡El estilo de tres espadas supera el peligro!",
         "en": "A Big Turnover! The Three-Sword Style Overcomes Danger!",
         "ja": "大逆転! 死線を越えた三刀流!"
+      },
+      "summary": {
+        "es": "Por un chivatazo, detienen en la Capital de las Flores a los aliados de los Kozuki y Law quiere rescatar a su tripulación. En el puente, Gyukimaru estorba a Zoro, que aun así remonta y derrota a Kamazo.",
+        "en": "Due to a leak, Kozuki allies are arrested in the Flower Capital, and Law plans to rescue his crew. On the bridge, Gyukimaru's meddling lets Kamazo hit Zoro, but Zoro turns it around and wins.",
+        "ja": "花の都で光月派が捕まり、ローは仲間救出を決める。ゾロは窮地から釜ぞうを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -602,8 +710,14 @@
     {
       "number": 935,
       "title": {
+        "es": "¡Zoro, atónito! ¡La sorprendente identidad de la misteriosa mujer!",
         "en": "Zoro, Stunned! The Shocking Identity of the Mysterious Woman!",
         "ja": "ゾロ驚愕 衝撃! 謎の美女の正体"
+      },
+      "summary": {
+        "es": "Luffy sigue probando una técnica avanzada de Haki de armadura ante Alpacaman y Madilloman. Tras vencer a Kamazo, la mujer a la que salvó cura a Zoro y le revela que es Hiyori, hermana de Momonosuke.",
+        "en": "Luffy keeps trying an advanced Armament Haki technique against Alpacaman and Madilloman. After the fight, the woman Zoro saved treats his wound and reveals she is Hiyori, Momonosuke's sister.",
+        "ja": "ルフィは高度な武装色に挑む。ゾロを手当てした女は、モモの助の妹・日和だと明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -628,8 +742,14 @@
     {
       "number": 936,
       "title": {
+        "es": "¡Domínalo! ¡El Haki de Wano: el Ryuo!",
         "en": "Get the Hang of It! The Land of Wano's Haki - Ryuo!",
         "ja": "会得せよ ワノ国の覇気・流桜!"
+      },
+      "summary": {
+        "es": "Hiyori le cuenta a Zoro su pasado y cómo Kawamatsu la cuidó tras morir sus padres. En el Sumo Inferno, Hyogoro derrota a Alpacaman con un Haki de armadura avanzado y se ofrece a enseñar a Luffy.",
+        "en": "Hiyori tells Zoro about her past and how Kawamatsu watched over her after her parents died. In the Sumo Inferno, Hyogoro beats Alpacaman with advanced Armament Haki and offers to teach Luffy.",
+        "ja": "日和は河松に守られた過去を語る。ヒョウ五郎は流桜でアルパカマンを倒し、ルフィに教えると言う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -670,8 +790,14 @@
     {
       "number": 937,
       "title": {
+        "es": "¡Tonoyasu! ¡El más querido de Ebisu!",
         "en": "Tonoyasu! Ebisu Town's Most Loved!",
         "ja": "トの康! えびす町一の人気者!"
+      },
+      "summary": {
+        "es": "Luffy sigue aprendiendo Ryuo en el Sumo Inferno y conoce a Caribou y Raizo. En Ebisu, Tonoyasu saluda a Kanjuro y Shinobu, que no lo recuerdan. Big Mom llega a Udon con Chopper y Momonosuke.",
+        "en": "Luffy keeps learning Ryuo in the Sumo Inferno and meets Caribou and Raizo. In Ebisu, Tonoyasu greets Kanjuro and Shinobu, who don't remember him. Big Mom reaches Udon with Chopper and Momonosuke.",
+        "ja": "ルフィは大相撲インフェルノで流桜を学ぶ。トの康がカン十郎に声をかけ、ビッグ・マムは兎丼へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -709,8 +835,14 @@
     {
       "number": 938,
       "title": {
+        "es": "¡Conmoción en el país! ¡La identidad de Ushimitsu Kozo, el ladrón justiciero!",
         "en": "Shaking the Nation! The Identity of Ushimitsu Kozo The Chivalrous Thief!",
         "ja": "衝撃走る 義賊丑三つ小僧の正体"
+      },
+      "summary": {
+        "es": "Tonoyasu se entrega como Ushimitsu Kozo y lo condenan a muerte. Holed'em ataca el monte Atama y le prende fuego. En Ringo, Brook avisa a Zoro, Hiyori y Toko de la ejecución en la Capital de las Flores.",
+        "en": "Tonoyasu turns himself in as Ushimitsu Kozo and is sentenced to death. Holed'em attacks Mt. Atama and sets it on fire. In Ringo, Brook tells Zoro, Hiyori and Toko about the execution in the Flower Capital.",
+        "ja": "トの康は丑三つ小僧として処刑が決まる。ホールデムはあたま山を焼き、ブルックはゾロたちに知らせる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -740,8 +872,14 @@
     {
       "number": 939,
       "title": {
+        "es": "¡Los Sombrero de Paja corren! ¡Salvad al cautivo Tonoyasu!",
         "en": "The Straw Hats Run! Save the Captive Tonoyasu!",
         "ja": "一味疾る! 救え囚われのトの康"
+      },
+      "summary": {
+        "es": "Atan a Tonoyasu a un poste y todo Wano lo ve: es Shimotsuki Yasuie, antiguo daimio de Hakumai. Ebisu y los Sombrero de Paja corren a la ejecución, y Yasuie confiesa que mintió sobre ser Ushimitsu Kozo.",
+        "en": "Tonoyasu is tied to a pole before all of Wano: he is Shimotsuki Yasuie, former daimyo of Hakumai. Ebisu and the Straw Hats rush to the execution, and Yasuie admits he lied about being Ushimitsu Kozo.",
+        "ja": "トの康の正体は元白舞大名・霜月康イエ。処刑場に一味が急ぎ、康イエは丑三つ小僧は嘘だと明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -778,8 +916,14 @@
     {
       "number": 940,
       "title": {
+        "es": "¡La furia de Zoro! ¡La verdad sobre las SMILE!",
         "en": "Zoro's Fury! The Truth About the Smile!",
         "ja": "ゾロの怒り SMILEの真実!"
+      },
+      "summary": {
+        "es": "Yasuie dice que el mensaje de Kin'emon era una broma suya y siembra la duda en los guardias. Orochi lo mata a tiros. La gente de Ebisu ríe ante su muerte, y Hiyori explica a Zoro que es por las SMILE.",
+        "en": "Yasuie claims Kin'emon's message was his own prank and sows doubt among the guards. Orochi shoots him dead. Ebisu's people laugh at his death, and Hiyori tells Zoro it's because of the SMILE fruits.",
+        "ja": "康イエは錦えもんの暗号を悪戯と言い、オロチに撃たれる。笑う町人の訳はSMILEだと日和が明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -823,8 +967,14 @@
     {
       "number": 941,
       "title": {
+        "es": "¡Las lágrimas de Toko! ¡Las balas despiadadas de Orochi!",
         "en": "Toko's Tears! Orochi's Pitiless Bullets!",
         "ja": "トコの涙! オロチ非情の銃弾!"
+      },
+      "summary": {
+        "es": "Ebisu llora a Yasuie y Shinobu cuenta más sobre las SMILE. Toko entra en el lugar de la ejecución para estar con su padre. Orochi intenta matarla, pero Zoro y Sanji aparecen y la salvan.",
+        "en": "Ebisu mourns Yasuie and Shinobu reveals more about the SMILE fruits. Toko walks into the execution site to reach her father. Orochi tries to kill her, but Zoro and Sanji step in and save her.",
+        "ja": "しのぶがSMILEを語る。父に駆け寄るトコをオロチが撃とうとするが、ゾロとサンジが救う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -861,8 +1011,14 @@
     {
       "number": 942,
       "title": {
+        "es": "¡Los Sombrero de Paja irrumpen! ¡Batalla a muerte en el lugar de la ejecución!",
         "en": "The Straw Hats Step In! An Uproarious Deadly Battle at the Execution Ground!",
         "ja": "一味乱入! 騒然! 処刑場の激闘"
+      },
+      "summary": {
+        "es": "Zoro ataca a Orochi, protegido por Kyoshiro, y Sanji se enfrenta a X Drake. Franky recupera el cuerpo de Yasuie y llega el resto de la tripulación. En Udon aparecen dos presos: Kid y Kamazo, que es Killer.",
+        "en": "Zoro attacks Orochi, who is shielded by Kyoshiro, and Sanji faces X Drake. Franky recovers Yasuie's body and the rest of the crew joins in. In Udon two prisoners arrive: Kid and Kamazo, who is Killer.",
+        "ja": "ゾロは狂死郎に阻まれ、サンジはドレークと激突。兎丼にキッドとキラーだったカマゾーが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -898,8 +1054,14 @@
     {
       "number": 943,
       "title": {
+        "es": "¡La determinación de Luffy! ¡Supera el Sumo Inferno!",
         "en": "Luffy's Determination! Win Through the Sumo Inferno!",
-        "ja": "ルフィの決意 破れ大相撲{{Ruby|地獄|インフェルノ}}!"
+        "ja": "ルフィの決意 破れ大相撲地獄!"
+      },
+      "summary": {
+        "es": "Zoro lucha con Kyoshiro y Sanji con Drake, mientras Usopp pone a salvo a Toko y llegan los Oniwabanshu. Law va a la cárcel a por sus hombres y se topa con Hawkins. En Udon, Queen tortura a Kid y Killer.",
+        "en": "Zoro fights Kyoshiro and Sanji fights Drake while Usopp gets Toko to safety and the Oniwabanshu arrive. Law goes to the prison for his crew and meets Hawkins. In Udon, Queen tortures Kid and Killer.",
+        "ja": "ウソップがトコを逃がし、お庭番衆が出現。ローはホーキンスと対峙し、クイーンはキッドらを拷問。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -934,8 +1096,14 @@
     {
       "number": 944,
       "title": {
+        "es": "¡Llega la tormenta! ¡Big Mom, desatada!",
         "en": "The Storm Has Come! A Raging Big Mom!",
         "ja": "嵐到来! 大暴れビッグ・マム!"
+      },
+      "summary": {
+        "es": "Kin'emon confiesa a Ashura Doji que provocó el ataque al monte Atama y vuelve a pedirle ayuda. Chopper y los suyos llegan a la prisión de Udon, Big Mom irrumpe buscando oshiruko y choca con Queen.",
+        "en": "Kin'emon admits to Ashura Doji that he provoked the attack on Mt. Atama and begs again for his help. Chopper's group reaches the Udon prison, and Big Mom bursts in looking for oshiruko and clashes with Queen.",
+        "ja": "錦えもんはアシュラ童子に頭を下げる。おしるこを求め兎丼に乱入したビッグ・マムがクイーンと衝突。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -966,8 +1134,14 @@
     {
       "number": 945,
       "title": {
+        "es": "¡Rencor por una sopa de judías rojas! ¡Luffy, en una situación desesperada!",
         "en": "A Grudge Over Red-bean Soup! Luffy Gets into a Desperate Situation!",
         "ja": "おしるこの恨み ルフィ絶体絶命"
+      },
+      "summary": {
+        "es": "Big Mom tumba a Queen y, en el lío, Kid y Killer se libran de ahogarse. Luffy confiesa que se comió el oshiruko y ella lo ataca furiosa. Hyogoro le pide que pare el siguiente golpe de Big Mom.",
+        "en": "Big Mom knocks Queen down and, in the chaos, Kid and Killer escape drowning. Luffy admits he ate the oshiruko and she attacks him in a rage. Hyogoro asks him to block Big Mom's next blow.",
+        "ja": "ビッグ・マムがクイーンを倒す。おしるこを食べたと言うルフィに激怒し、ヒョウじいは受け止めろと言う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -994,8 +1168,14 @@
     {
       "number": 946,
       "title": {
+        "es": "¡Detened a la Emperadora! ¡El plan secreto de Queen!",
         "en": "Stop the Emperor of the Sea! Queen's Secret Plan!",
         "ja": "四皇を止めろ! クイーンの秘策"
+      },
+      "summary": {
+        "es": "Big Mom lanza a Luffy y Hyogoro contra un muro, pero sobreviven y ella sigue persiguiendo a Luffy por la prisión. Queen despierta, idea un plan y la golpea en la cabeza desde el aire. Big Mom recupera la memoria.",
+        "en": "Big Mom sends Luffy and Hyogoro into a wall, but they survive and she keeps chasing Luffy through the prison. Queen wakes up, comes up with a plan and strikes her head from the air. Big Mom gets her memory back.",
+        "ja": "ルフィを追い回すビッグ・マムにクイーンが空から一撃。ビッグ・マムは記憶を取り戻す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1026,8 +1206,14 @@
     {
       "number": 947,
       "title": {
+        "es": "¡Munición brutal! ¡Las balas de la plaga apuntan a Luffy!",
         "en": "Brutal Ammunition! The Plague Rounds Aim at Luffy!",
-        "ja": "最凶兵器! ルフィを狙う{{Ruby|疫災|エキサイト}}弾"
+        "ja": "最凶兵器! ルフィを狙う疫災弾"
+      },
+      "summary": {
+        "es": "Big Mom se desmaya y Queen se la lleva a Onigashima. Luffy sigue entrenando el Haki de armadura. Babanuki manda a los presos contra él y Daifugo dispara balas con un virus. Un preso misterioso grita.",
+        "en": "Big Mom faints and Queen takes her to Onigashima. Luffy keeps training Armament Haki. Babanuki orders the prisoners to subdue him and Daifugo fires virus bullets at them. A mysterious prisoner shouts.",
+        "ja": "ビッグ・マムは鬼ヶ島へ。囚人がルフィを襲い、ダイフゴーは疫災弾を撃つ。謎の囚人が叫ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1056,8 +1242,14 @@
     {
       "number": 948,
       "title": {
+        "es": "¡Empieza el contraataque! ¡Luffy y los samuráis Akazaya!",
         "en": "Start Fighting Back! Luffy and the Akazaya Samurai!",
         "ja": "反撃開始! ルフィと赤鞘の侍!"
+      },
+      "summary": {
+        "es": "Raizo consigue las llaves de la celda de Kawamatsu y su espada, y Kawamatsu se libera. Él, Raizo y Kikunojo se reúnen y luchan junto a Luffy y Hyogoro, mientras los Piratas Bestia siguen infectando presos.",
+        "en": "Raizo gets the keys to Kawamatsu's cell and his sword, and Kawamatsu frees himself. He, Raizo and Kikunojo reunite and fight alongside Luffy and Hyogoro, while the Beasts Pirates keep infecting prisoners.",
+        "ja": "雷ぞうの助けで河松が脱出。菊之丞と三人でルフィたちと戦うが、百獣海賊団は囚人を感染させ続ける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1085,8 +1277,14 @@
     {
       "number": 949,
       "title": {
+        "es": "¡Hemos venido a ganar! ¡El grito desesperado de Luffy!",
         "en": "We're Here to Win! Luffy's Desperate Scream!",
         "ja": "勝ちに来た! ルフィ決死の叫び"
+      },
+      "summary": {
+        "es": "Luffy se infecta a propósito con el virus para ganarse la confianza de los presos. Convencidos, los presos se rebelan contra los guardias y toman la prisión de Udon.",
+        "en": "Luffy deliberately infects himself with the virus to win the prisoners' trust. Convinced, the prisoners rise up against the guards and take over the Udon prison.",
+        "ja": "ルフィは自ら疫災弾のウイルスに感染して囚人の信頼を得る。囚人たちは蜂起し兎丼を解放する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1117,8 +1315,14 @@
     {
       "number": 950,
       "title": {
+        "es": "¡El sueño de los guerreros! ¡Luffy conquista Udon!",
         "en": "Warriors' Dream! Luffy's Conquer of Udon!",
         "ja": "兵どもが夢! ルフィ兎丼制圧!"
+      },
+      "summary": {
+        "es": "Kid y Killer rechazan unirse a la alianza de Luffy y se van. Ashura Doji enseña las tumbas de los caídos en Onigashima y se une a la rebelión. Momonosuke se presenta ante los presos, que también se suman.",
+        "en": "Kid and Killer refuse to join Luffy's alliance and leave. Ashura Doji shows the graves of those who fell at Onigashima and joins the rebellion. Momonosuke appears before the prisoners, who join as well.",
+        "ja": "キッドとキラーは同盟を断り去る。アシュラ童子が討ち入りに加わり、囚人たちもモモの助に従う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1161,8 +1365,14 @@
     {
       "number": 951,
       "title": {
+        "es": "¡Los perseguidores de Orochi! ¡El escuadrón ninja vs. Zoro!",
         "en": "Orochi's Hunting Party! The Ninja Group vs. Zoro!",
         "ja": "オロチの追手! 忍者軍団VSゾロ"
+      },
+      "summary": {
+        "es": "Zoro y Hiyori se topan con Fujin y varios ninjas de Orochi, y Zoro los derrota. Law se entrega en la Capital de las Flores a cambio de liberar a sus hombres. En Udon, Chopper cura a Luffy del virus.",
+        "en": "Zoro and Hiyori run into Fujin and several of Orochi's ninjas, and Zoro defeats them. Law gives himself up in the Flower Capital in exchange for his crew's release. In Udon, Chopper cures Luffy of the virus.",
+        "ja": "ゾロは忍者軍団を撃退。ローは仲間と引き換えに捕まり、チョッパーはルフィのウイルスを治す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1200,8 +1410,14 @@
     {
       "number": 952,
       "title": {
+        "es": "¡Tensión en Onigashima! ¿Se encuentran dos Emperadores?",
         "en": "Tension Rises in Onigashima! Two Emperors of the Sea Meet?!",
         "ja": "鬼ヶ島緊迫! 遭遇!? 二人の四皇"
+      },
+      "summary": {
+        "es": "La alianza sigue preparando el asalto para el Festival del Fuego. Zoro vuelve con Hiyori al puente Oihagi y reta a Gyukimaru para recuperar Shusui, pero Kawamatsu los interrumpe. En Onigashima, Big Mom y Kaido chocan.",
+        "en": "The alliance keeps preparing for the Fire Festival. Zoro returns with Hiyori to Oihagi Bridge and challenges Gyukimaru to win back Shusui, but Kawamatsu interrupts. On Onigashima, Big Mom and Kaido clash.",
+        "ja": "ゾロは秋水を取り戻すため牛鬼丸に再挑戦し、河松が割って入る。鬼ヶ島ではビッグ・マムとカイドウが激突。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1242,8 +1458,14 @@
     {
       "number": 953,
       "title": {
+        "es": "¡La confesión de Hiyori! ¡Reencuentro en el puente de los bandidos!",
         "en": "Hiyori's Confession! A Reunion at Bandit's Bridge!",
         "ja": "日和の告白! おいはぎ橋の再会"
+      },
+      "summary": {
+        "es": "Kaido y Big Mom siguen luchando en Onigashima. En Udon, Hyogoro se reencuentra con otros jefes yakuza, que se suman a la rebelión. En el puente Oihagi, Hiyori y Kawamatsu se reencuentran y los atacan unos bandidos.",
+        "en": "Kaido and Big Mom keep fighting on Onigashima. In Udon, Hyogoro reunites with other yakuza bosses, who join the rebellion. At Oihagi Bridge, Hiyori and Kawamatsu reunite before bandits attack them.",
+        "ja": "カイドウとマムの戦いは続く。ヒョウじいは親分衆を集め、おいはぎ橋で日和と河松が再会する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1275,8 +1497,14 @@
     {
       "number": 954,
       "title": {
+        "es": "¡Su nombre es Enma! ¡Las grandes espadas de Oden!",
         "en": "Its Name is Enma! Oden's Great Swords!",
         "ja": "その名は閻魔! おでんの名刀!"
+      },
+      "summary": {
+        "es": "Kawamatsu cuenta su historia con Gyukimaru, que en realidad era Onimaru, un zorro. Hiyori ofrece a Zoro la espada Enma, que fue de su padre, a cambio de devolver Shusui.",
+        "en": "Kawamatsu tells his story with Gyukimaru, who was really Onimaru, a fox. Hiyori offers Zoro the sword Enma, which belonged to her father, in exchange for returning Shusui.",
+        "ja": "河松は牛鬼丸の正体が狐のおに丸だと語る。日和は秋水の代わりに閻魔をゾロに託す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1309,8 +1537,14 @@
     {
       "number": 955,
       "title": {
+        "es": "¿Una nueva alianza? ¡Se reúne el ejército de Kaido!",
         "en": "A New Alliance?! Kaido's Army Gathers!",
         "ja": "新たな同盟!? カイドウ軍大集結"
+      },
+      "summary": {
+        "es": "Zoro acepta devolver Shusui a cambio de Enma. Law vence a Hawkins y escapa de la cárcel con ayuda de alguien desconocido. Apoo vuelve a Wano con los Numbers, y Kaido y Big Mom se alían para conquistar el mundo.",
+        "en": "Zoro agrees to return Shusui in exchange for Enma. Law beats Hawkins and escapes prison with help from an unknown figure. Apoo returns to Wano with the Numbers, and Kaido and Big Mom ally to conquer the world.",
+        "ja": "ゾロは閻魔を受け取る。ローは脱獄し、アプーはナンバーズを連れ帰る。カイドウとマムが同盟を結ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1360,8 +1594,14 @@
     {
       "number": 956,
       "title": {
+        "es": "¡Se acerca la gran batalla! ¡Los Sombrero de Paja, en modo combate!",
         "en": "Ticking Down to the Great Battle! The Straw Hats Go into Combat Mode!",
         "ja": "迫る決戦! 麦わら一味戦闘態勢"
+      },
+      "summary": {
+        "es": "Hiyori se despide de Zoro y Kawamatsu, que cuentan a Momonosuke que sigue viva. Zoro prueba la fuerza de Enma y Luffy entrena el Haki. La víspera del Festival del Fuego, Momonosuke y los suyos van al punto de reunión.",
+        "en": "Hiyori parts from Zoro and Kawamatsu, who tell Momonosuke she is alive. Zoro tests Enma's power and Luffy trains his Haki. On the eve of the Fire Festival, Momonosuke and his retainers head to the meeting point.",
+        "ja": "日和と別れたゾロは閻魔の力を知る。火祭り前日、モモの助と家臣たちは約束の港へ向かう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1404,8 +1644,14 @@
     {
       "number": 957,
       "title": {
+        "es": "¡Noticia bomba! ¡Un suceso que afectará a los Siete Señores de la Guerra!",
         "en": "Big News! An Incident That Will Affect the Seven Warlords!",
-        "ja": "{{ruby|大|ビッグ}}ニュース! 七武海を襲う事件"
+        "ja": "大ニュース! 七武海を襲う事件"
+      },
+      "summary": {
+        "es": "Tras el Reverie, una noticia sobre Sabo da la vuelta al mundo y angustia a quienes lo conocen. X Drake informa a Koby de la alianza de Kaido y Big Mom. Se abolen los Siete Señores de la Guerra y la Marina los persigue.",
+        "en": "After the Reverie, news about Sabo spreads worldwide and distresses those who know him. X Drake tells Koby about the Kaido and Big Mom alliance. The Seven Warlords are abolished and the Marines hunt them down.",
+        "ja": "レヴェリー後、サボの報せが世界を揺らす。ドレークはコビーに同盟を伝え、七武海は撤廃される。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1532,6 +1778,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Wano_Country_Arc#Acts",
       "field": "episodeRange (actos oficiales; interludios ep 917 -> acto 2, 957 -> acto 2, 958 -> acto 3; rellenos 895-896, 907, 1029-1030 en arcos aparte)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_917",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

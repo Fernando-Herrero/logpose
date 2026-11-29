@@ -1,382 +1,508 @@
 {
   "episodes": {
     "958": {
-      "name": "A Legendary Battle! Garp and Roger!"
+      "name": "¡Una batalla legendaria! ¡Garp y Roger!",
+      "description": "En el nuevo cuartel general de la Marina, Sengoku explica la historia de los Piratas Rocks. Brannew revela las recompensas de los Cuatro Emperadores, Roger y Barbablanca, y Sakazuki decide no intervenir en Wano."
     },
     "959": {
-      "name": "The Rendezvous Port! The Land of Wano Act Three Begins!"
+      "name": "¡El puerto de la cita! ¡Empieza el tercer acto de Wano!",
+      "description": "Hace 25 años, Oden se separa de los Piratas de Roger para abrir las fronteras de Wano. Hoy, Orochi parte hacia Onigashima y los Akazaya llegan al puerto Tokage al atardecer, pero no hay ni rastro de sus aliados."
     },
     "960": {
-      "name": "The Number-One Samurai in the Land of Wano! Here comes Kozuki Oden!"
+      "name": "¡El mejor samurái de Wano! ¡Aquí llega Kozuki Oden!",
+      "description": "Orochi ha cortado los caminos al puerto Tokage y los Akazaya siguen solos. Un recuerdo: Oden es un alborotador, y el joven Kin'emon roba una cría de jabalí cuyo padre, el Dios de la Montaña, arrasa la capital."
     },
     "961": {
-      "name": "Tearfully Swearing Allegiance! Oden and Kin'emon!"
+      "name": "¡Un juramento entre lágrimas! ¡Oden y Kin'emon!",
+      "description": "Oden vence al Dios de la Montaña y lo expulsan de la capital. Kin'emon y Denjiro lo siguen. Tras vivir con Yasuie, va a Kuri, se le unen Izo, Kikunojo, Kanjuro y Raizo, y se prepara contra los bandidos."
     },
     "962": {
-      "name": "Changing Destiny! The Whitebeard Pirates Cast Ashore!"
+      "name": "¡El destino cambia! ¡Los Piratas de Barbablanca llegan a la costa!",
+      "description": "Oden derrota a Ashura Doji, se convierte en daimio de Kuri y se gana el cariño de su gente. Años después, el barco de Barbablanca llega a las costas de Wano."
     },
     "963": {
-      "name": "Oden's Determination! Whitebeard's Test!"
+      "name": "¡La determinación de Oden! ¡La prueba de Barbablanca!",
+      "description": "Oden pide unirse a Barbablanca, que lo rechaza por su carácter y le pone una prueba: aguantar tres días agarrado a una cadena del barco. Oden casi lo logra, pero la suelta para salvar a una mujer en apuros."
     },
     "964": {
-      "name": "Whitebeard's Little Brother! Oden's Great Adventure!"
+      "name": "¡El hermano pequeño de Barbablanca! ¡La gran aventura de Oden!",
+      "description": "Toki cuida de Oden, y Barbablanca tumba a Karma, el jefe de los secuestradores. Barbablanca acepta a Oden, y con él embarcan Toki, Izo, Inuarashi y Nekomamushi. Oden y Toki tienen un hijo: Momonosuke."
     },
     "965": {
-      "name": "Crossing Swords! Roger and Whitebeard!"
+      "name": "¡Choque de espadas! ¡Roger y Barbablanca!",
+      "description": "Orochi trama hacerse con el shogunato con ayuda de Higurashi. Mientras, Oden sigue viajando con los Piratas de Barbablanca hasta que se cruzan con los Piratas de Roger, y Barbablanca y Roger se enfrentan."
     },
     "966": {
-      "name": "Roger's Wish! A New Journey!"
+      "name": "¡El deseo de Roger! ¡Un nuevo viaje!",
+      "description": "Roger necesita a alguien que lea los Poneglyph y pide a Barbablanca que le preste a Oden. Oden se une a los Piratas de Roger para llegar al final del Grand Line, y en Jaya roba comida para cocinar a la tripulación."
     },
     "967": {
-      "name": "Devoting His Life! Roger's Adventure!"
+      "name": "¡Toda una vida! ¡La aventura de Roger!",
+      "description": "Con los Piratas de Roger, Oden recorre Skypiea, Water 7, el archipiélago Sabaody y la Isla Gyojin. Por el camino encuentra Poneglyph que acercan a la tripulación al final del Grand Line."
     },
     "968": {
-      "name": "The King of the Pirates is Born! Arriving at the Last Island!"
+      "name": "¡Nace el Rey de los Piratas! ¡Llegada a la última isla!",
+      "description": "Toki, sus hijos, Inuarashi y Nekomamushi se quedan atrás, y Shanks y Buggy también se bajan en otra isla. Roger llega a la última isla, la llama Laugh Tale y se convierte en el primer Rey de los Piratas."
     },
     "969": {
-      "name": "To the Land of Wano! The Roger Pirates Disband!"
+      "name": "¡Rumbo a Wano! ¡Los Piratas de Roger se disuelven!",
+      "description": "Roger disuelve su tripulación y Oden vuelve a Wano. Al llegar descubre, horrorizado, que en su ausencia Orochi ha transformado el país."
     },
     "970": {
-      "name": "Sad News! The Opening of the Great Pirate Era!"
+      "name": "¡Una triste noticia! ¡Comienza la Gran Era Pirata!",
+      "description": "Oden planta cara a Orochi, pero la gente empieza a despreciarlo por sus nuevas «actuaciones» semanales. Lejos de allí, ejecutan a Roger y el mundo entero queda conmocionado."
     },
     "971": {
-      "name": "Raid! Oden and the Akazaya Nine!"
+      "name": "¡Al asalto! ¡Oden y los Nueve Akazaya!",
+      "description": "Orochi se adueña del país con el respaldo de Kaido. Oden y sus hombres viajan a Udon para enfrentarse a Kaido cara a cara."
     },
     "972": {
-      "name": "The End of the Battle! Oden vs. Kaido!"
+      "name": "¡El final del combate! ¡Oden vs. Kaido!",
+      "description": "Oden hiere a Kaido, pero la trampa de Higurashi lo distrae y Kaido lo derrota en Udon. Capturan a sus vasallos y los condenan a morir hervidos, y se acuerda un reto antes de la ejecución."
     },
     "973": {
-      "name": "Boiled to Death! Oden's One-hour Struggle!"
+      "name": "¡Condenado al caldero! ¡La hora de lucha de Oden!",
+      "description": "Orochi acepta el reto y Oden entra en el caldero hirviendo durante una hora, sosteniendo a sus vasallos. Shinobu, entre el público, explica la verdad de sus bailes desnudo."
     },
     "974": {
-      "name": "Oden Wouldn't Be Oden If It Wasn't Boiled!"
+      "name": "¡Oden no sería Oden si no estuviera hervido!",
+      "description": "Oden supera la hora, pero Orochi ordena matarlos igualmente. Los Akazaya consiguen escapar, pero Oden muere."
     },
     "975": {
-      "name": "The Castle on Fire! The Fate of the Kozuki Clan!"
+      "name": "¡El castillo en llamas! ¡El destino del clan Kozuki!",
+      "description": "Los Akazaya llegan al castillo de los Kozuki y Toki los envía veinte años al futuro. Ella se queda atrás y muere tras dejar una profecía."
     },
     "976": {
-      "name": "Back to the Present Day! 20 Years Later!"
+      "name": "¡De vuelta al presente! ¡Veinte años después!",
+      "description": "Denjiro se convierte en Kyoshiro, jefe yakuza, y Hiyori en la oiran Komurasaki. De vuelta en el presente, las tropas de Kin'emon se preparan para asaltar Onigashima."
     },
     "977": {
-      "name": "The Sea Is For Pirates! Raid! To Onigashima!"
+      "name": "¡El mar es de los piratas! ¡Al asalto de Onigashima!",
+      "description": "Los Akazaya zarpan y Kanjuro revela que era el espía. Además, solo es un dibujo: el verdadero Kanjuro está en el puerto y captura a Momonosuke. Luffy, Law y Kid llegan dispuestos a atacar los barcos enemigos."
     },
     "978": {
-      "name": "The Worst Generation Charges in! The Battle of the Stormy Sea!"
+      "name": "¡Las Supernovas al ataque! ¡Batalla en el mar tormentoso!",
+      "description": "Luffy, Law y Kid se unen a los Akazaya en plena tormenta y empiezan a hundir los barcos de la flota de Kaido."
     },
     "979": {
-      "name": "Good Luck?! Leader Kin'emon's Plot!"
+      "name": "¿Buena suerte? ¡El plan del líder Kin'emon!",
+      "description": "El plan secreto de Kin'emon da la vuelta a la situación. Kyoshiro revela que es Denjiro y suma a sus hombres a la alianza, pero Kanjuro escapa con Momonosuke."
     },
     "980": {
-      "name": "A Tearful Promise! The Kidnapped Momonosuke!"
+      "name": "¡Una promesa entre lágrimas! ¡Secuestran a Momonosuke!",
+      "description": "Kanjuro se lleva volando a Momonosuke. Jinbe aparece desde el fondo del mar y se une a los Sombrero de Paja."
     },
     "981": {
-      "name": "A New Member! 'First Son of the Sea' Jimbei!"
+      "name": "¡Un nuevo compañero! ¡Jinbe, el Caballero del Mar!",
+      "description": "Jinbe empieza a trabajar como timonel de los Sombrero de Paja. Los aliados repasan el plan del asalto mientras los Sombrero de Paja atacan una fortaleza."
     },
     "982": {
-      "name": "Kaido's Trump Card! The Tobi Roppo Appear!"
+      "name": "¡El as de Kaido! ¡Aparecen los Tobi Roppo!",
+      "description": "Queen actúa en la fiesta de Onigashima, donde aparecen los Tobi Roppo. La alianza destruye la fortaleza y se lanza hacia Onigashima."
     },
     "983": {
-      "name": "The Samurai Warriors' Earnestness! The Straw Hats Land at Onigashima!"
+      "name": "¡La entrega de los samuráis! ¡Los Sombrero de Paja desembarcan en Onigashima!",
+      "description": "La alianza y los Piratas de Kid llegan a Onigashima. Kin'emon usa su poder para disfrazar a los aliados de Piratas Bestia y anima a los samuráis a llegar así hasta el castillo."
     },
     "984": {
-      "name": "Luffy Goes Out of Control?! Sneaking into Kaido's Banquet!"
+      "name": "¿Luffy, fuera de control? ¡Infiltrados en el banquete de Kaido!",
+      "description": "Empieza el asalto y los aliados bajan por los caminos de la montaña. Luffy, Kid y Zoro se separan del grupo y se cuelan en la fiesta."
     },
     "985": {
-      "name": "Thinking of Otama! Luffy's Furious Strike!"
+      "name": "¡Pensando en Tama! ¡El golpe furioso de Luffy!",
+      "description": "Kaido manda a los Tobi Roppo a capturar a Yamato. Luffy, al ver cómo derrochan comida, se acuerda de Tama y golpea a unos invitados, y toda la fiesta se fija en él."
     },
     "986": {
-      "name": "Fighting Music! An Ability That Harms Luffy!"
+      "name": "¡Música de combate! ¡Un poder que hace daño a Luffy!",
+      "description": "Queen ordena a los Piratas Bestia atacar a Luffy y Zoro. Scratchmen Apoo interviene con el poder de su fruta del diablo, pero Kid lo ataca."
     },
     "987": {
-      "name": "His Dream Broken?! The Trap That Lures Sanji!"
+      "name": "¿Un sueño roto? ¡La trampa que tienta a Sanji!",
+      "description": "Kid, Killer y Zoro huyen de los ataques de Apoo y avanzan hacia el castillo. Las tropas de Kin'emon encuentran un estanque en el camino de la montaña este, donde una trampa espera a Sanji."
     },
     "988": {
-      "name": "Reinforcements Arrive! The Commander of the Whitebeard Pirates!"
+      "name": "¡Llegan refuerzos! ¡Un comandante de los Piratas de Barbablanca!",
+      "description": "Llegan Marco, Izo y Nekomamushi, y Marco tira cascada abajo a los Piratas de Big Mom. Mientras, Kanjuro entrega a Momonosuke a Kaido."
     },
     "989": {
-      "name": "The Pact Between Men! The Fierce Fighting of Brachio Tank!"
+      "name": "¡Un pacto entre hombres! ¡La feroz lucha del Brachio Tank!",
+      "description": "Big Mom se enfrenta al tanque de Chopper. Las tropas del sur de Denjiro avanzan, frenan a Sasaki y se separan. Mientras, Ulti se encuentra con Luffy."
     },
     "990": {
-      "name": "Thunder Bagua! Here Comes Kaido's Son!"
+      "name": "¡Thunder Bagua! ¡Aparece el hijo de Kaido!",
+      "description": "Ulti pelea con Luffy y lleva ventaja. Entonces aparece Yamato, el hijo de Kaido, y la derriba de un golpe."
     },
     "991": {
-      "name": "Enemy or Ally? Luffy and Yamato!"
+      "name": "¿Enemigo o aliado? ¡Luffy y Yamato!",
+      "description": "Perospero se acerca a Onigashima por su cuenta. Big Mom deja a Chopper para buscar a Zeus. Luffy desconfía de Yamato por ser hijo de Kaido."
     },
     "992": {
-      "name": "Desire to be Oden! Yamato's Dream!"
+      "name": "¡Quiere ser Oden! ¡El sueño de Yamato!",
+      "description": "Kaido anuncia el llamado Proyecto Nuevo Onigashima. Yamato se quita la máscara y se presenta como es debido ante Luffy."
     },
     "993": {
-      "name": "Explosive?! The Handcuffs that Shackle Yamato's Freedom!"
+      "name": "¿Explosivas? ¡Las esposas que encadenan la libertad de Yamato!",
+      "description": "Los samuráis luchan contra las fuerzas de Kanjuro en lo alto de la montaña. Kaido anuncia ante todos la nueva alianza de los Piratas Bestia, y Big Mom entra en la fiesta."
     },
     "994": {
-      "name": "The Akazaya Face-off! Kikunojo vs. Kanjuro!"
+      "name": "¡Duelo entre Akazaya! ¡Kikunojo vs. Kanjuro!",
+      "description": "Kaido se vuelve contra Orochi y le corta la cabeza. En la parte trasera del castillo, Kikunojo derrota a Kanjuro."
     },
     "995": {
-      "name": "Raid! Inheriting Oden's Will"
+      "name": "¡Al asalto! ¡La voluntad heredada de Oden!",
+      "description": "Momonosuke se proclama con valentía futuro shogun delante de Kaido. Mientras, los Akazaya irrumpen en el castillo y hieren a Kaido con sus espadas."
     },
     "996": {
-      "name": "Onigashima in Tumult! Luffy's All-Out War Begins!"
+      "name": "¡Agitación en Onigashima! ¡Empieza la guerra total de Luffy!",
+      "description": "Nami y Carrot se libran de los homies y Nami recupera a Zeus. Big Mom se planta ante Luffy, mientras Kin'emon y los suyos intentan matar a Kaido sin conseguirlo."
     },
     "997": {
-      "name": "The Battle Under the Moon! The Berserker, Sulong the Moon Lion!"
+      "name": "¡La batalla bajo la luna! ¡El berserker Sulong, el león lunar!",
+      "description": "Onigashima entra en guerra total y los aliados atacan por varios frentes. Fuera, bajo la luna llena, los minks adoptan su forma Sulong para enfrentarse a Jack."
     },
     "998": {
-      "name": "Zeus' Treason?! The Cornered Nami!"
+      "name": "¿La traición de Zeus? ¡Nami, acorralada!",
+      "description": "Shinobu rescata a Momonosuke y Sanji no consigue imponerse a King. Big Mom intenta recuperar a Zeus, pero Franky y Brook aparecen y le pasan por encima de la cara."
     },
     "999": {
-      "name": "I'll Protect You! Yamato Meets Momonosuke!"
+      "name": "¡Yo te protegeré! Yamato conoce a Momonosuke",
+      "description": "Tres de los Numbers atacan el banquete y el Brachio Tank, pero Franky los derrota. Yamato por fin encuentra a Momonosuke, que desconfía de él y no se fía."
     },
     "1000": {
-      "name": "Overwhelming Strength! The Straw Hats Come Together!"
+      "name": "¡Una fuerza abrumadora! ¡Los Sombrero de Paja se reúnen!",
+      "description": "Los Sombrero de Paja recuerdan sus aventuras pasadas y se reúnen en el Live Floor, listos para luchar contra las Calamidades y los Tobi Roppo."
     },
     "1001": {
-      "name": "A Risky Invitation! A Plot to Eliminate Queen!"
+      "name": "¡Una invitación arriesgada! Un plan para eliminar a Queen",
+      "description": "Los Sombrero de Paja se enfrentan al Number Goki. Queen y Who's-Who descubren que Drake es un traidor, y este se pasa al bando de Luffy."
     },
     "1002": {
-      "name": "A New Rivalry! Nami and Ulti!"
+      "name": "¡Una nueva rivalidad! Nami y Ulti",
+      "description": "Los Sombrero de Paja aceptan a regañadientes a Drake. Usopp y Nami se miden con Page One y Ulti, y Zoro y Drake con Apoo. De pronto, Queen dispara balas Excite al público."
     },
     "1003": {
-      "name": "A Heroic Blade! Akazaya vs. Kaido, Again Once More!"
+      "name": "¡Una espada heroica! ¡Las Vainas Rojas vs. Kaido, una vez más!",
+      "description": "El nuevo virus de Queen hace estragos entre los samuráis y los transforma. Inuarashi y Nekomamushi derrotan a Jack, y los aliados quedan cara a cara con Kaido."
     },
     "1004": {
-      "name": "An Inherited Technique! Unleashing Oden's Secret Swordplay!"
+      "name": "¡Una técnica heredada! ¡Estalla el estilo secreto de Oden!",
+      "description": "Bao Huang espía a Yamato. En la azotea, las Nueve Vainas Rojas recuperan el estilo de dos espadas de Oden y hieren a Kaido en su honor."
     },
     "1005": {
-      "name": "The Power of Ice Oni! A New Version of the Plague Rounds!"
+      "name": "¡El poder del Ice Oni! ¡Una nueva versión de las balas de la plaga!",
+      "description": "Queen bautiza su gran virus como Ice Oni. Kaido cae por el ataque de las Nueve Vainas Rojas, pero se levanta enseguida y su contraataque le corta un brazo a Kiku."
     },
     "1006": {
-      "name": "I Won't Forgive Him! Chopper's Determination!"
+      "name": "¡No se lo perdonaré! La determinación de Chopper",
+      "description": "King manda a sus tropas a la torre del cerebro derecho para matar a Momonosuke. Shinobu y él se enfrentan a la División Acorazada, pero Yamato llega a ayudarlos. En la azotea curan a Kiku y vuelve a luchar."
     },
     "1007": {
-      "name": "Zoro's Pursuit! Ice Oni Tag!"
+      "name": "¡La persecución de Zoro! ¡Pillapilla con los Ice Oni!",
+      "description": "Yamato lucha contra Sasaki y la División Acorazada para proteger a Momonosuke. Zoro intenta librarse de los Gifters convertidos en Ice Oni, pero Queen empieza un juego cruel con el antídoto."
     },
     "1008": {
-      "name": "Nami's Surrender?! Ulti's Fierce Headbutt!"
+      "name": "¿Nami se rinde? ¡El feroz cabezazo de Ulti!",
+      "description": "Ulti y Page One acorralan a Nami y Usopp, y Ulti obliga a Nami a decir que Luffy nunca será el Rey de los Piratas. Otama llega a rescatarlos."
     },
     "1009": {
-      "name": "Sasaki's Onslaught! Armored Division vs. Yamato!"
+      "name": "¡La embestida de Sasaki! ¡La División Acorazada vs. Yamato!",
+      "description": "Carrot y Wanda acuden a ayudar a Marco, acorralado por Big Mom y Perospero. Mientras, Yamato libra un duro combate contra Sasaki y su División Acorazada para proteger a Shinobu y Momonosuke."
     },
     "1010": {
-      "name": "Eliminate the Ice Oni! Chopper's Fire Trick!"
+      "name": "¡Acabad con el Ice Oni! ¡El truco de fuego de Chopper!",
+      "description": "Chopper descubre que el calor frena el avance del virus Ice Oni. Zoro derrota a Apoo y se hace con una muestra del antídoto, pero en la azotea Kaido derrota a las Nueve Vainas Rojas."
     },
     "1011": {
-      "name": "It's Not Okay! The Spider lures Sanji!"
+      "name": "¡No está bien! La araña que atrae a Sanji",
+      "description": "Sanji se separa de Luffy para salvar a una mujer y cae en la trampa de Black Maria. Mientras, Kaido levanta en el aire toda la isla de Onigashima para moverla."
     },
     "1012": {
-      "name": "A Turnaround Move! The Flames of Marco the Phoenix!"
+      "name": "¡Un golpe de efecto! ¡Las llamas de Marco el Fénix!",
+      "description": "Marco llega y frena por un tiempo los contagios de Ice Oni, y Chopper empieza a fabricar el antídoto. Luffy y Jinbe cruzan el tercer piso hacia la azotea, y Franky choca con la División Acorazada."
     },
     "1013": {
-      "name": "Yamato's Past! The Man Who Came for an Emperor of the Sea!"
+      "name": "¡El pasado de Yamato! El hombre que vino a por un Emperador",
+      "description": "Yamato les cuenta a Momonosuke y Shinobu su relación con Ace. Ace llegó a Onigashima para acabar con Kaido, pero terminó haciéndose amigo de Yamato."
     },
     "1014": {
-      "name": "Marco's Tears! The Bond of the Whitebeard Pirates!"
+      "name": "¡Las lágrimas de Marco! El vínculo de los Piratas de Barbablanca",
+      "description": "Marco le cuenta a Zoro sus recuerdos de Ace, su compañero caído. Lo lleva hasta la azotea, pero allí Big Mom también se une a Kaido."
     },
     "1015": {
-      "name": "Straw Hat Luffy! The Man Who Will Become the King of the Pirates!"
+      "name": "¡Luffy Sombrero de Paja! El hombre que será el Rey de los Piratas",
+      "description": "Yamato cuenta cómo Ace le dio esperanza en el futuro. Mientras, Luffy y los demás capitanes de la Peor Generación llegan a la azotea para enfrentarse por fin a Kaido y Big Mom."
     },
     "1016": {
-      "name": "The Battle of the Monsters! The Three Stubborn Captains!"
+      "name": "¡La batalla de los monstruos! Tres capitanes testarudos",
+      "description": "Kaido se levanta, pero Luffy, Law y Kid no paran de discutir entre ellos. Mientras, Black Maria atrapa a Sanji y lo interroga en lo que él llama «el paraíso»."
     },
     "1017": {
-      "name": "A Barrage of Powerful Techniques! The Fierce Attacks of the Worst Generation!"
+      "name": "¡Una lluvia de técnicas! ¡La feroz ofensiva de la Peor Generación!",
+      "description": "Luffy, Law, Kid, Zoro y Killer siguen luchando contra Kaido y Big Mom. Zeus alcanza a los demás con su rayo, pero a Luffy no le afecta y machaca a Kaido con su Kong Gatling."
     },
     "1018": {
-      "name": "Kaido Laughs! The Emperors of the Sea vs. New Generation!"
+      "name": "¡Kaido se ríe! ¡Emperadores vs. la nueva generación!",
+      "description": "Luffy golpea a Kaido con todas sus fuerzas. Big Mom intenta responder, pero Law se le pone delante mientras Kid y Killer buscan rematar a Kaido. El CP0 observa escondido."
     },
     "1019": {
-      "name": "Otama's Secret Plan! Operation Kibi Dango!"
+      "name": "¡El plan secreto de Otama! ¡Operación Kibi Dango!",
+      "description": "Otama y los suyos ponen en marcha su plan: domestica a varios Piratas de las Bestias con su poder y ayuda a Franky contra Sasaki. En el Live Floor, Hyogoro se contagia del Ice Oni."
     },
     "1020": {
-      "name": "Sanji's Scream! An SOS Echoes Over the Island!"
+      "name": "¡El grito de Sanji! ¡Un SOS resuena por toda la isla!",
+      "description": "Black Maria tiene atado y tortura a Sanji, pero Robin acude en su ayuda. Perospero lucha contra Carrot y Wanda, y Chopper sigue intentando crear un antídoto contra el Ice Oni."
     },
     "1021": {
-      "name": "Spank Strikes! Sanji's Woman-trouble!"
+      "name": "¡Estalla el Spank! ¡Las desgracias de Sanji con las mujeres!",
+      "description": "Brook y Robin liberan a Sanji, que va a ayudar a las Vainas Rojas. Yamato, Shinobu y Momonosuke escapan de los oficiales de Kaido, Perospero vence a Carrot y Kaido muestra su forma híbrida."
     },
     "1022": {
-      "name": "No Regrets! Luffy and Boss, a Master-Disciple Bond!"
+      "name": "¡Sin remordimientos! Luffy y el jefe, un vínculo de maestro y discípulo",
+      "description": "Chopper crea un antídoto y lo prueba. Hyogoro, antes de convertirse del todo en Ice Oni, le pide a Yatappe que lo mate. En la azotea, Luffy recupera su Haki y vuelve al combate."
     },
     "1023": {
-      "name": "All Set! Chopperhage Nebulizer!"
+      "name": "¡Todo listo! ¡El nebulizador Chopperphage!",
+      "description": "El antídoto de Chopper, el Chopperphage, funciona, y lo dispara con un cañón sobre la multitud para salvar a todos. Mientras, las Nueve Vainas Rojas despiertan y se encuentran a Oden saludándolos."
     },
     "1024": {
-      "name": "Oden Appears! The Confused Hearts of the Akazaya Members!"
+      "name": "¡Aparece Oden! Los corazones confusos de las Vainas Rojas",
+      "description": "Yamato descubre la fruta del diablo de Momonosuke, y un agente del CP0 cuenta cómo se creó. Los samuráis reciben a Oden, pero resulta ser un impostor creado por Kanjuro."
     },
     "1025": {
-      "name": "The Worst Generation Gets Wiped Out?! The Emperors' Deadly Attack!"
+      "name": "¿La Peor Generación, aniquilada? ¡El ataque letal de los Emperadores!",
+      "description": "Ashura Doji da su vida para proteger a las Vainas Rojas del ataque suicida del falso Oden. Inuarashi y Nekomamushi se quedan con Jack, y en la azotea Kaido y Big Mom lanzan un ataque conjunto devastador."
     },
     "1026": {
-      "name": "The Supernovas Strike Back! The Mission to Tear Apart the Emperors!"
+      "name": "¡El contraataque de las Supernovas! Misión: separar a los Emperadores",
+      "description": "Las Nueve Vainas Rojas derrotan a Orochi, mientras la Peor Generación sigue luchando contra los Emperadores y consigue tirar a Big Mom desde la azotea."
     },
     "1027": {
-      "name": "Defend Luffy! Zoro and Law's Sword Technique!"
+      "name": "¡Proteged a Luffy! La técnica de espada de Zoro y Law",
+      "description": "Big Mom se recupera de la caída y vuelve hacia Onigashima. Zoro le deja una cicatriz a Kaido, pero él y Law caen derrotados, y Luffy se decide a vencer al Emperador."
     },
     "1028": {
-      "name": "Surpass the Emperor of the Sea! Luffy Strikes Back with an Iron Fist!"
+      "name": "¡Supera al Emperador! ¡Luffy contraataca con un puño de hierro!",
+      "description": "Los combates se reparten por Onigashima: Kid va a por Big Mom, Killer contra Hawkins y Luffy contra Kaido. Nami, Otama y Usopp vuelven al Live Floor perseguidos por Page One."
     },
     "1031": {
-      "name": "Nami Screams - A Deadly Death Race!"
+      "name": "¡Nami grita! ¡Una carrera mortal!",
+      "description": "Luffy y Kaido reanudan su pelea. Momonosuke, Shinobu y Yamato esperan a Kin'emon. Page One persigue a Nami, Usopp y Otama, pero Big Mom, furiosa por la destrucción de Okobore, lo derrota."
     },
     "1032": {
-      "name": "The Dawn of the Land of Wano - The All-Out Battle Heats Up!"
+      "name": "El amanecer del país de Wano: ¡se recrudece la batalla total!",
+      "description": "Las Nueve Vainas Rojas se separan para ayudar por Onigashima y Nekomamushi va a por Perospero. Yamato sube a la azotea, Chopper sigue con Queen y Nami empieza a luchar contra Ulti."
     },
     "1033": {
-      "name": "The Conclusion! Luffy, Accelerating Fist of the Supreme King"
+      "name": "¡El desenlace! ¡El puño del Rey Supremo de Luffy se acelera!",
+      "description": "Sanji y Zoro van al Live Floor y Nami planta cara a Ulti. Big Mom derrota a un Tobi Roppo y Nami y Usopp escapan. Luffy y Kaido siguen luchando, y Luffy cae inconsciente de Onigashima."
     },
     "1034": {
-      "name": "Luffy Defeated! The Straw Hats in Jeopardy?!"
+      "name": "¡Luffy derrotado! ¿Los Sombrero de Paja, en apuros?",
+      "description": "Luffy cae al mar mientras siguen las peleas en Onigashima. Hera se come a Zeus, Chopper entretiene a Queen, una Mary descubre a Momonosuke leyendo el diario de Oden y Kid encuentra a Big Mom."
     },
     "1035": {
-      "name": "The Animal Kingdom Pirates Trample Down! The End of the Kozuki Clan!"
+      "name": "¡Los Piratas de las Bestias arrasan! ¡El fin del clan Kozuki!",
+      "description": "Chopper sigue contra Queen mientras Bao Huang anuncia la derrota de Luffy. Kanjuro vence a Kikunojo y luego cae ante Kin'emon. Kaido aparece ante Momonosuke y aplasta a Kin'emon."
     },
     "1036": {
-      "name": "Fight Against the Dark Night - The Commander-in-Chief of the Land of Wano Sounds Off"
+      "name": "Lucha contra la noche oscura: ¡ruge el comandante en jefe de Wano!",
+      "description": "La noticia de la derrota de Luffy desanima a Chopper y a los samuráis, y Queen aprovecha para ir a rematarlo. Mientras, Kin'emon se juega la vida por salvar a Momonosuke, y eso empuja a Momonosuke a alzarse."
     },
     "1037": {
-      "name": "Believe in Luffy! The Alliance's Counterattack Begins!"
+      "name": "¡Creed en Luffy! ¡Empieza el contraataque de la alianza!",
+      "description": "Momonosuke y Shinobu plantan cara a Kaido, mientras Kid y Law desafían a Big Mom. Nami, Usopp y Otama van hacia el escenario del Live Floor y Nami oye una voz extraña."
     },
     "1038": {
-      "name": "Nami's Lethal Attack! Otama's Desperate Challenge!"
+      "name": "¡El golpe letal de Nami! ¡El desafío desesperado de Otama!",
+      "description": "Nami usa a Zeus para tumbar a Ulti, y Bao Huang anuncia su derrota por toda Onigashima sin querer. Otama da una orden a los Gifters que ha domesticado y los pone a todos contra los Piratas de las Bestias."
     },
     "1039": {
-      "name": "A Dramatic Increase of Allies! Straw Hats Fight Back!"
+      "name": "¡Los aliados se multiplican! ¡Los Sombrero de Paja contraatacan!",
+      "description": "Con la orden de Otama, los Gifters se pasan a los samuráis y descolocan a los Tobi Roppo. Chopper atiende a Zoro pese a los efectos del Rumble Ball reforzado, y Jinbe se queda helado con la historia de Who's-Who."
     },
     "1040": {
-      "name": "The Pride of a Helmsman - The Enraged Jimbei!"
+      "name": "El orgullo de un timonel: ¡la furia de Jinbe!",
+      "description": "Who's-Who se lanza contra Jinbe en su forma de tigre dientes de sable, pero tras insultar a los habitantes del mar, Jinbe se enfurece y lo derrota."
     },
     "1041": {
-      "name": "Showdown Battles of the Monsters! Yamato and Franky"
+      "name": "¡Duelo de monstruos! Yamato y Franky",
+      "description": "Yamato desata todo su poder para romper con Kaido. Mientras, Queen ataca una y otra vez a Sanji con sus armas de cíborg, y Sasaki, en su forma híbrida, arrincona a Franky con ataques retorcidos."
     },
     "1042": {
-      "name": "The Predator's Trap - Black Maria's Temptation"
+      "name": "La trampa del depredador: la tentación de Black Maria",
+      "description": "Franky derrota a Sasaki apuntando a su punto débil, la barriga. Mientras, Robin cae en la niebla de ilusiones de Black Maria."
     },
     "1043": {
-      "name": "Slash the Nightmare - Brook Draws His Freezing Sword!"
+      "name": "Cortar la pesadilla: ¡Brook desenvaina su espada helada!",
+      "description": "En la niebla, Brook se sorprende al ver a sus viejos amigos de los Piratas Rumbar. Robin y Black Maria empiezan a luchar en serio, y Luffy le pide a Momonosuke que lo lleve de vuelta a Onigashima."
     },
     "1044": {
-      "name": "Clutch! A Demon Incarnate, Robin!"
+      "name": "¡Clutch! Robin, demonio encarnado",
+      "description": "Robin se impone a Black Maria con técnicas nuevas. En la isla principal de Wano, Luffy recupera fuerzas, y Momonosuke le pide a Shinobu que lo convierta en adulto."
     },
     "1045": {
-      "name": "A Spell! Kid and Zoro Facing Threats!"
+      "name": "¡Un hechizo! Amenazas sobre Kid y Zoro",
+      "description": "Raizo lucha contra Fukurokuju, Killer contra Hawkins, Sanji contra King y Queen a la vez, y Nekomamushi contra Perospero. Sanji cae y King va a por Zoro, que sigue sin poder moverse."
     },
     "1046": {
-      "name": "Taking a Chance! The Two Arms Go into Battle!"
+      "name": "¡A todo o nada! ¡Las dos alas entran en combate!",
+      "description": "Zoro se pone en pie y, junto a Sanji, se enfrenta a King y Queen, las Calamidades de los Piratas de las Bestias. Al ver luchar a Zoro, Hyogoro y Kawamatsu recuerdan a alguien de hace mucho."
     },
     "1047": {
-      "name": "Ascend to the Dawn! A Pink Dragon Gets Agitated"
+      "name": "¡Asciende hacia el amanecer! Un dragón rosa se enfurece",
+      "description": "Inuarashi se enfrenta a Jack, que destruyó su país, y Nekomamushi a Perospero, culpable de la muerte de Pedro. En el puerto de Tokage, Momonosuke ruge con la mirada decidida."
     },
     "1048": {
-      "name": "For the Future! Yamato and the Great Swordsmen's Pledge"
+      "name": "¡Por el futuro! El juramento de Yamato y los grandes espadachines",
+      "description": "El combate entre Kaido y Yamato se recrudece. Acorralado, Yamato recuerda a tres grandes espadachines que conoció de niño y cuya decisión por el futuro de Wano le da ánimos."
     },
     "1049": {
-      "name": "Luffy Soars! Revenge Against the King of the Beasts"
+      "name": "¡Luffy alza el vuelo! Venganza contra el Rey de las Bestias",
+      "description": "Luffy anima a Momonosuke, convertido en un enorme dragón rosa pero con miedo a las alturas, a volar y llevarlo hasta Onigashima. Mientras, Yamato jura aguantar contra Kaido hasta que vuelva Luffy."
     },
     "1050": {
-      "name": "Two Dragons Face Off! Momonosuke's Determination!"
+      "name": "¡Duelo de dos dragones! La determinación de Momonosuke",
+      "description": "Momonosuke vuelve a encararse con Kaido temblando de miedo. Con los ánimos de Luffy, saca valor y le enseña los colmillos, recordando todo lo que Kaido le hizo pasar."
     },
     "1051": {
-      "name": "A Legend All Over Again! Luffy's Fist Roars in the Sky!"
+      "name": "¡Una leyenda que regresa! ¡El puño de Luffy retumba en el cielo!",
+      "description": "Yamato ayuda a Momonosuke a vencer su miedo a volar para salvar Onigashima. El choque de Luffy y Kaido despeja el cielo, e Inuarashi y Nekomamushi derrotan por fin a sus rivales."
     },
     "1052": {
-      "name": "The Situation Has Grown Tense! The End of Onigashima!"
+      "name": "¡La situación se complica! ¡El final de Onigashima!",
+      "description": "Momonosuke y Yamato intentan evitar que Onigashima caiga sobre la Capital de las Flores. En la Planta Live, Zoro y Sanji siguen luchando contra King y Queen."
     },
     "1053": {
-      "name": "Sanji's Mutation? The Two Arms in Crisis!"
+      "name": "¿Algo le pasa a Sanji? ¡Las dos alas, en apuros!",
+      "description": "Momonosuke no logra mover Onigashima. El CP0 envía tropas a Wano. Sanji se da cuenta de que, como sus hermanos, sus heridas se curan al instante por las mejoras genéticas."
     },
     "1054": {
-      "name": "Death to Your Partner! Killer's Deadly Gamble!"
+      "name": "¡Muerte a tu compañero! ¡La apuesta a vida o muerte de Killer!",
+      "description": "Killer y Hawkins siguen peleando. Pese al poder de la fruta del diablo de Hawkins, Killer se juega el todo por el todo, encuentra la forma de herirlo y gana el combate."
     },
     "1055": {
-      "name": "A Shadowy Figure Pulls the Strings! Onigashima in Flames"
+      "name": "¡Una figura en la sombra mueve los hilos! Onigashima en llamas",
+      "description": "Kin'emon sobrevive pese a haber quedado partido en dos. Kanjuro da su «última función»: crea un monstruo de fuego y prende el castillo de Onigashima."
     },
     "1056": {
-      "name": "A Countercharge! Law and Kid's Return-Attack Combination"
+      "name": "¡Contraataque! El ataque combinado de Law y Kid",
+      "description": "Law y Kid muestran el despertar de sus frutas del diablo y por fin hieren a Big Mom. Ella responde gastando un año de su vida para crecer y hacerse más fuerte."
     },
     "1057": {
-      "name": "For Luffy ? Sanji and Zoro's Oath"
+      "name": "Por Luffy: el juramento de Sanji y Zoro",
+      "description": "Onigashima está cada vez peor. Sanji teme que las mejoras de su cuerpo le quiten la humanidad y le pide a Zoro que acabe con él si pierde el control."
     },
     "1058": {
-      "name": "The Onslaught of Kazenbo - Orochi's Evil Clutches Close in"
+      "name": "¡Llega Kazenbo! Las garras de Orochi se acercan",
+      "description": "Kazenbo, la criatura de Kanjuro, siembra el caos en el Skull Dome para vengar a los Kurozumi. Piratas de las Bestias y samuráis huyen, y Orochi oye un sonido que le recuerda a su amor."
     },
     "1059": {
-      "name": "Zoro Faces Adversity - A Monster! King the Wildfire"
+      "name": "Zoro contra las cuerdas: ¡King el Incendio, un monstruo!",
+      "description": "Queen le cuenta a Sanji el secreto de King. Mientras, Zoro sufre contra King y se da cuenta de algo importante de su pasado."
     },
     "1060": {
-      "name": "The Secret of Enma! The Cursed Sword Entrusted to Zoro"
+      "name": "¡El secreto de Enma! La espada maldita confiada a Zoro",
+      "description": "Zoro recuerda a un anciano que conoció de niño. Sus palabras le dan la pista para dominar de verdad Enma, la espada que le confiaron."
     },
     "1061": {
-      "name": "The Strike of an Ifrit! Sanji vs. Queen"
+      "name": "¡El golpe de un ifrit! ¡Sanji vs. Queen!",
+      "description": "Queen arrolla a Sanji con poderes copiados de los Raid Suit. Aprovechando las mejoras de su cuerpo, Sanji descubre el Ifrit Jambe, derrota a Queen y lo tira de la isla."
     },
     "1062": {
-      "name": "The Three-Sword Style of the Supreme King! Zoro vs. King"
+      "name": "¡El estilo de tres espadas del Rey Supremo! ¡Zoro vs. King!",
+      "description": "Zoro descubre el secreto de los poderes de King y crea el estilo de tres espadas del Rey del Infierno. King recuerda su pasado y Zoro gana el duelo."
     },
     "1063": {
-      "name": "Luffy is on the Move! A Turning Point to a New Era!"
+      "name": "¡Luffy entra en acción! ¡Un punto de inflexión hacia una nueva era!",
+      "description": "Usopp encuentra a Kin'emon y Kiku, e Izou frena a los Piratas de las Bestias para que huyan. Raizo y Fukurokuju llegan al clímax, y el CP0 informa de que solo quedan Kaido y Big Mom."
     },
     "1064": {
-      "name": "Drunken Dragon Bagua! The Lawless Dragon Closing in on Luffy"
+      "name": "¡El bagua del dragón borracho! El dragón sin ley acorrala a Luffy",
+      "description": "Kaido pelea borracho con su Shuron Hakke y pone a Luffy en apuros. En Mary Geoise, los Cinco Ancianos hablan de una fruta del diablo que no despertaba desde hacía siglos. Zunesha llega a Wano."
     },
     "1065": {
-      "name": "The Destruction of the Alliance?! Fire up, the Will of the New Generation!"
+      "name": "¿El fin de la alianza? ¡Arde, voluntad de la nueva generación!",
+      "description": "Chopper vuelve a la normalidad, Franky busca a Zoro, Izou se topa con el CP0 y Yamato intenta frenar a Kazenbo en el arsenal. Law y Kid impiden que Big Mom ayude a Kaido y la hieren de gravedad."
     },
     "1066": {
-      "name": "Here Comes Main Act! Powerful Techniques of Shockwave and Magnetism"
+      "name": "¡Llega el número final! Grandes técnicas de ondas y magnetismo",
+      "description": "Momonosuke, que sigue alejando Onigashima de la Capital de las Flores, oye la voz de Zunesha. Big Mom se recupera y contraataca. Law y Kid, al límite, preparan un último plan para echarla de la isla."
     },
     "1067": {
-      "name": "To the New Era! Settled! The Determination of the Brats"
+      "name": "¡Hacia la nueva era! ¡Se acabó! La determinación de los mocosos",
+      "description": "Law y Kid derrotan a Big Mom, que cae a la cámara de magma bajo la isla. Fukurokuju pierde la calma al prenderse fuego, y Zunesha empieza a hablar con Momonosuke."
     },
     "1068": {
-      "name": "Moon Princess Echoes! The Final Phase of the Land of Wano!"
+      "name": "¡Resuena la princesa de la luna! ¡La fase final de Wano!",
+      "description": "Izou se sacrifica para acabar con los agentes del CP0 y se lleva a Maha por delante. Hiyori, como Komurasaki, le clava a Orochi un clavo de Kairoseki para anular sus poderes."
     },
     "1069": {
-      "name": "There is Only One Winner - Luffy vs. Kaido"
+      "name": "Solo puede ganar uno: Luffy vs. Kaido",
+      "description": "Raizo aguanta más que Fukurokuju en el pasillo en llamas y este cae por sus heridas. Guernika, del CP0, cumple sus órdenes y se mete en el combate de Luffy y Kaido en el Skull Dome."
     },
     "1070": {
-      "name": "Luffy Is Defeated?! The Determination of Those Left Behind"
+      "name": "¿Luffy, derrotado? La determinación de los que quedan",
+      "description": "Tras tumbar a Luffy, Kaido castiga a Guernika por meterse y baja a luchar contra la alianza en la Planta Live. En el tejado, Luffy se transforma y Zunesha anuncia el regreso de Joy Boy."
     },
     "1071": {
-      "name": "Luffy's Peak - Attained! Gear Five"
+      "name": "¡Luffy alcanza su cima! ¡Gear Fifth!",
+      "description": "Luffy completa su transformación en Gear Fifth y arrastra a Kaido de vuelta al tejado para seguir la pelea. Kazenbo, moribundo, prende fuego a Orochi, que está atrapado."
     },
     "1072": {
-      "name": "The Ridiculous Power! Gear Five in Full Play"
+      "name": "¡Un poder ridículo! ¡Gear Fifth a pleno rendimiento!",
+      "description": "Con su nuevo poder, Luffy pelea con total libertad y supera a Kaido mientras se divierte. Kaido y los aliados de Luffy no salen de su asombro."
     },
     "1073": {
-      "name": "No Way Out! A Hellish Scene on Onigashima"
+      "name": "¡Sin escapatoria! Onigashima, un infierno",
+      "description": "Mientras Luffy y Kaido siguen peleando, Raizo y Jinbe se unen para apagar el incendio que se extiende por Onigashima. Yamato avisa a Momonosuke de que debe crear nuevas nubes de fuego cuanto antes."
     },
     "1074": {
-      "name": "I Trust Momo - Luffy's Final Powerful Technique!"
+      "name": "Confío en Momo: ¡la gran técnica final de Luffy!",
+      "description": "Momonosuke lucha por crear sus nubes de fuego. Los samuráis ven qué pasará con Onigashima si Luffy gana. Orochi se libra del clavo e intenta matar a Hiyori, y Luffy prepara su último ataque."
     },
     "1075": {
-      "name": "20 Years Worth of Prayers! Take Back the Land of Wano"
+      "name": "¡Veinte años de plegarias! ¡Recuperad Wano!",
+      "description": "Luffy y Kaido preparan su golpe final, y Momonosuke debe apartar Onigashima de su trayectoria. Denjiro salva a Hiyori y decapita a Orochi por última vez."
     },
     "1076": {
-      "name": "The World That Luffy Wants!"
+      "name": "¡El mundo que quiere Luffy!",
+      "description": "Se revela el pasado de Kaido: fue miembro de los Piratas Rocks y luego fundó su banda para provocar guerras. Momonosuke aparta Onigashima y Luffy derrota a Kaido, que se hunde en el suelo."
     },
     "1077": {
-      "name": "The Curtain Falls! The Winner, Straw Hat Luffy!"
+      "name": "¡Cae el telón! ¡Gana Luffy Sombrero de Paja!",
+      "description": "Kaido, inconsciente, cae a una cámara de magma y provoca una erupción. Onigashima aterriza sin daños junto a la Capital de las Flores, y Momonosuke anuncia la victoria al pueblo."
     },
     "1078": {
-      "name": "He Returns! The Shogun of the Land of Wano, Kouzuki Momonosuke"
+      "name": "¡Ha vuelto! Kozuki Momonosuke, shogun de Wano",
+      "description": "Momonosuke anuncia a todos la victoria y el regreso de la familia Kozuki. Tama recuerda su infancia y Yamato le pide a Luffy unirse a su tripulación."
     },
     "1079": {
-      "name": "The Morning Comes! Luffy and the Others Rest!"
+      "name": "¡Amanece! ¡Luffy y los demás descansan!",
+      "description": "Los Cinco Ancianos se enteran de lo ocurrido en Wano. La alianza celebra su victoria con una fiesta, mientras el almirante Ryokugyu se dirige al país."
     },
     "1080": {
-      "name": "A Celebration Banquet! The New Emperors of the Sea!"
+      "name": "¡Un banquete de celebración! ¡Los nuevos Emperadores del mar!",
+      "description": "Tenguyama le revela a Robin que en realidad es Sukiyaki y le confirma el secreto de Wano. Se anuncian los nuevos Emperadores, entre ellos Luffy, y Ryokugyu va a por él."
     },
     "1081": {
-      "name": "The World Will Burn! The Onslaught of a Navy Admiral!"
+      "name": "¡El mundo arderá! ¡Llega un almirante de la Marina!",
+      "description": "Los Piratas del Pelirrojo, ya en Wano, deciden ir a por el One Piece. Los samuráis intentan frenar a Ryokugyu. Akainu y Kizaru hablan del Reverie y del supuesto asesinato de Cobra a manos de Sabo."
     },
     "1082": {
-      "name": "The Coming of the New Era! The Red-Haired's Imperial Rage"
+      "name": "¡Llega la nueva era! La ira imperial del Pelirrojo",
+      "description": "Sukiyaki enseña a Robin y Law el Poneglyph de ruta y les cuenta la historia de Wano y dónde está Plutón. Momonosuke escupe fuego contra Ryokugyu y Shanks obliga al almirante a retirarse."
     },
     "1083": {
-      "name": "The World That Moves On! A New Organization, Cross Guild"
+      "name": "¡El mundo se mueve! Cross Guild, una nueva organización",
+      "description": "Sukiyaki se presenta ante los samuráis. Inuarashi y Nekomamushi se quedan en Wano y dejan a Carrot al frente del Ducado de Mokomo. Kid cuenta que Buggy ha fundado Cross Guild con Mihawk y Crocodile."
     },
     "1084": {
-      "name": "Time to Depart - The Land of Wano and the Straw Hats"
+      "name": "Hora de partir: Wano y los Sombrero de Paja",
+      "description": "Los Sombrero de Paja se despiden de sus amigos. Luffy deja a los samuráis y los minks en las ruinas del castillo de Kuri y a Tama en la tienda de Tsuru. Zoro visita tumbas y Sanji vende su último soba."
     },
     "1085": {
-      "name": "The Last Curtain! Luffy and Momonosuke's Vow"
+      "name": "¡El último telón! La promesa de Luffy y Momonosuke",
+      "description": "Los Sombrero de Paja se despiden de Momonosuke, Kin'emon y Yamato, y declaran Wano su territorio. Zarpan a la vez que los Piratas Heart y los de Kid, mientras la capital representa el regreso de los Kozuki."
     }
   },
   "events": {

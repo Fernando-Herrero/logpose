@@ -1,79 +1,104 @@
 {
   "episodes": {
     "1156": {
-      "name": "The Long-Sought Elbaph! The Big Reunion Banquet"
+      "name": "¡La ansiada Elbaph! El gran banquete del reencuentro",
+      "description": "Barbanegra vuelve furioso a Hachinosu y se entera de la captura de Garp. El Pelirrojo perdona a Bartolomeo, pero le hunde el barco. A la mañana siguiente, el Sunny ha desaparecido con seis de los Sombrero de Paja."
     },
     "1157": {
-      "name": "Nami in a Fix! An Adventure in Block Kingdom"
+      "name": "¡Nami, perpleja! Aventura en el reino de bloques",
+      "description": "Nami despierta en un castillo extraño, la persigue un puercoespín gigante y ve a Usopp atrapado por un gato enorme. Con Zeus lo salva, y Luffy, Zoro y Sanji, igual de perdidos, vencen al gato convertido en león."
     },
     "1158": {
-      "name": "A Quest in the Land of Mystery! The Secret of the Sun God"
+      "name": "¡Exploración en el país misterioso! El secreto del Dios Sol",
+      "description": "Un hombre les dice que están en la Tierra de los Dioses del Dios Sol, pero descubren que es una maqueta gigante. Rescatan a Chopper y, con unos planos y un Iscat, planean escapar del Dios Sol."
     },
     "1159": {
-      "name": "Destroy the Miniature Garden - Escape Block Kingdom"
+      "name": "Destruid la miniatura: ¡escapad del reino de bloques!",
+      "description": "Nami se aprende los planos y guía la huida. El Dios Sol resulta ser de los Nuevos Piratas Guerreros Gigantes. Nami lo ataca con Zeus y Luffy rompe el muro con el Gear Fourth para salir."
     },
     "1160": {
-      "name": "An Encounter on a Snowfield - Loki, the Accursed Prince"
+      "name": "Encuentro en la nieve: Loki, el príncipe maldito",
+      "description": "Los gigantes dejan de buscar a los desaparecidos y van a Elbaph. El grupo de Luffy cruza un puente colgante y oye que a los intrusos los detienen. Luffy salta al vacío, conoce a Loki y sabe que está en Elbaph."
     },
     "1161": {
-      "name": "A Dangerous Deal! Loki of the Underworld and Luffy"
+      "name": "¡Un trato peligroso! Loki del Inframundo y Luffy",
+      "description": "Loki conoce a Shanks, pero solo hablará si Luffy lo libera. Road persigue al grupo de Zoro, seguido por Gerd y Goldberg. Brook ayuda a Robin a prepararse para ver a Saul, que se ha desplomado."
     },
     "1162": {
-      "name": "A Gargantuan Wave of Emotion - The Dreamlike Scenery of Elbaph"
+      "name": "Una emoción gigantesca: el paisaje de ensueño de Elbaph",
+      "description": "Luffy se une a Gerd y Goldberg contra Road, que Zoro y Sanji ya han atrapado. Luego se reúnen con Hajrudin, Dorry, Brogy y el resto. Un relato de Louis Arnote advierte de no quedarse mucho en Elbaph."
     },
     "1163": {
-      "name": "I Want You to Praise Me - The Reunion of Robin and Saul"
+      "name": "Quiero que me elogies: el reencuentro de Robin y Saul",
+      "description": "Gerd lleva a los Sombrero de Paja hasta Saul. Robin recuerda por qué siguió viviendo tras Ohara y oye que Saul está inconsciente, pero ve que finge como antaño. Al despertar, se reencuentran entre lágrimas."
     },
     "1164": {
-      "name": "Saul's Resolve - The Inherited Will of Ohara"
+      "name": "La voluntad de Saul: el legado de Ohara",
+      "description": "El grupo se reparte. Robin sabe que los libros de Ohara están en la Biblioteca del Búho, y Luffy y Usopp que los niños ya no se entrenan como guerreros. Dos intrusos llegan al castillo."
     },
     "1165": {
-      "name": "A Welcome with Friends' Cups and Intruders Seeking Loki"
+      "name": "Bienvenida con las copas de la amistad e intrusos que buscan a Loki",
+      "description": "En la escuela, Colon, el único niño que quiere ser guerrero, reta a Luffy. En el banquete homenajean a los Sombrero de Paja y llega Jarul, líder de Elbaph. En el castillo Aurust, los intrusos torturan a los guardias."
     },
     "1166": {
-      "name": "Encountering Loki - Gunko of the Knights of God"
+      "name": "Encuentro con Loki: Gunko, de los Caballeros de Dios",
+      "description": "Luffy oye hablar de los crímenes de Loki y, para saber qué sabe de Shanks, va con Zoro, Nami y Road al castillo a por las llaves. Loki rechaza unirse a los Caballeros de Dios y Gunko mata a un lobo gigante."
     },
     "1167": {
-      "name": "Shamrock Appears - Commander of the Knights of God"
+      "name": "Aparece Shamrock, comandante de los Caballeros de Dios",
+      "description": "En el castillo Aurust, Road les habla del difunto rey Harald y de que Hajrudin es su hijo. Mientras, Gunko ataca a Loki y su compañero toma el relevo: es idéntico a Shanks."
     },
     "1168": {
-      "name": "Ancient History - The Harley Passed Down by Elbaph"
+      "name": "Historia antigua: el Harley que transmite Elbaph",
+      "description": "Shamrock revela a Loki que es el gemelo de Shanks y lo derriba. Luffy no se cree lo que cuentan de Shanks. Robin, Chopper y Franky conocen el Harley, con las leyendas de Joy Boy y una profecía."
     },
     "1169": {
-      "name": "The Legend Lurking in Elbaph - The Identity of the Mountain-Eater"
+      "name": "La leyenda oculta en Elbaph: quién es el Devoramontañas",
+      "description": "En el castillo aparece el misterioso señor Ya, marido de Ripley y padre de Colon. El grupo de Sanji descubre que es Scopper Gaban, de los Piratas de Roger. Gaban lleva a Luffy hasta la llave y lo reta por ella."
     },
     "1170": {
-      "name": "Get the Key! Luffy vs. Scopper Gaban"
+      "name": "¡Conseguid la llave! ¡Luffy vs. Scopper Gaban!",
+      "description": "Gaban esquiva todo lo que le lanzan Luffy y Zoro, pero ante el Gear Fifth entrega la llave y se va. Shamrock vuelve a Mary Geoise y encarga a Gunko, Sommers y Killingham raptar a los niños gigantes."
     },
     "1171": {
-      "name": "The Heinous Sinner - Loki of the Underworld Freed?!"
+      "name": "El gran pecador: ¡¿liberan a Loki del Inframundo?!",
+      "description": "Nami y Road llevan a los guardias heridos al pueblo y Gerd sospecha. Luffy y Zoro encuentran a Loki herido y Zoro deja puesto un grillete de Kairoseki. Llegan los Nuevos Piratas Guerreros Gigantes y Loki despierta."
     },
     "1172": {
-      "name": "Monsters Appear in Elbaph - 'What I Fear Most'"
+      "name": "Monstruos en Elbaph: «Lo que más temo»",
+      "description": "Los Caballeros de Dios atacan la escuela: aparecen monstruos y los niños caminan dormidos hacia su barco. Ange ve que los monstruos son sus pesadillas. Loki exige que le quiten el último grillete y provoca un incendio."
     },
     "1173": {
-      "name": "A Nightmarish Game - The Dark Plot of the Knights of God"
+      "name": "Un juego de pesadilla: la oscura conspiración de los Caballeros de Dios",
+      "description": "Unas lianas invisibles impiden a Saul frenar a los niños, que caminan hacia el fuego. Luffy derriba a Loki y, cuando Hajrudin intenta vengar a su padre, Loki revela que nunca quiso matarlo."
     },
     "1174": {
-      "name": "Save the Children! The Elbaph Warriors Rise Up"
+      "name": "¡Salvad a los niños! Se alzan los guerreros de Elbaph",
+      "description": "Nami avisa a Jarul de los intrusos, pero él rechaza la ayuda de los Sombrero de Paja. Con Colon, salen a buscarlos. Saul vuelve a fallar, y Dorry, Brogy y Gaban llegan para frenar a los monstruos."
     },
     "1175": {
-      "name": "Elbaph in Flames! Jinbe's Shoulder Throw Explodes!"
+      "name": "¡Elbaph en llamas! ¡Estalla la llave de Jinbe!",
+      "description": "Loki come para recuperarse y habla de los Caballeros de Dios; él también tuvo a alguien a quien admiraba que no quiso llevárselo. Jinbe ayuda a apagar el fuego, pero Gunko ataca para llevarse a Colon."
     },
     "1176": {
-      "name": "The Threat of the Arrow-Arrow Fruit - Gunko vs. the Straw Hats"
+      "name": "La amenaza de la fruta Aro Aro: ¡Gunko vs. los Sombrero de Paja!",
+      "description": "Gunko arrolla al grupo de Nami y captura a Colon, mientras Franky y Ripley ponen a salvo a Lilith y Bonney. Killingham controla los Den Den Mushi de Elbaph y Sommers apalea a Saul, que esconde a Robin y Chopper."
     },
     "1177": {
-      "name": "A Despicable Hostage Game - Sommers's Brazen Demands"
+      "name": "Un vil juego de rehenes: las descaradas exigencias de Sommers",
+      "description": "Con el grupo de Nami capturado, Sommers se da a conocer y destruyen el barco de los gigantes. Killingham obliga a Ange a identificar a los niños, y Sommers exige a Jarul destruir la escuela y la biblioteca."
     },
     "1178": {
-      "name": "Protect History and the Future - Robin and Gaban Go on the Attack"
+      "name": "Proteged la historia y el futuro: Robin y Gaban pasan al ataque",
+      "description": "Los Caballeros eligen a Ronja como primera víctima si Jarul no cede. Robin lucha contra Sommers e intenta mandarlo al Inframundo, pero la atrapan. Gaban la salva y Jarul acepta a regañadientes."
     },
     "1179": {
-      "name": "One Do-or-Die Second - Gaban vs. the Knights of God"
+      "name": "Un segundo a vida o muerte: Gaban vs. los Caballeros de Dios",
+      "description": "Gaban vence fácilmente a Sommers y va a por los niños. Colon lo llama padre y Gunko lo toma como rehén, así que Gaban se rinde. Cuando Gunko reconoce a Brook, Imu toma el control de su cuerpo."
     },
     "1180": {
-      "name": "Elbaph in Despair - Diabolical Covenant, 'Domi Reversi'"
+      "name": "Elbaph en la desesperación: el pacto diabólico «Domi Reversi»",
+      "description": "Imu decide que Dorry y Brogy ocupen el trono vacío de Elbaph desde la muerte de Harald y los convierte en demonios con otros gigantes. Les ordena matar a Jarul, que se niega a huir."
     }
   },
   "events": {

@@ -21,8 +21,14 @@
     {
       "number": 780,
       "title": {
+        "es": "¡Frente del hambre! ¡Luffy y los novatos de la Marina!",
         "en": "A Hungry Front - Luffy and the Marine Rookies!",
         "ja": "空腹戦線 ルフィと海軍超新星!"
+      },
+      "summary": {
+        "es": "Hambrientos, Luffy, Nami, Chopper y Carrot se disfrazan de marines y entran en una base para comer. Allí llega el capitán Grount, que se reencuentra con Bonham y Zappa. Los descubren y Grount quiere pelear.",
+        "en": "Starving, Luffy, Nami, Chopper and Carrot dress as Marines and sneak into a base to eat. Captain Grount arrives there and reunites with Bonham and Zappa. They're found out and Grount wants a fight.",
+        "ja": "空腹の一行は海兵に変装し基地の食堂へ。新任のグラントがボンハム、ザッパと再会し、ルフィに挑む。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -42,8 +48,14 @@
     {
       "number": 781,
       "title": {
+        "es": "¡El trío implacable! ¡Gran persecución de los Sombrero de Paja!",
         "en": "The Persistent Trio — The Great Pursuit for the Straw Hats!",
         "ja": "執念の３人 麦わら一味大追撃戦！"
+      },
+      "summary": {
+        "es": "Grount, Bonham y Zappa persiguen a Luffy, Carrot, Nami y Chopper hasta el almacén de comida. El grupo los supera y corre a la costa, pero allí los espera el vicealmirante Prodi.",
+        "en": "Grount, Bonham and Zappa chase Luffy, Carrot, Nami and Chopper into the food warehouse. The group gets past them and runs for the shore, but Vice Admiral Prodi is waiting there.",
+        "ja": "グラントら3人が一行を倉庫まで追う。振り切って海岸へ走るが、プロディ中将が立ちはだかる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -61,8 +73,14 @@
     {
       "number": 782,
       "title": {
+        "es": "El puño del diablo: ¡duelo final! ¡Luffy vs. Grount!",
         "en": "Fist of the Devil — Showdown! Luffy vs. Grount",
         "ja": "悪魔の拳 決戦！ルフィVSグラント"
+      },
+      "summary": {
+        "es": "Luffy derrota a Prodi, Bonham y Zappa. Grount libera su enorme brazo de gorila y lucha con todo, pero Luffy acaba venciéndolo. Ya en el Sunny, el grupo se come en diez minutos la comida del cuartel.",
+        "en": "Luffy defeats Prodi, Bonham and Zappa. Grount unleashes his huge gorilla arm and fights all out, but Luffy finally beats him. Back on the Sunny, the group eats the base's rations in ten minutes.",
+        "ja": "ルフィはプロディらを倒し、ゴリラの腕を解放したグラントにも勝利。奪った食料を10分で平らげる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -121,6 +139,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Chapter_903",
       "field": "events (bounties, raid suit)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_780",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

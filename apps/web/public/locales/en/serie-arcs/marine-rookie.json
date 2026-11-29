@@ -1,13 +1,16 @@
 {
   "episodes": {
     "780": {
-      "name": "A Hungry Front - Luffy and the Marine Rookies!"
+      "name": "A Hungry Front - Luffy and the Marine Rookies!",
+      "description": "Starving, Luffy, Nami, Chopper and Carrot dress as Marines and sneak into a base to eat. Captain Grount arrives there and reunites with Bonham and Zappa. They're found out and Grount wants a fight."
     },
     "781": {
-      "name": "The Persistent Trio — The Great Pursuit for the Straw Hats!"
+      "name": "The Persistent Trio — The Great Pursuit for the Straw Hats!",
+      "description": "Grount, Bonham and Zappa chase Luffy, Carrot, Nami and Chopper into the food warehouse. The group gets past them and runs for the shore, but Vice Admiral Prodi is waiting there."
     },
     "782": {
-      "name": "Fist of the Devil — Showdown! Luffy vs. Grount"
+      "name": "Fist of the Devil — Showdown! Luffy vs. Grount",
+      "description": "Luffy defeats Prodi, Bonham and Zappa. Grount unleashes his huge gorilla arm and fights all out, but Luffy finally beats him. Back on the Sunny, the group eats the base's rations in ten minutes."
     }
   },
   "events": {

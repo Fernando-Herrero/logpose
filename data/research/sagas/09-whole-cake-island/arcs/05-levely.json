@@ -69,8 +69,14 @@
     {
       "number": 878,
       "title": {
+        "es": "¡El mundo, atónito! ¡Aparece el Quinto Emperador!",
         "en": "The World is Stunned - The Fifth Emperor of the Sea Emerges!",
         "ja": "世界驚愕 第五の海の皇帝現る！"
+      },
+      "summary": {
+        "es": "Makino y Shanks recuerdan a Luffy al leer lo de Totto Land. Neptune pone la isla Gyojin bajo su protección. Sanji rechaza el Raid Suit de Niji y las nuevas recompensas señalan a Luffy como Quinto Emperador.",
+        "en": "Makino and Shanks remember Luffy as they read about Totto Land. Neptune places Fish-Man Island under his protection. Sanji rejects Niji's Raid Suit, and the new bounties mark Luffy as the Fifth Emperor.",
+        "ja": "マキノとシャンクスがルフィを想う。ネプチューンは魚人島を彼の庇護下に。ルフィは第五の皇帝と目される。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -107,8 +113,14 @@
     {
       "number": 879,
       "title": {
+        "es": "Rumbo al Levely: ¡se reúnen los aliados de los Sombrero de Paja!",
         "en": "To the Levely - The Straw Hats' Sworn Allies Come Together",
         "ja": "世界会議へ 集結！麦わら盟友達"
+      },
+      "summary": {
+        "es": "Koby y Helmeppo salvan a los reyes de Dressrosa y Prodence de unos piratas. Koby recuerda cómo Luffy le cambió la vida. Los Cuatro Emperadores reaccionan a la noticia y Luffy ya vale 1500 millones.",
+        "en": "Koby and Helmeppo save the royals of Dressrosa and Prodence from pirates. Koby recalls how Luffy changed his life. The Four Emperors react to the news, and Luffy's bounty rises to 1.5 billion.",
+        "ja": "コビーとヘルメッポがドレスローザの王族を救う。四皇が反応し、ルフィの懸賞金は15億に。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -141,8 +153,14 @@
     {
       "number": 880,
       "title": {
+        "es": "¡Sabo entra en acción! ¡Aparecen todos los comandantes del Ejército Revolucionario!",
         "en": "Sabo Goes into Action - All the Captains of the Revolutionary Army Appear!",
         "ja": "サボ動く 革命軍全隊長登場!"
+      },
+      "summary": {
+        "es": "Los Piratas de Peachbeard asaltan el reino de Lulusia, pero Morley, Belo Betty, Lindbergh y Karasu los derrotan. Sabo, Dragon y Koala esperan en Momoiro para declarar la guerra a los Dragones Celestiales.",
+        "en": "The Peachbeard Pirates raid the Lulusia Kingdom, but Morley, Belo Betty, Lindbergh and Karasu defeat them. Sabo, Dragon and Koala wait on Momoiro to declare war on the Celestial Dragons.",
+        "ja": "ルルシア王国を襲う桃ひげ海賊団を革命軍の軍隊長たちが撃退。サボ達は天竜人への宣戦を練る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -174,8 +192,14 @@
     {
       "number": 881,
       "title": {
+        "es": "En marcha: ¡el implacable nuevo almirante de flota Sakazuki!",
         "en": "Going into Action - The Implacable New Fleet Admiral Sakazuki",
         "ja": "動き出す 執念の新元帥サカズキ"
+      },
+      "summary": {
+        "es": "En el nuevo Marineford, Sakazuki descubre que Fujitora se ha ido a Mary Geoise y manda a Ryokugyu a traerlo de vuelta. Sengoku recuerda lo ocurrido hace dos años en Impel Down y Marineford.",
+        "en": "At New Marineford, Sakazuki learns Fujitora has gone to Mary Geoise and orders Ryokugyu to bring him back. Sengoku recalls what happened two years ago at Impel Down and Marineford.",
+        "ja": "サカズキは藤虎を連れ戻すよう緑牛に命じる。センゴクは二年前のインペルダウンと頂上戦争を回想する。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -191,8 +215,14 @@
     {
       "number": 882,
       "title": {
+        "es": "La Guerra en la Cumbre: ¡la voluntad heredada del Rey de los Piratas!",
         "en": "The Summit War - The Inherited Will of the Pirate King",
         "ja": "頂上戦争 継がれた海賊王の意思"
+      },
+      "summary": {
+        "es": "Sengoku sigue recordando la Guerra en la Cumbre y la caída de Barbablanca. Los reyes, entre ellos Shirahoshi, siguen llegando al Levely, y Fujitora habla con el almirante Ryokugyu.",
+        "en": "Sengoku keeps recalling the Summit War and Whitebeard's fall. The royals, Shirahoshi among them, keep arriving for the Levely, and Fujitora talks with Admiral Ryokugyu.",
+        "ja": "センゴクは頂上戦争と白ひげの最期を回想。しらほしら王族が世界会議へ集まり、藤虎は緑牛と話す。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -216,8 +246,14 @@
     {
       "number": 883,
       "title": {
+        "es": "Un paso hacia su sueño: ¡Shirahoshi sale al sol!",
         "en": "One Step Forward for Her Dream - Shirahoshi Goes Out in the Sun!",
         "ja": "夢の一歩 しらほし太陽の下へ!"
+      },
+      "summary": {
+        "es": "El rey Sterry de Goa conoce a Garp y a la comitiva de la isla Gyojin. Shirahoshi ve por primera vez el mundo de la superficie y la luz del sol.",
+        "en": "King Sterry of Goa meets Garp and the Fish-Man Island delegation. Shirahoshi sees the surface world and the sunlight for the first time.",
+        "ja": "ゴア王国のステリー王がガープと魚人島の一行に会う。しらほしは初めて地上の太陽を見る。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -244,8 +280,14 @@
     {
       "number": 884,
       "title": {
+        "es": "Quiero verle: ¡lo que sienten Vivi y Rebecca!",
         "en": "I Miss Him - Vivi and Rebecca's Sentiments",
         "ja": "会いたい ビビとレベッカの想い"
+      },
+      "summary": {
+        "es": "La familia Neptune llega a Mary Geoise y al castillo de Pangea con el resto de reyes. Shirahoshi oye a Vivi y Rebecca hablar de Luffy y se acerca a conocerlas.",
+        "en": "The Neptune family reaches Mary Geoise and Pangaea Castle with the other royals. Shirahoshi overhears Vivi and Rebecca talking about Luffy and goes to meet them.",
+        "ja": "ネプチューン一家がパンゲア城に到着。しらほしはルフィの話をするビビとレベッカに出会う。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -266,8 +308,14 @@
     {
       "number": 885,
       "title": {
+        "es": "Lo oscuro de Tierra Santa: ¡un misterioso sombrero de paja gigante!",
         "en": "In the Dark Recesses of the Holyland - A Mysterious Giant Straw Hat",
         "ja": "聖地の闇 謎の巨大な麦わら帽子"
+      },
+      "summary": {
+        "es": "Vivi, Rebecca y Shirahoshi siguen hablando de Luffy. Sai saluda a Rebecca y a Leo, y Vivi se cruza con Wapol antes de ver a Dalton y Kureha. Alguien entra en una sala con un enorme sombrero de paja.",
+        "en": "Vivi, Rebecca and Shirahoshi keep talking about Luffy. Sai greets Rebecca and Leo, and Vivi runs into Wapol before meeting Dalton and Kureha. Someone enters a room holding a giant straw hat.",
+        "ja": "ビビ達はルフィの話を続ける。ビビはワポルと遭遇しドルトンと再会。謎の人物が巨大な麦わら帽子の部屋へ。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -294,8 +342,14 @@
     {
       "number": 886,
       "title": {
+        "es": "¡Revuelo en Tierra Santa! ¡La princesa Shirahoshi, en el punto de mira!",
         "en": "The Holy Land in Tumult - The Targeted Princess Shirahoshi!",
         "ja": "聖地騒然 狙われたしらほし姫！"
+      },
+      "summary": {
+        "es": "Sterry ve el Trono Vacío y sueña con sentarse en él. Charlos intenta llevarse a Shirahoshi por la fuerza protegido por el CP0, pero Mjosgard lo noquea antes de que Neptune ataque.",
+        "en": "Sterry sees the Empty Throne and longs to sit on it. Charlos tries to take Shirahoshi by force under CP0's protection, but Mjosgard knocks him out before Neptune can strike.",
+        "ja": "ステリーは虚の玉座に憧れる。チャルロスがしらほしを狙うが、ミョスガルドが殴り倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -315,8 +369,14 @@
     {
       "number": 887,
       "title": {
+        "es": "Al borde del choque: ¡dos Emperadores van a por Luffy!",
         "en": "On the Verge - The Two Emperors Targeting Luffy",
         "ja": "一触即発 ルフィを狙う二人の四皇"
+      },
+      "summary": {
+        "es": "Big Mom avisa a Kaido de que irá a Wano a por la cabeza de Luffy, y Kaido se opone porque también tiene cuentas con él. En el Red Port, Garp charla con Gion, Hina y Tokikake.",
+        "en": "Big Mom tells Kaido she is heading to Wano for Luffy's head, and Kaido objects since he has his own grudge. At the Red Port, Garp talks with Gion, Hina and Tokikake.",
+        "ja": "ビッグ・マムはルフィの首を狙いワノ国へ向かうとカイドウに告げ、カイドウは反発する。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -337,8 +397,14 @@
     {
       "number": 888,
       "title": {
+        "es": "¡Sabo se enfada! ¡La tragedia de Kuma, oficial del Ejército Revolucionario!",
         "en": "Sabo Gets Angry - Tragedy of the Revolutionary Army Officer Kuma",
         "ja": "サボ怒る 革命軍幹部くまの悲劇"
+      },
+      "summary": {
+        "es": "Mjosgard promete proteger a Shirahoshi. Bonney, disfrazada de la reina Conney, se cuela en el territorio de los Dragones Celestiales. Rosward presenta a su esclavo Kuma y Sabo planea liberarlo.",
+        "en": "Mjosgard promises to protect Shirahoshi. Bonney, disguised as Queen Conney, sneaks into the Celestial Dragons' domain. Rosward shows off his slave Kuma, and Sabo plans to free him.",
+        "ja": "ボニーは変装して神々の地へ潜入。ロズワードが奴隷のくまを見せ、サボたちは解放を企てる。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -360,8 +426,14 @@
     {
       "number": 889,
       "title": {
+        "es": "¡Por fin empieza! ¡El Levely lleno de conspiraciones!",
         "en": "Finally, It Starts - The Conspiracy-filled Levely!",
         "ja": "遂に開幕 陰謀渦巻く世界会議!"
+      },
+      "summary": {
+        "es": "Sabo y los suyos trazan su plan mientras los reyes se reúnen en el castillo de Pangea para abrir el Levely. Los Cinco Ancianos celebran una reunión secreta con el misterioso Imu.",
+        "en": "Sabo and his comrades lay out their plan as the royals gather in Pangaea Castle to open the Levely. The Five Elders hold a secret meeting with the mysterious Imu.",
+        "ja": "サボたちが作戦を練る中、世界会議が開幕。五老星は謎の人物イムと密会する。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -505,6 +577,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Chapter_903",
       "field": "events (bounties, raid suit)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_878",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

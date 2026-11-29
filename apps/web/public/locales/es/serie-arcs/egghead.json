@@ -1,214 +1,284 @@
 {
   "episodes": {
     "1086": {
-      "name": "A New Emperor! Buggy the Genius Jester!"
+      "name": "¡Un nuevo Emperador! ¡Buggy, el Bufón Genio!",
+      "description": "Los Sombrero de Paja descubren sus nuevas recompensas. En Karai Bari, Mihawk y Crocodile se enfrentan a Buggy, pero aceptan que sea la cara visible y Emperador de Cross Guild mientras ellos la dirigen."
     },
     "1087": {
-      "name": "The War on the Island of Women! A Case Involving Koby the Hero <br/> The War on the Island of Women! A Case Involving Coby the Hero (Home Video)"
+      "name": "¡Guerra en la isla de las mujeres! El caso de Koby el héroe",
+      "description": "La Marina invade Amazon Lily con los nuevos Seraphim para arrestar a Boa Hancock. Los Piratas de Barbanegra también llegan a la isla y Barbanegra atrapa a Hancock para robarle su fruta del diablo."
     },
     "1088": {
-      "name": "Luffy's Dream"
+      "name": "El sueño de Luffy",
+      "description": "Con ayuda de Rayleigh, Hancock y las Kuja defienden Amazon Lily de la Marina y de Barbanegra. Los Sombrero de Paja se enteran del asesinato de Cobra y la desaparición de Vivi, y Luffy les cuenta su sueño."
     },
     "1089": {
-      "name": "Entering a New Chapter! Luffy and Sabo's Paths!"
+      "name": "¡Empieza un nuevo capítulo! ¡Los rumbos de Luffy y Sabo!",
+      "description": "El Gobierno Mundial destruye el reino de Lulusia antes de que Sabo cuente al Ejército Revolucionario lo que sabe de Imu. Días después, los Sombrero de Paja encuentran a una chica atrapada en un remolino."
     },
     "1090": {
-      "name": "A New Island! Future Island Egghead"
+      "name": "¡Una nueva isla! Egghead, la isla del futuro",
+      "description": "Jinbe se tira al mar para salvar a Luffy, Chopper y la chica, mientras un robot gigante y su piloto rescatan al resto en el Thousand Sunny. Helmeppo e Hibari piden ayuda al príncipe Grus para rescatar a Koby."
     },
     "1091": {
-      "name": "Brimming with the Future! An Adventure on the Island of Science!"
+      "name": "¡Rebosante de futuro! ¡Aventura en la isla de la ciencia!",
+      "description": "La desconocida dice ser el Dr. Vegapunk y recibe el encargo de llevar al laboratorio a los del Thousand Sunny. Mientras, el grupo de Luffy explora Egghead y conoce a otra chica que también dice ser Vegapunk."
     },
     "1092": {
-      "name": "Bonney's Lamentation! Darkness Lurking on the Future Island"
+      "name": "¡El lamento de Bonney! La oscuridad que acecha en la isla del futuro",
+      "description": "El CP0 va a Egghead a eliminar a Vegapunk. Un Pacifista ataca al grupo de Luffy, y Bonney le impide golpearlo porque se parece a Kuma: es su padre. Los Piratas de Barbanegra atacan a los Piratas Heart."
     },
     "1093": {
-      "name": "The Winner Takes All! Law vs. Blackbeard!"
+      "name": "¡El ganador se lo lleva todo! ¡Law vs. Barbanegra!",
+      "description": "Barbanegra reta a Law a un combate con las copias de los Poneglyph de ruta como premio. Los Piratas Heart y los Piratas de Barbanegra se enzarzan en una batalla total."
     },
     "1094": {
-      "name": "The Mystery Deepens! Egghead Labophase"
+      "name": "¡El misterio se agranda! Labophase, de Egghead",
+      "description": "Tras escapar del Pacifista, Bonney les habla de Kuma. Lilith lleva a los demás a Labophase; Zoro y Brook se quedan vigilando el Thousand Sunny y el grupo de Sanji se topa con alguien igual a Jinbe."
     },
     "1095": {
-      "name": "The Brain of a Genius - Six Vegapunks!"
+      "name": "El cerebro de un genio: ¡seis Vegapunk!",
+      "description": "El grupo de Sanji lucha contra S-Shark hasta que Shaka interviene y para la pelea. Mientras, el grupo de Luffy encuentra un misterioso robot gigante en el desguace."
     },
     "1096": {
-      "name": "A Forbidden Piece of History! A Theory Concerning a Kingdom"
+      "name": "¡Una historia prohibida! Una teoría sobre un reino",
+      "description": "Shaka habla de un reino antiguo borrado de la historia por el Gobierno Mundial, motivo del incidente de Ohara, y le dice a Robin que los libros de la isla se salvaron. En el desguace, Luffy conoce al Dr. Vegapunk."
     },
     "1097": {
-      "name": "The Will of Ohara! The Inherited Research"
+      "name": "¡La voluntad de Ohara! La investigación heredada",
+      "description": "Shaka cuenta que hace 22 años los gigantes salvaron los libros de Ohara, cuando Vegapunk se reunió con Dragon, y le confirma a Robin quién los guiaba. Bonney intenta matar a Vegapunk y un asesino enmascarado se acerca."
     },
     "1098": {
-      "name": "The Eccentric Dream of a Genius!"
+      "name": "¡El sueño excéntrico de un genio!",
+      "description": "Vegapunk le explica al grupo de Luffy qué tiene que ver el robot antiguo con su deseo de que lo saquen de Egghead. El CP0 llega, no le dejan entrar y se prepara para invadir. Kuma escapa del Ejército Revolucionario."
     },
     "1099": {
-      "name": "Preparations for Interception! Rob Lucci Strikes!"
+      "name": "¡Preparados para interceptar! ¡Ataca Rob Lucci!",
+      "description": "Lucci y los suyos invaden Egghead y Shaka organiza la defensa. Atlas desobedece, se enfrenta a Lucci y sale malparada. Luffy llega furioso y se prepara para luchar contra Lucci."
     },
     "1100": {
-      "name": "Powers on a Different Level! Luffy vs. Lucci!"
+      "name": "¡Poderes de otro nivel! ¡Luffy vs. Lucci!",
+      "description": "Akainu ordena a Lucci esperar a Kizaru, pero este lo ignora y lucha contra Luffy con su forma despertada. Sentomaru se pone del lado de Vegapunk y Lucci lo noquea para recuperar el control de los Seraphim."
     },
     "1101": {
-      "name": "The Strongest Form of Humanity! The Seraphim's Powers!"
+      "name": "¡La forma humana más poderosa! ¡Los poderes de los Seraphim!",
+      "description": "Sigue la pelea en Fabriophase con Sentomaru casi inconsciente, y Vegapunk explica al grupo de Sanji qué son los Seraphim. Jinbe y Chopper llegan al cohete de vacío y escapan con Luffy a Labophase."
     },
     "1102": {
-      "name": "Sinister Schemes! The Operation to Escape Egghead"
+      "name": "¡Planes siniestros! La operación para huir de Egghead",
+      "description": "Planean sacar a Vegapunk de Egghead en el Thousand Sunny, y Lucci corta todas las vías de escape. La defensa de Labophase cae de repente y el CP0 avanza hacia el barco. Kuma se estrella en el Puerto Rojo."
     },
     "1103": {
-      "name": "Turn Back My Father! Bonney's Futile Wish!"
+      "name": "¡Devolvedme a mi padre! ¡El deseo imposible de Bonney!",
+      "description": "Zoro impide que Kaku destruya el Thousand Sunny. Bonney persigue a Vegapunk para saber la verdad sobre su padre. La Marina lucha contra Kuma, los Piratas de Kid llegan a Elbaph y Garp va a rescatar a Koby."
     },
     "1104": {
-      "name": "A Desperate Situation! The Seraphim's All-out Attack!"
+      "name": "¡Situación desesperada! ¡Ataque total de los Seraphim!",
+      "description": "Zoro lucha contra Kaku, que muestra su forma despertada. Sanji, Franky, Lilith y Edison van a recuperar a los Seraphim, a los que Lucci ordena destruir el laboratorio. Stussy traiciona al CP0 y tumba a Lucci y Kaku."
     },
     "1105": {
-      "name": "A Beautiful Act of Treason! The Spy, Stussy!"
+      "name": "¡Una bella traición! ¡Stussy, la espía!",
+      "description": "Stussy resulta ser espía de Vegapunk, y el grupo de Sanji detiene a los Seraphim. En Sphinx, Miss Buckin le cuenta a Marco que Weevil fue capturado y le pide ayuda. Kizaru y Saturn van hacia Egghead."
     },
     "1106": {
-      "name": "Trouble Occurs! Seek Dr. Vegapunk!"
+      "name": "¡Algo va mal! ¡Buscad al Dr. Vegapunk!",
+      "description": "Sentomaru se recupera y envía a los Pacifista MK-III contra los agentes del Gobierno. Bonney empieza a ver los recuerdos de su padre. Vegapunk ha desaparecido: Luffy y Zoro vigilan a Lucci y Kaku y el resto lo busca."
     },
     "1107": {
-      "name": "A Shudder! The Evil Hand Creeping Up on the Laboratory"
+      "name": "¡Escalofrío! La mano maligna que se cierne sobre el laboratorio",
+      "description": "Bonney vive uno de los recuerdos de su padre y decide seguir. Kuma escala la Red Line hacia Mary Geoise. Caen las comunicaciones, Shaka sospecha de un intruso y S-Snake convierte a York en piedra."
     },
     "1108": {
-      "name": "Incomprehensible! The Seraphim's Rebellion!"
+      "name": "¡Incomprensible! ¡La rebelión de los Seraphim!",
+      "description": "Los Seraphim atacan y Shaka sospecha que otro de los satélites les ha ordenado matarlos a todos. Lucci y Kaku, también en peligro, intentan convencer a Luffy y Zoro de que los suelten para ayudar."
     },
     "1109": {
-      "name": "A Tough Decision! An Unusual United Front!"
+      "name": "¡Una decisión difícil! ¡Un frente común insólito!",
+      "description": "Los Sombrero de Paja sufren contra los Seraphim, y Luffy suelta a regañadientes a Lucci y Kaku para que luchen. En Elbaph, Shanks acepta el reto de Kid con las copias del Poneglyph como premio."
     },
     "1110": {
-      "name": "Survive! Deadly Combat with the Strongest Form of Humanity!"
+      "name": "¡Sobrevivid! ¡Combate a muerte contra la forma humana más poderosa!",
+      "description": "Zoro ve que los Seraphim tienen los poderes lunarianos de King. Sanji ayuda a Nami y Brook, y S-Snake petrifica a Usopp y Lilith. Shaka sigue una pista hacia Vegapunk y un asesino misterioso lo mata."
     },
     "1111": {
-      "name": "The Second Ohara! The Mastermind's Ambition!"
+      "name": "¡Una segunda Ohara! ¡La ambición del cerebro en la sombra!",
+      "description": "Sentomaru avisa a los investigadores de que esto será peor que Ohara y les pide huir. S-Snake acaba con Pythagoras. Hace tres meses, York filtró la investigación a los Cinco Ancianos para ser Dragón Celestial."
     },
     "1112": {
-      "name": "Clash! Shanks vs. Eustass Kid"
+      "name": "¡Choque! ¡Shanks vs. Eustass Kid!",
+      "description": "Shanks prevé que el ataque de Kid hundirá barcos aliados y lo derriba a él y a Killer de un solo golpe. Dorry y Brogy destruyen el Victoria Punk y los Piratas de Kid quedan derrotados."
     },
     "1113": {
-      "name": "Run, Koby! A Desperate Escape Strategy! <br/> Run, Coby! A Desperate Escape Strategy! (Home Video)"
+      "name": "¡Corre, Koby! ¡Un plan de huida desesperado!",
+      "description": "Con ayuda de Perona, Koby escapa y libera a los esclavos de los Piratas de Barbanegra. Hace de cebo para que huyan, pero lo acorralan. Cuando van a matarlo, la unidad de Garp ataca la isla."
     },
     "1114": {
-      "name": "For the Beloved Pupil - The Fist of Vice Admiral Garp!"
+      "name": "Por su querido discípulo: ¡el puño del vicealmirante Garp!",
+      "description": "Garp lanza un ataque devastador contra Hachinosu. Koby llega al barco de la Marina, pero Kuzan, ahora uno de los Diez Capitanes Titánicos de Barbanegra, los ataca. Se ve cómo Kuzan conoció a Barbanegra."
     },
     "1115": {
-      "name": "The Navy Surprised! The Navy Headquarters' Former Admiral, Kuzan"
+      "name": "¡La Marina, atónita! Kuzan, exalmirante del cuartel general de la Marina",
+      "description": "En el pasado, tras beber con los Piratas de Barbanegra, Kuzan acepta unirse a ellos. Ahora se enfrenta a Garp, su antiguo maestro. En Winner, Barbanegra vence a Law y Bepo se transforma en Sulong para huir con él."
     },
     "1116": {
-      "name": "Let's Go Get It! Buggy's Big Declaration"
+      "name": "¡Vamos a por él! La gran declaración de Buggy",
+      "description": "La Cross Guild pone en apuros a la Marina y Buggy anuncia a sus hombres que irán a por el One Piece, para enfado de Mihawk y Crocodile. Sabo llega a Momoiro con refugiados de Lulusia."
     },
     "1117": {
-      "name": "Sabo Returns - The Shocking Truth to Be Told!"
+      "name": "El regreso de Sabo: ¡la impactante verdad!",
+      "description": "Sabo empieza a contar a Dragon e Ivankov lo que pasó en Mary Geoise. El Ejército Revolucionario ataca y libera a los esclavos, Charlos vuelve a por Shirahoshi y Cobra se prepara para ver a los Cinco Ancianos."
     },
     "1118": {
-      "name": "The Holy Land in Tumult! Sai and Leo's Full-Power Blow!"
+      "name": "¡Caos en Tierra Santa! ¡El golpe con todo de Sai y Leo!",
+      "description": "Sabo consigue las llaves de los collares y conoce a Bonney. Mjosgard frena a Charlos, que usa a Kuma para atrapar a Shirahoshi, y Sai y Leo atacan. Cobra pregunta por la Voluntad de la D e Imu aparece en el Trono Vacío."
     },
     "1119": {
-      "name": "The Entrusted Message! King Cobra's Resolve"
+      "name": "¡El mensaje confiado! La determinación del rey Cobra",
+      "description": "Imu exige el verdadero nombre de Lili y Cobra revela que es Nefertari D. Lili. Sabo intenta salvarlo, pero Cobra se sacrifica y le deja un mensaje para Luffy y Vivi. Vivi huye de Mary Geoise con Wapol."
     },
     "1120": {
-      "name": "The World Is Shaken! The Ruler's Judgment and the Five Elders' Actions!"
+      "name": "¡El mundo se tambalea! ¡El juicio del soberano y los Cinco Ancianos se mueven!",
+      "description": "Sabo, Vivi, Wapol y Bonney escapan escondidos en barcos, e Imu prueba la Llama Madre contra Lulusia. Ivankov sospecha que Imu es uno de los Primeros Veinte y Garling ejecuta a Mjosgard."
     },
     "1121": {
-      "name": "Garp and Kuzan - A Master and a Pupil's Beliefs Clash"
+      "name": "Garp y Kuzan: chocan las ideas de maestro y alumno",
+      "description": "En Hachinosu, un error de Koby hace que Shiryu hiera a Garp. Garp se enfrenta a Kuzan, su antiguo alumno, mientras recuerdan sus entrenamientos. Pizarro se prepara para destruir el barco de la Marina."
     },
     "1122": {
-      "name": "The Last Lesson! Impact Inherited"
+      "name": "¡La última lección! El puño heredado",
+      "description": "Pizarro lanza una mano gigante de piedra contra el barco y Koby, recordando su duro entrenamiento, la destroza con Haki de armadura. Garp ordena que se vayan sin él y una flota de la Marina se acerca a Egghead."
     },
     "1123": {
-      "name": "The World Shakes! The Straw Hats' Hostage Situation"
+      "name": "¡El mundo tiembla! Los Sombrero de Paja toman rehenes",
+      "description": "El mundo se entera de la desaparición de Garp y de que los Sombrero de Paja retienen al Dr. Vegapunk. La flota de Kizaru rodea Egghead y York les cuenta que la han capturado."
     },
     "1124": {
-      "name": "Completely Surrounded! The Operation to Escape Egghead"
+      "name": "¡Rodeados por completo! Plan para escapar de Egghead",
+      "description": "Luffy intenta forzar un trato para que la Marina los deje salir de Egghead. Lucci filtra en secreto la situación de la isla y la Marina ataca, con Kizaru yendo primero a por Sentomaru."
     },
     "1125": {
-      "name": "A Clash of Two Men's Determination! Kizaru and Sentomaru"
+      "name": "¡Chocan dos hombres decididos! Kizaru y Sentomaru",
+      "description": "Kizaru vence a Sentomaru y toma el control de los Pacifista Mark III. Stussy recibe el ataque de Lucci para salvar a Vegapunk y Zoro se enfrenta a él. Kizaru llega a la Frontier Dome y Luffy le planta cara."
     },
     "1126": {
-      "name": "Looming Despair! Admiral Kizaru's Depressing Mission"
+      "name": "¡Se acerca la desesperación! La triste misión del almirante Kizaru",
+      "description": "Se sabe que Akainu frenó el ataque de Kuma a Mary Geoise. Kizaru manda a Luffy por los aires y destroza el Vegaforce-01, pero Luffy vuelve en Gear Fifth y el Gigante de Hierro despierta."
     },
     "1127": {
-      "name": "Luffy vs. Kizaru! A Fierce Kaleidoscopic Battle"
+      "name": "¡Luffy vs. Kizaru! Una feroz batalla imprevisible",
+      "description": "Luffy se lleva a Kizaru lejos y otro grupo sale a rescatar a Bonney y recuperar los Pacifista. Luffy y Zoro siguen luchando, y Atlas consigue volver a los Pacifista contra la Marina."
     },
     "1128": {
-      "name": "The Nightmare Strikes - Godhead of Science & Defense, St. Saturn"
+      "name": "Llega la pesadilla: San Saturn, deidad de la ciencia y la defensa",
+      "description": "Sanji rescata a Bonney, pero San Saturn aparece y corta la retirada del Vegatank-08. Luffy derriba a Kizaru justo al llegar al límite del Gear Fifth, y Bonney ataca a Saturn por lo que le hizo a Kuma."
     },
     "1129": {
-      "name": "Kuma's Past - Better Off Dead in This World"
+      "name": "El pasado de Kuma: un mundo en el que mejor estar muerto",
+      "description": "Saturn se cura del ataque, atrapa a Bonney y arrolla al grupo. Empieza el pasado de Kuma: su familia es esclavizada, sus padres mueren y en God Valley conoce a Ivankov y a Ginny."
     },
     "1130": {
-      "name": "A History Erased! God Valley Of Despair"
+      "name": "¡Una historia borrada! El desesperado God Valley",
+      "description": "Por un chivatazo de Ginny, los Piratas de Roger y los de Rocks invaden God Valley. Linlin se queda con una fruta del diablo, pero Kuma se come la otra y huye con su grupo y 500 esclavos."
     },
     "1131": {
-      "name": "A Fleeting Moment of Happiness - Kumachi and Ginny"
+      "name": "Un breve instante de felicidad: Kumachi y Ginny",
+      "description": "Kuma y Ginny viven en una iglesia del reino de Sorbet. Cuando el rey Bekori intenta esclavizar a los ancianos pobres, Kuma y los Luchadores de la Libertad se rebelan. Años después, Ginny desaparece."
     },
     "1132": {
-      "name": "A Pledge to Ginny - Kuma Becomes a Father"
+      "name": "La promesa a Ginny: Kuma se convierte en padre",
+      "description": "Ginny vuelve a Sorbet tras ser raptada por un Dragón Celestial, muy enferma, y Kuma cría a Bonney como hija suya. Descubre que Bonney ha heredado la enfermedad y Bekori vuelve a legalizar la esclavitud."
     },
     "1133": {
-      "name": "To Save His Daughter - Kuma the Timid Pacifist"
+      "name": "Salvar a su hija: Kuma, el tímido Pacifista",
+      "description": "Kuma frena dos veces a Bekori y se convierte en criminal buscado. Recorre el mundo buscando cura para Bonney, y Dragon le habla de Vegapunk, que le ofrece la cura a cambio de ser modelo de un proyecto cíborg."
     },
     "1134": {
-      "name": "Cruel Fate - Kuma's Decision as a Father"
+      "name": "Un destino cruel: la decisión de Kuma como padre",
+      "description": "Saturn, que lo ha oído todo, impone más condiciones a Kuma: ser Señor de la Guerra y un cíborg sin recuerdos. Seis meses después, Bonney vuelve vigilada a Sorbet para terminar su tratamiento."
     },
     "1135": {
-      "name": "To the Sea Where My Father is! The Future Bonney Chooses"
+      "name": "¡Al mar donde está mi padre! El futuro que elige Bonney",
+      "description": "Kuma ve entrenar a Luffy en el East Blue, sin saber que Alpha destruye sus cartas a Bonney. Ya curada, Alpha no la deja irse, pero con ayuda de Conney y del pueblo Bonney huye al mar."
     },
     "1136": {
-      "name": "Kuma's Life"
+      "name": "La vida de Kuma",
+      "description": "En sus últimos días de libre albedrío, Kuma sigue a los Sombrero de Paja y a Bonney, y separa a la tripulación para que se entrene. Avisa a Vegapunk de que la burbuja de recuerdos desaparecerá si alguien la toca."
     },
     "1137": {
-      "name": "I'm Sorry, Dad - Bonney's Tears and Kuma's Fist"
+      "name": "Perdóname, papá: las lágrimas de Bonney y el puño de Kuma",
+      "description": "Vegapunk da a Bonney el regalo de Kuma por su décimo cumpleaños. Su poder no funciona con Saturn, que confiesa que causó su fruta del diablo y la enfermedad de Ginny. Kuma llega y le da un puñetazo."
     },
     "1138": {
-      "name": "Thank You, Dad - Bonney and Kuma's Warm Embrace"
+      "name": "Gracias, papá: el cálido abrazo de Bonney y Kuma",
+      "description": "Kuma y Bonney se abrazan y Vegapunk no entiende cómo Kuma sigue moviéndose. Sanji y Franky lo protegen mientras Atlas lo saca de allí, y Saturn decide ordenar un Buster Call."
     },
     "1139": {
-      "name": "Destroy Egghead - The Buster Call is Invoked"
+      "name": "Destruid Egghead: ¡se activa el Buster Call!",
+      "description": "Vegapunk no logra que Saturn cancele el Buster Call y Sanji habla con Nami. Empieza el bombardeo, Kizaru corta la huida de Franky y los Pacifista reciben orden de matarlos. Algo se acerca a Egghead."
     },
     "1140": {
-      "name": "An Admired Hero - The Warrior of Liberation Who Saves Bonney"
+      "name": "El héroe admirado: el guerrero de la liberación que salva a Bonney",
+      "description": "Luffy vuelve al Gear Fifth y Atlas le cuenta a Bonney el secreto de los Pacifista, que pasan a obedecerla. Saturn apuñala a Vegapunk, que revela que Luffy es Nika. Llegan los Piratas Guerreros Gigantes."
     },
     "1141": {
-      "name": "Reliable Reinforcements! Dorry and Brogy Arrive!"
+      "name": "¡Refuerzos de confianza! ¡Llegan Dorry y Brogy!",
+      "description": "Los Piratas Guerreros Gigantes atacan y Dorry y Brogy se adelantan. Luffy lucha contra Saturn y Sanji contra Kizaru. Devon y Augur, de los Piratas de Barbanegra, llegan en misión y Caribou pide ir con ellos."
     },
     "1142": {
-      "name": "Come In, World - Vegapunk's Message"
+      "name": "Responde, mundo: el mensaje de Vegapunk",
+      "description": "Augur y Devon se llevan a Caribou, que dice tener información para Barbanegra. Dorry y Brogy salvan al grupo de Franky, pero un ataque de Kizaru mata a Vegapunk y empieza un mensaje suyo a todo el mundo."
     },
     "1143": {
-      "name": "Vegapunk's Secret Plan – A Tense Worldwide Broadcast"
+      "name": "El plan secreto de Vegapunk: una tensa emisión mundial",
+      "description": "Vegapunk da al mundo diez minutos antes de su anuncio. Luffy derriba a Kizaru y los Piratas Guerreros Gigantes avanzan. Saturn, que tiene que parar la emisión, convoca al resto de los Cinco Ancianos."
     },
     "1144": {
-      "name": "The Worst Nightmare - The Five Elders Come Together"
+      "name": "La peor pesadilla: se reúnen los Cinco Ancianos",
+      "description": "Los Cinco Ancianos llegan a Egghead transformados y se reparten. Sanji avisa a Nami y Usopp ayuda al Thousand Sunny a llegar sano y salvo. Zoro da un golpe enorme a Lucci y Dorry y Brogy ayudan a Luffy."
     },
     "1145": {
-      "name": "Friends Fight Together! Luffy and the Warriors of Elbaph<br/>Friends Fight Together! Luffy and the Warriors of Elbaf (Home Video)"
+      "name": "¡Luchando junto a sus amigos! Luffy y los guerreros de Elbaph",
+      "description": "Mars irrumpe en Labophase y Jinbe se lleva a Zoro. Mars le saca a Lucci dónde está York. Luffy, Dorry y Brogy contienen a los Ancianos mientras huyen, y el Gigante de Hierro empieza a moverse."
     },
     "1146": {
-      "name": "An Imminent Threat - Stussy and Edison's Resolve"
+      "name": "Una amenaza inminente: la determinación de Stussy y Edison",
+      "description": "Mars libera a York y buscan el origen de la emisión de Vegapunk. Luffy, Dorry y Brogy corren a la orilla con Peter y Warcury detrás, y Nusjuro y Saturn se acercan a los grupos que van a evacuar."
     },
     "1147": {
-      "name": "A Stunning Conclusion - Vegapunk's Great Prediction"
+      "name": "Una conclusión asombrosa: la gran predicción de Vegapunk",
+      "description": "Mars cae en la trampa de un Den Den Mushi falso y no logra parar la emisión. Vegapunk dice que el mundo merece saber la verdad y anuncia que el mundo se hundirá."
     },
     "1148": {
-      "name": "The Lost History - Joyboy, the First Pirate"
+      "name": "La historia perdida: Joy Boy, el primer pirata",
+      "description": "La predicción del terremoto convence al mundo de que Vegapunk dice la verdad. Los Ancianos deciden arrasar toda vida en la isla, y Vegapunk confiesa sus dos primeros pecados y habla de Joy Boy, el primer pirata."
     },
     "1149": {
-      "name": "The Void Century - A Revelation About a Sinking World"
+      "name": "El Siglo Vacío: la verdad sobre un mundo hundido",
+      "description": "Vegapunk revela que el mundo ya se hundió una vez por las armas ancestrales y habla de la Llama Madre, robada hace poco, y pide perdón por Lulusia. York deduce que el Den Den Mushi está en el Gigante de Hierro."
     },
     "1150": {
-      "name": "Get the Ship Moving! The Iron Giant Activates"
+      "name": "¡Moved el barco! Se activa el Gigante de Hierro",
+      "description": "Zoro y Jinbe frenan a Nusjuro, que ataca el Thousand Sunny. Los Piratas Guerreros Gigantes cargan contra el bloqueo de la Marina, y los Ancianos tiran al mar al Gigante de Hierro y cortan la emisión."
     },
     "1151": {
-      "name": "Her and Her Father's Dream! Bonney's Free Future"
+      "name": "¡El sueño con su padre! El futuro libre de Bonney",
+      "description": "Luffy come para volver al Gear Fifth y anima a Bonney, que adopta una forma inspirada en Nika. Su plan manda a Mars por los aires, la emisión se reanuda y el Gigante de Hierro salva al barco de los gigantes."
     },
     "1152": {
-      "name": "Her Father and Mother's Legacy! Bonney's Nika Punch"
+      "name": "¡El legado de su padre y su madre! El puño de la liberación de Bonney",
+      "description": "Vegapunk recuerda cómo heredó la investigación de Clover. Atlas se sacrifica para que el Sunny escape. La emisión une el One Piece a la historia verdadera, y Luffy y Bonney frenan el ataque de Saturn."
     },
     "1153": {
-      "name": "The Upheaval of an Era! The Color of the Supreme King That Leads Luffy <br/>The Upheaval of an Era! The Conqueror's Haki That Leads Luffy (Home Video)"
+      "name": "¡La agitación de una era! El Haki del Rey que guía a Luffy",
+      "description": "Vegapunk liga el destino del mundo a los piratas y la emisión se corta para siempre. El Gigante de Hierro pregunta su nombre a Luffy y suelta el Haki del Rey de Joy Boy, que tumba a la Marina y aleja a los Ancianos."
     },
     "1154": {
-      "name": "The Truth Behind the Secret Plan - Vegapunk Claims Victory"
+      "name": "La verdad del plan secreto: Vegapunk canta victoria",
+      "description": "Con la Marina fuera de combate, los Sombrero de Paja y los gigantes dejan Egghead. Se revela que Vegapunk sabía de la traición de York y lo preparó todo para difundir la verdad al morir."
     },
     "1155": {
-      "name": "The Promised Horizon - Off to the Long-Awaited Elbaph<br/>The Promised Horizon - Off to the Long-Awaited Elbaf (Home Video)"
+      "name": "El horizonte prometido: rumbo a la ansiada Elbaph",
+      "description": "Lo celebran en el barco y Lilith asegura a Luffy que no han fracasado. Edison pone a salvo Punk Records. Imu mata a Saturn y Garling ocupa su sitio, y Dragon decide actuar."
     }
   },
   "events": {

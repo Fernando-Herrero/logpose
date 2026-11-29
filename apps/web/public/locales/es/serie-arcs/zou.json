@@ -1,91 +1,120 @@
 {
   "episodes": {
     "751": {
-      "name": "The Start of a New Adventure - Arrival at the Mysterious Island, 'Zou'!"
+      "name": "¡Empieza una nueva aventura! ¡Llegada a la isla misteriosa de Zou!",
+      "description": "Bartolomeo cuenta cómo se unió cada miembro a los Sombrero de Paja. Kizaru oye hablar de Edward Weevil, nuevo Señor de la Guerra. Una semana después, entre la niebla, aparece Zou: un elefante gigantesco."
     },
     "752": {
-      "name": "The New Warlord - Son of the Legendary Whitebeard Arrives"
+      "name": "El nuevo Señor de la Guerra: ¡llega el hijo del legendario Barbablanca!",
+      "description": "Los Sombrero de Paja encuentran el Thousand Sunny vacío en Zou. Burgess se cuela en Baltigo y llama a Barbanegra. Weevil y su madre Buckin van a por Luffy para dar con Marco. Buggy pierde a sus gigantes."
     },
     "753": {
-      "name": "A Deadly Elephant Climb - A Great Adventure on the Back of the Giant Elephant!"
+      "name": "¡Escalada a muerte! ¡Una gran aventura a lomos del elefante gigante!",
+      "description": "Los Sombrero de Paja y Law suben a Zou en el dragón de Kanjuro, aunque un mono tira a Kin'emon y Kanjuro. Arriba, en la ciudad destrozada de Mokomo, la mink Carrot los ataca y aparece Wanda con ropa de Nami."
     },
     "754": {
-      "name": "Battle Starts! Luffy vs. the Mink Tribe!"
+      "name": "¡Empieza la batalla! ¡Luffy vs. la tribu Mink!",
+      "description": "Carrot y Wanda corren a frenar a Luffy antes de que entre en el Bosque de la Ballena, donde choca con los Guardianes Roddy y Blackback. Wanda cuenta que Jack arrasó la ciudad de Kurau."
     },
     "755": {
-      "name": "Garchu! The Straw Hat Crew Reunites"
+      "name": "¡Garchu! ¡La tripulación del Sombrero de Paja vuelve a reunirse!",
+      "description": "Zunesha echa agua sobre Zou y al dibujo de Kanjuro se le corre la tinta. Los Sombrero de Paja llegan a la Fortaleza del Vientre Derecho, donde los minks los reciben con cariño, y se reencuentran con Nami y Chopper."
     },
     "756": {
-      "name": "The Counterattack Begins! The Curly Hat Pirates moves out!"
+      "name": "¡Empieza el contraataque! ¡Los Piratas del Sombrero Rizado entran en acción!",
+      "description": "Los Sombrero de Paja se reencuentran con Brook y Nami cuenta cómo escaparon de los Piratas de Big Mom. Wanda explica que ayudaron a salvar Zou. El duque Inuarashi despierta del coma."
     },
     "757": {
-      "name": "An Incoming Threat - Jack of the Beasts Pirates!"
+      "name": "¡Llega la amenaza! ¡Jack, de los Piratas Bestia!",
+      "description": "Law se reúne con su tripulación en el Bosque de la Ballena. Wanda cuenta que hace 17 días Jack asaltó la ciudad de Kurau buscando al ninja Raizo y que los minks se defendieron."
     },
     "758": {
-      "name": "Ruler of Day - Enter Duke Inuarashi!"
+      "name": "El rey del día: ¡aparece el duque Inuarashi!",
+      "description": "Los Sombrero de Paja conocen al duque Inuarashi y a Shishilian. Al caer la noche, cuando todos duermen, Wanda cuenta cómo Inuarashi y los Mosqueteros se enfrentaron a Jack."
     },
     "759": {
-      "name": "Ruler of Night - Nekomamushi Appears"
+      "name": "El rey de la noche: ¡aparece Nekomamushi!",
+      "description": "En el recuerdo, Inuarashi y Jack luchan igualados. A las seis de la tarde llegan los Guardianes de Nekomamushi, que golpea a Jack con tanta fuerza que lo devuelve a forma humana."
     },
     "760": {
-      "name": "Destruction of the Capital - Curly Hat Pirates Arrive on Land!"
+      "name": "¡Destrucción de la capital! ¡Los Piratas del Sombrero Rizado desembarcan!",
+      "description": "Tras cinco días de lucha, Jack somete a los minks con un gas venenoso y crucifica a sus líderes. Se marcha para rescatar a Doflamingo. Al día siguiente llegan Sanji, Nami, Chopper, Brook y Momonosuke."
     },
     "761": {
-      "name": "Race Against Time - The Bond of the Minks and the Crew!"
+      "name": "¡Contra reloj! ¡El vínculo de los minks y la tripulación!",
+      "description": "Sanji salva a Nami, Brook y Momonosuke de Sheepshead y los Piratas Bestia huyen de Zou. Caesar neutraliza su gas Koro, y él y Chopper preparan el antídoto que salva a la tribu Mink."
     },
     "762": {
-      "name": "The Rascal Returns Home - Emperor Big Mom's Assassin"
+      "name": "El granuja vuelve a casa: el asesino de la Emperatriz Big Mom",
+      "description": "Brook cuenta que Pekoms y Capone Bege llegaron a Zou, la tierra de Pekoms. Agradecido, Pekoms dice que fallará su misión contra los Sombrero de Paja, y Bege lo acribilla por la espalda."
     },
     "763": {
-      "name": "The Truth Behind His Disappearance - Sanji's Shocking Invitation"
+      "name": "La verdad de su desaparición: ¡la sorprendente invitación de Sanji!",
+      "description": "Bege atrapa a Nami, Chopper y Caesar dentro de su cuerpo-fortaleza. Le entrega a Sanji, tercer hijo de los Vinsmoke, una invitación para casarse con Pudding, hija de Big Mom. Vito le susurra algo que lo deja helado."
     },
     "764": {
-      "name": "To My Buds! Sanji's Farewell Note!"
+      "name": "¡A mis colegas! ¡La carta de despedida de Sanji!",
+      "description": "Sanji escribe una carta, saca a Nami, Chopper y Brook del cuerpo de Bege y se va con él y con Caesar para proteger a sus amigos. Ya en el presente, Luffy decide ir a buscar a Sanji y preguntarle qué pasa."
     },
     "765": {
-      "name": "Let's Go See Master Nekomamushi"
+      "name": "Vamos a ver a Nekomamushi",
+      "description": "Camino del Bosque de la Ballena, el grupo se enfrenta a unos insectos chupasangre. Conocen a Pedro y a Nekomamushi. Pekoms les cuenta que la familia de Sanji dirige el ejército Germa 66."
     },
     "766": {
-      "name": "Luffy's Decision - Sanji on the Brink of Quitting!"
+      "name": "¡Luffy decide! ¡Sanji, a punto de dejar la tripulación!",
+      "description": "Pekoms advierte que Big Mom no dejará que Sanji vuelva. Luffy decide ir a su territorio a preguntarle si quiere casarse. Law le recuerda que Kaido sabe dónde está Zou, y los Guardianes montan una fiesta."
     },
     "767": {
-      "name": "A Volatile Situation - The Dog and the Cat and the Samurai!"
+      "name": "¡Situación explosiva! ¡El perro, el gato y los samuráis!",
+      "description": "Los Sombrero de Paja intentan esconder a Kin'emon y Kanjuro de los minks. Inuarashi y Nekomamushi se ven, se insultan y sacan las armas, hasta que los samuráis salen a detener la pelea."
     },
     "768": {
-      "name": "The Third One! Raizo of the Mist, the Ninja, Appears!"
+      "name": "¡El tercero! ¡Aparece el ninja Raizo de la Niebla!",
+      "description": "Momonosuke es el heredero de los Kozuki, no el hijo de Kin'emon. Inuarashi y Nekomamushi se inclinan ante él y firman una tregua. Llevan al grupo a ver a Raizo, encadenado a un Poneglyph rojo."
     },
     "769": {
-      "name": "A Red Stone! A Guide to the One Piece"
+      "name": "¡Una piedra roja! ¡La guía hacia el One Piece!",
+      "description": "Liberan a Raizo, que hace técnicas ninja para los chicos. Robin traduce el Poneglyph rojo: es un Road Poneglyph, uno de cuatro. Uniendo las cuatro islas que señalan se encuentra Laugh Tale."
     },
     "770": {
-      "name": "The Secret of Wano Country — The Kouzuki Clan and the Poneglyph"
+      "name": "El secreto del País de Wano: el clan Kozuki y el Poneglyph",
+      "description": "Dos Road Poneglyph los tienen Big Mom y Kaido. Los Kozuki tallaron los Poneglyph hace siglos. Kin'emon cuenta entre lágrimas que Kaido y el shogun ejecutaron a Oden, el padre de Momonosuke."
     },
     "771": {
-      "name": "A Man’s Vow — Luffy and Kouzuki Momonosuke"
+      "name": "Promesa de hombres: Luffy y Kozuki Momonosuke",
+      "description": "Robin deduce que Oden conocía el Siglo Vacío. Los samuráis piden ayuda contra Kaido y Luffy solo acepta cuando se lo pide el propio Momonosuke. Nace la alianza Ninja-Pirata-Mink-Samurái."
     },
     "772": {
-      "name": "The Legendary Journey! The Dog and the Cat and the Pirate King!"
+      "name": "¡El viaje legendario! ¡El perro, el gato y el Rey de los Piratas!",
+      "description": "Luffy quiere rescatar a Sanji antes de luchar contra Kaido. Jack vuelve a Zou dispuesto a atacar al propio Zunesha. Inuarashi y Nekomamushi cuentan sus viajes con Oden junto a Barbablanca y Roger."
     },
     "773": {
-      "name": "Returning Nightmare - Assault of the Invulnerable Jack"
+      "name": "Vuelve la pesadilla: ¡el ataque del inmortal Jack!",
+      "description": "La alianza oye hablar de la guerra entre Marco y Barbanegra y se divide: unos irán a Whole Cake Island a por Sanji, otros a Wano y otros se quedarán en Zou. Durante la fiesta, Jack ataca."
     },
     "774": {
-      "name": "Defensive Battle of Zou - Luffy and Zunisha!"
+      "name": "La defensa de Zou: ¡Luffy y Zunesha!",
+      "description": "Luffy y Momonosuke oyen la voz de Zunesha, que no puede actuar sin una orden. Momonosuke le ordena atacar y el elefante barre la flota de Jack de un trompazo. Apoo informa a Kaido."
     },
     "775": {
-      "name": "Save the Giant Elephant - The Straw Hats Rescue Operation!"
+      "name": "¡Salvad al elefante gigante! ¡Operación de rescate del Sombrero de Paja!",
+      "description": "Las heridas de Zunesha pueden tumbarlo, y los Sombrero de Paja lo curan en plena supercélula tormentosa. Luffy prepara el viaje al territorio de Big Mom y Pedro, Wanda y Carrot quieren acompañarlo."
     },
     "776": {
-      "name": "Descending the Elephant — Setting Sail for Sanji’s Retrieval!"
+      "name": "Bajando del elefante: ¡zarpan para recuperar a Sanji!",
+      "description": "La alianza se divide en cuatro grupos que se reunirán en Wano. Usopp le da a Nami un Clima-Tact mejorado y Pedro se une al grupo de Luffy, que zarpa hacia Totto Land. En Arabasta, Vivi se prepara para el Levely."
     },
     "777": {
-      "name": "To the Levely - Princess Vivi and Princess Shirahoshi"
+      "name": "Hacia el Levely: la princesa Vivi y la princesa Shirahoshi",
+      "description": "Los reyes del mundo viajan al Levely. Vivi recuerda su aventura con los Sombrero de Paja, Sterry se aloja en Loguetown y Shirahoshi se anima a ir con la petición de Otohime. Carrot aparece en el Sunny."
     },
     "778": {
-      "name": "To the Levely - Rebecca and the Sakura Kingdom"
+      "name": "Hacia el Levely: Rebecca y el Reino de Sakura",
+      "description": "El grupo decide llevarse a Carrot, que se coló en el Sunny. En el Reino de Sakura, Kureha acompañará a Dalton al Levely, Wapol trama contra Dalton y en Dressrosa Viola invita a Rebecca."
     },
     "779": {
-      "name": "Kaido Returns - The Worst Generation Threatened!"
+      "name": "Kaido vuelve: ¡amenaza sobre la Peor Generación!",
+      "description": "Luffy ve por primera vez la cara de su padre Dragon en el periódico, que habla del ataque a Baltigo. Una explosión en la cocina los deja sin comida. Kaido jura vengarse y ya tiene preso a Eustass Kid."
     }
   },
   "events": {

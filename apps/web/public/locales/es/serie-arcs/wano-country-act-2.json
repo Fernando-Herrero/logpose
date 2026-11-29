@@ -1,127 +1,168 @@
 {
   "episodes": {
     "917": {
-      "name": "The Holyland in Tumult! Emperor of the Sea Blackbeard Cackles!"
+      "name": "¡Tierra Santa, sacudida! ¡Barbanegra, el Emperador, se ríe!",
+      "description": "Perona lee que Gecko Moria sigue vivo y deja la isla Kuraigana para buscarlo. Moria ataca Hachinosu con su ejército zombi en busca de Absalom, y descubre que los Piratas de Barbanegra lo han matado."
     },
     "918": {
-      "name": "It's On! The Special Operation to Bring Down Kaido!"
+      "name": "¡En marcha! ¡El plan especial para derrotar a Kaido!",
+      "description": "Inuarashi se enfrenta a Shutenmaru, que se niega a unirse a la operación de Kin'emon. Sanji y los demás buscan reclutas para la batalla."
     },
     "919": {
-      "name": "Rampage! The Prisoners - Luffy and Kid!"
+      "name": "¡A lo bestia! ¡Los prisioneros Luffy y Kid!",
+      "description": "Nami y Shinobu cumplen su misión en la Capital de las Flores y el puesto de soba de Sanji triunfa. En Udon, Dobon se enfada porque Luffy y Kid comen demasiado, y los dos tumban al subdirector."
     },
     "920": {
-      "name": "A Great Sensation! Sanji's Special Soba!"
+      "name": "¡Todo un éxito! ¡La soba especial de Sanji!",
+      "description": "Sanji se enfrenta a unos matones que le estropean el negocio de soba y descubre que uno de sus clientes tiene amigos muy poderosos."
     },
     "921": {
-      "name": "Luxurious and Gorgeous! Wano's Most Beautiful Woman - Komurasaki!"
+      "name": "¡Lujo y esplendor! ¡Komurasaki, la mujer más bella de Wano!",
+      "description": "Komurasaki, la cortesana más famosa de Wano, desfila hacia el palacio, pero un plan de venganza amenaza la procesión."
     },
     "922": {
-      "name": "A Tale of Chivalry! Zoro and Tonoyasu's Little Trip!"
+      "name": "¡Una historia de honor! ¡El viaje de Zoro y Tonoyasu!",
+      "description": "Zoro va a una casa de apuestas con Tonoyasu y tras una pelea acaban en el pueblo de Ebisu. La alianza roba armas y comida, Franky busca los planos de Kaido y el CP0 intenta negociar con Orochi."
     },
     "923": {
-      "name": "A State of Emergency! Big Mom Closes in!"
+      "name": "¡Estado de emergencia! ¡Big Mom se acerca!",
+      "description": "Empieza el banquete de Orochi y Robin, Shinobu, Nami y Brook se cuelan en el palacio. En Udon, Kid cuenta cómo perdió el brazo. Page One y Drake llegan a por Sanji y la flota de Big Mom se acerca a Wano."
     },
     "924": {
-      "name": "The Capital in an Uproar! Another Assassin Targets Sanji!"
+      "name": "¡La capital, alborotada! ¡Un nuevo asesino va a por Sanji!",
+      "description": "Los subordinados de Kaido intentan frenar a los Piratas de Big Mom antes de que lleguen a Wano. En la Capital de las Flores, Page One ataca todos los puestos de soba buscando a Sanji."
     },
     "925": {
-      "name": "Dashing! The Righteous Soba Mask!"
+      "name": "¡En plena acción! ¡El justiciero Soba Mask!",
+      "description": "Sanji se enfrenta a Page One con el Raid Suit puesto y demuestra lo que puede hacer. En el castillo del shogun, Robin busca información hasta que la descubren los Oniwabanshu de Orochi."
     },
     "926": {
-      "name": "A Desperate Situation! Orochi's Menacing Oniwabanshu!"
+      "name": "¡Situación desesperada! ¡Los temibles Oniwabanshu de Orochi!",
+      "description": "Los ninjas de Orochi atrapan a Robin, pero ella escapa con su fruta del diablo. Mientras, Chopper y los suyos encuentran a Big Mom varada en la playa tras su choque con King: ha perdido la memoria."
     },
     "927": {
-      "name": "Pandemonium! The Monster Snake, Shogun Orochi!"
+      "name": "¡Caos total! ¡Orochi, el shogun serpiente!",
+      "description": "En la playa de Kuri, Chopper le da un nombre falso a Big Mom, que no recuerda nada. En el palacio, Komurasaki desafía a Orochi y este se desata furioso por la mansión."
     },
     "928": {
-      "name": "The Flower Falls! The Final Moment of the Most Beautiful Woman in the Land of Wano!"
+      "name": "¡Cae la flor! ¡El final de la mujer más bella de Wano!",
+      "description": "Kyoshiro abate a Komurasaki y Nami tumba a Orochi con Zeus. En Okobore, el grupo de Chopper convence a Big Mom para viajar con ellos a Udon."
     },
     "929": {
-      "name": "The Bond Between Prisoners! Luffy and Old Man Hyo!"
+      "name": "¡Un lazo entre prisioneros! ¡Luffy y el viejo Hyo!",
+      "description": "Kanjuro se reúne con Shinobu y los suyos en Ringo. Law se entera del funeral de Komurasaki y de la fuga de Kid. En Udon, Hyogoro intenta usar los vales de comida de Luffy y Daifugo lo maltrata."
     },
     "930": {
-      "name": "A Lead Performer! Queen the Plague Emerges!"
+      "name": "¡Una estrella del cartel! ¡Aparece Queen la Plaga!",
+      "description": "Luffy patea a Daifugo para defender a Hyogoro y pelea con los guardias hasta que Babanuki le dispara un cañonazo. Raizo roba unas llaves y, con la llegada de Queen, Luffy intenta huir con Hyogoro."
     },
     "931": {
-      "name": "Climb Up! Luffy's Desperate Escape!"
+      "name": "¡A trepar! ¡La desesperada huida de Luffy!",
+      "description": "Luffy y Hyo no logran escalar el muro y los obligan a un combate de sumo a muerte. Raizo encuentra a Kawamatsu en la prisión y el grupo de Nami habla de Hyogoro."
     },
     "932": {
-      "name": "Dead or Alive! Queen's Sumo Inferno!"
+      "name": "¿Vivo o muerto? ¡El Sumo Inferno de Queen!",
+      "description": "Empieza el Sumo Inferno y Luffy tumba a sus rivales. En unos baños de la Capital de las Flores, Sanji se pelea con Drake y Hawkins y huye con Shinobu, Robin y Nami. Zoro encuentra a quien se llevó Shusui."
     },
     "933": {
-      "name": "Gyukimaru! Zoro Fights a Duel on Bandit's Bridge!"
+      "name": "¡Gyukimaru! ¡Zoro, en duelo en el puente de los salteadores!",
+      "description": "Luffy vence a los Pleasures y Queen le manda a los Gifters. En el puente Oihagi, Zoro pelea con Gyukimaru por Shusui hasta que una mujer y Toko piden ayuda: las persigue el asesino Kamazo."
     },
     "934": {
-      "name": "A Big Turnover! The Three-Sword Style Overcomes Danger!"
+      "name": "¡Gran remontada! ¡El estilo de tres espadas supera el peligro!",
+      "description": "Por un chivatazo, detienen en la Capital de las Flores a los aliados de los Kozuki y Law quiere rescatar a su tripulación. En el puente, Gyukimaru estorba a Zoro, que aun así remonta y derrota a Kamazo."
     },
     "935": {
-      "name": "Zoro, Stunned! The Shocking Identity of the Mysterious Woman!"
+      "name": "¡Zoro, atónito! ¡La sorprendente identidad de la misteriosa mujer!",
+      "description": "Luffy sigue probando una técnica avanzada de Haki de armadura ante Alpacaman y Madilloman. Tras vencer a Kamazo, la mujer a la que salvó cura a Zoro y le revela que es Hiyori, hermana de Momonosuke."
     },
     "936": {
-      "name": "Get the Hang of It! The Land of Wano's Haki - Ryuo!"
+      "name": "¡Domínalo! ¡El Haki de Wano: el Ryuo!",
+      "description": "Hiyori le cuenta a Zoro su pasado y cómo Kawamatsu la cuidó tras morir sus padres. En el Sumo Inferno, Hyogoro derrota a Alpacaman con un Haki de armadura avanzado y se ofrece a enseñar a Luffy."
     },
     "937": {
-      "name": "Tonoyasu! Ebisu Town's Most Loved!"
+      "name": "¡Tonoyasu! ¡El más querido de Ebisu!",
+      "description": "Luffy sigue aprendiendo Ryuo en el Sumo Inferno y conoce a Caribou y Raizo. En Ebisu, Tonoyasu saluda a Kanjuro y Shinobu, que no lo recuerdan. Big Mom llega a Udon con Chopper y Momonosuke."
     },
     "938": {
-      "name": "Shaking the Nation! The Identity of Ushimitsu Kozo The Chivalrous Thief!"
+      "name": "¡Conmoción en el país! ¡La identidad de Ushimitsu Kozo, el ladrón justiciero!",
+      "description": "Tonoyasu se entrega como Ushimitsu Kozo y lo condenan a muerte. Holed'em ataca el monte Atama y le prende fuego. En Ringo, Brook avisa a Zoro, Hiyori y Toko de la ejecución en la Capital de las Flores."
     },
     "939": {
-      "name": "The Straw Hats Run! Save the Captive Tonoyasu!"
+      "name": "¡Los Sombrero de Paja corren! ¡Salvad al cautivo Tonoyasu!",
+      "description": "Atan a Tonoyasu a un poste y todo Wano lo ve: es Shimotsuki Yasuie, antiguo daimio de Hakumai. Ebisu y los Sombrero de Paja corren a la ejecución, y Yasuie confiesa que mintió sobre ser Ushimitsu Kozo."
     },
     "940": {
-      "name": "Zoro's Fury! The Truth About the Smile!"
+      "name": "¡La furia de Zoro! ¡La verdad sobre las SMILE!",
+      "description": "Yasuie dice que el mensaje de Kin'emon era una broma suya y siembra la duda en los guardias. Orochi lo mata a tiros. La gente de Ebisu ríe ante su muerte, y Hiyori explica a Zoro que es por las SMILE."
     },
     "941": {
-      "name": "Toko's Tears! Orochi's Pitiless Bullets!"
+      "name": "¡Las lágrimas de Toko! ¡Las balas despiadadas de Orochi!",
+      "description": "Ebisu llora a Yasuie y Shinobu cuenta más sobre las SMILE. Toko entra en el lugar de la ejecución para estar con su padre. Orochi intenta matarla, pero Zoro y Sanji aparecen y la salvan."
     },
     "942": {
-      "name": "The Straw Hats Step In! An Uproarious Deadly Battle at the Execution Ground!"
+      "name": "¡Los Sombrero de Paja irrumpen! ¡Batalla a muerte en el lugar de la ejecución!",
+      "description": "Zoro ataca a Orochi, protegido por Kyoshiro, y Sanji se enfrenta a X Drake. Franky recupera el cuerpo de Yasuie y llega el resto de la tripulación. En Udon aparecen dos presos: Kid y Kamazo, que es Killer."
     },
     "943": {
-      "name": "Luffy's Determination! Win Through the Sumo Inferno!"
+      "name": "¡La determinación de Luffy! ¡Supera el Sumo Inferno!",
+      "description": "Zoro lucha con Kyoshiro y Sanji con Drake, mientras Usopp pone a salvo a Toko y llegan los Oniwabanshu. Law va a la cárcel a por sus hombres y se topa con Hawkins. En Udon, Queen tortura a Kid y Killer."
     },
     "944": {
-      "name": "The Storm Has Come! A Raging Big Mom!"
+      "name": "¡Llega la tormenta! ¡Big Mom, desatada!",
+      "description": "Kin'emon confiesa a Ashura Doji que provocó el ataque al monte Atama y vuelve a pedirle ayuda. Chopper y los suyos llegan a la prisión de Udon, Big Mom irrumpe buscando oshiruko y choca con Queen."
     },
     "945": {
-      "name": "A Grudge Over Red-bean Soup! Luffy Gets into a Desperate Situation!"
+      "name": "¡Rencor por una sopa de judías rojas! ¡Luffy, en una situación desesperada!",
+      "description": "Big Mom tumba a Queen y, en el lío, Kid y Killer se libran de ahogarse. Luffy confiesa que se comió el oshiruko y ella lo ataca furiosa. Hyogoro le pide que pare el siguiente golpe de Big Mom."
     },
     "946": {
-      "name": "Stop the Emperor of the Sea! Queen's Secret Plan!"
+      "name": "¡Detened a la Emperadora! ¡El plan secreto de Queen!",
+      "description": "Big Mom lanza a Luffy y Hyogoro contra un muro, pero sobreviven y ella sigue persiguiendo a Luffy por la prisión. Queen despierta, idea un plan y la golpea en la cabeza desde el aire. Big Mom recupera la memoria."
     },
     "947": {
-      "name": "Brutal Ammunition! The Plague Rounds Aim at Luffy!"
+      "name": "¡Munición brutal! ¡Las balas de la plaga apuntan a Luffy!",
+      "description": "Big Mom se desmaya y Queen se la lleva a Onigashima. Luffy sigue entrenando el Haki de armadura. Babanuki manda a los presos contra él y Daifugo dispara balas con un virus. Un preso misterioso grita."
     },
     "948": {
-      "name": "Start Fighting Back! Luffy and the Akazaya Samurai!"
+      "name": "¡Empieza el contraataque! ¡Luffy y los samuráis Akazaya!",
+      "description": "Raizo consigue las llaves de la celda de Kawamatsu y su espada, y Kawamatsu se libera. Él, Raizo y Kikunojo se reúnen y luchan junto a Luffy y Hyogoro, mientras los Piratas Bestia siguen infectando presos."
     },
     "949": {
-      "name": "We're Here to Win! Luffy's Desperate Scream!"
+      "name": "¡Hemos venido a ganar! ¡El grito desesperado de Luffy!",
+      "description": "Luffy se infecta a propósito con el virus para ganarse la confianza de los presos. Convencidos, los presos se rebelan contra los guardias y toman la prisión de Udon."
     },
     "950": {
-      "name": "Warriors' Dream! Luffy's Conquer of Udon!"
+      "name": "¡El sueño de los guerreros! ¡Luffy conquista Udon!",
+      "description": "Kid y Killer rechazan unirse a la alianza de Luffy y se van. Ashura Doji enseña las tumbas de los caídos en Onigashima y se une a la rebelión. Momonosuke se presenta ante los presos, que también se suman."
     },
     "951": {
-      "name": "Orochi's Hunting Party! The Ninja Group vs. Zoro!"
+      "name": "¡Los perseguidores de Orochi! ¡El escuadrón ninja vs. Zoro!",
+      "description": "Zoro y Hiyori se topan con Fujin y varios ninjas de Orochi, y Zoro los derrota. Law se entrega en la Capital de las Flores a cambio de liberar a sus hombres. En Udon, Chopper cura a Luffy del virus."
     },
     "952": {
-      "name": "Tension Rises in Onigashima! Two Emperors of the Sea Meet?!"
+      "name": "¡Tensión en Onigashima! ¿Se encuentran dos Emperadores?",
+      "description": "La alianza sigue preparando el asalto para el Festival del Fuego. Zoro vuelve con Hiyori al puente Oihagi y reta a Gyukimaru para recuperar Shusui, pero Kawamatsu los interrumpe. En Onigashima, Big Mom y Kaido chocan."
     },
     "953": {
-      "name": "Hiyori's Confession! A Reunion at Bandit's Bridge!"
+      "name": "¡La confesión de Hiyori! ¡Reencuentro en el puente de los bandidos!",
+      "description": "Kaido y Big Mom siguen luchando en Onigashima. En Udon, Hyogoro se reencuentra con otros jefes yakuza, que se suman a la rebelión. En el puente Oihagi, Hiyori y Kawamatsu se reencuentran y los atacan unos bandidos."
     },
     "954": {
-      "name": "Its Name is Enma! Oden's Great Swords!"
+      "name": "¡Su nombre es Enma! ¡Las grandes espadas de Oden!",
+      "description": "Kawamatsu cuenta su historia con Gyukimaru, que en realidad era Onimaru, un zorro. Hiyori ofrece a Zoro la espada Enma, que fue de su padre, a cambio de devolver Shusui."
     },
     "955": {
-      "name": "A New Alliance?! Kaido's Army Gathers!"
+      "name": "¿Una nueva alianza? ¡Se reúne el ejército de Kaido!",
+      "description": "Zoro acepta devolver Shusui a cambio de Enma. Law vence a Hawkins y escapa de la cárcel con ayuda de alguien desconocido. Apoo vuelve a Wano con los Numbers, y Kaido y Big Mom se alían para conquistar el mundo."
     },
     "956": {
-      "name": "Ticking Down to the Great Battle! The Straw Hats Go into Combat Mode!"
+      "name": "¡Se acerca la gran batalla! ¡Los Sombrero de Paja, en modo combate!",
+      "description": "Hiyori se despide de Zoro y Kawamatsu, que cuentan a Momonosuke que sigue viva. Zoro prueba la fuerza de Enma y Luffy entrena el Haki. La víspera del Festival del Fuego, Momonosuke y los suyos van al punto de reunión."
     },
     "957": {
-      "name": "Big News! An Incident That Will Affect the Seven Warlords!"
+      "name": "¡Noticia bomba! ¡Un suceso que afectará a los Siete Señores de la Guerra!",
+      "description": "Tras el Reverie, una noticia sobre Sabo da la vuelta al mundo y angustia a quienes lo conocen. X Drake informa a Koby de la alianza de Kaido y Big Mom. Se abolen los Siete Señores de la Guerra y la Marina los persigue."
     }
   },
   "events": {

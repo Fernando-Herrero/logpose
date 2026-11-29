@@ -1,22 +1,28 @@
 {
   "episodes": {
     "517": {
-      "name": "The Beginning of The New Chapter! The Straw Hats Reunited!"
+      "name": "The Beginning of The New Chapter! The Straw Hats Reunited!",
+      "description": "Two years later, the Straw Hats return to Sabaody. Nami and Usopp run into a crew posing as them, and Luffy accidentally bumps into his own impostor."
     },
     "518": {
-      "name": "An Explosive Situation! Luffy vs. Fake Luffy!"
+      "name": "An Explosive Situation! Luffy vs. Fake Luffy!",
+      "description": "Luffy knocks out the fake Luffy with Haki without breaking a sweat. Chopper mistakes the impostors for his friends until he sees how different they are, and Sanji learns where the others have been."
     },
     "519": {
-      "name": "The Navy Has Set Out! The Straw Hats in Danger!"
+      "name": "The Navy Has Set Out! The Straw Hats in Danger!",
+      "description": "Robin reaches the Thousand Sunny and finds Franky. Chopper flees the cruelty of the fake Straw Hats and meets up with Nami and Usopp, while Caribou joins the impostors."
     },
     "520": {
-      "name": "Big Guns Assembled! The Danger of the Fake Straw Hats!"
+      "name": "Big Guns Assembled! The Danger of the Fake Straw Hats!",
+      "description": "Brook finishes his concert and escapes the Marines who come to arrest him. Usopp, Chopper, Robin and Nami reunite on the ship with Franky."
     },
     "521": {
-      "name": "The Battle is on! Show Them What You Got From Training!"
+      "name": "The Battle is on! Show Them What You Got From Training!",
+      "description": "The Marines raid the fake Luffy's gathering and the real one is revealed. Luffy takes down a Pacifista on his own, Zoro and Sanji another, and as he leaves Luffy thanks Rayleigh."
     },
     "522": {
-      "name": "Everyone Together! Luffy, Setting Out for the New World!"
+      "name": "Everyone Together! Luffy, Setting Out for the New World!",
+      "description": "Luffy, Zoro and Sanji reach the Thousand Sunny and the crew is whole again. The Marines show up, but the Kuja Pirates hold them off and the Straw Hats set sail for Fish-Man Island."
     }
   },
   "events": {

@@ -1,160 +1,212 @@
 {
   "episodes": {
     "523": {
-      "name": "A Surprising Fact! The Man Who Guarded the Sunny!"
+      "name": "¡Un hecho sorprendente! ¡El hombre que protegió el Sunny!",
+      "description": "Bajo el mar, Franky cuenta que Bartholomew Kuma protegió el Thousand Sunny durante los dos años. Rayleigh recuerda cómo conoció a Roger, y los Piratas Caribou atacan el barco."
     },
     "524": {
-      "name": "Deadly Combat under the Sea! The Demon of the Ocean Strikes!"
+      "name": "¡Combate a muerte bajo el mar! ¡Ataca el demonio del océano!",
+      "description": "Momoo reconoce a los Sombrero de Paja de Arlong Park y se lleva a la tripulación de Caribou, que queda capturado. Un kraken destroza el barco de Caribou y se lanza contra el Sunny."
     },
     "525": {
-      "name": "Lost in the Deep Sea! The Straw Hats Get Separated!"
+      "name": "¡Perdidos en las profundidades! ¡Los Sombrero de Paja se separan!",
+      "description": "Luffy, Zoro y Sanji se enfrentan al kraken y enseñan lo que han entrenado: el Blue Walk y el Diable Jambe de Sanji, una técnica nueva de Zoro y el Elephant Gun con Haki de Luffy."
     },
     "526": {
-      "name": "Undersea Volcanic Eruption! Drifting to the Fish-man Island!"
+      "name": "¡Erupción de un volcán submarino! ¡A la deriva hacia la isla Gyojin!",
+      "description": "Aparece el Flying Dutchman de Vander Decken. Un volcán submarino entra en erupción, Usopp frena las rocas con su Sargasso y, al fondo del abismo, los espera la isla Gyojin."
     },
     "527": {
-      "name": "Landing at the Fish-Man Island! Beautiful Mermaids!"
+      "name": "¡Desembarco en la isla Gyojin! ¡Hermosas sirenas!",
+      "description": "Hammond y los Nuevos Piratas Hombre-Pez les cortan el paso. Franky escapa con un Coup de Burst, pero la tripulación se dispersa; Luffy despierta junto a Camie, Usopp, Sanji y Chopper."
     },
     "528": {
-      "name": "Excitement Blow-out! Sanji's Life Under Threat!"
+      "name": "¡Estallido de emoción! ¡La vida de Sanji, en peligro!",
+      "description": "Al ver a las sirenas, Sanji sufre una hemorragia nasal casi mortal y salen a buscarle un donante de sangre. Los hermanos Neptune llegan con un mensaje de Jinbe para los Sombrero de Paja."
     },
     "529": {
-      "name": "The Fish-Man Island Will Be Annihilated?! Sharley's Prophecy!"
+      "name": "¿¡La isla Gyojin será destruida!? ¡La profecía de Shyarly!",
+      "description": "Sanji se recupera en el Mermaid Café y Luffy, Usopp y Camie se encuentran con Pappag y Brook. Unas sirenas desaparecen al abrir un barril, y Madam Shyarly predice que Luffy destruirá la isla."
     },
     "530": {
-      "name": "The King of the Fish-Man Island! Neptune, the God of the Sea!"
+      "name": "¡El rey de la isla Gyojin! ¡Neptune, el dios del mar!",
+      "description": "Hody Jones destroza el barco de los piratas de Gyro, aún esposado, para mostrar su poder. El rey Neptune y Megalo aparecen para invitar a los Sombrero de Paja al palacio Ryugu."
     },
     "531": {
-      "name": "Ryugu Palace! Taken by the Shark that They Saved!"
+      "name": "¡El palacio Ryugu! ¡A lomos del tiburón que salvaron!",
+      "description": "Caribou sale del barril y secuestra a unas sirenas con su fruta Numa Numa, y culpan a los Sombrero de Paja. Ya en el palacio Ryugu, Luffy va a buscar comida y se encuentra con la princesa Shirahoshi."
     },
     "532": {
-      "name": "A Coward and a Crybaby! The Princess in the Hard Shell Tower!"
+      "name": "¡Cobarde y llorona! ¡La princesa de la Torre de Caparazón Duro!",
+      "description": "Vander Decken lanza un hacha a Shirahoshi y Luffy la detiene. La princesa lleva diez años encerrada en la torre y quiere ver mundo, mientras Decken y Hody se alían para destruir la isla."
     },
     "533": {
-      "name": "It's an Emergency! The Ryugu Palace is Occupied!"
+      "name": "¡Emergencia! ¡El palacio Ryugu, ocupado!",
+      "description": "Acorralados, los Sombrero de Paja toman como rehenes al rey Neptune y a sus hombres. Al otro lado del palacio, Luffy y Shirahoshi planean ir al Bosque Marino."
     },
     "534": {
-      "name": "The Ryugu Palace in Shock! The Kidnapping of Shirahoshi!"
+      "name": "¡Conmoción en el palacio Ryugu! ¡El secuestro de Shirahoshi!",
+      "description": "Luffy se lleva a la princesa sin querer y todos creen que la ha secuestrado. Un viejo amigo avisa a Chopper y Sanji del peligro, y los Nuevos Piratas Hombre-Pez preparan el asalto al palacio."
     },
     "535": {
-      "name": "Hordy's Onslaught! The Retaliatory Plan Set Into Motion!"
+      "name": "¡Llega Hody! ¡En marcha el plan de venganza!",
+      "description": "Robin se libra de los Ammo Knights, y Franky encuentra el Sunny con ayuda de Den y ve a Jinbe. Hody y Decken entran en el palacio Ryugu, pero Shirahoshi ya no está y Decken sale tras ella."
     },
     "536": {
-      "name": "The Battle in the Ryugu Palace! Zoro vs. Hordy!"
+      "name": "¡La batalla del palacio Ryugu! ¡Zoro vs. Hody!",
+      "description": "Robin se adentra en el bosque en busca de secretos antiguos, Zoro se enfrenta a Hody Jones bajo el agua y una multitud de hombres-pez acusa a Luffy de secuestrar a la princesa."
     },
     "537": {
-      "name": "Keep Shirahoshi Safe! Decken Close Behind!"
+      "name": "¡Protege a Shirahoshi! ¡Decken, pisándoles los talones!",
+      "description": "Sanji ve a Shirahoshi y se queda de piedra. Decken exige a la princesa que se case con él; Luffy, aún atado, lo estrella contra el suelo y luego tumba a Wadatsumi sin esfuerzo."
     },
     "538": {
-      "name": "The Straw Hats Defeated?! Hordy Gains Control of the Ryugu Palace!"
+      "name": "¿¡Derrotados los Sombrero de Paja!? ¡Hody toma el palacio Ryugu!",
+      "description": "Hody se recupera con un esteroide energético y se hace con el palacio. En el Bosque Marino, Luffy se reencuentra con Jinbe, que se disculpa por haber dejado que Arlong arrasara el East Blue."
     },
     "539": {
-      "name": "The Haunting Ties! Nami and the Fish-Man Pirates!"
+      "name": "¡Un vínculo que vuelve! ¡Nami y los Piratas Hombre-Pez!",
+      "description": "Los Nuevos Piratas Hombre-Pez obligan a pisar una foto para decidir quién es enemigo. Nami recuerda su pasado con Arlong, y Jinbe empieza a contar la historia de la reina Otohime y Fisher Tiger."
     },
     "540": {
-      "name": "A Hero Who Freed the Slaves! An Adventurer Tiger!"
+      "name": "¡El héroe que liberó a los esclavos! ¡Tiger, el aventurero!",
+      "description": "Otohime planta cara a un ladrón que robaba para alimentar a sus diez hijos. Ella y Fisher Tiger intentan cambiar la isla Gyojin, y Jinbe deja el ejército para unirse a los Piratas del Sol."
     },
     "541": {
-      "name": "Kizaru Appears! A Trap to Catch Tiger!"
+      "name": "¡Aparece Kizaru! ¡Una trampa para atrapar a Tiger!",
+      "description": "Tiger asalta Mary Geoise y los Piratas del Sol vapulean a la Marina; Kizaru pone precio a Tiger y a Jinbe. Tiger acepta llevar a casa a Koala, una niña esclava, y le cambia la marca por un sol."
     },
     "542": {
-      "name": "A Team Is Formed! Save Chopper!"
+      "name": "¡Se forma un equipo! ¡Salvad a Chopper!",
+      "description": "Especial con Toriko: Chopper cae enfermo de fiebre de las profundidades y los Sombrero de Paja, con Toriko y Komatsu, recorren la Mush Room en busca de los ingredientes de la cura."
     },
     "543": {
-      "name": "The Death of the Hero! A Shocking Truth of Tiger!"
+      "name": "¡La muerte del héroe! ¡La impactante verdad de Tiger!",
+      "description": "Koala vuelve con su madre, pero el pueblo avisa a la Marina y Tiger cae herido de muerte. Se niega a recibir sangre humana y muere tras contar su pasado como esclavo."
     },
     "544": {
-      "name": "The Sun Pirates Split! Jimbei vs Arlong!"
+      "name": "¡Los Piratas del Sol se dividen! ¡Jinbe vs. Arlong!",
+      "description": "Arlong intenta vengarse del pueblo de Koala y Kizaru lo detiene. Jinbe entra en los Siete Señores de la Guerra para sacarlo, pero Arlong deja la tripulación para ir a sembrar el caos en el East Blue."
     },
     "545": {
-      "name": "Shaking Fish-Man Island! A Celestial Dragon Drifts In!"
+      "name": "¡La isla Gyojin se tambalea! ¡Llega a la deriva un Dragón Celestial!",
+      "description": "Un Dragón Celestial llega náufrago a la isla. Los antiguos esclavos le disparan, pero Otohime lo protege con su cuerpo y luego lo acompaña a la superficie para demostrar que el viaje es seguro."
     },
     "546": {
-      "name": "A Sudden Tragedy! A Gunshot Shuts Down the Future!"
+      "name": "¡Una tragedia repentina! ¡Un disparo que cierra el futuro!",
+      "description": "Otohime vuelve con una carta de los Dragones Celestiales y por fin la gente firma su petición. Alguien quema las firmas y, en la confusión, la disparan; antes de morir pide que nadie odie al culpable."
     },
     "547": {
-      "name": "Back to the Present! Hordy Makes a Move!"
+      "name": "¡De vuelta al presente! ¡Hody entra en acción!",
+      "description": "Hody mostró en su día a un humano muerto como el asesino de Otohime. Ya en el presente, Nami perdona a Jinbe y Hody anuncia por un Den Den Mushi que los Nuevos Piratas Hombre-Pez toman la isla."
     },
     "548": {
-      "name": "The Kingdom in Shock! An Order to Execute Neptune Issued!"
+      "name": "¡Conmoción en el reino! ¡Ordenan ejecutar a Neptune!",
+      "description": "Hody anuncia que su reinado empezará con la ejecución del rey Neptune y que matará a los Sombrero de Paja. Jinbe no deja ir ni a Shirahoshi ni a Luffy, y él y Luffy acaban en duelo."
     },
     "549": {
-      "name": "A Rift Opens Up! Luffy vs. Jimbei!"
+      "name": "¡Se abre una grieta! ¡Luffy vs. Jinbe!",
+      "description": "Sanji y Robin interrumpen el duelo. Jinbe explica que, si un humano vence a Hody, la isla verá a los humanos como violentos; Hody lleva al rey a la plaza Gyoncorde y los Sombrero de Paja presos traman su fuga."
     },
     "550": {
-      "name": "Something Has Happened to Hordy! The True Power of the Evil Drug!"
+      "name": "¡Algo le pasa a Hody! ¡El verdadero poder de la droga maldita!",
+      "description": "De camino a la plaza Gyoncorde, los Nuevos Piratas Hombre-Pez lo destrozan todo. Hody abusa de los esteroides energéticos por el dolor del corte de Zoro y se transforma, y Neptune explica sus efectos."
     },
     "551": {
-      "name": "The Battle is on! At Conchcorde Plaza!"
+      "name": "¡Empieza la batalla! ¡En la plaza Gyoncorde!",
+      "description": "El ejército de Neptune no ataca por miedo a dañar al rey. Los tres príncipes llegan a la plaza y Fukaboshi pide al pueblo que mire al futuro, pero Hody y sus oficiales los derrotan."
     },
     "552": {
-      "name": "Surprising Confession! The Truth Behind the Assassination of Otohime!"
+      "name": "¡Una confesión sorprendente! ¡La verdad del asesinato de Otohime!",
+      "description": "Un globo con forma de Neptune engaña a Shirahoshi, y ella y Jinbe acaban presos. Hody confiesa que él mató a Otohime, y Decken levanta el Noah para lanzarlo contra la isla."
     },
     "553": {
-      "name": "Shirahoshi's Tears! Luffy Finally Shows Up!"
+      "name": "¡Las lágrimas de Shirahoshi! ¡Por fin aparece Luffy!",
+      "description": "Shirahoshi sabía desde siempre quién mató a su madre y lo calló por su promesa. Cuando Hody va a ejecutar al rey, la gente pide a gritos a Luffy, que sale de la boca de Megalo y lo manda a volar."
     },
     "554": {
-      "name": "A Big Clash! The Straw Hats vs. A Hundred Thousand Enemies!"
+      "name": "¡Gran choque! ¡Los Sombrero de Paja vs. cien mil enemigos!",
+      "description": "Jinbe explica el plan con el que los Sombrero de Paja se libraron. Hody dice que será el Rey de los Piratas, y Luffy, furioso, tumba con Haki a la mitad de sus cien mil hombres."
     },
     "555": {
-      "name": "Deadly Attacks One After Another! Zoro and Sanji Join the Battle!"
+      "name": "¡Ataques letales uno tras otro! ¡Zoro y Sanji entran en la batalla!",
+      "description": "Los Sombrero de Paja pasan al ataque con Luffy, Zoro y Sanji en cabeza. Zoro estrena nuevas técnicas de espada y Sanji, unas patadas mucho más potentes."
     },
     "556": {
-      "name": "Unveiled! The Secret Weapons of the Sunny!"
+      "name": "¡Al descubierto! ¡Las armas secretas del Sunny!",
+      "description": "Zoro y Sanji compiten por quién derrota a más hombres-pez. Franky saca el Kurosai FR-U IV, y Usopp, Chopper y Nami el Brachio Tank V; Luffy vuelve a domar al kraken para que proteja a Shirahoshi."
     },
     "557": {
-      "name": "Iron Pirate! Here Comes General Franky!"
+      "name": "¡Pirata de hierro! ¡Aquí llega el General Franky!",
+      "description": "Franky une los dos vehículos a su cuerpo y se convierte en el General Franky. Hody amenaza al hermano del kraken para controlarlo, Luffy promete salvarlo y llega hasta Hody, y el Noah aparece sobre la isla."
     },
     "558": {
-      "name": "The Noah Closing in! The Fish-Man Island Facing Destruction!"
+      "name": "¡Se acerca el Noah! ¡La isla Gyojin, a punto de ser destruida!",
+      "description": "Neptune pide que el Noah no sufra ningún daño. Luffy domina a Hody con Haki, Decken revela que quiere hundir la isla por el rechazo de Shirahoshi, y ella sale a nado para alejar el barco."
     },
     "559": {
-      "name": "Hurry up, Luffy! Shirahoshi's Life in Jeopardy!"
+      "name": "¡Date prisa, Luffy! ¡La vida de Shirahoshi, en peligro!",
+      "description": "Shirahoshi sale al mar abierto para llevarse el Noah. Bajo el agua, Hody le revienta la burbuja a Luffy y Fukaboshi lo salva, y Hody llega primero a la cubierta y apuñala a Decken."
     },
     "560": {
-      "name": "The Fierce Fight Begins! Luffy vs. Hordy!"
+      "name": "¡Empieza la feroz batalla! ¡Luffy vs. Hody!",
+      "description": "Hody derrota a Decken y va a por Shirahoshi, pero Luffy se lo impide. En la plaza, Wadatsumi pelea para los Nuevos Piratas Hombre-Pez y Zoro detiene a Hyozo cuando va a por Robin."
     },
     "561": {
-      "name": "A Massive Confused Fight! The Straw Hats vs. The New Fish-Man Pirates!"
+      "name": "¡Una gran batalla campal! ¡Los Sombrero de Paja vs. los Nuevos Piratas Hombre-Pez!",
+      "description": "Luffy y los tres príncipes protegen a Shirahoshi de Hody, mientras el resto se enfrenta a los oficiales. Decken pierde el sentido y el Noah empieza a caer sobre la isla Gyojin."
     },
     "562": {
-      "name": "Luffy Loses the Fight?! Hordy's Long-Awaited Revenge!"
+      "name": "¿¡Luffy pierde!? ¡La ansiada venganza de Hody!",
+      "description": "Hody revienta la burbuja del barco para dejar a Luffy indefenso, y Fukaboshi cae herido tras preguntarle qué le hicieron los humanos. Luffy lo manda a volar con un Jet Pistol y Hody se atiborra de esteroides."
     },
     "563": {
-      "name": "A Shocking Fact! The True Identity of Hordy!"
+      "name": "¡Un hecho impactante! ¡La verdadera identidad de Hody!",
+      "description": "El ejército de Neptune se une a los Sombrero de Paja y Robin libera a los esclavos de Hammond. Fukaboshi revela que el odio de Hody está vacío: los humanos nunca le hicieron nada."
     },
     "564": {
-      "name": "Back to Zero! Earnest Wishes for Luffy!"
+      "name": "¡Vuelta a cero! ¡Los sinceros deseos para Luffy!",
+      "description": "Se ve cómo los oficiales crecieron aprendiendo a odiar a los humanos y cómo celebraron la muerte de Otohime. Fukaboshi pide a Luffy que deje la historia a cero, y Chopper estrena su Heavy Point."
     },
     "565": {
-      "name": "Luffy's All-Out Attack! Red Hawk Blasts!"
+      "name": "¡El ataque con todo de Luffy! ¡Estalla el Red Hawk!",
+      "description": "Brook y Usopp muestran sus nuevos poderes y trampas. Luffy estrena el Red Hawk y manda a Hody contra el Noah, pero él se traga más esteroides y vuelve a levantarse."
     },
     "566": {
-      "name": "Coming to an End! The Final Decisive Battle Against Hordy!"
+      "name": "¡Llega el final! ¡La batalla decisiva contra Hody!",
+      "description": "Luffy derrota por fin a Hody con el Elephant Gun, y cada Sombrero de Paja acaba con su oficial. Luego Luffy lanza un Elephant Gatling para destruir el Noah."
     },
     "567": {
-      "name": "Stop, Noah! Desperate Elephant Gatling!"
+      "name": "¡Detente, Noah! ¡El desesperado Elephant Gatling!",
+      "description": "La gente recuerda que Barbablanca también salvó la isla. Shirahoshi pide a Luffy que pare: los reyes marinos han detenido el Noah. Luffy se desmaya y la isla lo celebra."
     },
     "568": {
-      "name": "To the Future! The Path to the Sun!"
+      "name": "¡Hacia el futuro! ¡El camino hacia el sol!",
+      "description": "Shirahoshi descubre un secreto por los reyes marinos. Luffy necesita sangre, pero en la isla está prohibido dársela a un humano; Jinbe la dona, y Luffy le pide que se una a la tripulación."
     },
     "569": {
-      "name": "The Secret Revealed! The Truth about the Ancient Weapon!"
+      "name": "¡El secreto, revelado! ¡La verdad del arma ancestral!",
+      "description": "Jinbe dice que se unirá más adelante. En el banquete del palacio Ryugu, Robin habla con Neptune del Noah y Joy Boy y deduce que Shirahoshi es Poseidón, una de las armas ancestrales."
     },
     "570": {
-      "name": "The Straw Hats Stunned! The New Fleet Admiral of the Navy!"
+      "name": "¡Los Sombrero de Paja, asombrados! ¡El nuevo almirante de flota de la Marina!",
+      "description": "Jinbe cuenta que Akainu venció a Aokiji y es almirante de flota, y que Barbanegra es ahora uno de los Cuatro Emperadores. Luffy frena a Caribou cuando intenta llevarse a Shirahoshi."
     },
     "571": {
-      "name": "She Loves Sweets! Big Mom of the Four Emperors!"
+      "name": "¡Le encantan los dulces! ¡Big Mom, de los Cuatro Emperadores!",
+      "description": "Pekoms y Tamago vienen a por los dulces de Big Mom, pero no quedan. Luffy le dice por Den Den Mushi que se los comió él, y ella jura ir a por él al Nuevo Mundo."
     },
     "572": {
-      "name": "Many Problems Lie Ahead! A Trap Awaiting in the New World!"
+      "name": "¡Muchos problemas por delante! ¡Una trampa espera en el Nuevo Mundo!",
+      "description": "El Tamatebako, lleno de bombas, acaba en manos de Pekoms y Tamago. Jinbe rompe la alianza con Big Mom, Pekoms tumba a Caribou con Haki y Smoker espera con el G-5 a la salida."
     },
     "573": {
-      "name": "Finally Time to Go! Goodbye, Fish-Man Island!"
+      "name": "¡Por fin zarpan! ¡Adiós, isla Gyojin!",
+      "description": "Nami recibe un Log Pose del Nuevo Mundo con tres agujas. Los Sombrero de Paja se despiden y prometen a Shirahoshi volver, y Luffy recuerda lo que le dijeron Shanks, Rayleigh, Jinbe y Ace."
     },
     "574": {
-      "name": "To the New World! Heading for the Ultimate Sea!"
+      "name": "¡Hacia el Nuevo Mundo! ¡Rumbo al mar más fuerte!",
+      "description": "Pescando un pez de las profundidades, el Sunny acaba en una corriente blanca. Una manada de ballenas isla los saca a la superficie del Nuevo Mundo, donde los esperan buques de la Marina."
     }
   },
   "events": {

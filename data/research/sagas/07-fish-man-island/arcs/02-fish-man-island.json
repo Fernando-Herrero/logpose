@@ -383,8 +383,14 @@
     {
       "number": 523,
       "title": {
+        "es": "¡Un hecho sorprendente! ¡El hombre que protegió el Sunny!",
         "en": "A Surprising Fact! The Man Who Guarded the Sunny!",
         "ja": "驚愕の真実 サニー号を守った男"
+      },
+      "summary": {
+        "es": "Bajo el mar, Franky cuenta que Bartholomew Kuma protegió el Thousand Sunny durante los dos años. Rayleigh recuerda cómo conoció a Roger, y los Piratas Caribou atacan el barco.",
+        "en": "Under the sea, Franky reveals that Bartholomew Kuma protected the Thousand Sunny for the two years. Rayleigh recalls meeting Roger, and the Caribou Pirates attack the ship.",
+        "ja": "フランキーはくまが2年間サニー号を守っていたと明かす。レイリーはロジャーとの出会いを思い出す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -413,8 +419,14 @@
     {
       "number": 524,
       "title": {
+        "es": "¡Combate a muerte bajo el mar! ¡Ataca el demonio del océano!",
         "en": "Deadly Combat under the Sea! The Demon of the Ocean Strikes!",
         "ja": "海中の死闘　現れた大海原の悪魔"
+      },
+      "summary": {
+        "es": "Momoo reconoce a los Sombrero de Paja de Arlong Park y se lleva a la tripulación de Caribou, que queda capturado. Un kraken destroza el barco de Caribou y se lanza contra el Sunny.",
+        "en": "Momoo recognizes the Straw Hats from Arlong Park and drags Caribou's crew away, leaving him captured. A kraken wrecks Caribou's ship and goes after the Sunny.",
+        "ja": "モームは一味に怯えてカリブーの部下を連れ去る。巨大なクラーケンが現れ、サニー号を襲う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -440,8 +452,14 @@
     {
       "number": 525,
       "title": {
+        "es": "¡Perdidos en las profundidades! ¡Los Sombrero de Paja se separan!",
         "en": "Lost in the Deep Sea! The Straw Hats Get Separated!",
         "ja": "深海で遭難 逸れた麦わらの一味"
+      },
+      "summary": {
+        "es": "Luffy, Zoro y Sanji se enfrentan al kraken y enseñan lo que han entrenado: el Blue Walk y el Diable Jambe de Sanji, una técnica nueva de Zoro y el Elephant Gun con Haki de Luffy.",
+        "en": "Luffy, Zoro and Sanji face the kraken and show off their training: Sanji's Blue Walk and Diable Jambe, a new technique from Zoro and Luffy's Haki-infused Elephant Gun.",
+        "ja": "ルフィ、ゾロ、サンジがクラーケンに挑み、修行の成果を見せる。ルフィは覇気の象銃で仕留める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -469,8 +487,14 @@
     {
       "number": 526,
       "title": {
+        "es": "¡Erupción de un volcán submarino! ¡A la deriva hacia la isla Gyojin!",
         "en": "Undersea Volcanic Eruption! Drifting to the Fish-man Island!",
         "ja": "海底火山噴火！流されて魚人島"
+      },
+      "summary": {
+        "es": "Aparece el Flying Dutchman de Vander Decken. Un volcán submarino entra en erupción, Usopp frena las rocas con su Sargasso y, al fondo del abismo, los espera la isla Gyojin.",
+        "en": "Vander Decken's Flying Dutchman appears. An undersea volcano erupts, Usopp holds back the rocks with his Sargasso, and Fish-Man Island awaits at the bottom of the trench.",
+        "ja": "デッケンのフライング・ダッチマン号が出現。海底火山が噴火し、深海の底に魚人島が見えてくる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -498,8 +522,14 @@
     {
       "number": 527,
       "title": {
+        "es": "¡Desembarco en la isla Gyojin! ¡Hermosas sirenas!",
         "en": "Landing at the Fish-Man Island! Beautiful Mermaids!",
         "ja": "魚人島上陸 うるわしき人魚たち"
+      },
+      "summary": {
+        "es": "Hammond y los Nuevos Piratas Hombre-Pez les cortan el paso. Franky escapa con un Coup de Burst, pero la tripulación se dispersa; Luffy despierta junto a Camie, Usopp, Sanji y Chopper.",
+        "en": "Hammond and the New Fish-Man Pirates block their way. Franky escapes with a Coup de Burst, but the crew is scattered; Luffy wakes up with Camie, Usopp, Sanji and Chopper.",
+        "ja": "新魚人海賊団のハモンドが立ちはだかる。クー・ド・バーストで脱出するが、一味は散り散りになる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -527,8 +557,14 @@
     {
       "number": 528,
       "title": {
+        "es": "¡Estallido de emoción! ¡La vida de Sanji, en peligro!",
         "en": "Excitement Blow-out! Sanji's Life Under Threat!",
         "ja": "興奮爆発！サンジ生命の危機！"
+      },
+      "summary": {
+        "es": "Al ver a las sirenas, Sanji sufre una hemorragia nasal casi mortal y salen a buscarle un donante de sangre. Los hermanos Neptune llegan con un mensaje de Jinbe para los Sombrero de Paja.",
+        "en": "Seeing the mermaids, Sanji suffers a near-fatal nosebleed and they rush off to find a blood donor. The Neptune brothers arrive with a message from Jinbe for the Straw Hats.",
+        "ja": "人魚を見たサンジが鼻血で危険な状態に。ネプチューン三兄弟がジンベエの伝言を持って現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -560,8 +596,14 @@
     {
       "number": 529,
       "title": {
+        "es": "¿¡La isla Gyojin será destruida!? ¡La profecía de Shyarly!",
         "en": "The Fish-Man Island Will Be Annihilated?! Sharley's Prophecy!",
         "ja": "魚人島滅亡！？シャーリーの予言"
+      },
+      "summary": {
+        "es": "Sanji se recupera en el Mermaid Café y Luffy, Usopp y Camie se encuentran con Pappag y Brook. Unas sirenas desaparecen al abrir un barril, y Madam Shyarly predice que Luffy destruirá la isla.",
+        "en": "Sanji recovers at the Mermaid Cafe while Luffy, Usopp and Camie meet Pappag and Brook. Some mermaids vanish after opening a barrel, and Madam Shyarly predicts Luffy will destroy the island.",
+        "ja": "サンジは人魚カフェで回復。樽を開けた人魚が消え、シャーリーはルフィが魚人島を滅ぼすと予言する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -592,8 +634,14 @@
     {
       "number": 530,
       "title": {
+        "es": "¡El rey de la isla Gyojin! ¡Neptune, el dios del mar!",
         "en": "The King of the Fish-Man Island! Neptune, the God of the Sea!",
         "ja": "魚人島の王 海神ネプチューン！"
+      },
+      "summary": {
+        "es": "Hody Jones destroza el barco de los piratas de Gyro, aún esposado, para mostrar su poder. El rey Neptune y Megalo aparecen para invitar a los Sombrero de Paja al palacio Ryugu.",
+        "en": "Hody Jones wrecks Gyro's pirate ship while still in handcuffs to show his power. King Neptune and Megalo appear to invite the Straw Hats to Ryugu Palace.",
+        "ja": "ホーディは手錠のままジャイロの船を壊滅させる。ネプチューン王が一味を竜宮城に招く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -625,8 +673,14 @@
     {
       "number": 531,
       "title": {
+        "es": "¡El palacio Ryugu! ¡A lomos del tiburón que salvaron!",
         "en": "Ryugu Palace! Taken by the Shark that They Saved!",
         "ja": "竜宮城！助けた鮫に連れられて"
+      },
+      "summary": {
+        "es": "Caribou sale del barril y secuestra a unas sirenas con su fruta Numa Numa, y culpan a los Sombrero de Paja. Ya en el palacio Ryugu, Luffy va a buscar comida y se encuentra con la princesa Shirahoshi.",
+        "en": "Caribou escapes the barrel and kidnaps some mermaids with his Swamp-Swamp Fruit, and the Straw Hats get the blame. At Ryugu Palace, Luffy wanders off for food and meets Princess Shirahoshi.",
+        "ja": "カリブーが人魚をさらい、一味のせいにされる。竜宮城でルフィは巨大な人魚姫しらほしと出会う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -659,8 +713,14 @@
     {
       "number": 532,
       "title": {
+        "es": "¡Cobarde y llorona! ¡La princesa de la Torre de Caparazón Duro!",
         "en": "A Coward and a Crybaby! The Princess in the Hard Shell Tower!",
         "ja": "弱虫で泣き虫！硬殻塔の人魚姫"
+      },
+      "summary": {
+        "es": "Vander Decken lanza un hacha a Shirahoshi y Luffy la detiene. La princesa lleva diez años encerrada en la torre y quiere ver mundo, mientras Decken y Hody se alían para destruir la isla.",
+        "en": "Vander Decken throws an axe at Shirahoshi and Luffy stops it. The princess has been locked in the tower for ten years and wants to see the world, while Decken and Hody team up to destroy the island.",
+        "ja": "デッケンの斧をルフィが止める。10年塔にこもるしらほしは外を見たいと言い、デッケンとホーディは手を組む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -695,8 +755,14 @@
     {
       "number": 533,
       "title": {
+        "es": "¡Emergencia! ¡El palacio Ryugu, ocupado!",
         "en": "It's an Emergency! The Ryugu Palace is Occupied!",
         "ja": "緊急事態発生 占拠された竜宮城"
+      },
+      "summary": {
+        "es": "Acorralados, los Sombrero de Paja toman como rehenes al rey Neptune y a sus hombres. Al otro lado del palacio, Luffy y Shirahoshi planean ir al Bosque Marino.",
+        "en": "Cornered, the Straw Hats take King Neptune and his men hostage. On the other side of the palace, Luffy and Shirahoshi plan a trip to the Sea Forest.",
+        "ja": "追い詰められた一味はネプチューン王たちを人質に取る。ルフィとしらほしは海の森へ行く計画を立てる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -725,8 +791,14 @@
     {
       "number": 534,
       "title": {
+        "es": "¡Conmoción en el palacio Ryugu! ¡El secuestro de Shirahoshi!",
         "en": "The Ryugu Palace in Shock! The Kidnapping of Shirahoshi!",
         "ja": "竜宮城激震！しらほし誘拐事件"
+      },
+      "summary": {
+        "es": "Luffy se lleva a la princesa sin querer y todos creen que la ha secuestrado. Un viejo amigo avisa a Chopper y Sanji del peligro, y los Nuevos Piratas Hombre-Pez preparan el asalto al palacio.",
+        "en": "Luffy unintentionally takes the princess away and everyone thinks he kidnapped her. An old friend warns Chopper and Sanji, and the New Fish-Man Pirates prepare to raid the palace.",
+        "ja": "ルフィはしらほしを「誘拐」したことに。旧友がチョッパーとサンジに警告し、新魚人海賊団は城を狙う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -767,8 +839,14 @@
     {
       "number": 535,
       "title": {
+        "es": "¡Llega Hody! ¡En marcha el plan de venganza!",
         "en": "Hordy's Onslaught! The Retaliatory Plan Set Into Motion!",
         "ja": "ホーディ襲来 復讐計画の始まり"
+      },
+      "summary": {
+        "es": "Robin se libra de los Ammo Knights, y Franky encuentra el Sunny con ayuda de Den y ve a Jinbe. Hody y Decken entran en el palacio Ryugu, pero Shirahoshi ya no está y Decken sale tras ella.",
+        "en": "Robin shakes off the Ammo Knights, and Franky finds the Sunny with Den's help and sees Jinbe. Hody and Decken get into Ryugu Palace, but Shirahoshi is gone and Decken goes after her.",
+        "ja": "ロビンは衛兵を振り切り、フランキーはデンの助けでサニー号を見つける。ホーディとデッケンが竜宮城へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -802,8 +880,14 @@
     {
       "number": 536,
       "title": {
+        "es": "¡La batalla del palacio Ryugu! ¡Zoro vs. Hody!",
         "en": "The Battle in the Ryugu Palace! Zoro vs. Hordy!",
         "ja": "竜宮城の決戦！ゾロVSホーディ"
+      },
+      "summary": {
+        "es": "Robin se adentra en el bosque en busca de secretos antiguos, Zoro se enfrenta a Hody Jones bajo el agua y una multitud de hombres-pez acusa a Luffy de secuestrar a la princesa.",
+        "en": "Robin heads into the forest in search of ancient secrets, Zoro takes on Hody Jones underwater, and an angry crowd of fish-men brands Luffy a royal kidnapper.",
+        "ja": "ロビンは古代の秘密を探し、ゾロは水中でホーディと戦う。ルフィは王女誘拐犯にされる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -838,8 +922,14 @@
     {
       "number": 537,
       "title": {
+        "es": "¡Protege a Shirahoshi! ¡Decken, pisándoles los talones!",
         "en": "Keep Shirahoshi Safe! Decken Close Behind!",
         "ja": "しらほしを守れ デッケンの追撃"
+      },
+      "summary": {
+        "es": "Sanji ve a Shirahoshi y se queda de piedra. Decken exige a la princesa que se case con él; Luffy, aún atado, lo estrella contra el suelo y luego tumba a Wadatsumi sin esfuerzo.",
+        "en": "Sanji sees Shirahoshi and turns to stone. Decken demands that the princess marry him; Luffy, still tied up, smashes him into the ground and then easily beats Wadatsumi.",
+        "ja": "しらほしを見たサンジは石化。結婚を迫るデッケンを縛られたままのルフィが叩きのめす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -869,8 +959,14 @@
     {
       "number": 538,
       "title": {
+        "es": "¿¡Derrotados los Sombrero de Paja!? ¡Hody toma el palacio Ryugu!",
         "en": "The Straw Hats Defeated?! Hordy Gains Control of the Ryugu Palace!",
         "ja": "一味敗北！？ホーディ竜宮城制圧"
+      },
+      "summary": {
+        "es": "Hody se recupera con un esteroide energético y se hace con el palacio. En el Bosque Marino, Luffy se reencuentra con Jinbe, que se disculpa por haber dejado que Arlong arrasara el East Blue.",
+        "en": "Hody recovers with an Energy Steroid and takes over the palace. In the Sea Forest, Luffy reunites with Jinbe, who apologizes for letting Arlong run wild in the East Blue.",
+        "ja": "ホーディはエネルギーステロイドで回復し城を制圧。海の森でジンベエはアーロンの件を一味に詫びる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -908,8 +1004,14 @@
     {
       "number": 539,
       "title": {
+        "es": "¡Un vínculo que vuelve! ¡Nami y los Piratas Hombre-Pez!",
         "en": "The Haunting Ties! Nami and the Fish-Man Pirates!",
         "ja": "蘇る因縁！ナミと魚人海賊団！"
+      },
+      "summary": {
+        "es": "Los Nuevos Piratas Hombre-Pez obligan a pisar una foto para decidir quién es enemigo. Nami recuerda su pasado con Arlong, y Jinbe empieza a contar la historia de la reina Otohime y Fisher Tiger.",
+        "en": "The New Fish-Man Pirates force people to step on a photo to sort out their enemies. Nami recalls her past with Arlong, and Jinbe begins the story of Queen Otohime and Fisher Tiger.",
+        "ja": "新魚人海賊団は踏み絵で敵を選ぶ。ナミはアーロンを思い出し、ジンベエはオトヒメ王妃とタイガーの話を始める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -946,8 +1048,14 @@
     {
       "number": 540,
       "title": {
+        "es": "¡El héroe que liberó a los esclavos! ¡Tiger, el aventurero!",
         "en": "A Hero Who Freed the Slaves! An Adventurer Tiger!",
         "ja": "奴隷解放の英雄 冒険家タイガー"
+      },
+      "summary": {
+        "es": "Otohime planta cara a un ladrón que robaba para alimentar a sus diez hijos. Ella y Fisher Tiger intentan cambiar la isla Gyojin, y Jinbe deja el ejército para unirse a los Piratas del Sol.",
+        "en": "Otohime confronts a thief who was stealing to feed his ten children. She and Fisher Tiger try to change Fish-Man Island, and Jinbe leaves the army to join the Sun Pirates.",
+        "ja": "オトヒメは子のために盗む男と向き合う。彼女とタイガーは島を変えようとし、ジンベエはタイヨウの海賊団へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -981,8 +1089,14 @@
     {
       "number": 541,
       "title": {
+        "es": "¡Aparece Kizaru! ¡Una trampa para atrapar a Tiger!",
         "en": "Kizaru Appears! A Trap to Catch Tiger!",
         "ja": "黄猿登場！タイガーを狙う罠！"
+      },
+      "summary": {
+        "es": "Tiger asalta Mary Geoise y los Piratas del Sol vapulean a la Marina; Kizaru pone precio a Tiger y a Jinbe. Tiger acepta llevar a casa a Koala, una niña esclava, y le cambia la marca por un sol.",
+        "en": "Tiger raids Mary Geoise and the Sun Pirates beat back the Marines; Kizaru puts bounties on Tiger and Jinbe. Tiger agrees to take Koala, a slave girl, home and covers her mark with a sun.",
+        "ja": "タイガーの聖地襲撃で海軍が動き、黄猿が懸賞金をかける。一味は奴隷の少女コアラを故郷へ送ることに。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1020,8 +1134,14 @@
     {
       "number": 542,
       "title": {
+        "es": "¡Se forma un equipo! ¡Salvad a Chopper!",
         "en": "A Team Is Formed! Save Chopper!",
         "ja": "チーム結成！チョッパーを救え"
+      },
+      "summary": {
+        "es": "Especial con Toriko: Chopper cae enfermo de fiebre de las profundidades y los Sombrero de Paja, con Toriko y Komatsu, recorren la Mush Room en busca de los ingredientes de la cura.",
+        "en": "Toriko crossover special: Chopper falls ill with Deep Sea Fever, and the Straw Hats, with Toriko and Komatsu, take on the Mush Room to gather the ingredients for the cure.",
+        "ja": "トリコとのコラボ特別編。深海熱に倒れたチョッパーを救うため、一味はトリコたちと薬の材料を探す。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -1043,8 +1163,14 @@
     {
       "number": 543,
       "title": {
+        "es": "¡La muerte del héroe! ¡La impactante verdad de Tiger!",
         "en": "The Death of the Hero! A Shocking Truth of Tiger!",
         "ja": "英雄の最期 タイガー衝撃の真実"
+      },
+      "summary": {
+        "es": "Koala vuelve con su madre, pero el pueblo avisa a la Marina y Tiger cae herido de muerte. Se niega a recibir sangre humana y muere tras contar su pasado como esclavo.",
+        "en": "Koala is reunited with her mother, but the villagers tip off the Marines and Tiger is mortally wounded. He refuses human blood and dies after revealing his past as a slave.",
+        "ja": "コアラは母と再会するが、通報でタイガーは致命傷を負う。人間の血を拒み、過去を語って息を引き取る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1072,8 +1198,14 @@
     {
       "number": 544,
       "title": {
+        "es": "¡Los Piratas del Sol se dividen! ¡Jinbe vs. Arlong!",
         "en": "The Sun Pirates Split! Jimbei vs Arlong!",
         "ja": "海賊団分裂 ジンベエVSアーロン"
+      },
+      "summary": {
+        "es": "Arlong intenta vengarse del pueblo de Koala y Kizaru lo detiene. Jinbe entra en los Siete Señores de la Guerra para sacarlo, pero Arlong deja la tripulación para ir a sembrar el caos en el East Blue.",
+        "en": "Arlong tries to take revenge on Koala's village and Kizaru stops him. Jinbe joins the Seven Warlords of the Sea to get him out, but Arlong leaves the crew to wreak havoc in the East Blue.",
+        "ja": "復讐に走ったアーロンは黄猿に捕まる。ジンベエは七武海入りで彼を解放させるが、アーロンは東の海へ去る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1107,8 +1239,14 @@
     {
       "number": 545,
       "title": {
+        "es": "¡La isla Gyojin se tambalea! ¡Llega a la deriva un Dragón Celestial!",
         "en": "Shaking Fish-Man Island! A Celestial Dragon Drifts In!",
         "ja": "揺れる魚人島！漂着した天竜人"
+      },
+      "summary": {
+        "es": "Un Dragón Celestial llega náufrago a la isla. Los antiguos esclavos le disparan, pero Otohime lo protege con su cuerpo y luego lo acompaña a la superficie para demostrar que el viaje es seguro.",
+        "en": "A Celestial Dragon washes up on the island. The former slaves shoot at him, but Otohime shields him and then escorts him to the surface to prove the journey is safe.",
+        "ja": "天竜人が漂着し、元奴隷たちが撃つがオトヒメが身を挺してかばう。彼女は天竜人を地上まで送り届ける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1142,8 +1280,14 @@
     {
       "number": 546,
       "title": {
+        "es": "¡Una tragedia repentina! ¡Un disparo que cierra el futuro!",
         "en": "A Sudden Tragedy! A Gunshot Shuts Down the Future!",
         "ja": "突然の悲劇！未来を閉ざす凶弾"
+      },
+      "summary": {
+        "es": "Otohime vuelve con una carta de los Dragones Celestiales y por fin la gente firma su petición. Alguien quema las firmas y, en la confusión, la disparan; antes de morir pide que nadie odie al culpable.",
+        "en": "Otohime returns with a letter from the Celestial Dragons and people finally sign her petition. Someone burns the signatures and, in the chaos, she is shot; before dying she asks that no one hate the culprit.",
+        "ja": "オトヒメの署名が集まるが、署名箱が燃やされ彼女は撃たれる。犯人を恨むなと言い残して息を引き取る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1173,8 +1317,14 @@
     {
       "number": 547,
       "title": {
+        "es": "¡De vuelta al presente! ¡Hody entra en acción!",
         "en": "Back to the Present! Hordy Makes a Move!",
         "ja": "再び現在へ！動き出すホーディ"
+      },
+      "summary": {
+        "es": "Hody mostró en su día a un humano muerto como el asesino de Otohime. Ya en el presente, Nami perdona a Jinbe y Hody anuncia por un Den Den Mushi que los Nuevos Piratas Hombre-Pez toman la isla.",
+        "en": "Back then, Hody showed a dead human as Otohime's killer. In the present, Nami forgives Jinbe and Hody announces over a Den Den Mushi that the New Fish-Man Pirates are taking over the island.",
+        "ja": "現在に戻り、ナミはジンベエを許す。ホーディは映像電伝虫で新魚人海賊団による島の乗っ取りを宣言する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1210,8 +1360,14 @@
     {
       "number": 548,
       "title": {
+        "es": "¡Conmoción en el reino! ¡Ordenan ejecutar a Neptune!",
         "en": "The Kingdom in Shock! An Order to Execute Neptune Issued!",
         "ja": "王国激震 ネプチューン処刑指令"
+      },
+      "summary": {
+        "es": "Hody anuncia que su reinado empezará con la ejecución del rey Neptune y que matará a los Sombrero de Paja. Jinbe no deja ir ni a Shirahoshi ni a Luffy, y él y Luffy acaban en duelo.",
+        "en": "Hody announces that his reign will begin with King Neptune's execution and that he will kill the Straw Hats. Jinbe won't let Shirahoshi or Luffy go, and he and Luffy end up dueling.",
+        "ja": "ホーディはネプチューン処刑と一味の抹殺を宣言。止めるジンベエとルフィは決闘することになる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1249,8 +1405,14 @@
     {
       "number": 549,
       "title": {
+        "es": "¡Se abre una grieta! ¡Luffy vs. Jinbe!",
         "en": "A Rift Opens Up! Luffy vs. Jimbei!",
         "ja": "生じた亀裂！ルフィVSジンベエ"
+      },
+      "summary": {
+        "es": "Sanji y Robin interrumpen el duelo. Jinbe explica que, si un humano vence a Hody, la isla verá a los humanos como violentos; Hody lleva al rey a la plaza Gyoncorde y los Sombrero de Paja presos traman su fuga.",
+        "en": "Sanji and Robin break up the duel. Jinbe explains that if a human beats Hody, the island will see humans as violent; Hody takes the king to Gyoncorde Plaza and the captured Straw Hats plot their escape.",
+        "ja": "決闘はサンジとロビンが止める。人間がホーディを倒せば島が人間を恐れるとジンベエは訴える。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1289,8 +1451,14 @@
     {
       "number": 550,
       "title": {
+        "es": "¡Algo le pasa a Hody! ¡El verdadero poder de la droga maldita!",
         "en": "Something Has Happened to Hordy! The True Power of the Evil Drug!",
         "ja": "ホーディの異変 凶薬の真の力！"
+      },
+      "summary": {
+        "es": "De camino a la plaza Gyoncorde, los Nuevos Piratas Hombre-Pez lo destrozan todo. Hody abusa de los esteroides energéticos por el dolor del corte de Zoro y se transforma, y Neptune explica sus efectos.",
+        "en": "On the way to Gyoncorde Plaza, the New Fish-Man Pirates destroy everything in their path. Hody abuses Energy Steroids because of the pain from Zoro's cut and transforms, and Neptune explains their side effects.",
+        "ja": "ギョンコルド広場へ向かう新魚人海賊団は街を破壊。ホーディは薬を乱用して姿を変える。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1324,8 +1492,14 @@
     {
       "number": 551,
       "title": {
+        "es": "¡Empieza la batalla! ¡En la plaza Gyoncorde!",
         "en": "The Battle is on! At Conchcorde Plaza!",
         "ja": "決戦始まる ギョンコルド広場！"
+      },
+      "summary": {
+        "es": "El ejército de Neptune no ataca por miedo a dañar al rey. Los tres príncipes llegan a la plaza y Fukaboshi pide al pueblo que mire al futuro, pero Hody y sus oficiales los derrotan.",
+        "en": "Neptune's army won't attack for fear of hurting the king. The three princes reach the plaza and Fukaboshi urges the people to look to the future, but Hody and his officers defeat them.",
+        "ja": "王を人質に取られ軍は動けない。王子たちが広場に着きフカボシは未来を訴えるが、ホーディたちに敗れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1360,8 +1534,14 @@
     {
       "number": 552,
       "title": {
+        "es": "¡Una confesión sorprendente! ¡La verdad del asesinato de Otohime!",
         "en": "Surprising Confession! The Truth Behind the Assassination of Otohime!",
         "ja": "衝撃の告白 オトヒメ暗殺の真実"
+      },
+      "summary": {
+        "es": "Un globo con forma de Neptune engaña a Shirahoshi, y ella y Jinbe acaban presos. Hody confiesa que él mató a Otohime, y Decken levanta el Noah para lanzarlo contra la isla.",
+        "en": "A Neptune-shaped balloon tricks Shirahoshi, and she and Jinbe are captured. Hody confesses he killed Otohime, and Decken lifts the Noah to hurl it at the island.",
+        "ja": "風船の罠でしらほしとジンベエが捕まる。ホーディはオトヒメ暗殺を告白し、デッケンはノアを島へ飛ばす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1395,8 +1575,14 @@
     {
       "number": 553,
       "title": {
+        "es": "¡Las lágrimas de Shirahoshi! ¡Por fin aparece Luffy!",
         "en": "Shirahoshi's Tears! Luffy Finally Shows Up!",
         "ja": "しらほしの涙！ルフィ遂に登場"
+      },
+      "summary": {
+        "es": "Shirahoshi sabía desde siempre quién mató a su madre y lo calló por su promesa. Cuando Hody va a ejecutar al rey, la gente pide a gritos a Luffy, que sale de la boca de Megalo y lo manda a volar.",
+        "en": "Shirahoshi always knew who killed her mother and kept quiet because of her promise. As Hody is about to execute the king, the crowd cries out for Luffy, who bursts out of Megalo's mouth and sends him flying.",
+        "ja": "しらほしは母の仇を知りながら約束を守っていた。処刑の寸前、メガロの口からルフィが現れホーディを蹴り飛ばす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1435,8 +1621,14 @@
     {
       "number": 554,
       "title": {
+        "es": "¡Gran choque! ¡Los Sombrero de Paja vs. cien mil enemigos!",
         "en": "A Big Clash! The Straw Hats vs. A Hundred Thousand Enemies!",
         "ja": "大激突！麦わら一味VS10万の敵"
+      },
+      "summary": {
+        "es": "Jinbe explica el plan con el que los Sombrero de Paja se libraron. Hody dice que será el Rey de los Piratas, y Luffy, furioso, tumba con Haki a la mitad de sus cien mil hombres.",
+        "en": "Jinbe explains the plan that got the Straw Hats out. Hody claims he will become the Pirate King, and an enraged Luffy knocks out half of his hundred thousand men with Haki.",
+        "ja": "ジンベエが一味の作戦を明かす。海賊王を名乗るホーディに怒ったルフィは、覇気で10万の兵の半数を倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1477,8 +1669,14 @@
     {
       "number": 555,
       "title": {
+        "es": "¡Ataques letales uno tras otro! ¡Zoro y Sanji entran en la batalla!",
         "en": "Deadly Attacks One After Another! Zoro and Sanji Join the Battle!",
         "ja": "大技炸裂！ゾロ・サンジ出撃！"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja pasan al ataque con Luffy, Zoro y Sanji en cabeza. Zoro estrena nuevas técnicas de espada y Sanji, unas patadas mucho más potentes.",
+        "en": "The Straw Hats go on the attack led by Luffy, Zoro and Sanji. Zoro shows off new sword techniques and Sanji a far more powerful kicking style.",
+        "ja": "一味の反撃開始。ゾロは新たな剣技を、サンジはさらに強力な蹴り技を披露する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1511,8 +1709,14 @@
     {
       "number": 556,
       "title": {
+        "es": "¡Al descubierto! ¡Las armas secretas del Sunny!",
         "en": "Unveiled! The Secret Weapons of the Sunny!",
         "ja": "初披露！サニー号の秘密兵器！"
+      },
+      "summary": {
+        "es": "Zoro y Sanji compiten por quién derrota a más hombres-pez. Franky saca el Kurosai FR-U IV, y Usopp, Chopper y Nami el Brachio Tank V; Luffy vuelve a domar al kraken para que proteja a Shirahoshi.",
+        "en": "Zoro and Sanji compete over who can beat more fish-men. Franky brings out the Kurosai FR-U IV, and Usopp, Chopper and Nami the Brachio Tank V; Luffy tames the kraken again to protect Shirahoshi.",
+        "ja": "ゾロとサンジは倒した数を競う。フランキーは新兵器を出し、ルフィはスルメを再び手なずける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1547,8 +1751,14 @@
     {
       "number": 557,
       "title": {
+        "es": "¡Pirata de hierro! ¡Aquí llega el General Franky!",
         "en": "Iron Pirate! Here Comes General Franky!",
         "ja": "鉄の海賊！フランキー将軍登場"
+      },
+      "summary": {
+        "es": "Franky une los dos vehículos a su cuerpo y se convierte en el General Franky. Hody amenaza al hermano del kraken para controlarlo, Luffy promete salvarlo y llega hasta Hody, y el Noah aparece sobre la isla.",
+        "en": "Franky docks both vehicles onto his body and becomes General Franky. Hody controls the kraken by threatening its brother, Luffy promises to save him and reaches Hody, and the Noah looms over the island.",
+        "ja": "フランキーは2台を合体させフランキー将軍に。ルフィはホーディに一撃を入れ、巨大船ノアが島に迫る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1581,8 +1791,14 @@
     {
       "number": 558,
       "title": {
+        "es": "¡Se acerca el Noah! ¡La isla Gyojin, a punto de ser destruida!",
         "en": "The Noah Closing in! The Fish-Man Island Facing Destruction!",
         "ja": "ノア接近！魚人島壊滅の危機！"
+      },
+      "summary": {
+        "es": "Neptune pide que el Noah no sufra ningún daño. Luffy domina a Hody con Haki, Decken revela que quiere hundir la isla por el rechazo de Shirahoshi, y ella sale a nado para alejar el barco.",
+        "en": "Neptune insists the Noah must not be damaged. Luffy overpowers Hody with Haki, Decken reveals he wants to sink the island because Shirahoshi rejected him, and she swims out to lure the ship away.",
+        "ja": "ネプチューンはノアを傷つけるなと言う。振られた恨みで島を狙うデッケンからノアを逸らそうと、しらほしは泳ぎ出す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1617,8 +1833,14 @@
     {
       "number": 559,
       "title": {
+        "es": "¡Date prisa, Luffy! ¡La vida de Shirahoshi, en peligro!",
         "en": "Hurry up, Luffy! Shirahoshi's Life in Jeopardy!",
         "ja": "急げルフィ！しらほし絶対絶命"
+      },
+      "summary": {
+        "es": "Shirahoshi sale al mar abierto para llevarse el Noah. Bajo el agua, Hody le revienta la burbuja a Luffy y Fukaboshi lo salva, y Hody llega primero a la cubierta y apuñala a Decken.",
+        "en": "Shirahoshi swims into open sea to lead the Noah away. Underwater, Hody bursts Luffy's bubble and Fukaboshi saves him, and Hody reaches the deck first and stabs Decken.",
+        "ja": "しらほしはノアを外海へ誘う。水中でホーディがルフィの泡を割りフカボシが救うが、ホーディはデッケンを刺す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1644,8 +1866,14 @@
     {
       "number": 560,
       "title": {
+        "es": "¡Empieza la feroz batalla! ¡Luffy vs. Hody!",
         "en": "The Fierce Fight Begins! Luffy vs. Hordy!",
         "ja": "激闘開始！ルフィVSホーディ！"
+      },
+      "summary": {
+        "es": "Hody derrota a Decken y va a por Shirahoshi, pero Luffy se lo impide. En la plaza, Wadatsumi pelea para los Nuevos Piratas Hombre-Pez y Zoro detiene a Hyozo cuando va a por Robin.",
+        "en": "Hody defeats Decken and goes after Shirahoshi, but Luffy stops him. In the plaza, Wadatsumi fights for the New Fish-Man Pirates and Zoro blocks Hyozo when he goes after Robin.",
+        "ja": "ホーディはデッケンを倒ししらほしを狙うが、ルフィが阻む。広場ではゾロがヒョウゾウの攻撃を止める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1684,8 +1912,14 @@
     {
       "number": 561,
       "title": {
+        "es": "¡Una gran batalla campal! ¡Los Sombrero de Paja vs. los Nuevos Piratas Hombre-Pez!",
         "en": "A Massive Confused Fight! The Straw Hats vs. The New Fish-Man Pirates!",
         "ja": "大乱戦！一味VS新魚人海賊団！"
+      },
+      "summary": {
+        "es": "Luffy y los tres príncipes protegen a Shirahoshi de Hody, mientras el resto se enfrenta a los oficiales. Decken pierde el sentido y el Noah empieza a caer sobre la isla Gyojin.",
+        "en": "Luffy and the three princes protect Shirahoshi from Hody, while the rest of the crew faces the officers. Decken passes out and the Noah starts falling onto Fish-Man Island.",
+        "ja": "ルフィと王子たちはしらほしを守り、一味は幹部たちと戦う。デッケンが気を失い、ノアが島へ落ち始める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1724,8 +1958,14 @@
     {
       "number": 562,
       "title": {
+        "es": "¿¡Luffy pierde!? ¡La ansiada venganza de Hody!",
         "en": "Luffy Loses the Fight?! Hordy's Long-Awaited Revenge!",
         "ja": "ルフィ敗北！？ホーディ復讐の時"
+      },
+      "summary": {
+        "es": "Hody revienta la burbuja del barco para dejar a Luffy indefenso, y Fukaboshi cae herido tras preguntarle qué le hicieron los humanos. Luffy lo manda a volar con un Jet Pistol y Hody se atiborra de esteroides.",
+        "en": "Hody bursts the ship's bubble to leave Luffy helpless, and Fukaboshi is wounded after asking him what humans did to him. Luffy sends him flying with a Jet Pistol and Hody gulps down more steroids.",
+        "ja": "ホーディは泡を割りルフィを追い詰め、フカボシも刺される。ルフィはジェット・ピストルで反撃する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1749,8 +1989,14 @@
     {
       "number": 563,
       "title": {
+        "es": "¡Un hecho impactante! ¡La verdadera identidad de Hody!",
         "en": "A Shocking Fact! The True Identity of Hordy!",
         "ja": "衝撃の事実！ホーディの正体！"
+      },
+      "summary": {
+        "es": "El ejército de Neptune se une a los Sombrero de Paja y Robin libera a los esclavos de Hammond. Fukaboshi revela que el odio de Hody está vacío: los humanos nunca le hicieron nada.",
+        "en": "Neptune's army joins the Straw Hats and Robin frees Hammond's slaves. Fukaboshi reveals that Hody's hatred is empty: humans never did anything to him.",
+        "ja": "王国軍が一味に加勢し、ロビンは奴隷を解放。フカボシは、ホーディの憎しみが空っぽなものだと明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1786,8 +2032,14 @@
     {
       "number": 564,
       "title": {
+        "es": "¡Vuelta a cero! ¡Los sinceros deseos para Luffy!",
         "en": "Back to Zero! Earnest Wishes for Luffy!",
         "ja": "ゼロに！ルフィへの熱き願い！"
+      },
+      "summary": {
+        "es": "Se ve cómo los oficiales crecieron aprendiendo a odiar a los humanos y cómo celebraron la muerte de Otohime. Fukaboshi pide a Luffy que deje la historia a cero, y Chopper estrena su Heavy Point.",
+        "en": "We see how the officers grew up taught to hate humans and how they celebrated Otohime's death. Fukaboshi asks Luffy to reset their history to zero, and Chopper debuts his Heavy Point.",
+        "ja": "幹部たちが人間への憎しみを教え込まれた過去が明かされる。フカボシは歴史をゼロにしてくれとルフィに頼む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1830,8 +2082,14 @@
     {
       "number": 565,
       "title": {
+        "es": "¡El ataque con todo de Luffy! ¡Estalla el Red Hawk!",
         "en": "Luffy's All-Out Attack! Red Hawk Blasts!",
         "ja": "ルフィ渾身の一撃！火拳銃炸裂"
+      },
+      "summary": {
+        "es": "Brook y Usopp muestran sus nuevos poderes y trampas. Luffy estrena el Red Hawk y manda a Hody contra el Noah, pero él se traga más esteroides y vuelve a levantarse.",
+        "en": "Brook and Usopp show off their new powers and traps. Luffy debuts Red Hawk and sends Hody crashing into the Noah, but he swallows more steroids and gets back up.",
+        "ja": "ブルックとウソップが新技を見せる。ルフィの火拳銃でホーディは吹き飛ぶが、薬を飲んで立ち上がる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1868,8 +2126,14 @@
     {
       "number": 566,
       "title": {
+        "es": "¡Llega el final! ¡La batalla decisiva contra Hody!",
         "en": "Coming to an End! The Final Decisive Battle Against Hordy!",
         "ja": "ついに決着！ホーディ最終決戦"
+      },
+      "summary": {
+        "es": "Luffy derrota por fin a Hody con el Elephant Gun, y cada Sombrero de Paja acaba con su oficial. Luego Luffy lanza un Elephant Gatling para destruir el Noah.",
+        "en": "Luffy finally defeats Hody with Elephant Gun, and each Straw Hat finishes off their officer. Then Luffy unleashes Elephant Gatling to destroy the Noah.",
+        "ja": "ルフィは象銃でついにホーディを倒し、一味も幹部を撃破。ルフィはノアの破壊に挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1905,8 +2169,14 @@
     {
       "number": 567,
       "title": {
+        "es": "¡Detente, Noah! ¡El desesperado Elephant Gatling!",
         "en": "Stop, Noah! Desperate Elephant Gatling!",
         "ja": "止まれノア！決死の象銃乱打！"
+      },
+      "summary": {
+        "es": "La gente recuerda que Barbablanca también salvó la isla. Shirahoshi pide a Luffy que pare: los reyes marinos han detenido el Noah. Luffy se desmaya y la isla lo celebra.",
+        "en": "The people recall that Whitebeard once saved the island too. Shirahoshi asks Luffy to stop: the Sea Kings have halted the Noah. Luffy collapses and the island celebrates.",
+        "ja": "白ひげを思い出す人々。しらほしの声でルフィは手を止め、海王類がノアを止めていた。島は歓喜に沸く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1943,8 +2213,14 @@
     {
       "number": 568,
       "title": {
+        "es": "¡Hacia el futuro! ¡El camino hacia el sol!",
         "en": "To the Future! The Path to the Sun!",
         "ja": "未来へ！タイヨウへと続く道！"
+      },
+      "summary": {
+        "es": "Shirahoshi descubre un secreto por los reyes marinos. Luffy necesita sangre, pero en la isla está prohibido dársela a un humano; Jinbe la dona, y Luffy le pide que se una a la tripulación.",
+        "en": "Shirahoshi learns a secret from the Sea Kings. Luffy needs blood, but it is forbidden on the island to give it to a human; Jinbe donates his, and Luffy asks him to join the crew.",
+        "ja": "海王類から秘密を聞くしらほし。輸血が必要なルフィにジンベエが血を与え、ルフィは仲間に誘う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1990,8 +2266,14 @@
     {
       "number": 569,
       "title": {
+        "es": "¡El secreto, revelado! ¡La verdad del arma ancestral!",
         "en": "The Secret Revealed! The Truth about the Ancient Weapon!",
         "ja": "明かされた秘密 古代兵器の真実"
+      },
+      "summary": {
+        "es": "Jinbe dice que se unirá más adelante. En el banquete del palacio Ryugu, Robin habla con Neptune del Noah y Joy Boy y deduce que Shirahoshi es Poseidón, una de las armas ancestrales.",
+        "en": "Jinbe says he will join later on. At the Ryugu Palace banquet, Robin talks with Neptune about the Noah and Joy Boy and deduces that Shirahoshi is Poseidon, one of the ancient weapons.",
+        "ja": "ジンベエは後で仲間になると約束。宴の中、ロビンはしらほしが古代兵器ポセイドンだと知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -2032,8 +2314,14 @@
     {
       "number": 570,
       "title": {
+        "es": "¡Los Sombrero de Paja, asombrados! ¡El nuevo almirante de flota de la Marina!",
         "en": "The Straw Hats Stunned! The New Fleet Admiral of the Navy!",
         "ja": "一味驚愕！新たなる海軍元帥！"
+      },
+      "summary": {
+        "es": "Jinbe cuenta que Akainu venció a Aokiji y es almirante de flota, y que Barbanegra es ahora uno de los Cuatro Emperadores. Luffy frena a Caribou cuando intenta llevarse a Shirahoshi.",
+        "en": "Jinbe reveals that Akainu beat Aokiji and became Fleet Admiral, and that Blackbeard is now one of the Four Emperors. Luffy stops Caribou when he tries to take Shirahoshi.",
+        "ja": "赤犬が元帥となり、黒ひげが四皇になったとジンベエが語る。ルフィはしらほしを狙うカリブーを止める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -2073,8 +2361,14 @@
     {
       "number": 571,
       "title": {
+        "es": "¡Le encantan los dulces! ¡Big Mom, de los Cuatro Emperadores!",
         "en": "She Loves Sweets! Big Mom of the Four Emperors!",
         "ja": "お菓子好き！四皇ビッグ・マム"
+      },
+      "summary": {
+        "es": "Pekoms y Tamago vienen a por los dulces de Big Mom, pero no quedan. Luffy le dice por Den Den Mushi que se los comió él, y ella jura ir a por él al Nuevo Mundo.",
+        "en": "Pekoms and Tamago come to collect Big Mom's sweets, but there are none left. Luffy tells her over Den Den Mushi that he ate them, and she vows to come after him in the New World.",
+        "ja": "ペコムズとタマゴがお菓子を取りに来るが、もうない。ルフィは食べたと告げ、ビッグ・マムに宣戦布告する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -2103,8 +2397,14 @@
     {
       "number": 572,
       "title": {
+        "es": "¡Muchos problemas por delante! ¡Una trampa espera en el Nuevo Mundo!",
         "en": "Many Problems Lie Ahead! A Trap Awaiting in the New World!",
         "ja": "前途多難 新世界に待ち受ける罠"
+      },
+      "summary": {
+        "es": "El Tamatebako, lleno de bombas, acaba en manos de Pekoms y Tamago. Jinbe rompe la alianza con Big Mom, Pekoms tumba a Caribou con Haki y Smoker espera con el G-5 a la salida.",
+        "en": "The Tamatebako, packed with bombs, ends up with Pekoms and Tamago. Jinbe ends the alliance with Big Mom, Pekoms beats Caribou with Haki, and Smoker waits with G-5 at the exit.",
+        "ja": "爆弾入りの玉手箱がペコムズの手に。ペコムズは覇気でカリブーを倒し、スモーカーとG-5が待ち構える。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -2137,8 +2437,14 @@
     {
       "number": 573,
       "title": {
+        "es": "¡Por fin zarpan! ¡Adiós, isla Gyojin!",
         "en": "Finally Time to Go! Goodbye, Fish-Man Island!",
         "ja": "ついに出航！さよなら魚人島"
+      },
+      "summary": {
+        "es": "Nami recibe un Log Pose del Nuevo Mundo con tres agujas. Los Sombrero de Paja se despiden y prometen a Shirahoshi volver, y Luffy recuerda lo que le dijeron Shanks, Rayleigh, Jinbe y Ace.",
+        "en": "Nami receives a three-needle New World Log Pose. The Straw Hats say goodbye and promise Shirahoshi they will return, and Luffy recalls what Shanks, Rayleigh, Jinbe and Ace told him.",
+        "ja": "ナミは3針の新世界用ログポースを受け取る。一味はしらほしに再会を約束し、魚人島を出航する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -2173,8 +2479,14 @@
     {
       "number": 574,
       "title": {
+        "es": "¡Hacia el Nuevo Mundo! ¡Rumbo al mar más fuerte!",
         "en": "To the New World! Heading for the Ultimate Sea!",
         "ja": "新世界へ！最強の海をめざして"
+      },
+      "summary": {
+        "es": "Pescando un pez de las profundidades, el Sunny acaba en una corriente blanca. Una manada de ballenas isla los saca a la superficie del Nuevo Mundo, donde los esperan buques de la Marina.",
+        "en": "While catching a deep-sea fish, the Sunny is pulled into a white current. A pod of Island Whales carries them up to the surface of the New World, where Marine warships await.",
+        "ja": "深海魚釣りでサニー号は海流に巻き込まれる。アイランドクジラの群れに運ばれ、新世界の海面へ出る。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -2585,6 +2897,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide/Fish-Man_Island_Saga",
       "field": "episodes.airDate 575-578: extrapolado semanalmente desde 574, dudoso"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_523",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

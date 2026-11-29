@@ -61,8 +61,14 @@
     {
       "number": 517,
       "title": {
+        "es": "¡Empieza el nuevo capítulo! ¡Los Sombrero de Paja, reunidos!",
         "en": "The Beginning of The New Chapter! The Straw Hats Reunited!",
         "ja": "新章開幕 再集結！麦わらの一味"
+      },
+      "summary": {
+        "es": "Dos años después, los Sombrero de Paja vuelven a Sabaody. Nami y Usopp se topan con una tripulación que se hace pasar por ellos, y Luffy choca sin querer con su propio impostor.",
+        "en": "Two years later, the Straw Hats return to Sabaody. Nami and Usopp run into a crew posing as them, and Luffy accidentally bumps into his own impostor.",
+        "ja": "2年後、一味はシャボンディに戻る。偽の麦わらの一味が現れ、ルフィは偽者とぶつかる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -89,8 +95,14 @@
     {
       "number": 518,
       "title": {
+        "es": "¡Situación explosiva! ¡Luffy vs. el falso Luffy!",
         "en": "An Explosive Situation! Luffy vs. Fake Luffy!",
         "ja": "一触即発！ルフィVSニセルフィ"
+      },
+      "summary": {
+        "es": "Luffy tumba con Haki al falso Luffy sin despeinarse. Chopper confunde a los impostores con sus amigos hasta ver lo distintos que son, y Sanji se entera de dónde han estado los demás.",
+        "en": "Luffy knocks out the fake Luffy with Haki without breaking a sweat. Chopper mistakes the impostors for his friends until he sees how different they are, and Sanji learns where the others have been.",
+        "ja": "ルフィは覇気で偽ルフィを倒す。チョッパーは偽者を仲間と勘違いし、サンジは皆の2年間を知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -116,8 +128,14 @@
     {
       "number": 519,
       "title": {
+        "es": "¡La Marina se pone en marcha! ¡Los Sombrero de Paja, en peligro!",
         "en": "The Navy Has Set Out! The Straw Hats in Danger!",
         "ja": "海軍出動 狙われた麦わらの一味"
+      },
+      "summary": {
+        "es": "Robin llega al Thousand Sunny y se encuentra con Franky. Chopper huye espantado de la crueldad de los falsos Sombrero de Paja y se reúne con Nami y Usopp, mientras Caribou se une a los impostores.",
+        "en": "Robin reaches the Thousand Sunny and finds Franky. Chopper flees the cruelty of the fake Straw Hats and meets up with Nami and Usopp, while Caribou joins the impostors.",
+        "ja": "ロビンはサニー号でフランキーと再会。チョッパーは偽者の残酷さに逃げ出し、カリブーが偽一味に加わる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -143,8 +161,14 @@
     {
       "number": 520,
       "title": {
+        "es": "¡Se reúnen los peces gordos! ¡La amenaza de los falsos Sombrero de Paja!",
         "en": "Big Guns Assembled! The Danger of the Fake Straw Hats!",
         "ja": "大物集結 ニセ麦わら一味の脅威"
+      },
+      "summary": {
+        "es": "Brook termina su concierto y escapa de los marines que vienen a por él. Usopp, Chopper, Robin y Nami se reúnen en el barco con Franky.",
+        "en": "Brook finishes his concert and escapes the Marines who come to arrest him. Usopp, Chopper, Robin and Nami reunite on the ship with Franky.",
+        "ja": "ブルックはライブを終えて海軍から逃げる。ウソップたちは船でフランキーと合流する。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -171,8 +195,14 @@
     {
       "number": 521,
       "title": {
+        "es": "¡Empieza la batalla! ¡Enseñadles lo que habéis entrenado!",
         "en": "The Battle is on! Show Them What You Got From Training!",
         "ja": "戦闘開始！見せろ修行の成果！"
+      },
+      "summary": {
+        "es": "La Marina asalta la reunión del falso Luffy y se descubre quién es el de verdad. Luffy tumba solo a un Pacifista, Zoro y Sanji a otro, y al irse Luffy le da las gracias a Rayleigh.",
+        "en": "The Marines raid the fake Luffy's gathering and the real one is revealed. Luffy takes down a Pacifista on his own, Zoro and Sanji another, and as he leaves Luffy thanks Rayleigh.",
+        "ja": "海軍が偽ルフィの集会を襲い、本物の正体が明らかに。ルフィはパシフィスタを倒し、レイリーに礼を言う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -199,8 +229,14 @@
     {
       "number": 522,
       "title": {
+        "es": "¡Todos juntos! ¡Luffy zarpa hacia el Nuevo Mundo!",
         "en": "Everyone Together! Luffy, Setting Out for the New World!",
         "ja": "全員集合 ルフィ新世界への船出"
+      },
+      "summary": {
+        "es": "Luffy, Zoro y Sanji llegan al Thousand Sunny y la tripulación vuelve a estar completa. Aparece la Marina, pero los Piratas Kuja la frenan y los Sombrero de Paja zarpan hacia la isla Gyojin.",
+        "en": "Luffy, Zoro and Sanji reach the Thousand Sunny and the crew is whole again. The Marines show up, but the Kuja Pirates hold them off and the Straw Hats set sail for Fish-Man Island.",
+        "ja": "ルフィたちがサニー号に着き一味が全員集合。九蛇海賊団が海軍を止め、一味は魚人島へ出航する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -445,6 +481,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide/Fish-Man_Island_Saga",
       "field": "episodes.airDate 575-578: extrapolado semanalmente desde 574, dudoso"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_517",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

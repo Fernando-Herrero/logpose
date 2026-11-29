@@ -1,22 +1,28 @@
 {
   "episodes": {
     "517": {
-      "name": "The Beginning of The New Chapter! The Straw Hats Reunited!"
+      "name": "¡Empieza el nuevo capítulo! ¡Los Sombrero de Paja, reunidos!",
+      "description": "Dos años después, los Sombrero de Paja vuelven a Sabaody. Nami y Usopp se topan con una tripulación que se hace pasar por ellos, y Luffy choca sin querer con su propio impostor."
     },
     "518": {
-      "name": "An Explosive Situation! Luffy vs. Fake Luffy!"
+      "name": "¡Situación explosiva! ¡Luffy vs. el falso Luffy!",
+      "description": "Luffy tumba con Haki al falso Luffy sin despeinarse. Chopper confunde a los impostores con sus amigos hasta ver lo distintos que son, y Sanji se entera de dónde han estado los demás."
     },
     "519": {
-      "name": "The Navy Has Set Out! The Straw Hats in Danger!"
+      "name": "¡La Marina se pone en marcha! ¡Los Sombrero de Paja, en peligro!",
+      "description": "Robin llega al Thousand Sunny y se encuentra con Franky. Chopper huye espantado de la crueldad de los falsos Sombrero de Paja y se reúne con Nami y Usopp, mientras Caribou se une a los impostores."
     },
     "520": {
-      "name": "Big Guns Assembled! The Danger of the Fake Straw Hats!"
+      "name": "¡Se reúnen los peces gordos! ¡La amenaza de los falsos Sombrero de Paja!",
+      "description": "Brook termina su concierto y escapa de los marines que vienen a por él. Usopp, Chopper, Robin y Nami se reúnen en el barco con Franky."
     },
     "521": {
-      "name": "The Battle is on! Show Them What You Got From Training!"
+      "name": "¡Empieza la batalla! ¡Enseñadles lo que habéis entrenado!",
+      "description": "La Marina asalta la reunión del falso Luffy y se descubre quién es el de verdad. Luffy tumba solo a un Pacifista, Zoro y Sanji a otro, y al irse Luffy le da las gracias a Rayleigh."
     },
     "522": {
-      "name": "Everyone Together! Luffy, Setting Out for the New World!"
+      "name": "¡Todos juntos! ¡Luffy zarpa hacia el Nuevo Mundo!",
+      "description": "Luffy, Zoro y Sanji llegan al Thousand Sunny y la tripulación vuelve a estar completa. Aparece la Marina, pero los Piratas Kuja la frenan y los Sombrero de Paja zarpan hacia la isla Gyojin."
     }
   },
   "events": {

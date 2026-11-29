@@ -82,7 +82,7 @@
       "number": 707,
       "title": {
         "en": "Block B",
-        "ja": "{{Ruby|B|ビー}}ブロック"
+        "ja": "Bブロック"
       },
       "releaseDate": "2013-04-27"
     },
@@ -146,7 +146,7 @@
       "number": 715,
       "title": {
         "en": "The Battleground of Block C",
-        "ja": "激戦区{{Ruby|C|シー}}ブロック"
+        "ja": "激戦区Cブロック"
       },
       "releaseDate": "2013-07-22"
     },
@@ -154,7 +154,7 @@
       "number": 716,
       "title": {
         "en": "Don Chin Jao",
-        "ja": "{{Ruby|首領|ドン}}・チンジャオ"
+        "ja": "首領・チンジャオ"
       },
       "releaseDate": "2013-08-05"
     },
@@ -258,7 +258,7 @@
       "number": 729,
       "title": {
         "en": "Warlord Doflamingo vs. Warlord Law",
-        "ja": "七武海ドフラミンゴ{{Ruby|vs.|バーサス}}七武海ロー"
+        "ja": "七武海ドフラミンゴvs.七武海ロー"
       },
       "releaseDate": "2013-11-25"
     },
@@ -274,7 +274,7 @@
       "number": 731,
       "title": {
         "en": "Operation Dressrosa S.O.P.",
-        "ja": "ドレスローザ{{Ruby|S|エス}}{{Ruby|O|オー}}{{Ruby|P|ピー}}作戦"
+        "ja": "ドレスローザSOP作戦"
       },
       "releaseDate": "2013-12-16"
     },
@@ -434,7 +434,7 @@
       "number": 751,
       "title": {
         "en": "Sabo vs. Admiral Fujitora",
-        "ja": "サボ{{Ruby|vs.|バーサス}}大将藤虎"
+        "ja": "サボvs.大将藤虎"
       },
       "releaseDate": "2014-06-30"
     },
@@ -594,7 +594,7 @@
       "number": 771,
       "title": {
         "en": "Sai, Don of the Happosui Army",
-        "ja": "八宝水軍{{Ruby|首領|ドン}}・サイ"
+        "ja": "八宝水軍首領・サイ"
       },
       "releaseDate": "2014-12-22"
     },
@@ -602,7 +602,7 @@
       "number": 772,
       "title": {
         "en": "Cabbage & Lomeo",
-        "ja": "キャベツ{{Ruby|&|アンド}}ロメオ"
+        "ja": "キャベツ&ロメオ"
       },
       "releaseDate": "2015-01-05"
     },
@@ -610,7 +610,7 @@
       "number": 773,
       "title": {
         "en": "Half 'n Half",
-        "ja": "ハーフ{{Ruby|&|アンド}}ハーフ"
+        "ja": "ハーフ&ハーフ"
       },
       "releaseDate": "2015-01-19"
     },
@@ -642,7 +642,7 @@
       "number": 777,
       "title": {
         "en": "Zolo vs. Pica",
-        "ja": "ゾロ{{Ruby|vs.|バーサス}}ピーカ"
+        "ja": "ゾロvs.ピーカ"
       },
       "releaseDate": "2015-02-23"
     },
@@ -650,7 +650,7 @@
       "number": 778,
       "title": {
         "en": "Tactics No. 5",
-        "ja": "{{Ruby|TACTICS|タクティクス}} No.5"
+        "ja": "TACTICS No.5"
       },
       "releaseDate": "2015-03-02"
     },
@@ -698,7 +698,7 @@
       "number": 784,
       "title": {
         "en": "Gear Four",
-        "ja": "ギア{{Ruby|4|フォース}}"
+        "ja": "ギア4"
       },
       "releaseDate": "2015-04-27"
     },
@@ -738,7 +738,7 @@
       "number": 789,
       "title": {
         "en": "Lucy!!",
-        "ja": "{{Ruby|LUCY|ルーシー}}!!"
+        "ja": "LUCY!!"
       },
       "releaseDate": "2015-06-08"
     },

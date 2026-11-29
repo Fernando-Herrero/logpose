@@ -61,7 +61,7 @@
       "number": 74,
       "title": {
         "en": "Business",
-        "ja": "{{ruby|仕事|ビジネス}}"
+        "ja": "仕事"
       }
     },
     {
@@ -117,14 +117,14 @@
       "number": 82,
       "title": {
         "en": "OK, Let's STAND UP!",
-        "ja": "{{Ruby|OK|オーケー}}, {{Ruby|Let's|レッツ}} {{Ruby|STAND|スタン}} {{Ruby|UP|ダップ}}!"
+        "ja": "OK, Let's STAND UP!"
       }
     },
     {
       "number": 83,
       "title": {
         "en": "Luffy in Black",
-        "ja": "ルフィ {{Ruby|IN|イン}} {{Ruby|BLACK|ブラック}}"
+        "ja": "ルフィ IN BLACK"
       }
     },
     {
@@ -145,7 +145,7 @@
       "number": 86,
       "title": {
         "en": "Chivalry vs. Fish-Man Karate",
-        "ja": "騎士道{{Ruby|VS|バーサス}}魚人空手"
+        "ja": "騎士道VS魚人空手"
       }
     },
     {
@@ -180,7 +180,7 @@
       "number": 91,
       "title": {
         "en": "DARTS",
-        "ja": "{{Ruby|DARTS|ダーツ}}"
+        "ja": "DARTS"
       }
     },
     {

@@ -103,14 +103,14 @@
       "number": 836,
       "title": {
         "en": "The Vivre Card Lola Gave",
-        "ja": "ローラがくれた{{Ruby|命の紙|ビブルカード}}"
+        "ja": "ローラがくれた命の紙"
       }
     },
     {
       "number": 837,
       "title": {
         "en": "Luffy vs. Commander Cracker",
-        "ja": "ルフィ{{Ruby|vs.|バーサス}}将星クラッカー"
+        "ja": "ルフィvs.将星クラッカー"
       }
     },
     {
@@ -138,7 +138,7 @@
       "number": 841,
       "title": {
         "en": "To the East Blue",
-        "ja": "“{{Ruby|東の海|イーストブルー}}”へ"
+        "ja": "“東の海”へ"
       }
     },
     {
@@ -159,7 +159,7 @@
       "number": 844,
       "title": {
         "en": "Luffy vs. Sanji",
-        "ja": "ルフィ{{Ruby|vs.|バーサス}}サンジ (Volume)<br/>ルフィ{{Ruby|VS|バーサス}}サンジ (Magazine)"
+        "ja": "ルフィvs.サンジ (Volume)<br/>ルフィVSサンジ (Magazine)"
       }
     },
     {
@@ -313,21 +313,21 @@
       "number": 866,
       "title": {
         "en": "Natural Born Destroyer",
-        "ja": "{{Ruby|NATURAL|ナチュラル}} {{Ruby|BORN|ボーン}} {{Ruby|DESTROYER|デストロイヤー}}"
+        "ja": "NATURAL BORN DESTROYER"
       }
     },
     {
       "number": 867,
       "title": {
         "en": "Happy Birthday",
-        "ja": "{{Ruby|HAPPY|ハッピー}} {{Ruby|BIRTHDAY|バースデー}}"
+        "ja": "HAPPY BIRTHDAY"
       }
     },
     {
       "number": 868,
       "title": {
         "en": "KX Launcher",
-        "ja": "{{Ruby|K|ケー}}{{Ruby|X|エックス}}ランチャー"
+        "ja": "KXランチャー"
       }
     },
     {
@@ -397,7 +397,7 @@
       "number": 878,
       "title": {
         "en": "Captain Pedro of the Mink Tribe Guardians",
-        "ja": "ミンク族 {{Ruby|侠客団|ガーディアンズ}} 団長ペドロ"
+        "ja": "ミンク族 侠客団 団長ペドロ"
       }
     },
     {
@@ -411,7 +411,7 @@
       "number": 880,
       "title": {
         "en": "Zero Escape",
-        "ja": "退路{{Ruby|0|ゼロ}}"
+        "ja": "退路0"
       }
     },
     {
@@ -432,7 +432,7 @@
       "number": 883,
       "title": {
         "en": "Merienda",
-        "ja": "{{Ruby|おやつの時間|メリエンダ}}"
+        "ja": "おやつの時間"
       }
     },
     {
@@ -502,7 +502,7 @@
       "number": 893,
       "title": {
         "en": "Flampe, 36th Daughter of Charlotte",
-        "ja": "{{Ruby|C|シャーロット}}家36女フランペ"
+        "ja": "C家36女フランペ"
       }
     },
     {
@@ -516,7 +516,7 @@
       "number": 895,
       "title": {
         "en": "Luffy the Pirate vs. Commander Katakuri",
-        "ja": "海賊ルフィ{{Ruby|vs.|バーサス}}将星カタクリ"
+        "ja": "海賊ルフィvs.将星カタクリ"
       }
     },
     {
@@ -551,7 +551,7 @@
       "number": 900,
       "title": {
         "en": "Bad End Musical",
-        "ja": "{{Ruby|BADEND|バッドエンド}} {{Ruby|MUSICAL|ミュージカル}}"
+        "ja": "BADEND MUSICAL"
       }
     },
     {
@@ -565,7 +565,7 @@
       "number": 902,
       "title": {
         "en": "End Roll",
-        "ja": "{{Ruby|END|エンド}} {{Ruby|ROLL|ロール}}"
+        "ja": "END ROLL"
       }
     }
   ],

@@ -22,8 +22,14 @@
     {
       "number": 382,
       "title": {
+        "es": "La amenaza Noro Noro: vuelve Foxy el Zorro Plateado",
         "en": "Noro Noro Menace - Return of Foxy the Silver Fox",
         "ja": "ノロノロの脅威 銀狐のフォクシー再び"
+      },
+      "summary": {
+        "es": "De vacaciones en el Spa Island, la tripulación salva a Lina y Sayo de Foxy, que busca el cuaderno de su padre sobre una gema especial. Doran, el dueño del Spa Island, secuestra a Sayo y exige la gema.",
+        "en": "On vacation at Spa Island, the crew saves Lina and Sayo from Foxy, who's after their father's notebook on a special gem. Doran, Spa Island's owner, kidnaps Sayo and demands the gem.",
+        "ja": "スパアイランド号で休暇中の一味は、宝石の研究ノートを狙うフォクシーからリナとサヨを救う。持ち主ドランはサヨをさらう。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -46,8 +52,14 @@
     {
       "number": 383,
       "title": {
+        "es": "¡La gran pelea por el tesoro! ¡Se hunde el Spa Island!",
         "en": "The Great Treasure Contest! Collapse! Spa Island",
         "ja": "お宝大争奪戦！ 崩壊！スパアイランド号"
+      },
+      "summary": {
+        "es": "Luffy destroza el Spa Island para encontrar a Sayo, y la tripulación vence a Doran y sus hombres. Las hermanas acaban la gema y se la envían, pero Luffy la pierde sin querer.",
+        "en": "Luffy wrecks Spa Island to find Sayo, and the crew beats Doran and his men. The sisters finish the gem and send it to them, but Luffy loses it by accident.",
+        "ja": "ルフィはサヨを探してスパアイランド号を壊し、ドランを倒す。姉妹が完成させた宝石を、ルフィはうっかりなくしてしまう。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -70,8 +82,14 @@
     {
       "number": 384,
       "title": {
+        "es": "Brook se esfuerza a tope: ¿un camino difícil para ser un compañero de verdad?",
         "en": "Brook's Hard Struggle - The Difficult Path to Becoming a True Crewmate?",
         "ja": "ブルック大奮闘 真の仲間への道険し？"
+      },
+      "summary": {
+        "es": "Brook intenta ayudar a todos para estar a su altura, pero solo causa desastres. Al final, Robin le dice que sea él mismo, que ya es tan de la tripulación como los demás.",
+        "en": "Brook tries to help everyone to live up to the crew, but only causes disasters. In the end Robin tells him to just be himself, since he's as much a crewmate as anyone.",
+        "ja": "仲間に追いつこうと手伝うブルックだが失敗ばかり。ロビンはありのままでいい、もう立派な仲間だと告げる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -121,6 +139,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_382",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

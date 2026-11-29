@@ -22,8 +22,14 @@
     {
       "number": 326,
       "title": {
+        "es": "¡Una misteriosa tripulación pirata! El Sunny y una trampa peligrosa",
         "en": "Mysterious Party of Pirates! The Sunny and a Dangerous Trap",
         "ja": "謎の海賊ご一行！サニー号と危険な罠"
+      },
+      "summary": {
+        "es": "Tras dejar Water 7, la tripulación ayuda a un barco destrozado y sin bandera. Les dan comida y curas, pero son impostores que quieren entregarlos por sus recompensas.",
+        "en": "After leaving Water 7, the crew helps a wrecked ship with no flag. They give it food and treatment, but its crew are impostors out to hand them over for their bounties.",
+        "ja": "ウォーターセブンを出た一味は旗のないボロ船を助けるが、その船員たちは賞金目当ての偽者だった。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -46,8 +52,14 @@
     {
       "number": 327,
       "title": {
+        "es": "¡El Sunny en apuros! ¡Ruge, el mecanismo secreto supersónico!",
         "en": "Sunny in a Pinch! Roar, Secret Superspeed Mecha",
         "ja": "サニー号ピンチ！唸れ超速の秘密メカ"
+      },
+      "summary": {
+        "es": "Rodeados por una flota de la Marina que resulta ser una trampa, escapan con el Soldier Dock System. Jiro le cuenta a Chopper el pasado de los Piratas Fénix y la Familia Accino va a por las recompensas.",
+        "en": "Surrounded by a Marine fleet that turns out to be a trap, they escape with the Soldier Dock System. Jiro tells Chopper about the Phoenix Pirates' past, and the Accino Family goes after the bounties.",
+        "ja": "海軍艦隊の罠をソルジャードックシステムで脱出。ジローがフェニックス海賊団の過去を語り、アッチーノファミリーが賞金を狙う。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -68,8 +80,14 @@
     {
       "number": 328,
       "title": {
+        "es": "¡El sueño que se hunde en el Nuevo Mundo! Puzzle, el pirata desesperado",
         "en": "The Dream Sinking in the New World! The Pirate of Despair, Puzzle",
         "ja": "新世界に沈む夢！失意の海賊パズール"
+      },
+      "summary": {
+        "es": "Atrapados entre icebergs, el Sunny escapa con el Coup de Burst, pero Luffy y Chopper se quedan en el barco de los Piratas Fénix. Puzzle despierta hundido y un pez volador les roba la bandera.",
+        "en": "Trapped among icebergs, the Sunny escapes with a Coup de Burst, but Luffy and Chopper are left on the Phoenix Pirates' ship. Puzzle wakes up in despair, and a flying fish steals their flag.",
+        "ja": "氷山に閉じ込められたサニー号はクー・ド・バーストで脱出するが、ルフィとチョッパーは取り残され、旗も奪われる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -90,8 +108,14 @@
     {
       "number": 329,
       "title": {
+        "es": "¡Atacan los asesinos! Empieza la gran batalla sobre el hielo",
         "en": "The Assassins Attack! The Great Battle Above the Ice Begins",
         "ja": "襲い来る刺客たち！氷上大バトル開始"
+      },
+      "summary": {
+        "es": "Nami y Franky descubren que unos pingüinos mueven los icebergs. Los asesinos de la Familia Accino atacan a cada grupo y Zoro, perdido, llega a Lovely Land, su cuartel.",
+        "en": "Nami and Franky find out that penguins are moving the icebergs. The Accino Family's assassins attack each group, and a lost Zoro stumbles into Lovely Land, their headquarters.",
+        "ja": "氷山を動かすのはペンギンだと知るナミとフランキー。アッチーノファミリーの刺客が各地で襲い、迷ったゾロは本拠地ラブリーランドへ。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -112,8 +136,14 @@
     {
       "number": 330,
       "title": {
+        "es": "¡Los Sombrero de Paja, en apuros! El alma pirata que lo apuesta todo por la bandera",
         "en": "The Hard Fights of the Straw Hat Crew! The Pirate Soul Banking it All on the Flag!",
         "ja": "大苦戦麦わら一味！旗にかける海賊魂"
+      },
+      "summary": {
+        "es": "Luffy, distraído por la bandera perdida, lo pasa mal contra Brindo. Franky vence a Hockera, pero acaba congelado con Nami, y Lil acepta llevar a Robin a Lovely Land.",
+        "en": "Distracted by the lost flag, Luffy struggles against Brindo. Franky beats Hockera but ends up frozen with Nami, and Lil agrees to take Robin to Lovely Land.",
+        "ja": "旗を失って集中できないルフィはブリンドに苦戦。フランキーはホッケラを倒すがナミと凍りつき、リルはロビンを案内する。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -134,8 +164,14 @@
     {
       "number": 331,
       "title": {
+        "es": "¡A todo calor! Se acerca el poder magnético de los gemelos",
         "en": "Hot Full Throttle! The Twins' Magnetic Power Draws Near",
         "ja": "暑苦しさ全開！迫る双子の磁力パワー"
+      },
+      "summary": {
+        "es": "Sanji y Usopp caen prisioneros. Campacino y su hermano Brindo atraen como imanes y separan a Luffy de los demás, mientras Zoro bebe con el Don Accino hasta que llega la bandera robada.",
+        "en": "Sanji and Usopp are captured. Campacino and his brother Brindo pull together like magnets to cut Luffy off, while Zoro drinks with Don Accino until the stolen flag arrives.",
+        "ja": "サンジとウソップが捕まる。磁石の兄弟カンパチーノとブリンドがルフィを引き離し、ゾロはドン・アッチーノと酒を飲む。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -156,8 +192,14 @@
     {
       "number": 332,
       "title": {
+        "es": "¡Caos en la mansión! El Don furioso y la tripulación prisionera",
         "en": "The Great Chaos Mansion! The Angry Don and the Imprisoned Crew",
         "ja": "大混乱の館！怒るドンと囚われの一味"
+      },
+      "summary": {
+        "es": "El Don Accino muestra su fruta Atsu Atsu, que lo derrite todo, y Zoro acaba encerrado con los demás. Escapan con ayuda de Robin, y Puzzle sale de su depresión para ir a por las banderas.",
+        "en": "Don Accino shows off his Atsu Atsu Fruit, which melts anything, and Zoro is locked up with the others. They escape with Robin's help, and Puzzle shakes off his gloom to go after the flags.",
+        "ja": "ドンはあらゆる物を溶かすアツアツの実を見せ、ゾロも捕まる。ロビンの助けで脱出し、パズールも旗を取り戻すと決意する。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -178,8 +220,14 @@
     {
       "number": 333,
       "title": {
+        "es": "¡El fénix vuelve a alzarse! El sueño de la bandera pirata jurado a un amigo",
         "en": "The Phoenix Returns! The Dream of the Pirate Flag Sworn to a Friend",
         "ja": "不死鳥ふたたび！友に誓う海賊旗の夢"
+      },
+      "summary": {
+        "es": "En la revancha, los Sombrero de Paja vencen a Hockera, Arbell, Salchow y Brindo, y Puzzle planta cara a Campacino. El jaleo despierta al Don, y Lil toma a Robin como rehén para que se quede.",
+        "en": "In the rematches the Straw Hats beat Hockera, Arbell, Salchow and Brindo, and Puzzle stands up to Campacino. The commotion wakes the Don, and Lil takes Robin hostage to make her stay.",
+        "ja": "再戦で一味は刺客たちを次々に倒し、パズールはカンパチーノに挑む。騒ぎでドンが目覚め、リルはロビンを人質にする。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -200,8 +248,14 @@
     {
       "number": 334,
       "title": {
+        "es": "¡La batalla final al rojo vivo! Luffy vs. el Don abrasador",
         "en": "The Super Final Atsu Atsu Battle! Luffy vs. the Scortching Don",
         "ja": "アツアツ超決戦！ルフィvs灼熱のドン"
+      },
+      "summary": {
+        "es": "Luffy no puede golpear al Don sin quemarse. Puzzle vence a Campacino y Robin se reconcilia con Lil. Con el Gear Second, Luffy manda al Don a través de la pared, pero el combate sigue.",
+        "en": "Luffy can't hit the Don without getting burned. Puzzle defeats Campacino and Robin makes up with Lil. With Gear Second, Luffy sends the Don through a wall, but the fight goes on.",
+        "ja": "触れれば焼けるドンにルフィは苦戦。パズールはカンパチーノを倒す。ギア2でドンを吹き飛ばすが戦いは続く。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -222,8 +276,14 @@
     {
       "number": 335,
       "title": {
+        "es": "¡Te esperamos en el Nuevo Mundo! Adiós a los valientes piratas",
         "en": "Waiting in the New World! Farewell to the Courageous Pirates",
         "ja": "新世界で待つ！勇ましき海賊との別れ"
+      },
+      "summary": {
+        "es": "Luffy derrota por fin al Don Accino y las dos banderas vuelven a sus dueños. La familia se marcha a celebrar un cumpleaños atrasado y Puzzle promete reencontrarse con Luffy en el Nuevo Mundo.",
+        "en": "Luffy finally defeats Don Accino and both flags are returned. The family sails off for a belated birthday party, and Puzzle promises to meet the Straw Hats again in the New World.",
+        "ja": "ルフィはついにドンを倒し、二つの旗が戻る。パズールは新世界での再会を約束して去っていく。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -244,8 +304,14 @@
     {
       "number": 336,
       "title": {
+        "es": "¡Chopper Man entra en acción! Protege la estación de televisión de la playa",
         "en": "Chopper Man Departs! Protect the TV Station by the Shore",
         "ja": "出動チョッパーマン！守れ渚のＴＶ局"
+      },
+      "summary": {
+        "es": "El malvado Dr. Usodabada toma una estación de televisión para acabar con Chopper Man, que lo vence en un combate de lucha libre y otro de robots gigantes y se hace famoso.",
+        "en": "The evil Dr. Usodabada takes over a TV station to bring down Chopper Man, who beats him in a wrestling match and a giant robot battle and becomes a celebrity.",
+        "ja": "悪のウソダバダ博士がテレビ局を乗っ取るが、チョッパーマンはプロレスとロボット対決で勝ち、人気者になる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -300,6 +366,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_326",
       "field": "episodes[326].adaptsChapters (cap. 442 pp. 2-3)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_326",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

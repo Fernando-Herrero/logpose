@@ -1,13 +1,16 @@
 {
   "episodes": {
     "382": {
-      "name": "Noro Noro Menace - Return of Foxy the Silver Fox"
+      "name": "Noro Noro Menace - Return of Foxy the Silver Fox",
+      "description": "On vacation at Spa Island, the crew saves Lina and Sayo from Foxy, who's after their father's notebook on a special gem. Doran, Spa Island's owner, kidnaps Sayo and demands the gem."
     },
     "383": {
-      "name": "The Great Treasure Contest! Collapse! Spa Island"
+      "name": "The Great Treasure Contest! Collapse! Spa Island",
+      "description": "Luffy wrecks Spa Island to find Sayo, and the crew beats Doran and his men. The sisters finish the gem and send it to them, but Luffy loses it by accident."
     },
     "384": {
-      "name": "Brook's Hard Struggle - The Difficult Path to Becoming a True Crewmate?"
+      "name": "Brook's Hard Struggle - The Difficult Path to Becoming a True Crewmate?",
+      "description": "Brook tries to help everyone to live up to the crew, but only causes disasters. In the end Robin tells him to just be himself, since he's as much a crewmate as anyone."
     }
   },
   "events": {

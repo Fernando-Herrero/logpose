@@ -25,8 +25,14 @@
     {
       "number": 337,
       "title": {
+        "es": "¡Rumbo al mar del diablo! El misterioso esqueleto que flota en la niebla",
         "en": "Venture Into the Devil's Sea! The Mysterious Skeleton Floating Through the Fog",
         "ja": "魔の海突入！霧に浮かぶ謎のガイコツ"
+      },
+      "summary": {
+        "es": "Un barril abandonado lanza una bengala y el Sunny entra en el Triángulo de Florian, donde encuentran un barco fantasma. A bordo hay un esqueleto vivo y Luffy le pide enseguida que se una a la tripulación.",
+        "en": "An abandoned barrel fires a flare and the Sunny drifts into the Florian Triangle, where they find a ghost ship. Aboard is a living skeleton, and Luffy immediately asks him to join the crew.",
+        "ja": "樽から上がった信号弾の後、サニー号は魔の三角地帯へ。幽霊船で出会った生きた骸骨を、ルフィはすぐ仲間に誘う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -50,8 +56,14 @@
     {
       "number": 338,
       "title": {
+        "es": "¡La alegría de encontrar a alguien! La verdad del caballero esqueleto",
         "en": "The Delight of Having Met People! The Gentleman Skeleton's True Colors",
         "ja": "人に逢えた喜び！ ガイコツ紳士の正体"
+      },
+      "summary": {
+        "es": "Brook cuenta que era músico y que la fruta Yomi Yomi lo devolvió a la vida tras morir. Le robaron la sombra y no puede salir al sol. Entonces aparece la isla fantasma Thriller Bark.",
+        "en": "Brook explains that he was a musician brought back after death by the Yomi Yomi Fruit. His shadow was stolen, so he can't go out in the sun. Then the ghost island Thriller Bark appears.",
+        "ja": "ブルックはヨミヨミの実で蘇った音楽家で、影を奪われ日光の下に出られない。そこへ幽霊島スリラーバークが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -75,8 +87,14 @@
     {
       "number": 339,
       "title": {
+        "es": "¡Un fenómeno tras otro! Desembarco en Thriller Bark",
         "en": "One Phenomenon After Another! Disembarking at Thriller Bark",
         "ja": "怪現象ぞくぞく！ スリラーバーク上陸"
+      },
+      "summary": {
+        "es": "Brook se despide corriendo sobre el mar. Nami, Usopp y Chopper exploran la isla en el Mini Merry II, huyen de un cerbero y Hildon les ofrece llevarlos a la mansión del Dr. Hogback.",
+        "en": "Brook says goodbye and runs off across the sea. Nami, Usopp and Chopper explore the island in the Mini Merry II, flee a Cerberus, and Hildon offers to take them to Dr. Hogback's mansion.",
+        "ja": "ブルックは海の上を走って去る。ミニメリー2号で島へ渡ったナミたちはケルベロスから逃げ、ヒルドンに屋敷へ案内される。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -102,8 +120,14 @@
     {
       "number": 340,
       "title": {
+        "es": "¡El hombre al que llaman genio! ¡Aparece Hogback!",
         "en": "The Man Called a Genius! Hogback Appears!",
         "ja": "天才と呼ばれた男！ ホグバック現る！"
+      },
+      "summary": {
+        "es": "Tras escapar de unos zombis en el bosque, Nami, Usopp y Chopper llegan a la mansión del cirujano Hogback y su ayudante Cindry. El Sunny queda atrapado en una telaraña gigante.",
+        "en": "After escaping zombies in the forest, Nami, Usopp and Chopper reach the mansion of the surgeon Hogback and his assistant Cindry. Meanwhile, the Sunny gets caught in a giant spiderweb.",
+        "ja": "森のゾンビから逃れたナミたちは外科医ホグバックと助手シンドリーの屋敷へ。サニー号は巨大な蜘蛛の巣に捕まる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -130,8 +154,14 @@
     {
       "number": 341,
       "title": {
+        "es": "¡Nami, en apuros! La mansión zombi y el hombre invisible",
         "en": "Nami in Big Trouble! The Zombie Mansion and the Invisible Man",
         "ja": "ナミ大ピンチ！ ゾンビ屋敷と透明人間"
+      },
+      "summary": {
+        "es": "Un hombre invisible ataca a Nami en la ducha. Hogback se reúne con Absalom y Perona para hablar de los Sombrero de Paja, y Nami, Usopp y Chopper quedan rodeados por los zombis sorpresa de la mansión.",
+        "en": "An invisible man attacks Nami in the shower. Hogback meets Absalom and Perona to discuss the Straw Hats, and Nami, Usopp and Chopper are surrounded by the mansion's Surprise Zombies.",
+        "ja": "透明人間がシャワー中のナミを襲う。ホグバックはアブサロム、ペローナと相談し、ナミたちは屋敷のびっくりゾンビに囲まれる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -159,8 +189,14 @@
     {
       "number": 342,
       "title": {
+        "es": "¡El misterio de los zombis! El laboratorio de pesadilla de Hogback",
         "en": "Mystery of the Zombies! Hogback's Nightmarish Research Laboratory",
         "ja": "ゾンビの謎！悪夢のホグバック研究所"
+      },
+      "summary": {
+        "es": "Nami, Chopper y Usopp descubren quién es Cindry y qué experimentos hace Hogback, y se topan con un samurái zombi con la voz de Brook. Luffy y los demás acaban con un pelotón de zombis.",
+        "en": "Nami, Chopper and Usopp discover who Cindry really is and what Hogback's experiments are, then meet a samurai zombie with Brook's voice. Luffy's group wipes out a platoon of zombies.",
+        "ja": "ナミたちはシンドリーの正体とホグバックの実験を知り、ブルックの声の侍ゾンビに出会う。ルフィたちはゾンビを一掃する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -189,8 +225,14 @@
     {
       "number": 343,
       "title": {
+        "es": "¡Se llama Moria! La trampa del gran pirata que roba sombras",
         "en": "His Name is Moria! Trap of the Great Shadow-Stealing Pirate",
         "ja": "その名はモリア！影を握る大海賊の罠"
+      },
+      "summary": {
+        "es": "Gecko Moria, uno de los Siete Señores de la Guerra, roba sombras para dar vida a sus zombis. Absalom prepara el ataque nocturno, Moria despierta y la tripulación descubre que Thriller Bark es un barco enorme.",
+        "en": "Gecko Moria, one of the Seven Warlords of the Sea, steals shadows to bring his zombies to life. Absalom readies the night raid, Moria wakes up, and the crew learns Thriller Bark is a giant ship.",
+        "ja": "七武海ゲッコー・モリアは影を奪ってゾンビを動かしていた。モリアが目覚め、一味はスリラーバークが巨大な船だと知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -218,8 +260,14 @@
     {
       "number": 344,
       "title": {
+        "es": "¡El festín del canto zombi! La campana del ataque nocturno suena en la oscuridad",
         "en": "Feast of the Zombie Song! The Bell of the Night Raid is a Sound of Darkness",
         "ja": "ゾンビ歌の饗宴！夜討ちの鐘は闇の音"
+      },
+      "summary": {
+        "es": "El zombi general Ryuma, un samurái muy parecido a Brook, encierra a Nami, Usopp y Chopper en un ataúd. Sanji desaparece y Absalom despierta a los zombis generales.",
+        "en": "The General Zombie Ryuma, a samurai who looks a lot like Brook, locks Nami, Usopp and Chopper in a coffin. Sanji goes missing, and Absalom wakes the General Zombies.",
+        "ja": "ブルックに似た侍、将軍ゾンビのリューマがナミたちを棺に閉じ込める。サンジが消え、アブサロムは将軍ゾンビを起こす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -247,8 +295,14 @@
     {
       "number": 345,
       "title": {
+        "es": "¿Lleno de animales? El jardín maravilloso de Perona",
         "en": "Filled with Animals!? Perona's Wonder Garden",
         "ja": "動物いっぱい？ペローナの不思議の庭"
+      },
+      "summary": {
+        "es": "La zombi Lola, empeñada en casarse con Absalom, va a por Nami al saber que él la quiere como esposa. Nami, Usopp y Chopper salen del ataúd en un jardín lleno de animales zombi, y ahora es Zoro quien desaparece.",
+        "en": "The zombie Lola, set on marrying Absalom, goes after Nami once she learns he wants her as his bride. Nami, Usopp and Chopper escape the coffin into a garden of animal zombies, and now Zoro is missing too.",
+        "ja": "アブサロムとの結婚を狙うローラはナミを敵視。棺を出たナミたちは動物ゾンビの庭へ。今度はゾロが消える。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -276,8 +330,14 @@
     {
       "number": 346,
       "title": {
+        "es": "¡Los Sombrero de Paja desaparecen! ¡Aparece un espadachín misterioso!",
         "en": "Disappearing Straw Hat Crew! The Mysterious Swordsman Appears!",
         "ja": "消える麦わら一味！現れた謎の剣士！"
+      },
+      "summary": {
+        "es": "Luffy, Franky y Robin se enfrentan a un ejército de zombis generales con armadura y a Jigoro, que pelea igual que Zoro, y Luffy cae prisionero. Perona entra en el Sunny en busca de tesoros.",
+        "en": "Luffy, Franky and Robin face an army of armored General Zombies and Jigoro, who fights just like Zoro, and Luffy is captured. Perona sneaks aboard the Sunny looking for treasure.",
+        "ja": "鎧の将軍ゾンビと、ゾロのように戦うジゴロウが現れ、ルフィが捕まる。ペローナは宝を求めてサニー号へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -306,8 +366,14 @@
     {
       "number": 347,
       "title": {
+        "es": "¡Un resto de caballerosidad! El zombi traidor que protege a Nami",
         "en": "Leftover Chivalry! The Traitorous Zombie who Protects Nami",
         "ja": "残る騎士道！ナミを守る裏切りゾンビ"
+      },
+      "summary": {
+        "es": "Inuppe, el zombi con la sombra de Sanji, se niega a atacar a Nami. Ella escapa de Absalom, pero Lola la persigue. Franky y Robin frenan a Tararan cuando Brook cae del cielo.",
+        "en": "Inuppe, the zombie with Sanji's shadow, refuses to attack Nami. She escapes Absalom but is chased by Lola, while Franky and Robin hold off Tararan just as Brook drops from the sky.",
+        "ja": "サンジの影を持つ犬ッペはナミを守る。ナミはローラに追われ、タララン相手のフランキーとロビンの前にブルックが降ってくる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -337,8 +403,14 @@
     {
       "number": 348,
       "title": {
+        "es": "¡Llega desde el cielo! ¡El espadachín que tararea es ese hombre!",
         "en": "Coming from the Sky! That Man is the \"Humming\" Swordsman!",
         "ja": "空から参上！剣狭ハナウタはあの男！"
+      },
+      "summary": {
+        "es": "Nami se libra de Lola y se esconde con Usopp y Chopper dentro de Kumashi. Moria le revela a Luffy que quiere ser el Rey de los Piratas, y Brook parte en dos a Tararan.",
+        "en": "Nami shakes off Lola and hides inside Kumashi with Usopp and Chopper. Moria tells Luffy that he will become the Pirate King, and Brook slices Tararan in two.",
+        "ja": "ナミはローラを振り切り、ウソップ、チョッパーとクマシーの中に隠れる。モリアは海賊王を名乗り、ブルックはタラランを斬る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -368,8 +440,14 @@
     {
       "number": 349,
       "title": {
+        "es": "¡Luffy en peligro! ¡Adónde va la sombra más fuerte!",
         "en": "Luffy in an Emergency! The Living Place of the Strongest Shadow!",
         "ja": "ルフィ緊急事態！最強の影の行き先！"
+      },
+      "summary": {
+        "es": "Brook les explica a Robin y Franky cómo Moria usa la fruta Kage Kage para robar sombras y crear zombis. Moria le roba la sombra a Luffy para su zombi especial definitivo.",
+        "en": "Brook explains to Robin and Franky how Moria uses the Kage Kage Fruit to steal shadows and make zombies. Moria steals Luffy's shadow for his ultimate special zombie.",
+        "ja": "ブルックはカゲカゲの実で影を奪うモリアの仕組みを説明する。モリアはルフィの影を奪い、最強の特別ゾンビに使う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -399,8 +477,14 @@
     {
       "number": 350,
       "title": {
+        "es": "¡El guerrero al que llamaban demonio! La hora de la resurrección de Oars",
         "en": "The Warrior Called a Demon!! The Time of Oars' Resurrection",
         "ja": "魔人と呼ばれた戦士！！オーズ復活の時"
+      },
+      "summary": {
+        "es": "Moria lleva la sombra de Luffy hasta el congelador donde guarda a Oars, un antiguo guerrero gigante. Brook se despide de Franky y Robin para vencer a Ryuma y recuperar su sombra.",
+        "en": "Moria takes Luffy's shadow to the freezer where he keeps Oars, a giant warrior from ancient times. Brook leaves Franky and Robin to defeat Ryuma and win back his shadow.",
+        "ja": "モリアは古代の巨人戦士オーズが眠る冷凍庫へ。ブルックは影を取り戻すため、リューマを倒しに向かう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -431,8 +515,14 @@
     {
       "number": 351,
       "title": {
+        "es": "¡Despierta tras 500 años! ¡Oars revive!",
         "en": "Awakening After 500 Years!! Oars Revives!!",
         "ja": "500年ぶりの目覚め！！オーズ開眼！！"
+      },
+      "summary": {
+        "es": "Con la sombra de Luffy, Oars despierta pidiendo comida a gritos. Absalom secuestra a Nami para casarse con ella, y Franky y Robin rescatan a Usopp y Chopper de otro pelotón de zombis.",
+        "en": "With Luffy's shadow, Oars wakes up shouting for food. Absalom kidnaps Nami to marry her, and Franky and Robin rescue Usopp and Chopper from another platoon of zombies.",
+        "ja": "ルフィの影を入れたオーズは「メシ」と叫んで目覚める。アブサロムは結婚のためナミをさらう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -463,8 +553,14 @@
     {
       "number": 352,
       "title": {
+        "es": "¡Suplicar por la vida por convicción! Brook protege su afro",
         "en": "Conviction Strong Enough to Beg for One's Life!! Brook Protects his Afro",
         "ja": "信念の命乞い！！アフロを守るブルック"
+      },
+      "summary": {
+        "es": "Brook recuerda cómo perdió contra Ryuma, que tenía su sombra, hace cinco años, y vuelven a enfrentarse. Oars se come casi toda la comida de Thriller Bark y dice que será el Rey de los Piratas.",
+        "en": "Brook recalls losing to Ryuma, who carries his shadow, five years ago, and they fight again. Oars eats most of Thriller Bark's food and declares he will be the Pirate King.",
+        "ja": "5年前、自分の影を持つリューマに敗れたブルックが再び挑む。オーズは食料を平らげ、海賊王になると言う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -495,8 +591,14 @@
     {
       "number": 353,
       "title": {
+        "es": "¡El juramento de un hombre nunca muere! Al amigo que espera bajo un cielo lejano",
         "en": "A Man's Oath Never Dies!! To the Friend who Waits Under a Far-Away Sky",
         "ja": "男の誓いは死なず！！遠い空で待つ友へ"
+      },
+      "summary": {
+        "es": "De vuelta en el Sunny, los que quedan se reúnen con Luffy, Zoro y Sanji, ya sin sombra. Franky cuenta lo que le dijo Brook: sigue vivo para volver a Reverse Mountain, donde lo espera la ballena Laboon.",
+        "en": "Back on the Sunny, the others meet up with Luffy, Zoro and Sanji, now without their shadows. Franky shares what Brook told him: he lives on to return to Reverse Mountain, where the whale Laboon waits for him.",
+        "ja": "影のないルフィたちとサニー号で合流。フランキーは、ブルックがラブーンとの約束のために生きていると明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -528,8 +630,14 @@
     {
       "number": 354,
       "title": {
+        "es": "¡Iré a verte sin falta! Brook y el cabo de la promesa",
         "en": "We will Definitely Meet Again!! Brook and the Cape of the Promise",
         "ja": "必ず会いに行く！！ブルックと約束の岬"
+      },
+      "summary": {
+        "es": "Luffy, Usopp, Sanji y Zoro cuentan cómo conocieron a Laboon. Luffy decide que Brook será de la tripulación, y todos se preparan para recuperar lo que les han robado.",
+        "en": "Luffy, Usopp, Sanji and Zoro tell the others how they met Laboon. Luffy decides Brook will join the crew, and they all get ready to take back what was stolen from them.",
+        "ja": "ルフィたちがラブーンとの出会いを語る。ブルックを仲間にすると決め、一味は奪われたものを取り返す準備をする。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -560,8 +668,14 @@
     {
       "number": 355,
       "title": {
+        "es": "¡Comida, Nami y sombras! El contraataque furioso de Luffy",
         "en": "Food, Nami and Shadows!! Luffy's Angry Counterattack",
         "ja": "メシとナミと影！！ルフィ怒りの大反撃"
+      },
+      "summary": {
+        "es": "La tripulación se divide para ayudar a Brook, rescatar a Nami y vencer a Moria. Luffy y Sanji arrasan con los zombis hasta que los frenan los fantasmas negativos de Perona.",
+        "en": "The crew splits up to help Brook, rescue Nami and defeat Moria. Luffy and Sanji tear through the zombies until Perona's Negative Hollows stop them.",
+        "ja": "一味は分かれてブルックを助け、ナミを救い、モリアを倒しに行く。ルフィとサンジはペローナのネガティブホロウに止められる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -592,8 +706,14 @@
     {
       "number": 356,
       "title": {
+        "es": "¿Usopp, el más fuerte? Lo negativo déjamelo a mí",
         "en": "Usopp the Strongest? Leave the Negatives to Me",
         "ja": "ウソップ最強？ネガティブは任せとけ"
+      },
+      "summary": {
+        "es": "Luffy persigue a Moria, y Chopper y Robin se quedan contra Hogback. Usopp resulta inmune a los fantasmas de Perona, porque ya es negativo de por sí, y se queda a luchar con ella.",
+        "en": "Luffy chases Moria while Chopper and Robin stay behind to face Hogback. Usopp turns out to be immune to Perona's ghosts, since he's already negative, and stays to fight her.",
+        "ja": "ルフィはモリアを追い、チョッパーとロビンはホグバックと対決。元々ネガティブなウソップはペローナの技が効かず、彼女に挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -624,8 +744,14 @@
     {
       "number": 357,
       "title": {
+        "es": "¡Los zombis generales caen en un instante! ¡Oars, en plan aventurero!",
         "en": "Sudden Death of the General Zombies!! Oars in an Adventurous Mood!!",
         "ja": "将軍ゾンビ瞬殺！！オーズは冒険気分！！"
+      },
+      "summary": {
+        "es": "Ryuma vence a Brook justo antes de que llegue Zoro. Oars siembra el caos y acaba de un golpe con todos los zombis generales que Absalom manda contra él, y Sanji llega a por Absalom.",
+        "en": "Ryuma defeats Brook just before Zoro arrives. Oars runs wild and wipes out every General Zombie Absalom sends against him, leaving Absalom face to face with Sanji.",
+        "ja": "リューマがブルックを倒したところへゾロが到着。オーズは将軍ゾンビを一瞬で全滅させ、サンジがアブサロムの前に立つ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -656,8 +782,14 @@
     {
       "number": 358,
       "title": {
+        "es": "¡Sanji, el caballero de las llamas! Destroza a patadas la boda falsa",
         "en": "Sanji, the Knight of Flames!! Kick Down the False Ceremony",
         "ja": "炎の騎士サンジ！！蹴り潰せの偽り挙式"
+      },
+      "summary": {
+        "es": "Luffy tiene que enfrentarse a Doppelman, la sombra de Moria, y Usopp, a la furia de Kumashi. Sanji salva a Nami de Absalom y descarga toda su rabia contra él.",
+        "en": "Luffy is forced to fight Doppelman, Moria's shadow, while Usopp faces Kumashi's wrath. Sanji saves Nami from Absalom and unleashes all his rage on him.",
+        "ja": "ルフィはモリアの影ドッペルマンと、ウソップはクマシーと戦う。サンジはナミをアブサロムから救い、怒りをぶつける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -688,8 +820,14 @@
     {
       "number": 359,
       "title": {
+        "es": "¿Un lazo transparente? El sueño robado de Sanji",
         "en": "Perverted Connection? Sanji's Stolen Dream",
         "ja": "スケスケの因縁？奪われたサンジの夢"
+      },
+      "summary": {
+        "es": "Sanji descubre que Absalom tiene la fruta Suke Suke, la de la invisibilidad, que él siempre había soñado. Luffy logra por fin golpear a Moria y Usopp persigue a Perona, la Princesa Fantasma.",
+        "en": "Sanji learns that Absalom has the Suke Suke Fruit, the invisibility power he always dreamed of. Luffy finally lands a hit on Moria, and Usopp chases Perona, the Ghost Princess.",
+        "ja": "アブサロムが憧れのスケスケの実の能力者と知りサンジは激怒。ルフィはモリアに一撃を入れ、ウソップはペローナを追う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -721,8 +859,14 @@
     {
       "number": 360,
       "title": {
+        "es": "¡Socorro, héroe! La enemiga es una princesa inmortal",
         "en": "Saving Hero! The Enemy is the Invincible Princess",
         "ja": "助けて英雄！敵は不死身のプリンセス"
+      },
+      "summary": {
+        "es": "Perona agota a Usopp con todos sus poderes Horo Horo. Convertido en Sogeking, Usopp le saca la sombra a Kumashi y descubre su punto débil: su cuerpo real está indefenso en su habitación.",
+        "en": "Perona wears Usopp down with all her Horo Horo powers. As Sogeking he pulls the shadow out of Kumashi, then finds her weakness: her real body lies helpless in her room.",
+        "ja": "ペローナのホロホロの能力に苦しむウソップ。そげキングとしてクマシーの影を抜き、彼女の本体が部屋で無防備だと見抜く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -753,8 +897,14 @@
     {
       "number": 361,
       "title": {
+        "es": "¡Perona, aterrada! Las mentiras de Usopp la derrotan",
         "en": "Perona's Terror!! The U in Uso is the U in Usopp",
         "ja": "ペローナ恐怖！！嘘のウはウソップのウ"
+      },
+      "summary": {
+        "es": "Perona atrapa a Usopp con un fantasma gigante y lo hace explotar, pero él absorbe la explosión con el Impact Dial. Luego la asusta con cucarachas falsas y la deja inconsciente de un martillazo.",
+        "en": "Perona traps Usopp in a giant ghost and detonates it, but he absorbs the blast with the Impact Dial. Then he scares her with fake cockroaches and knocks her out with a hammer.",
+        "ja": "巨大ゴーストの爆発をインパクトダイヤルで受けたウソップは、偽ゴキブリとハンマーでペローナを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -785,8 +935,14 @@
     {
       "number": 362,
       "title": {
+        "es": "¡Cortes que danzan sobre el tejado! El desenlace: Zoro vs. Ryuma",
         "en": "Slashes Dancing on the Roof! Finale - Zoro vs. Ryuma",
         "ja": "屋根に舞う斬撃！決着ゾロVSリューマ"
+      },
+      "summary": {
+        "es": "Zoro y Ryuma luchan igualados hasta destrozar el laboratorio y el tejado. Zoro gana con una técnica en llamas, Ryuma le entrega su espada Shusui y Brook recupera su sombra.",
+        "en": "Zoro and Ryuma fight evenly until the lab and the roof are in ruins. Zoro wins with a flaming technique, Ryuma hands him his sword Shusui, and Brook gets his shadow back.",
+        "ja": "互角の戦いの末、ゾロは炎の技でリューマを倒す。リューマは秋水を託し、ブルックの影が戻る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -818,8 +974,14 @@
     {
       "number": 363,
       "title": {
+        "es": "¡La ira de Chopper! La medicina diabólica de Hogback",
         "en": "Chopper's Rage!! Hogback's Demonic Medical Practice",
         "ja": "チョッパー激怒！！ホグバック魔の医術"
+      },
+      "summary": {
+        "es": "Hogback cuenta que sirve a Moria para tener de vuelta a Cindry, que lo rechazó en vida. Chopper, furioso, no consigue vencerlo, pero Robin engaña a Hogback y Cindry recuerda quién era y deja de moverse.",
+        "en": "Hogback reveals he serves Moria to have back Cindry, who rejected him in life. A furious Chopper can't beat him, but Robin tricks Hogback, and Cindry, remembering who she was, stops moving.",
+        "ja": "生前に振られたシンドリーを蘇らせるためモリアに仕えたホグバック。チョッパーは激怒し、シンドリーは一瞬我に返る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -849,8 +1011,14 @@
     {
       "number": 364,
       "title": {
+        "es": "¡Oars ruge! ¡Salid, Sombrero de Paja!",
         "en": "Oars Roars!! Come Out Straw Hat Crew",
         "ja": "オーズ吼える！！出て来い麦わらの一味"
+      },
+      "summary": {
+        "es": "Oars encuentra a los Sombrero de Paja y los reta a pelear, mientras Luffy sigue persiguiendo a Moria.",
+        "en": "Oars finds the Straw Hats and challenges them to fight him while Luffy keeps chasing Moria.",
+        "ja": "オーズが一味を見つけて戦いを挑む。ルフィはモリアを追い続ける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -880,8 +1048,14 @@
     {
       "number": 365,
       "title": {
+        "es": "¡El enemigo es Luffy! El zombi más fuerte vs. los Sombrero de Paja",
         "en": "The Enemy is Luffy!! The Strongest Zombie vs. the Straw Hat Crew",
         "ja": "敵はルフィ！！最強ゾンビ対麦わらの一味"
+      },
+      "summary": {
+        "es": "Las sombras de Moria frenan a Luffy en su persecución. El resto de la tripulación pelea contra Oars, que los derrota a todos y dice que su amo es Moria.",
+        "en": "Moria's shadow attacks slow Luffy down. The rest of the crew fights Oars, who beats them all and says his master is Moria.",
+        "ja": "モリアの影の攻撃に足止めされるルフィ。残る一味はオーズに挑むが全員倒され、オーズはモリアが主人だと言う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -912,8 +1086,14 @@
     {
       "number": 366,
       "title": {
+        "es": "¡Cae, Absalom! ¡El rayo de la amistad de Nami!",
         "en": "Defeat Absalom!! Nami's Lightning Attack of Friendship!!",
         "ja": "倒れろアブサロム！！ナミ友情の雷撃！！"
+      },
+      "summary": {
+        "es": "Perona planea escapar con el tesoro en el Sunny. Nami despierta a punto de casarse con Absalom y, tras ver cómo hiere a Lola, lo deja fuera de combate con un rayo.",
+        "en": "Perona plans to flee on the Sunny with the treasure. Nami wakes up about to be married to Absalom and, after he strikes Lola down, knocks him out with a lightning attack.",
+        "ja": "ペローナは宝を持ってサニー号で逃げようとする。結婚させられかけたナミは、ローラを倒したアブサロムを雷撃で倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -943,8 +1123,14 @@
     {
       "number": 367,
       "title": {
+        "es": "¡A derribarlo! ¿El acoplamiento definitivo de los Sombrero de Paja?",
         "en": "One Down!! Sure Kill Straw Hat Docking?",
         "ja": "奪えダウン！！必殺麦わらドッキング？"
+      },
+      "summary": {
+        "es": "Nami encuentra vacía la cámara del tesoro. Robin se niega a formar con los demás un robot gigante, así que encadenan sus ataques para tumbar a Oars, mientras Brook busca leche y sal.",
+        "en": "Nami finds the treasure vault empty. Robin refuses to join the others in forming a giant robot, so they chain their attacks to knock Oars down, while Brook goes looking for milk and salt.",
+        "ja": "宝物庫は空だった。ロビンが合体を拒み、一味は連続攻撃でオーズを倒す。ブルックは牛乳と塩を探す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -974,8 +1160,14 @@
     {
       "number": 368,
       "title": {
+        "es": "¡Una invasión sin pasos! El visitante misterioso: Kuma el Tirano",
         "en": "Soundless Invasion!! The Mysterious Visitor: Kuma the Tyrant",
         "ja": "足音なき襲来！！謎の訪問者•暴君くま"
+      },
+      "summary": {
+        "es": "Nami persigue a Perona hasta el Sunny, donde Bartholomew Kuma la hace desaparecer y luego pregunta si Luffy tiene un hermano. La tripulación usa la carne, una debilidad de Luffy, contra Oars.",
+        "en": "Nami chases Perona to the Sunny, where Bartholomew Kuma makes her vanish and then asks whether Luffy has a brother. The crew uses meat, one of Luffy's weaknesses, against Oars.",
+        "ja": "サニー号でペローナを追ったナミの前にくまが現れ、ペローナを消し、ルフィに兄がいるかと尋ねる。一味は肉でオーズを釣る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1006,8 +1198,14 @@
     {
       "number": 369,
       "title": {
+        "es": "Oars y Moria: la combinación definitiva de fuerza y cerebro",
         "en": "Oars Plus Moria - The Greatest Combination of Brains and Brawn",
         "ja": "オーズ+モリア 力と頭脳の最強合体"
+      },
+      "summary": {
+        "es": "Luffy descubre que perseguía a una sombra de Moria. Kuma y Moria hablan de Barbanegra, el nuevo Señor de la Guerra, y la tripulación encuentra a Moria pilotando a Oars desde su estómago.",
+        "en": "Luffy realizes he's been chasing Moria's shadow. Kuma and Moria discuss Blackbeard, the new Warlord, and the crew finds Moria steering Oars from inside his stomach.",
+        "ja": "ルフィが追っていたのはモリアの影だった。くまとモリアは黒ひげの七武海入りを話す。モリアはオーズの腹の中から操っていた。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1038,8 +1236,14 @@
     {
       "number": 370,
       "title": {
+        "es": "Una estrategia secreta para darle la vuelta: aparece Nightmare Luffy",
         "en": "A Secret Strategy to Turn the Tables - Nightmare Luffy Appears",
         "ja": "逆転への秘策 ナイトメア•ルフィ見参"
+      },
+      "summary": {
+        "es": "Con Moria dentro, Oars vuelve contra la tripulación sus estrategias y hasta estira los brazos. Luffy se encuentra con los Piratas Rolling, que le meten sus sombras para multiplicar su fuerza.",
+        "en": "With Moria inside, Oars turns the crew's strategies against them and even stretches his arms. Luffy meets the Rolling Pirates, who put their shadows into him to multiply his strength.",
+        "ja": "モリアの指示でオーズは一味の作戦を逆手に取り、腕まで伸ばす。ルフィはローリング海賊団から影を受け取り力を増す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1071,8 +1275,14 @@
     {
       "number": 371,
       "title": {
+        "es": "Los Sombrero de Paja, aniquilados: el poder Kage Kage a tope",
         "en": "The Straw Hat Crew Annihilated - Full-Throttle Kage Kage Abilities",
         "ja": "壊滅、麦わら一味 カゲカゲの能力全開"
+      },
+      "summary": {
+        "es": "Moria explica que estira a Oars estirando su sombra y le roba la sombra a Robin. Chopper descubre que Oars murió congelado. Oars derrota a casi todos y solo quedan en pie Nami, Zoro y Usopp.",
+        "en": "Moria explains he stretches Oars by stretching his shadow, then steals Robin's shadow. Chopper learns Oars died of frostbite. Oars takes out almost everyone, leaving only Nami, Zoro and Usopp standing.",
+        "ja": "モリアは影を伸ばしてオーズを伸ばし、ロビンの影も奪う。オーズに次々と倒され、残るはナミ、ゾロ、ウソップだけ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1104,8 +1314,14 @@
     {
       "number": 372,
       "title": {
+        "es": "¡Empieza una batalla sin igual! Luffy vs. Luffy",
         "en": "The Battle for Superiority Starts! - Luffy vs. Luffy",
         "ja": "超絶バトルスタート！ ルフィVSルフィ"
+      },
+      "summary": {
+        "es": "Moria frustra el plan de la sal y Oars está a punto de aplastar a Usopp y Nami cuando llega Nightmare Luffy. Con las sombras dentro, Luffy es mucho más fuerte que Oars y lo manda por los aires.",
+        "en": "Moria foils the salt plan, and Oars is about to crush Usopp and Nami when Nightmare Luffy arrives. With the shadows inside him, Luffy is far stronger than Oars and sends him flying.",
+        "ja": "モリアが塩の作戦を阻むが、ナイトメア・ルフィが登場。影を宿したルフィはオーズを圧倒して吹き飛ばす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1137,8 +1353,14 @@
     {
       "number": 373,
       "title": {
+        "es": "¡Se acerca el final! ¡Asesta el golpe de gracia!",
         "en": "The Conclusion Arrives! - Deliver the Finishing Blow",
         "ja": "決着迫る！ たたき込め、とどめの一撃"
+      },
+      "summary": {
+        "es": "Oars se levanta, pero toda la tripulación se une en un último ataque y Luffy le rompe la espalda. Moria sale de su estómago y absorbe mil sombras para convertirse en un monstruo gigante.",
+        "en": "Oars gets back up, but the whole crew joins in a final attack and Luffy breaks his spine. Moria climbs out of his stomach and absorbs a thousand shadows to become a giant monster.",
+        "ja": "立ち上がったオーズに一味全員で総攻撃し、ルフィがとどめを刺す。モリアは千の影を取り込み巨大な怪物になる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1170,8 +1392,14 @@
     {
       "number": 374,
       "title": {
+        "es": "¡Los cuerpos desaparecen! ¡El sol de la mañana atraviesa la isla de pesadilla!",
         "en": "The Bodies Vanish! - The Morning Sun Pierces Through the Nightmare Island!",
         "ja": "肉体が消える！ 悪夢の島に射す朝日！"
+      },
+      "summary": {
+        "es": "Luffy combina el Gear Second y el Gear Third contra Moria y lo obliga a soltar todas las sombras justo al amanecer, pero los que las perdieron empiezan a desvanecerse.",
+        "en": "Luffy combines Gear Second and Gear Third against Moria and forces him to release all the shadows just as dawn breaks, but those who lost their shadows start to vanish.",
+        "ja": "ルフィはギア2とギア3を重ねてモリアを倒し、夜明けとともに影を解放させる。だが影を失った者たちが消え始める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1202,8 +1430,14 @@
     {
       "number": 375,
       "title": {
+        "es": "¡Una crisis sin fin! La orden de eliminar a los Sombrero de Paja",
         "en": "The Endless Crisis! Orders to Obliterate the Straw Hat Crew",
         "ja": "終わらない危機！麦わら一味抹殺指令"
+      },
+      "summary": {
+        "es": "Las sombras vuelven a sus dueños y Luffy queda inconsciente. Kuma recibe del Gobierno Mundial la orden de matar a todos en Thriller Bark para ocultar la derrota de Moria y ataca a los supervivientes.",
+        "en": "The shadows return to their owners and Luffy passes out. Kuma is ordered by the World Government to kill everyone on Thriller Bark to cover up Moria's defeat, and he attacks the survivors.",
+        "ja": "影は持ち主に戻り、ルフィは気を失う。くまは世界政府からモリア敗北を隠すため全員抹殺を命じられ、攻撃を始める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1229,8 +1463,14 @@
     {
       "number": 376,
       "title": {
+        "es": "El poder Nikyu Nikyu de Kuma, que lo repele todo",
         "en": "Kuma's Nikyu Nikyu Power That Deflect Everything",
         "ja": "すべてを弾く くまのニキュニキュの能力"
+      },
+      "summary": {
+        "es": "Kuma repele todos los ataques de Zoro con su fruta Nikyu Nikyu y vence sin esfuerzo a Sanji, Franky y Usopp. Ofrece perdonarlos a cambio de Luffy y, ante su negativa, hace estallar Thriller Bark.",
+        "en": "Kuma repels all of Zoro's attacks with his Nikyu Nikyu Fruit and easily beats Sanji, Franky and Usopp. He offers to spare them in exchange for Luffy and, when they refuse, blows up Thriller Bark.",
+        "ja": "くまはニキュニキュの実でゾロの攻撃を弾き、仲間も一蹴。ルフィを渡せば助けると言うが、拒まれ島を吹き飛ばす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1256,8 +1496,14 @@
     {
       "number": 377,
       "title": {
+        "es": "El dolor de un compañero es mi dolor: Zoro lucha dispuesto a morir",
         "en": "My Crewmate's Pain is My Pain, Zoro Fights Prepared to Die",
         "ja": "仲間の痛みは我が痛み ゾロ決死の戦い"
+      },
+      "summary": {
+        "es": "Zoro se ofrece a cambio de Luffy, y Kuma le propone cargar con todo el dolor que Luffy acumuló en la batalla. Zoro acepta aunque pueda matarlo.",
+        "en": "Zoro offers himself in Luffy's place, and Kuma proposes he take on all the pain Luffy built up in the battle. Zoro accepts, even though it could kill him.",
+        "ja": "ゾロはルフィの代わりを申し出る。くまはルフィの痛みを全て引き受けろと言い、ゾロは死を覚悟して受け入れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1283,8 +1529,14 @@
     {
       "number": 378,
       "title": {
+        "es": "La promesa de un día lejano: la canción pirata y una pequeña ballena",
         "en": "Promise on a Day Long Ago - The Pirate's Song and a Tiny Whale",
         "ja": "遠い日の約束 海賊の唄と小さなクジラ"
+      },
+      "summary": {
+        "es": "Hogback y Absalom huyen con Moria y se enteran de que Barbanegra capturó a Ace. La tripulación celebra la victoria, Sanji guarda el secreto de Zoro y Brook recuerda cómo conoció a Laboon hace 50 años.",
+        "en": "Hogback and Absalom flee with Moria and learn that Blackbeard captured Ace. The crew celebrates, Sanji keeps Zoro's sacrifice a secret, and Brook recalls meeting Laboon 50 years ago.",
+        "ja": "ホグバックたちはモリアを連れて逃げ、黒ひげがエースを捕らえたと知る。サンジはゾロの件を隠し、ブルックはラブーンを想う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1311,8 +1563,14 @@
     {
       "number": 379,
       "title": {
+        "es": "El pasado de Brook: triste despedida de un amigo alegre",
         "en": "Brook's Past - Sad Farewell to the Cheerful Friend",
         "ja": "ブルックの過去 陽気な仲間悲しき別れ"
+      },
+      "summary": {
+        "es": "Brook recuerda cómo la pequeña Laboon siguió a su barco hasta Reverse Mountain y cómo le prometieron volver a por ella tras cruzar el Grand Line, una promesa que no pudieron cumplir.",
+        "en": "Brook recalls how young Laboon followed his ship over Reverse Mountain and how they promised to come back for him after crossing the Grand Line, a promise they couldn't keep.",
+        "ja": "ブルックは、仲間を追ってきた子クジラのラブーンに、偉大なる航路を一周して戻ると約束した過去を語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1338,8 +1596,14 @@
     {
       "number": 380,
       "title": {
+        "es": "El sake de Binks: la canción que une el pasado y el presente",
         "en": "Bink's Sake - The Song that Connects the Past and Present",
         "ja": "ビンクスの酒 過去と現在をつなぐ唄"
+      },
+      "summary": {
+        "es": "Brook cuenta cómo murieron los Piratas Rumbar en el Grand Line y cómo grabaron juntos la canción del sake de Binks para Laboon antes de morir.",
+        "en": "Brook tells how the Rumbar Pirates died in the Grand Line, and how they recorded Binks' Sake together for Laboon before the end.",
+        "ja": "ブルックはルンバー海賊団の最期と、ラブーンのために皆でビンクスの酒を録音した日のことを語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1365,8 +1629,14 @@
     {
       "number": 381,
       "title": {
+        "es": "¡Un nuevo compañero! El músico Brook, el que siempre tararea",
         "en": "A New Crewmate! - The Musician \"Humming Brook\"",
         "ja": "新たな仲間！音楽家・鼻唄のブルック"
+      },
+      "summary": {
+        "es": "Brook se une a los Sombrero de Paja como noveno miembro, y la tripulación cierra sus asuntos en Thriller Bark antes de volver a zarpar.",
+        "en": "Brook pledges himself to the Straw Hats as their ninth member, and the crew settles its affairs at Thriller Bark before setting sail again.",
+        "ja": "ブルックが9人目の仲間になり、一味はスリラーバークでの用事を片付けて再び出航する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1784,6 +2054,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_354",
       "field": "episodes[354,357,360].adaptsChapters (asignado manualmente, sin dato en la ficha)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_337",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

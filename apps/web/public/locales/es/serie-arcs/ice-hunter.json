@@ -1,37 +1,48 @@
 {
   "episodes": {
     "326": {
-      "name": "Mysterious Party of Pirates! The Sunny and a Dangerous Trap"
+      "name": "¡Una misteriosa tripulación pirata! El Sunny y una trampa peligrosa",
+      "description": "Tras dejar Water 7, la tripulación ayuda a un barco destrozado y sin bandera. Les dan comida y curas, pero son impostores que quieren entregarlos por sus recompensas."
     },
     "327": {
-      "name": "Sunny in a Pinch! Roar, Secret Superspeed Mecha"
+      "name": "¡El Sunny en apuros! ¡Ruge, el mecanismo secreto supersónico!",
+      "description": "Rodeados por una flota de la Marina que resulta ser una trampa, escapan con el Soldier Dock System. Jiro le cuenta a Chopper el pasado de los Piratas Fénix y la Familia Accino va a por las recompensas."
     },
     "328": {
-      "name": "The Dream Sinking in the New World! The Pirate of Despair, Puzzle"
+      "name": "¡El sueño que se hunde en el Nuevo Mundo! Puzzle, el pirata desesperado",
+      "description": "Atrapados entre icebergs, el Sunny escapa con el Coup de Burst, pero Luffy y Chopper se quedan en el barco de los Piratas Fénix. Puzzle despierta hundido y un pez volador les roba la bandera."
     },
     "329": {
-      "name": "The Assassins Attack! The Great Battle Above the Ice Begins"
+      "name": "¡Atacan los asesinos! Empieza la gran batalla sobre el hielo",
+      "description": "Nami y Franky descubren que unos pingüinos mueven los icebergs. Los asesinos de la Familia Accino atacan a cada grupo y Zoro, perdido, llega a Lovely Land, su cuartel."
     },
     "330": {
-      "name": "The Hard Fights of the Straw Hat Crew! The Pirate Soul Banking it All on the Flag!"
+      "name": "¡Los Sombrero de Paja, en apuros! El alma pirata que lo apuesta todo por la bandera",
+      "description": "Luffy, distraído por la bandera perdida, lo pasa mal contra Brindo. Franky vence a Hockera, pero acaba congelado con Nami, y Lil acepta llevar a Robin a Lovely Land."
     },
     "331": {
-      "name": "Hot Full Throttle! The Twins' Magnetic Power Draws Near"
+      "name": "¡A todo calor! Se acerca el poder magnético de los gemelos",
+      "description": "Sanji y Usopp caen prisioneros. Campacino y su hermano Brindo atraen como imanes y separan a Luffy de los demás, mientras Zoro bebe con el Don Accino hasta que llega la bandera robada."
     },
     "332": {
-      "name": "The Great Chaos Mansion! The Angry Don and the Imprisoned Crew"
+      "name": "¡Caos en la mansión! El Don furioso y la tripulación prisionera",
+      "description": "El Don Accino muestra su fruta Atsu Atsu, que lo derrite todo, y Zoro acaba encerrado con los demás. Escapan con ayuda de Robin, y Puzzle sale de su depresión para ir a por las banderas."
     },
     "333": {
-      "name": "The Phoenix Returns! The Dream of the Pirate Flag Sworn to a Friend"
+      "name": "¡El fénix vuelve a alzarse! El sueño de la bandera pirata jurado a un amigo",
+      "description": "En la revancha, los Sombrero de Paja vencen a Hockera, Arbell, Salchow y Brindo, y Puzzle planta cara a Campacino. El jaleo despierta al Don, y Lil toma a Robin como rehén para que se quede."
     },
     "334": {
-      "name": "The Super Final Atsu Atsu Battle! Luffy vs. the Scortching Don"
+      "name": "¡La batalla final al rojo vivo! Luffy vs. el Don abrasador",
+      "description": "Luffy no puede golpear al Don sin quemarse. Puzzle vence a Campacino y Robin se reconcilia con Lil. Con el Gear Second, Luffy manda al Don a través de la pared, pero el combate sigue."
     },
     "335": {
-      "name": "Waiting in the New World! Farewell to the Courageous Pirates"
+      "name": "¡Te esperamos en el Nuevo Mundo! Adiós a los valientes piratas",
+      "description": "Luffy derrota por fin al Don Accino y las dos banderas vuelven a sus dueños. La familia se marcha a celebrar un cumpleaños atrasado y Puzzle promete reencontrarse con Luffy en el Nuevo Mundo."
     },
     "336": {
-      "name": "Chopper Man Departs! Protect the TV Station by the Shore"
+      "name": "¡Chopper Man entra en acción! Protege la estación de televisión de la playa",
+      "description": "El malvado Dr. Usodabada toma una estación de televisión para acabar con Chopper Man, que lo vence en un combate de lucha libre y otro de robots gigantes y se hace famoso."
     }
   },
   "events": {

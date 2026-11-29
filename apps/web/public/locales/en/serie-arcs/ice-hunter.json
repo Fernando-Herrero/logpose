@@ -1,37 +1,48 @@
 {
   "episodes": {
     "326": {
-      "name": "Mysterious Party of Pirates! The Sunny and a Dangerous Trap"
+      "name": "Mysterious Party of Pirates! The Sunny and a Dangerous Trap",
+      "description": "After leaving Water 7, the crew helps a wrecked ship with no flag. They give it food and treatment, but its crew are impostors out to hand them over for their bounties."
     },
     "327": {
-      "name": "Sunny in a Pinch! Roar, Secret Superspeed Mecha"
+      "name": "Sunny in a Pinch! Roar, Secret Superspeed Mecha",
+      "description": "Surrounded by a Marine fleet that turns out to be a trap, they escape with the Soldier Dock System. Jiro tells Chopper about the Phoenix Pirates' past, and the Accino Family goes after the bounties."
     },
     "328": {
-      "name": "The Dream Sinking in the New World! The Pirate of Despair, Puzzle"
+      "name": "The Dream Sinking in the New World! The Pirate of Despair, Puzzle",
+      "description": "Trapped among icebergs, the Sunny escapes with a Coup de Burst, but Luffy and Chopper are left on the Phoenix Pirates' ship. Puzzle wakes up in despair, and a flying fish steals their flag."
     },
     "329": {
-      "name": "The Assassins Attack! The Great Battle Above the Ice Begins"
+      "name": "The Assassins Attack! The Great Battle Above the Ice Begins",
+      "description": "Nami and Franky find out that penguins are moving the icebergs. The Accino Family's assassins attack each group, and a lost Zoro stumbles into Lovely Land, their headquarters."
     },
     "330": {
-      "name": "The Hard Fights of the Straw Hat Crew! The Pirate Soul Banking it All on the Flag!"
+      "name": "The Hard Fights of the Straw Hat Crew! The Pirate Soul Banking it All on the Flag!",
+      "description": "Distracted by the lost flag, Luffy struggles against Brindo. Franky beats Hockera but ends up frozen with Nami, and Lil agrees to take Robin to Lovely Land."
     },
     "331": {
-      "name": "Hot Full Throttle! The Twins' Magnetic Power Draws Near"
+      "name": "Hot Full Throttle! The Twins' Magnetic Power Draws Near",
+      "description": "Sanji and Usopp are captured. Campacino and his brother Brindo pull together like magnets to cut Luffy off, while Zoro drinks with Don Accino until the stolen flag arrives."
     },
     "332": {
-      "name": "The Great Chaos Mansion! The Angry Don and the Imprisoned Crew"
+      "name": "The Great Chaos Mansion! The Angry Don and the Imprisoned Crew",
+      "description": "Don Accino shows off his Atsu Atsu Fruit, which melts anything, and Zoro is locked up with the others. They escape with Robin's help, and Puzzle shakes off his gloom to go after the flags."
     },
     "333": {
-      "name": "The Phoenix Returns! The Dream of the Pirate Flag Sworn to a Friend"
+      "name": "The Phoenix Returns! The Dream of the Pirate Flag Sworn to a Friend",
+      "description": "In the rematches the Straw Hats beat Hockera, Arbell, Salchow and Brindo, and Puzzle stands up to Campacino. The commotion wakes the Don, and Lil takes Robin hostage to make her stay."
     },
     "334": {
-      "name": "The Super Final Atsu Atsu Battle! Luffy vs. the Scortching Don"
+      "name": "The Super Final Atsu Atsu Battle! Luffy vs. the Scortching Don",
+      "description": "Luffy can't hit the Don without getting burned. Puzzle defeats Campacino and Robin makes up with Lil. With Gear Second, Luffy sends the Don through a wall, but the fight goes on."
     },
     "335": {
-      "name": "Waiting in the New World! Farewell to the Courageous Pirates"
+      "name": "Waiting in the New World! Farewell to the Courageous Pirates",
+      "description": "Luffy finally defeats Don Accino and both flags are returned. The family sails off for a belated birthday party, and Puzzle promises to meet the Straw Hats again in the New World."
     },
     "336": {
-      "name": "Chopper Man Departs! Protect the TV Station by the Shore"
+      "name": "Chopper Man Departs! Protect the TV Station by the Shore",
+      "description": "The evil Dr. Usodabada takes over a TV station to bring down Chopper Man, who beats him in a wrestling match and a giant robot battle and becomes a celebrity."
     }
   },
   "events": {

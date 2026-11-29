@@ -1,139 +1,184 @@
 {
   "episodes": {
     "337": {
-      "name": "Venture Into the Devil's Sea! The Mysterious Skeleton Floating Through the Fog"
+      "name": "Venture Into the Devil's Sea! The Mysterious Skeleton Floating Through the Fog",
+      "description": "An abandoned barrel fires a flare and the Sunny drifts into the Florian Triangle, where they find a ghost ship. Aboard is a living skeleton, and Luffy immediately asks him to join the crew."
     },
     "338": {
-      "name": "The Delight of Having Met People! The Gentleman Skeleton's True Colors"
+      "name": "The Delight of Having Met People! The Gentleman Skeleton's True Colors",
+      "description": "Brook explains that he was a musician brought back after death by the Yomi Yomi Fruit. His shadow was stolen, so he can't go out in the sun. Then the ghost island Thriller Bark appears."
     },
     "339": {
-      "name": "One Phenomenon After Another! Disembarking at Thriller Bark"
+      "name": "One Phenomenon After Another! Disembarking at Thriller Bark",
+      "description": "Brook says goodbye and runs off across the sea. Nami, Usopp and Chopper explore the island in the Mini Merry II, flee a Cerberus, and Hildon offers to take them to Dr. Hogback's mansion."
     },
     "340": {
-      "name": "The Man Called a Genius! Hogback Appears!"
+      "name": "The Man Called a Genius! Hogback Appears!",
+      "description": "After escaping zombies in the forest, Nami, Usopp and Chopper reach the mansion of the surgeon Hogback and his assistant Cindry. Meanwhile, the Sunny gets caught in a giant spiderweb."
     },
     "341": {
-      "name": "Nami in Big Trouble! The Zombie Mansion and the Invisible Man"
+      "name": "Nami in Big Trouble! The Zombie Mansion and the Invisible Man",
+      "description": "An invisible man attacks Nami in the shower. Hogback meets Absalom and Perona to discuss the Straw Hats, and Nami, Usopp and Chopper are surrounded by the mansion's Surprise Zombies."
     },
     "342": {
-      "name": "Mystery of the Zombies! Hogback's Nightmarish Research Laboratory"
+      "name": "Mystery of the Zombies! Hogback's Nightmarish Research Laboratory",
+      "description": "Nami, Chopper and Usopp discover who Cindry really is and what Hogback's experiments are, then meet a samurai zombie with Brook's voice. Luffy's group wipes out a platoon of zombies."
     },
     "343": {
-      "name": "His Name is Moria! Trap of the Great Shadow-Stealing Pirate"
+      "name": "His Name is Moria! Trap of the Great Shadow-Stealing Pirate",
+      "description": "Gecko Moria, one of the Seven Warlords of the Sea, steals shadows to bring his zombies to life. Absalom readies the night raid, Moria wakes up, and the crew learns Thriller Bark is a giant ship."
     },
     "344": {
-      "name": "Feast of the Zombie Song! The Bell of the Night Raid is a Sound of Darkness"
+      "name": "Feast of the Zombie Song! The Bell of the Night Raid is a Sound of Darkness",
+      "description": "The General Zombie Ryuma, a samurai who looks a lot like Brook, locks Nami, Usopp and Chopper in a coffin. Sanji goes missing, and Absalom wakes the General Zombies."
     },
     "345": {
-      "name": "Filled with Animals!? Perona's Wonder Garden"
+      "name": "Filled with Animals!? Perona's Wonder Garden",
+      "description": "The zombie Lola, set on marrying Absalom, goes after Nami once she learns he wants her as his bride. Nami, Usopp and Chopper escape the coffin into a garden of animal zombies, and now Zoro is missing too."
     },
     "346": {
-      "name": "Disappearing Straw Hat Crew! The Mysterious Swordsman Appears!"
+      "name": "Disappearing Straw Hat Crew! The Mysterious Swordsman Appears!",
+      "description": "Luffy, Franky and Robin face an army of armored General Zombies and Jigoro, who fights just like Zoro, and Luffy is captured. Perona sneaks aboard the Sunny looking for treasure."
     },
     "347": {
-      "name": "Leftover Chivalry! The Traitorous Zombie who Protects Nami"
+      "name": "Leftover Chivalry! The Traitorous Zombie who Protects Nami",
+      "description": "Inuppe, the zombie with Sanji's shadow, refuses to attack Nami. She escapes Absalom but is chased by Lola, while Franky and Robin hold off Tararan just as Brook drops from the sky."
     },
     "348": {
-      "name": "Coming from the Sky! That Man is the \"Humming\" Swordsman!"
+      "name": "Coming from the Sky! That Man is the \"Humming\" Swordsman!",
+      "description": "Nami shakes off Lola and hides inside Kumashi with Usopp and Chopper. Moria tells Luffy that he will become the Pirate King, and Brook slices Tararan in two."
     },
     "349": {
-      "name": "Luffy in an Emergency! The Living Place of the Strongest Shadow!"
+      "name": "Luffy in an Emergency! The Living Place of the Strongest Shadow!",
+      "description": "Brook explains to Robin and Franky how Moria uses the Kage Kage Fruit to steal shadows and make zombies. Moria steals Luffy's shadow for his ultimate special zombie."
     },
     "350": {
-      "name": "The Warrior Called a Demon!! The Time of Oars' Resurrection"
+      "name": "The Warrior Called a Demon!! The Time of Oars' Resurrection",
+      "description": "Moria takes Luffy's shadow to the freezer where he keeps Oars, a giant warrior from ancient times. Brook leaves Franky and Robin to defeat Ryuma and win back his shadow."
     },
     "351": {
-      "name": "Awakening After 500 Years!! Oars Revives!!"
+      "name": "Awakening After 500 Years!! Oars Revives!!",
+      "description": "With Luffy's shadow, Oars wakes up shouting for food. Absalom kidnaps Nami to marry her, and Franky and Robin rescue Usopp and Chopper from another platoon of zombies."
     },
     "352": {
-      "name": "Conviction Strong Enough to Beg for One's Life!! Brook Protects his Afro"
+      "name": "Conviction Strong Enough to Beg for One's Life!! Brook Protects his Afro",
+      "description": "Brook recalls losing to Ryuma, who carries his shadow, five years ago, and they fight again. Oars eats most of Thriller Bark's food and declares he will be the Pirate King."
     },
     "353": {
-      "name": "A Man's Oath Never Dies!! To the Friend who Waits Under a Far-Away Sky"
+      "name": "A Man's Oath Never Dies!! To the Friend who Waits Under a Far-Away Sky",
+      "description": "Back on the Sunny, the others meet up with Luffy, Zoro and Sanji, now without their shadows. Franky shares what Brook told him: he lives on to return to Reverse Mountain, where the whale Laboon waits for him."
     },
     "354": {
-      "name": "We will Definitely Meet Again!! Brook and the Cape of the Promise"
+      "name": "We will Definitely Meet Again!! Brook and the Cape of the Promise",
+      "description": "Luffy, Usopp, Sanji and Zoro tell the others how they met Laboon. Luffy decides Brook will join the crew, and they all get ready to take back what was stolen from them."
     },
     "355": {
-      "name": "Food, Nami and Shadows!! Luffy's Angry Counterattack"
+      "name": "Food, Nami and Shadows!! Luffy's Angry Counterattack",
+      "description": "The crew splits up to help Brook, rescue Nami and defeat Moria. Luffy and Sanji tear through the zombies until Perona's Negative Hollows stop them."
     },
     "356": {
-      "name": "Usopp the Strongest? Leave the Negatives to Me"
+      "name": "Usopp the Strongest? Leave the Negatives to Me",
+      "description": "Luffy chases Moria while Chopper and Robin stay behind to face Hogback. Usopp turns out to be immune to Perona's ghosts, since he's already negative, and stays to fight her."
     },
     "357": {
-      "name": "Sudden Death of the General Zombies!! Oars in an Adventurous Mood!!"
+      "name": "Sudden Death of the General Zombies!! Oars in an Adventurous Mood!!",
+      "description": "Ryuma defeats Brook just before Zoro arrives. Oars runs wild and wipes out every General Zombie Absalom sends against him, leaving Absalom face to face with Sanji."
     },
     "358": {
-      "name": "Sanji, the Knight of Flames!! Kick Down the False Ceremony"
+      "name": "Sanji, the Knight of Flames!! Kick Down the False Ceremony",
+      "description": "Luffy is forced to fight Doppelman, Moria's shadow, while Usopp faces Kumashi's wrath. Sanji saves Nami from Absalom and unleashes all his rage on him."
     },
     "359": {
-      "name": "Perverted Connection? Sanji's Stolen Dream"
+      "name": "Perverted Connection? Sanji's Stolen Dream",
+      "description": "Sanji learns that Absalom has the Suke Suke Fruit, the invisibility power he always dreamed of. Luffy finally lands a hit on Moria, and Usopp chases Perona, the Ghost Princess."
     },
     "360": {
-      "name": "Saving Hero! The Enemy is the Invincible Princess"
+      "name": "Saving Hero! The Enemy is the Invincible Princess",
+      "description": "Perona wears Usopp down with all her Horo Horo powers. As Sogeking he pulls the shadow out of Kumashi, then finds her weakness: her real body lies helpless in her room."
     },
     "361": {
-      "name": "Perona's Terror!! The U in Uso is the U in Usopp"
+      "name": "Perona's Terror!! The U in Uso is the U in Usopp",
+      "description": "Perona traps Usopp in a giant ghost and detonates it, but he absorbs the blast with the Impact Dial. Then he scares her with fake cockroaches and knocks her out with a hammer."
     },
     "362": {
-      "name": "Slashes Dancing on the Roof! Finale - Zoro vs. Ryuma"
+      "name": "Slashes Dancing on the Roof! Finale - Zoro vs. Ryuma",
+      "description": "Zoro and Ryuma fight evenly until the lab and the roof are in ruins. Zoro wins with a flaming technique, Ryuma hands him his sword Shusui, and Brook gets his shadow back."
     },
     "363": {
-      "name": "Chopper's Rage!! Hogback's Demonic Medical Practice"
+      "name": "Chopper's Rage!! Hogback's Demonic Medical Practice",
+      "description": "Hogback reveals he serves Moria to have back Cindry, who rejected him in life. A furious Chopper can't beat him, but Robin tricks Hogback, and Cindry, remembering who she was, stops moving."
     },
     "364": {
-      "name": "Oars Roars!! Come Out Straw Hat Crew"
+      "name": "Oars Roars!! Come Out Straw Hat Crew",
+      "description": "Oars finds the Straw Hats and challenges them to fight him while Luffy keeps chasing Moria."
     },
     "365": {
-      "name": "The Enemy is Luffy!! The Strongest Zombie vs. the Straw Hat Crew"
+      "name": "The Enemy is Luffy!! The Strongest Zombie vs. the Straw Hat Crew",
+      "description": "Moria's shadow attacks slow Luffy down. The rest of the crew fights Oars, who beats them all and says his master is Moria."
     },
     "366": {
-      "name": "Defeat Absalom!! Nami's Lightning Attack of Friendship!!"
+      "name": "Defeat Absalom!! Nami's Lightning Attack of Friendship!!",
+      "description": "Perona plans to flee on the Sunny with the treasure. Nami wakes up about to be married to Absalom and, after he strikes Lola down, knocks him out with a lightning attack."
     },
     "367": {
-      "name": "One Down!! Sure Kill Straw Hat Docking?"
+      "name": "One Down!! Sure Kill Straw Hat Docking?",
+      "description": "Nami finds the treasure vault empty. Robin refuses to join the others in forming a giant robot, so they chain their attacks to knock Oars down, while Brook goes looking for milk and salt."
     },
     "368": {
-      "name": "Soundless Invasion!! The Mysterious Visitor: Kuma the Tyrant"
+      "name": "Soundless Invasion!! The Mysterious Visitor: Kuma the Tyrant",
+      "description": "Nami chases Perona to the Sunny, where Bartholomew Kuma makes her vanish and then asks whether Luffy has a brother. The crew uses meat, one of Luffy's weaknesses, against Oars."
     },
     "369": {
-      "name": "Oars Plus Moria - The Greatest Combination of Brains and Brawn"
+      "name": "Oars Plus Moria - The Greatest Combination of Brains and Brawn",
+      "description": "Luffy realizes he's been chasing Moria's shadow. Kuma and Moria discuss Blackbeard, the new Warlord, and the crew finds Moria steering Oars from inside his stomach."
     },
     "370": {
-      "name": "A Secret Strategy to Turn the Tables - Nightmare Luffy Appears"
+      "name": "A Secret Strategy to Turn the Tables - Nightmare Luffy Appears",
+      "description": "With Moria inside, Oars turns the crew's strategies against them and even stretches his arms. Luffy meets the Rolling Pirates, who put their shadows into him to multiply his strength."
     },
     "371": {
-      "name": "The Straw Hat Crew Annihilated - Full-Throttle Kage Kage Abilities"
+      "name": "The Straw Hat Crew Annihilated - Full-Throttle Kage Kage Abilities",
+      "description": "Moria explains he stretches Oars by stretching his shadow, then steals Robin's shadow. Chopper learns Oars died of frostbite. Oars takes out almost everyone, leaving only Nami, Zoro and Usopp standing."
     },
     "372": {
-      "name": "The Battle for Superiority Starts! - Luffy vs. Luffy"
+      "name": "The Battle for Superiority Starts! - Luffy vs. Luffy",
+      "description": "Moria foils the salt plan, and Oars is about to crush Usopp and Nami when Nightmare Luffy arrives. With the shadows inside him, Luffy is far stronger than Oars and sends him flying."
     },
     "373": {
-      "name": "The Conclusion Arrives! - Deliver the Finishing Blow"
+      "name": "The Conclusion Arrives! - Deliver the Finishing Blow",
+      "description": "Oars gets back up, but the whole crew joins in a final attack and Luffy breaks his spine. Moria climbs out of his stomach and absorbs a thousand shadows to become a giant monster."
     },
     "374": {
-      "name": "The Bodies Vanish! - The Morning Sun Pierces Through the Nightmare Island!"
+      "name": "The Bodies Vanish! - The Morning Sun Pierces Through the Nightmare Island!",
+      "description": "Luffy combines Gear Second and Gear Third against Moria and forces him to release all the shadows just as dawn breaks, but those who lost their shadows start to vanish."
     },
     "375": {
-      "name": "The Endless Crisis! Orders to Obliterate the Straw Hat Crew"
+      "name": "The Endless Crisis! Orders to Obliterate the Straw Hat Crew",
+      "description": "The shadows return to their owners and Luffy passes out. Kuma is ordered by the World Government to kill everyone on Thriller Bark to cover up Moria's defeat, and he attacks the survivors."
     },
     "376": {
-      "name": "Kuma's Nikyu Nikyu Power That Deflect Everything"
+      "name": "Kuma's Nikyu Nikyu Power That Deflect Everything",
+      "description": "Kuma repels all of Zoro's attacks with his Nikyu Nikyu Fruit and easily beats Sanji, Franky and Usopp. He offers to spare them in exchange for Luffy and, when they refuse, blows up Thriller Bark."
     },
     "377": {
-      "name": "My Crewmate's Pain is My Pain, Zoro Fights Prepared to Die"
+      "name": "My Crewmate's Pain is My Pain, Zoro Fights Prepared to Die",
+      "description": "Zoro offers himself in Luffy's place, and Kuma proposes he take on all the pain Luffy built up in the battle. Zoro accepts, even though it could kill him."
     },
     "378": {
-      "name": "Promise on a Day Long Ago - The Pirate's Song and a Tiny Whale"
+      "name": "Promise on a Day Long Ago - The Pirate's Song and a Tiny Whale",
+      "description": "Hogback and Absalom flee with Moria and learn that Blackbeard captured Ace. The crew celebrates, Sanji keeps Zoro's sacrifice a secret, and Brook recalls meeting Laboon 50 years ago."
     },
     "379": {
-      "name": "Brook's Past - Sad Farewell to the Cheerful Friend"
+      "name": "Brook's Past - Sad Farewell to the Cheerful Friend",
+      "description": "Brook recalls how young Laboon followed his ship over Reverse Mountain and how they promised to come back for him after crossing the Grand Line, a promise they couldn't keep."
     },
     "380": {
-      "name": "Bink's Sake - The Song that Connects the Past and Present"
+      "name": "Bink's Sake - The Song that Connects the Past and Present",
+      "description": "Brook tells how the Rumbar Pirates died in the Grand Line, and how they recorded Binks' Sake together for Laboon before the end."
     },
     "381": {
-      "name": "A New Crewmate! - The Musician \"Humming Brook\""
+      "name": "A New Crewmate! - The Musician \"Humming Brook\"",
+      "description": "Brook pledges himself to the Straw Hats as their ninth member, and the crew settles its affairs at Thriller Bark before setting sail again."
     }
   },
   "events": {

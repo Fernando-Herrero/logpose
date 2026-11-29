@@ -1,13 +1,16 @@
 {
   "episodes": {
     "382": {
-      "name": "Noro Noro Menace - Return of Foxy the Silver Fox"
+      "name": "La amenaza Noro Noro: vuelve Foxy el Zorro Plateado",
+      "description": "De vacaciones en el Spa Island, la tripulación salva a Lina y Sayo de Foxy, que busca el cuaderno de su padre sobre una gema especial. Doran, el dueño del Spa Island, secuestra a Sayo y exige la gema."
     },
     "383": {
-      "name": "The Great Treasure Contest! Collapse! Spa Island"
+      "name": "¡La gran pelea por el tesoro! ¡Se hunde el Spa Island!",
+      "description": "Luffy destroza el Spa Island para encontrar a Sayo, y la tripulación vence a Doran y sus hombres. Las hermanas acaban la gema y se la envían, pero Luffy la pierde sin querer."
     },
     "384": {
-      "name": "Brook's Hard Struggle - The Difficult Path to Becoming a True Crewmate?"
+      "name": "Brook se esfuerza a tope: ¿un camino difícil para ser un compañero de verdad?",
+      "description": "Brook intenta ayudar a todos para estar a su altura, pero solo causa desastres. Al final, Robin le dice que sea él mismo, que ya es tan de la tripulación como los demás."
     }
   },
   "events": {

@@ -301,4 +301,38 @@ describe('NotificationsWorker.processPending', () => {
         .countDocuments({ 'notification.to': to, status: 'failed' }),
     ).resolves.toBe(0);
   });
+
+  it('al parar, acaba el aviso en curso y deja el siguiente en la cola', async () => {
+    const from = await create('wk_stop_from');
+    const to = await create('wk_stop_to');
+    await notificationsService.notify({ type: 'follow', to, from }, session);
+    await notificationsService.notify(
+      { type: 'like', to, from, postId: new ObjectId().toString() },
+      session,
+    );
+
+    // Worker propio: tras parar ya no recoge nada, y los demás tests usan `worker`.
+    const stopping = new NotificationsWorker(
+      eventsPersistence,
+      notificationsService,
+    );
+    const original = notificationsService.deliver.bind(notificationsService);
+    let shutdown: Promise<void> | undefined;
+    const deliver = vi
+      .spyOn(notificationsService, 'deliver')
+      .mockImplementation(async notification => {
+        shutdown ??= stopping.beforeApplicationShutdown();
+        await original(notification);
+      });
+    await stopping.processPending();
+    await shutdown;
+
+    expect(deliver).toHaveBeenCalledTimes(1);
+    deliver.mockRestore();
+    expect(await notificationsTo(to)).toHaveLength(1);
+    expect(await eventsFor(to)).toHaveLength(1);
+
+    await worker.processPending();
+    expect(await notificationsTo(to)).toHaveLength(2);
+  });
 });

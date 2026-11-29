@@ -25,7 +25,14 @@
     {
       "number": 264,
       "title": {
-        "en": "Landing Operations Start! Charge in, Straw Hats!"
+        "es": "¡Empieza la operación de desembarco! ¡Al ataque, Sombrero de Paja!",
+        "en": "Landing Operations Start! Charge in, Straw Hats!",
+        "ja": "上陸作戦始動！麦わら一味突入せよ！"
+      },
+      "summary": {
+        "es": "El Rocketman alcanza a Sanji y Sogeking cerca de Enies Lobby, y Luffy y Chopper no reconocen a Usopp. Sin esperar al plan, Luffy se lanza al otro lado de la puerta. Aparecen Fukurou, Jabra y Kumadori, del CP9.",
+        "en": "The Rocketman catches up with Sanji and Sogeking near Enies Lobby, and Luffy and Chopper don't recognize Usopp. Ignoring the plan, Luffy slingshots himself past the gate. CP9's Fukurou, Jabra and Kumadori appear.",
+        "ja": "エニエス・ロビー目前でサンジとそげキングに合流。ルフィとチョッパーは正体に気づかない。作戦を無視したルフィは門の向こうへ飛ぶ。CP9のフクロウ、ジャブラ、クマドリが登場。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -54,7 +61,14 @@
     {
       "number": 265,
       "title": {
-        "en": "Luffy Cuts Through! Big Showdown on the Judicial Island!"
+        "es": "¡Luffy avanza imparable! ¡Gran batalla en la isla judicial!",
+        "en": "Luffy Cuts Through! Big Showdown on the Judicial Island!",
+        "ja": "ルフィ快進撃！司法の島で大決戦！！"
+      },
+      "summary": {
+        "es": "Spandam recibe el aviso de un intruso y Luffy confunde a los marines de la entrada haciendo que uno pelee contra los suyos. La Familia Franky y Galley-La entran juntos, y los gigantes Kashii y Oimo, guardianes de la puerta, les salen al paso.",
+        "en": "Spandam hears of an intruder as Luffy confuses the gate's Marines by turning one of them against the rest. The Franky Family and Galley-La push in together, and the giant gatekeepers Kashii and Oimo come out to fight.",
+        "ja": "侵入者の報せを受けるスパンダム。ルフィは海兵の一人を操って門番たちを混乱させる。突入したフランキー一家とガレーラの前に、巨人の門番オイモとカーシーが立ちはだかる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -83,7 +97,14 @@
     {
       "number": 266,
       "title": {
-        "en": "Battle Against Giants! Open the Second Gate!"
+        "es": "¡Combate contra los gigantes! ¡Abrid la segunda puerta!",
+        "en": "Battle Against Giants! Open the Second Gate!",
+        "ja": "巨人族との攻防！第2の門を開けろ！"
+      },
+      "summary": {
+        "es": "Como David contra Goliat, la Familia Franky y Galley-La derriban a Kashii. Un informe incompleto convence a Spandam de que Luffy ya no es un peligro, y su reunión con el CP9 acaba en comedia. El Rocketman está listo para entrar.",
+        "en": "In a David-and-Goliath upset, the Franky Family and Galley-La bring down Kashii. An incomplete report convinces Spandam that Luffy is no threat, and his meeting with CP9 turns into a comedy act. The Rocketman is ready to enter the island.",
+        "ja": "フランキー一家とガレーラが巨人カーシーを倒す。不完全な報告でルフィを侮るスパンダム。CP9との会議はまるで漫才。ロケットマンが島へ突入の構え。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -113,7 +134,14 @@
     {
       "number": 267,
       "title": {
-        "en": "Find a Way Out! Rocketman Takes Flight!"
+        "es": "¡Abrid camino! ¡El Rocketman vuela!",
+        "en": "Find a Way Out! Rocketman Takes Flight!",
+        "ja": "活路を開け！空を飛ぶロケットマン！"
+      },
+      "summary": {
+        "es": "Mientras llevan a Robin y Franky ante Spandam, Luffy arrasa otra oleada de marines. Yokozuna dobla la puerta para usarla de rampa y el Rocketman vuela por encima hasta estrellarse contra Oimo. Abajo, apuñalan a Paulie.",
+        "en": "As Robin and Franky are brought before Spandam, Luffy blasts through another wave of Marines. Yokozuna bends the gate into a ramp, and the Rocketman flies over it and slams into Oimo. Below, Paulie is stabbed.",
+        "ja": "ロビンとフランキーがスパンダムの前へ連行される頃、ルフィは海兵をなぎ倒す。ヨコヅナが門を曲げて坂にし、ロケットマンは門を飛び越えオイモに激突。地上ではパウリーが刺される。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -142,7 +170,14 @@
     {
       "number": 268,
       "title": {
-        "en": "Catch up With Luffy! The Straw Hats' All-Out Battle"
+        "es": "¡Alcanzad a Luffy! ¡Los Sombrero de Paja lo dan todo!",
+        "en": "Catch up With Luffy! The Straw Hats' All-Out Battle",
+        "ja": "ルフィに追いつけ！麦わら一味総力戦"
+      },
+      "summary": {
+        "es": "La tripulación lucha a la desesperada para alcanzar a Luffy: Sanji y Zoro discuten quién es más fuerte, Nami hiere a los suyos con su nueva arma y Sogeking falla como cebo. Llegan los guardianes de la ley y los capataces de Galley-La se quedan a frenarlos.",
+        "en": "The crew fights all-out to catch up with Luffy: Sanji and Zoro argue over who's stronger, Nami hurts her own allies with her new weapon and Sogeking fails as a decoy. The Watchdog Unit of the Law arrives, and Galley-La's foremen stay behind to fight.",
+        "ja": "ルフィに追いつこうと一味は総力戦。サンジとゾロは強さを張り合い、ナミは新しい武器で味方を巻き込み、そげキングは囮に失敗。法の番犬部隊が現れ、ガレーラの職長たちが迎え撃つ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -171,7 +206,14 @@
     {
       "number": 269,
       "title": {
-        "en": "Robin Betrayed! The Motive of the World Government!"
+        "es": "¡Robin, traicionada! Las intenciones del Gobierno Mundial",
+        "en": "Robin Betrayed! The Motive of the World Government!",
+        "ja": "裏切られたロビン！世界政府の思惑！"
+      },
+      "summary": {
+        "es": "Robin pregunta por qué Spandam tiene el poder de llamar al Buster Call y él la golpea furioso. El CP9 planea matar a los Sombrero de Paja por romper el trato al seguirla. Chopper traduce a los toros de Franky, y Blueno aparece ante Luffy.",
+        "en": "Robin asks why Spandam holds the authority to call a Buster Call, and he beats her in a rage. CP9 plans to kill the Straw Hats for breaking the deal by following her. Chopper translates for Franky's bulls, and Blueno appears before Luffy.",
+        "ja": "バスターコールの権限を問うロビンをスパンダムは殴りつける。取引を破って追ってきた一味をCP9は始末すると決める。チョッパーはフランキーのキングブルの言葉を訳し、ルフィの前にブルーノが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -200,7 +242,14 @@
     {
       "number": 270,
       "title": {
-        "en": "Give Robin Back! Luffy vs. Blueno!"
+        "es": "¡Devuélvenos a Robin! ¡Luffy vs. Blueno!",
+        "en": "Give Robin Back! Luffy vs. Blueno!",
+        "ja": "ロビンを返せ！ルフィVSブルーノ！"
+      },
+      "summary": {
+        "es": "Sogeking habla con Oimo y descubre por qué él y Kashii sirven a la Marina: una historia ligada a Dorry y Brogy, de Little Garden. Sodom, el toro, cae malherido, y en el tejado del juzgado Luffy lanza el primer puñetazo contra Blueno.",
+        "en": "Sogeking talks with Oimo and learns why he and Kashii serve the Marines, a story tied to Dorry and Brogy of Little Garden. Sodom the bull is badly hurt, and on the courthouse roof Luffy throws the first punch at Blueno.",
+        "ja": "そげキングはオイモから海軍に仕える理由を聞き、リトルガーデンのドリーとブロギーの話と知る。キングブルのソドムは深手を負い、裁判所の屋上ではルフィがブルーノに先制の一撃。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -229,7 +278,14 @@
     {
       "number": 271,
       "title": {
-        "en": "Don’t Stop! Hoist the Counterattack Signal!"
+        "es": "¡No os detengáis! ¡Que se alce la señal del contraataque!",
+        "en": "Don’t Stop! Hoist the Counterattack Signal!",
+        "ja": "立ち止まるな！反撃の狼煙を上げろ！"
+      },
+      "summary": {
+        "es": "Kokoro avisa por Den Den Mushi y la Familia Franky decide bajar el puente hasta el juzgado. Sogeking llega con los gigantes de refuerzo y Gomorrah, el toro, se levanta para llevarlos. En la Torre de la Justicia, Kaku y Kalifa comen una fruta del diablo cada uno.",
+        "en": "Kokoro calls via Den Den Mushi, and the Franky Family decides to lower the bridge to the courthouse. Sogeking arrives with the giants as backup, and Gomorrah the bull rises again to carry them. In the Tower of Justice, Kaku and Kalifa each eat a Devil Fruit.",
+        "ja": "ココロから電伝虫で連絡が入り、フランキー一家は裁判所への跳ね橋を下ろすと決める。そげキングが巨人を連れて加勢し、ゴモラは再び立ち上がる。司法の塔ではカクとカリファが悪魔の実を食べる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -258,7 +314,14 @@
     {
       "number": 272,
       "title": {
-        "en": "Almost to Luffy! Gather at the Courthouse Plaza!"
+        "es": "¡Luffy, a un paso! ¡Todos a la plaza del juzgado!",
+        "en": "Almost to Luffy! Gather at the Courthouse Plaza!",
+        "ja": "ルフィ目前！裁判所前広場へ集結せよ"
+      },
+      "summary": {
+        "es": "Chopper descubre que Gomorrah se ha quedado ciego, pero el toro sigue corriendo. Spandam se entera de su avance justo cuando llegan a la puerta, y Zoro la parte en dos. En el tejado, Luffy activa por primera vez el Gear Second.",
+        "en": "Chopper realizes Gomorrah has gone blind, but the bull keeps charging. Spandam hears of their advance just as they reach the gate, which Zoro slices through. On the roof, Luffy activates Gear Second for the first time.",
+        "ja": "チョッパーはゴモラが目を失ったと気づくが、ゴモラは走り続ける。門に着いた一味をゾロが斬り開く。屋上ではルフィが初めてギア2を発動。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -288,7 +351,14 @@
     {
       "number": 273,
       "title": {
-        "en": "Everything Is To Protect My Friends! Second Gear Activated!"
+        "es": "¡Todo por proteger a los compañeros! ¡Se activa el Gear Second!",
+        "en": "Everything Is To Protect My Friends! Second Gear Activated!",
+        "ja": "全ては仲間を守る為に！ギア2発動！"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja entran en el juzgado mientras Yokozuna y la Familia Franky les cubren la espalda y frenan al juez de tres cabezas. En el tejado, Luffy pone en marcha el Gear Second y derrota a Blueno.",
+        "en": "The Straw Hats storm the courthouse as Yokozuna and the Franky Family guard their backs and hold off the three-headed judge. On the roof, Luffy puts Gear Second into action and defeats Blueno.",
+        "ja": "ヨコヅナとフランキー一家が背後を守り、三つ首の裁判長を食い止める間に一味は裁判所へ。屋上ではルフィがギア2でブルーノを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -317,7 +387,14 @@
     {
       "number": 274,
       "title": {
-        "en": "Give Us Your Answer, Robin! The Straw Hats' Outcry!"
+        "es": "¡Contesta, Robin! ¡El grito de los Sombrero de Paja!",
+        "en": "Give Us Your Answer, Robin! The Straw Hats' Outcry!",
+        "ja": "答えろロビン！麦わら一味の叫び！！"
+      },
+      "summary": {
+        "es": "Franky ayuda a Robin a librarse de sus captores y salen a ver a Luffy, pero ella le pide que no vaya a por ella: solo quiere morir. Los gigantes cubren la caída de Yokozuna, y toda la tripulación llega al tejado para pedirle que vuelva.",
+        "en": "Franky helps Robin break away and they get outside to see Luffy, but she tells him to stay back: she only wants to die. The giants cover for the fallen Yokozuna, and the whole crew reaches the roof to ask her to return.",
+        "ja": "フランキーの助けで外へ出たロビンは、ルフィに来るな、死にたいのだと告げる。倒れたヨコヅナを巨人がかばい、屋上に揃った一味はロビンに戻れと叫ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -346,7 +423,14 @@
     {
       "number": 275,
       "title": {
-        "en": "Robin's Past! The Girl Was Called a Devil!"
+        "es": "¡El pasado de Robin! La niña a la que llamaban demonio",
+        "en": "Robin's Past! The Girl Was Called a Devil!",
+        "ja": "ロビンの過去！悪魔と呼ばれた少女！"
+      },
+      "summary": {
+        "es": "Hace veinte años, en Ohara, en el West Blue, Robin se hace arqueóloga, pero el profesor Clover le prohíbe investigar el Siglo Vacío. En la playa conoce a Saul, un gigante náufrago, mientras Spandine se acerca a la isla.",
+        "en": "Twenty years ago on Ohara, in the West Blue, Robin becomes an archaeologist, but Professor Clover forbids her from studying the Void Century. On the beach she meets Saul, a shipwrecked giant, as Spandine nears the island.",
+        "ja": "20年前、西の海のオハラで考古学者となったロビンは、クローバー博士に空白の100年の研究を禁じられる。浜辺で巨人サウロと出会う頃、スパンダインが島に迫る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -375,7 +459,14 @@
     {
       "number": 276,
       "title": {
-        "en": "Fated Mother and Daughter! The Mother's Name Is Olvia!"
+        "es": "¡Madre e hija marcadas por el destino! ¡Su madre se llama Olvia!",
+        "en": "Fated Mother and Daughter! The Mother's Name Is Olvia!",
+        "ja": "宿命の母娘！その母の名はオルビア！"
+      },
+      "summary": {
+        "es": "Saul descubre que Robin es hija de Nico Olvia. Olvia vuelve a Ohara para avisar a los sabios de que llega el Gobierno Mundial, pero no se da a conocer a Robin para no condenarla con ella. El CP9 desembarca, captura a Olvia y reúne a los sabios.",
+        "en": "Saul learns that Robin is Nico Olvia's daughter. Olvia returns to Ohara to warn the scholars that the World Government is coming, but hides from Robin so her daughter won't be branded a criminal. CP9 lands, captures Olvia and rounds up the scholars.",
+        "ja": "サウロはロビンがニコ・オルビアの娘と知る。政府の襲来を学者たちに知らせに戻ったオルビアは、娘を巻き込まぬよう名乗らない。CP9が上陸し、オルビアと学者たちを捕らえる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -405,7 +496,14 @@
     {
       "number": 277,
       "title": {
-        "en": "The Tragedy of Ohara! The Terror of the Buster Call!"
+        "es": "¡La tragedia de Ohara! El terror del Buster Call",
+        "en": "The Tragedy of Ohara! The Terror of the Buster Call!",
+        "ja": "オハラの悲劇！バスターコールの恐怖"
+      },
+      "summary": {
+        "es": "Clover explica que un reino antiguo talló los Poneglyph para que el Gobierno no borrara su historia, y Spandine le dispara y activa el Buster Call. Robin reconoce a su madre y, tras despedirse de ella entre lágrimas, Olvia la confía a Saul.",
+        "en": "Clover explains that an ancient kingdom carved the Poneglyphs so its enemy, the World Government, couldn't erase its history; Spandine shoots him and triggers the Buster Call. Robin recognizes her mother, and after a tearful reunion Olvia entrusts her to Saul.",
+        "ja": "クローバー博士は古代の王国が歴史を守るためポーネグリフを刻んだと語るが、スパンダインに撃たれバスターコールが発動。母と再会したロビンを、オルビアはサウロに託す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -434,7 +532,14 @@
     {
       "number": 278,
       "title": {
-        "en": "Say You Want To Live! We Are Your Friends!!"
+        "es": "¡Di que quieres vivir! ¡Somos tus compañeros!",
+        "en": "Say You Want To Live! We Are Your Friends!!",
+        "ja": "生きたいと言え！オレたちは仲間だ！！"
+      },
+      "summary": {
+        "es": "Robin teme que sus compañeros no puedan protegerla siempre o que la traicionen como los demás. Spandam avisa de que salvarla es enfrentarse al mundo, y Luffy le pide a Sogeking que queme la bandera del Gobierno Mundial. Robin grita que quiere vivir.",
+        "en": "Robin fears the crew can't protect her forever, or will betray her like everyone else. When Spandam warns that saving her means making the whole world their enemy, Luffy has Sogeking burn the World Government flag, and Robin cries out that she wants to live.",
+        "ja": "いつか守りきれなくなる、裏切られると恐れるロビン。世界を敵に回すぞと言うスパンダムを前に、ルフィはそげキングに政府の旗を撃ち抜かせる。ロビンは「生きたい」と叫ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -463,7 +568,14 @@
     {
       "number": 279,
       "title": {
-        "en": "Jump Towards the Falls! Luffy’s Feelings!"
+        "es": "¡Salta hacia la cascada! ¡El sentimiento de Luffy!",
+        "en": "Jump Towards the Falls! Luffy’s Feelings!",
+        "ja": "滝に向かって飛べ！ルフィの想い！！"
+      },
+      "summary": {
+        "es": "Recuerdo del pasado de Luffy: Shanks, el hombre que le dio el sombrero de paja, se enfrenta a unos bandidos y le salva la vida cuando un monstruo marino está a punto de devorarlo.",
+        "en": "A look back at Luffy's past: Shanks, the man who gave him his straw hat, stands up to a band of mountain bandits and saves Luffy's life when a Sea King is about to eat him.",
+        "ja": "ルフィの回想。麦わら帽子をくれたシャンクスは山賊と対峙し、海王類に襲われたルフィの命を救う。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -489,7 +601,14 @@
     {
       "number": 280,
       "title": {
-        "en": "The Ways of Men! Zoro's Techniques, Usopp's Dream!"
+        "es": "¡Cómo vive un hombre! El karma de Zoro y el sueño de Usopp",
+        "en": "The Ways of Men! Zoro's Techniques, Usopp's Dream!",
+        "ja": "男の生き様！ゾロの業・ウソップの夢"
+      },
+      "summary": {
+        "es": "Recuerdo de cuando Luffy rescató a Zoro del capitán Morgan y salvó el pueblo de Usopp de Kuro. Los dos ven en aquello lo que vive ahora Robin.",
+        "en": "A flashback to Luffy rescuing Zoro from Captain Morgan and saving Usopp's village from Kuro. Both see their own story in what Robin is going through now.",
+        "ja": "モーガンから救われたゾロ、クロから村を守ってもらったウソップの回想。二人は今のロビンに自分を重ねる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -515,7 +634,14 @@
     {
       "number": 281,
       "title": {
-        "en": "A Bond of Friendship Woven by Tears! Nami's World Map!"
+        "es": "¡El vínculo tejido con lágrimas! El mapa del mundo de Nami",
+        "en": "A Bond of Friendship Woven by Tears! Nami's World Map!",
+        "ja": "涙が紡いだ仲間の絆！ナミの世界地図"
+      },
+      "summary": {
+        "es": "Nami recuerda Arlong Park y compara cómo la salvó Luffy entonces con lo que le pasa ahora a Robin.",
+        "en": "Nami recalls Arlong Park, comparing how Luffy saved her then with what Robin is going through now.",
+        "ja": "ナミはアーロンパークを思い出し、あの日の自分と今のロビンを重ねる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -541,7 +667,14 @@
     {
       "number": 282,
       "title": {
-        "en": "Parting Builds a Man's Character! Sanji and Chopper!"
+        "es": "¡Las despedidas forjan a un hombre! Sanji y Chopper",
+        "en": "Parting Builds a Man's Character! Sanji and Chopper!",
+        "ja": "別れが男を磨く！サンジとチョッパー"
+      },
+      "summary": {
+        "es": "Sanji y Chopper recuerdan su infancia y cómo conocieron a Luffy y se unieron a su tripulación.",
+        "en": "Sanji and Chopper look back on their childhoods and how they met Luffy and joined his crew.",
+        "ja": "サンジとチョッパーが幼い日々と、ルフィと出会い一味に加わった日を振り返る。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -567,7 +700,14 @@
     {
       "number": 283,
       "title": {
-        "en": "Everything Is for Her Friends! Robin in the Darkness!"
+        "es": "¡Todo por sus compañeros! Robin en la oscuridad",
+        "en": "Everything Is for Her Friends! Robin in the Darkness!",
+        "ja": "全ては仲間の為に！闇の中のロビン！"
+      },
+      "summary": {
+        "es": "Resumen del pasado de Robin y de los motivos que la llevaron a entregarse al Gobierno.",
+        "en": "A recap of Robin's past and the reasons she gave herself up to the Government.",
+        "ja": "ロビンの過去と、政府に身を差し出した理由を振り返る。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -593,7 +733,14 @@
     {
       "number": 284,
       "title": {
-        "en": "I'm Not Gonna Hand Over the Blueprints! Franky's Decision!"
+        "es": "¡No entregaré los planos! La decisión de Franky",
+        "en": "I'm Not Gonna Hand Over the Blueprints! Franky's Decision!",
+        "ja": "設計図は渡さない！フランキーの決断"
+      },
+      "summary": {
+        "es": "Mientras esperan el puente para enfrentarse al CP9, Franky revela que tiene los planos de Plutón y los quema delante de Spandam: lo apuesta todo por los Sombrero de Paja. Con la ayuda inesperada de Kokoro, entran a lo grande en la Torre de la Justicia.",
+        "en": "As the crew waits for the bridge to face CP9, Franky reveals he has the Pluton blueprints and burns them in front of Spandam, betting everything on the Straw Hats. With unexpected help from Kokoro, they make a dramatic entrance into the Tower of Justice.",
+        "ja": "跳ね橋を待つ一味の前で、フランキーはプルトンの設計図をスパンダムの目の前で燃やし、麦わらの一味に全てを賭ける。ココロの助けで一味は司法の塔へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -622,7 +769,14 @@
     {
       "number": 285,
       "title": {
-        "en": "Obtain the Five Keys! The Straw Hat Pirates vs. CP9!"
+        "es": "¡Robad las cinco llaves! Los Sombrero de Paja contra el CP9",
+        "en": "Obtain the Five Keys! The Straw Hat Pirates vs. CP9!",
+        "ja": "5つの鍵を奪え！麦わら一味対CP9"
+      },
+      "summary": {
+        "es": "En la Torre de la Justicia, Fukurou revela que un miembro del CP9 tiene la llave de las esposas de Robin, pero no dice cuál: tendrán que pelear contra todos. Chimney sigue a Spandam, Lucci y Robin por un pasadizo secreto.",
+        "en": "In the Tower of Justice, Fukurou reveals that one CP9 member holds the key to Robin's cuffs but won't say who, so the Straw Hats must fight them all. Chimney follows Spandam, Lucci and Robin down a secret passage.",
+        "ja": "司法の塔でフクロウは、ロビンの手錠の鍵はCP9の誰かが持つと明かす。一味は全員と戦うしかない。チムニーはスパンダムたちを追って隠し通路へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -651,7 +805,14 @@
     {
       "number": 286,
       "title": {
-        "en": "Devil Fruit Powers! Kaku and Jabra Transform!"
+        "es": "¡El poder de las frutas del diablo! Kaku y Jabra se transforman",
+        "en": "Devil Fruit Powers! Kaku and Jabra Transform!",
+        "ja": "悪魔の実の力！カクとジャブラ大変身"
+      },
+      "summary": {
+        "es": "Zoro empieza su duelo con Kaku, y Sogeking no logra quitarle la llave a Jabra mientras duerme. Kaku muestra su fruta del diablo y hunde el suelo. Luffy busca por toda la torre e intenta cruzar los remolinos hasta el Puente de la Duda.",
+        "en": "Zoro begins his fierce fight with Kaku, while Sogeking fails to take the key from a sleeping Jabra. Kaku reveals his Devil Fruit and brings down the floor. Luffy searches the whole tower and tries to cross the whirlpools to the Bridge of Hesitation.",
+        "ja": "ゾロとカクの戦いが始まり、そげキングは眠るジャブラから鍵を盗み損ねる。カクの能力で床が崩れる。ルフィは塔中を探し、渦を越えてためらいの橋へ向かおうとする。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -680,7 +841,14 @@
     {
       "number": 287,
       "title": {
-        "en": "I Won't Kick Even if It Costs Me My Life! Sanji's Chivalry!"
+        "es": "¡No la patearé aunque me cueste la vida! La caballerosidad de Sanji",
+        "en": "I Won't Kick Even if It Costs Me My Life! Sanji's Chivalry!",
+        "ja": "死んでも蹴らん！サンジ男の騎士道！"
+      },
+      "summary": {
+        "es": "Nami escapa por poco de Kumadori y le roba la llave. Kaku corta en dos la Torre de la Justicia y Zoro y Sogeking acaban esposados juntos con Kairoseki. Sanji no consigue la llave de Kalifa porque nunca patea a una mujer.",
+        "en": "Nami barely escapes Kumadori, stealing his key along the way. Kaku slices the Tower of Justice in half, leaving Zoro and Sogeking cuffed together with Seastone. Sanji fails to get Kalifa's key because he will never kick a woman.",
+        "ja": "ナミはクマドリから逃げつつ鍵を奪う。カクは司法の塔を両断し、ゾロとそげキングは海楼石の手錠でつながれる。サンジは女は蹴らない信念でカリファに敗れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -709,7 +877,14 @@
     {
       "number": 288,
       "title": {
-        "en": "Fukurou's Miscalculation! My Cola Is the Water of Life!"
+        "es": "¡El error de Fukurou! Mi cola es el agua de la vida",
+        "en": "Fukurou's Miscalculation! My Cola Is the Water of Life!",
+        "ja": "フクロウの誤算！俺のコーラは命の水"
+      },
+      "summary": {
+        "es": "Nami se enfrenta a Kalifa, Kumadori va a por Chopper y Luffy desata un poder nuevo. Franky pelea con Fukurou mientras intenta llegar a la cocina para recargarse de cola.",
+        "en": "Nami takes on Kalifa, Kumadori goes after Chopper and Luffy unleashes a new power. Franky spars with Fukurou while trying to reach the kitchen to refuel on cola.",
+        "ja": "ナミはカリファと、クマドリはチョッパーと対決。ルフィは新たな力を解き放つ。フランキーはコーラを補給しようと台所を目指しフクロウと戦う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -738,7 +913,14 @@
     {
       "number": 289,
       "title": {
-        "en": "Zoro Busts Out a New Technique! The Sword's Name Is Sniperking?"
+        "es": "¡Estalla la nueva técnica de Zoro! ¿La espada se llama Sogeking?",
+        "en": "Zoro Busts Out a New Technique! The Sword's Name Is Sniperking?",
+        "ja": "ゾロ新技炸裂！刀の名はそげキング?"
+      },
+      "summary": {
+        "es": "Esposado a Sogeking por la mano derecha, Zoro tiene que pelear contra Kaku y Jabra usándolo como espada. Franky derrota a Fukurou.",
+        "en": "Cuffed to Sogeking by his right hand, Zoro must fight Kaku and Jabra using him as a sword. Franky defeats Fukurou.",
+        "ja": "右手にそげキングをつながれたままのゾロは、彼を刀代わりにカクとジャブラに挑む。フランキーがフクロウを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -768,7 +950,14 @@
     {
       "number": 290,
       "title": {
-        "en": "Uncontrollable! Chopper's Forbidden Rumble!"
+        "es": "¡Fuera de control! ¡La Rumble prohibida de Chopper!",
+        "en": "Uncontrollable! Chopper's Forbidden Rumble!",
+        "ja": "制御不能！チョッパー禁断のランブル！"
+      },
+      "summary": {
+        "es": "Chopper sigue luchando contra Kumadori y, tras tomar demasiadas Rumble Balls, se convierte en Monster Point.",
+        "en": "Chopper keeps fighting Kumadori and, after taking too many Rumble Balls, turns into Monster Point.",
+        "ja": "クマドリと戦うチョッパーはランブルボールを飲みすぎ、モンスターポイントに変身する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -797,7 +986,14 @@
     {
       "number": 291,
       "title": {
-        "en": "Boss Luffy Returns! Is It a Dream or Reality? Lottery Ruckus!"
+        "es": "¡Vuelve el jefe Luffy! ¿Sueño o realidad? El lío de la lotería",
+        "en": "Boss Luffy Returns! Is It a Dream or Reality? Lottery Ruckus!",
+        "ja": "ルフィ親分再び！夢か現か富くじ騒動"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja y los Piratas de Buggy vuelven a Jipangu, un mundo inspirado en el Japón feudal. Buggy intenta vender a Rika para cobrarse las deudas de Pandaman, al que toma por su padre.",
+        "en": "The Straw Hats and the Buggy Pirates return to Jipangu, a world based on feudal Japan. Buggy tries to sell Rika to cover the debts of Pandaman, whom he takes for her father.",
+        "ja": "麦わらの一味とバギー一味が江戸風の世界ジパングに再び登場。バギーはパンダマンを父と思い込み、その借金のかたにリカを売ろうとする。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -823,7 +1019,14 @@
     {
       "number": 292,
       "title": {
-        "en": "A Big Rice Cake Tossing Race at the Castle! Red Nose's Plot!"
+        "es": "¡Gran carrera de mochis en el castillo! La conspiración de la nariz roja",
+        "en": "A Big Rice Cake Tossing Race at the Castle! Red Nose's Plot!",
+        "ja": "お城で餅まき大レース！赤い鼻の陰謀"
+      },
+      "summary": {
+        "es": "Se celebra una carrera por atrapar un mochi con un gran tesoro dentro, y Buggy planea robarlo antes de que empiece la fiesta. Luffy pelea con una jitte en la mano. Al final Zoro atrapa el mochi premiado, pero lo tira.",
+        "en": "A festival race is on to catch a mochi with a great treasure inside, and Buggy plots to steal it before the festival starts. Luffy fights with a jitte in hand, and in the end Zoro catches the prize mochi but throws it away.",
+        "ja": "宝入りの餅を奪い合う餅まき大レース。バギーは祭りの前に宝を盗もうと企む。ルフィは十手を手に戦い、当たり餅を取ったゾロはそれを放り投げる。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -849,7 +1052,14 @@
     {
       "number": 293,
       "title": {
-        "en": "Bubble Master Kalifa! The Soap Trap Closes in on Nami!"
+        "es": "¡Kalifa, la de las burbujas! La trampa de jabón que acecha a Nami",
+        "en": "Bubble Master Kalifa! The Soap Trap Closes in on Nami!",
+        "ja": "泡使いカリファ！ナミに迫る石鹸の罠"
+      },
+      "summary": {
+        "es": "Chopper, en Monster Point, derrota sin esfuerzo a Kumadori, mientras Nami lo pasa mal contra la fruta del diablo de Kalifa. Luffy alcanza por fin a Spandam, Lucci y Robin.",
+        "en": "Chopper in Monster Point easily defeats Kumadori, while Nami struggles against Kalifa's Devil Fruit. Luffy finally catches up with Spandam, Lucci and Robin.",
+        "ja": "モンスターポイントのチョッパーがクマドリを一蹴。ナミはカリファの能力に苦戦する。ルフィはついにスパンダム、ルッチ、ロビンに追いつく。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -878,7 +1088,14 @@
     {
       "number": 294,
       "title": {
-        "en": "Resounding Bad News! The Buster Call Invoked!"
+        "es": "¡Resuena la mala noticia! ¡Se activa el Buster Call!",
+        "en": "Resounding Bad News! The Buster Call Invoked!",
+        "ja": "響き渡る凶報！発動バスターコール！"
+      },
+      "summary": {
+        "es": "Mientras presume delante de Robin, Spandam activa por error el Buster Call. Marines y agentes evacúan la isla dejando atados a los capataces de Galley-La y a la Familia Franky, y empieza la revancha entre Luffy y Lucci.",
+        "en": "While bragging to Robin, Spandam accidentally triggers the Buster Call. Marines and agents evacuate, leaving Galley-La's foremen and the Franky Family tied up, and the rematch between Luffy and Lucci begins.",
+        "ja": "ロビンに自慢するスパンダムがうっかりバスターコールを発動。海兵たちは縛られたガレーラの職長とフランキー一家を残して退避し、ルフィとルッチの再戦が始まる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -907,7 +1124,14 @@
     {
       "number": 295,
       "title": {
-        "en": "Five Namis? Nami Strikes Back With Mirages!"
+        "es": "¿Cinco Namis? ¡Contraataque con espejismos!",
+        "en": "Five Namis? Nami Strikes Back With Mirages!",
+        "ja": "5人のナミ？反撃は蜃気楼とともに！"
+      },
+      "summary": {
+        "es": "Nami parece llevar las de perder, pero gracias a la distracción de Chopper descubre el punto débil del poder de Kalifa: el agua. Ya recuperada, usa su Clima Tact perfeccionado para crear cinco copias de sí misma.",
+        "en": "Nami seems outmatched, but a distraction from Chopper's Monster Point shows her the weakness of Kalifa's power: water. Back to normal, she uses her Perfect Clima-Tact to make five copies of herself.",
+        "ja": "劣勢のナミは、暴れるチョッパーのおかげでカリファの能力の弱点は水だと知る。元に戻ったナミは完成版天候棒で5人に分身する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -936,7 +1160,14 @@
     {
       "number": 296,
       "title": {
-        "en": "Nami's Decision! Fire at the Out-of-Control Chopper!"
+        "es": "¡La decisión de Nami! ¡Derribad al Chopper descontrolado!",
+        "en": "Nami's Decision! Fire at the Out-of-Control Chopper!",
+        "ja": "ナミの決断！暴走チョッパーを撃て！"
+      },
+      "summary": {
+        "es": "Nami termina su pelea con Kalifa. Franky frena de un disparo a Chopper, que sigue descontrolado, y Zoro y Sogeking quedan libres de las esposas.",
+        "en": "Nami finishes her fight with Kalifa. Franky shoots down the rampaging Chopper, and Zoro and Sogeking are freed from their cuffs.",
+        "ja": "ナミがカリファとの戦いに決着。暴走するチョッパーをフランキーが撃ち落とし、ゾロとそげキングは手錠から解放される。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -965,7 +1196,14 @@
     {
       "number": 297,
       "title": {
-        "en": "Hunter Sanji Makes an Entrance? Elegy for a Lying Wolf!"
+        "es": "¿Llega el cazador Sanji? Elegía para un lobo mentiroso",
+        "en": "Hunter Sanji Makes an Entrance? Elegy for a Lying Wolf!",
+        "ja": "狩人サンジ登場?嘘つき狼に贈る挽歌"
+      },
+      "summary": {
+        "es": "Jabra le da una paliza a Sogeking, y Sanji lo salva en el último segundo y se enfrenta al lobo. Zoro sigue peleando con Kaku mientras Franky intenta alcanzar a Robin.",
+        "en": "Jabra beats Sogeking down, and Sanji saves him at the last second and takes on the wolf. Zoro keeps fighting Kaku, while Franky tries to catch up with Robin.",
+        "ja": "ジャブラに痛めつけられたそげキングを、間一髪でサンジが救い狼と対決。ゾロはカクと戦い続け、フランキーはロビンを追う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -994,7 +1232,14 @@
     {
       "number": 298,
       "title": {
-        "en": "Fiery Kicks! Sanji's Full Course of Foot Techniques!"
+        "es": "¡Patadas abrasadoras! ¡El menú completo de las patadas de Sanji!",
+        "en": "Fiery Kicks! Sanji's Full Course of Foot Techniques!",
+        "ja": "灼熱の蹴り！サンジ足技のフルコース"
+      },
+      "summary": {
+        "es": "El Tekkai Kenpo de Jabra pone a Sanji contra las cuerdas, hasta que estrena el Diable Jambe y acaba con él a patadas.",
+        "en": "Jabra's Tekkai Kenpo puts Sanji on the back foot, until he debuts Diable Jambe and finishes Jabra off with a flurry of kicks.",
+        "ja": "ジャブラの鉄塊拳法に押されるサンジだが、悪魔風脚を初披露し、蹴り技の連続でジャブラを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1023,7 +1268,14 @@
     {
       "number": 299,
       "title": {
-        "en": "Fierce Sword Attacks! Zoro vs. Kaku, Powerful Sword Fighting Showdown!"
+        "es": "¡Un ataque de filos! Duelo de cortes entre Zoro y Kaku",
+        "en": "Fierce Sword Attacks! Zoro vs. Kaku, Powerful Sword Fighting Showdown!",
+        "ja": "白刃の猛襲！ゾロ対カク強力斬撃対決"
+      },
+      "summary": {
+        "es": "El duelo de espadas entre Zoro y Kaku, convertido en jirafa, se recrudece. Mientras, Franky llega por fin hasta donde está Luffy.",
+        "en": "The sword duel between Zoro and giraffe-man Kaku intensifies. Meanwhile, Franky finally reaches Luffy.",
+        "ja": "キリン人間カクとゾロの剣の勝負は激しさを増す。一方、フランキーはついにルフィのもとへ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1052,7 +1304,14 @@
     {
       "number": 300,
       "title": {
-        "en": "Demon God Zoro! An Incarnation of Asura Born From Fighting Spirit!"
+        "es": "¡Zoro, el dios demonio! La encarnación de Asura que nace de su espíritu",
+        "en": "Demon God Zoro! An Incarnation of Asura Born From Fighting Spirit!",
+        "ja": "鬼神ゾロ！気迫が見せた阿修羅の化身"
+      },
+      "summary": {
+        "es": "Zoro derrota por fin a Kaku con su nueva técnica, Asura. Luffy activa el Gear Second contra Lucci, que se transforma en su forma de medio leopardo.",
+        "en": "Zoro finally defeats Kaku with his new technique, Asura, while Luffy activates Gear Second against Lucci, who takes his half-leopard form.",
+        "ja": "ゾロは新技・阿修羅でついにカクを倒す。ルフィはギア2を発動し、ルッチは人獣型に変身する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1081,7 +1340,14 @@
     {
       "number": 301,
       "title": {
-        "en": "Spandam Frightened! The Hero on the Tower of Law!"
+        "es": "¡Spandam, atónito! El héroe en lo alto de la Torre de la Justicia",
+        "en": "Spandam Frightened! The Hero on the Tower of Law!",
+        "ja": "スパンダム驚愕！司法の塔に立つ英雄"
+      },
+      "summary": {
+        "es": "Robin descubre que Spandam es hijo de Spandine, que lanzó el Buster Call sobre Ohara. Sogeking lo derriba de un disparo, Franky libera a Robin de las esposas de Kairoseki y ella se desahoga con Spandam. Empieza el Buster Call sobre Enies Lobby.",
+        "en": "Robin learns Spandam is the son of Spandine, who called the Buster Call on Ohara. Sogeking snipes Spandam, Franky frees Robin from her Seastone cuffs, and she unleashes her anger on him. The Buster Call on Enies Lobby begins.",
+        "ja": "スパンダムがオハラにバスターコールを発動したスパンダインの息子と知るロビン。そげキングの狙撃とフランキーの助けで海楼石の手錠が外れ、ロビンは怒りをぶつける。エニエス・ロビーへのバスターコールが始まる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1110,7 +1376,14 @@
     {
       "number": 302,
       "title": {
-        "en": "Robin Freed! Luffy vs. Lucci, Showdown Between Leaders!"
+        "es": "¡Robin, libre! ¡Duelo en la cumbre entre Luffy y Lucci!",
+        "en": "Robin Freed! Luffy vs. Lucci, Showdown Between Leaders!",
+        "ja": "ロビン解放！ルフィ対ルッチ頂上決戦"
+      },
+      "summary": {
+        "es": "Robin y Franky derriban a unos marines mientras llega la flota del Buster Call. En la pelea entre Luffy y Lucci, el efecto del Gear Second se agota.",
+        "en": "Robin and Franky take down some Marines as the Buster Call fleet arrives. In Luffy's fight with Lucci, the Gear Second effect wears off.",
+        "ja": "ロビンとフランキーは海兵を倒し、バスターコールの艦隊が到着。ルッチと戦うルフィのギア2が切れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1139,7 +1412,14 @@
     {
       "number": 303,
       "title": {
-        "en": "Boss Luffy Is the Culprit? Track Down the Missing Great Cherry Tree!"
+        "es": "¿El culpable es el jefe Luffy? ¡Tras el gran cerezo desaparecido!",
+        "en": "Boss Luffy Is the Culprit? Track Down the Missing Great Cherry Tree!",
+        "ja": "犯人はルフィ親分？消えた大桜を追え"
+      },
+      "summary": {
+        "es": "Los cerezos están en flor, pero Ninjin está enfermo y no puede ir a la fiesta. Al día siguiente desaparece el cerezo más grande del parque y Usopp sospecha de Luffy, aunque los culpables eran Foxy y Buggy.",
+        "en": "The cherry trees are in bloom, but Ninjin is sick and can't go to the festival. The next day the park's biggest cherry tree vanishes, and Usopp suspects Luffy, but the culprits turn out to be Foxy and Buggy.",
+        "ja": "桜が満開だが、病気のニンジンは祭りに行けない。翌日、公園一の大桜が消え、ウソップはルフィを疑う。犯人はフォクシーとバギーだった。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -1165,7 +1445,14 @@
     {
       "number": 304,
       "title": {
-        "en": "I Can't Protect Anyone Unless I Win! Third Gear Activated!"
+        "es": "¡Si no gano, no puedo proteger a nadie! ¡Arranca el Gear Third!",
+        "en": "I Can't Protect Anyone Unless I Win! Third Gear Activated!",
+        "ja": "勝てなきゃ誰も守れない！ギア3始動"
+      },
+      "summary": {
+        "es": "El duelo entre Luffy y Lucci se endurece y, cada vez más furioso, Luffy activa el Gear Third.",
+        "en": "The battle between Luffy and Lucci rages on and, his anger growing, Luffy activates Gear Third.",
+        "ja": "ルッチとの戦いは激しさを増し、怒りを募らせたルフィはギア3を発動する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1194,7 +1481,14 @@
     {
       "number": 305,
       "title": {
-        "en": "Shivering Past! Dark Justice and Rob Lucci!"
+        "es": "¡Un pasado escalofriante! La justicia oscura y Rob Lucci",
+        "en": "Shivering Past! Dark Justice and Rob Lucci!",
+        "ja": "戦慄の過去！闇の正義とロブ・ルッチ"
+      },
+      "summary": {
+        "es": "Lucci se levanta a duras penas tras el Gigant Pistol de Luffy y sigue peleando. El vicealmirante Doberman cuenta el pasado de Lucci y cómo se convirtió en el brazo ejecutor de su «justicia oscura».",
+        "en": "Lucci barely gets up after Luffy's Gigant Pistol and keeps fighting. Vice Admiral Doberman tells of Lucci's past and how he became the enforcer of his \"dark justice.\"",
+        "ja": "ギガントピストルを受けたルッチはなんとか立ち上がる。ドーベルマン中将が、ルッチが「闇の正義」の執行者となった過去を語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1223,7 +1517,14 @@
     {
       "number": 306,
       "title": {
-        "en": "A Mysterious Mermaid Appears? As Consciousness Fades Away..."
+        "es": "¿Aparece una sirena de leyenda? Mientras se desvanece la conciencia",
+        "en": "A Mysterious Mermaid Appears? As Consciousness Fades Away...",
+        "ja": "幻の人魚現る？薄れゆく意識のなかで"
+      },
+      "summary": {
+        "es": "Kokoro resulta ser una sirena, y Franky aplasta a Spandam con un elefante entero y saca a Robin del recuerdo del Buster Call de Ohara. Los gigantes escapan con la Familia Franky y Galley-La, pero tres barcos de la Marina les cortan el paso.",
+        "en": "Kokoro turns out to be a mermaid, and Franky flattens Spandam with an entire elephant, then snaps Robin out of her memories of Ohara's Buster Call. The giants break out with the Franky Family and Galley-La, only to face three Marine ships.",
+        "ja": "ココロの正体は人魚だった。フランキーは象ごとスパンダムを叩きつけ、オハラの記憶に怯えるロビンを奮い立たせる。脱出した巨人たちの前に軍艦3隻が立ちふさがる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1252,7 +1553,14 @@
     {
       "number": 307,
       "title": {
-        "en": "Cannon Fire Sinks the Island! Franky's Lamentation!"
+        "es": "¡La isla se hunde bajo el fuego! ¡El grito de impotencia de Franky!",
+        "en": "Cannon Fire Sinks the Island! Franky's Lamentation!",
+        "ja": "砲火に沈む島！フランキー無念の叫び"
+      },
+      "summary": {
+        "es": "Todos menos Luffy se ponen a salvo, mientras él sigue peleando contra Lucci en el Puente de la Duda. Se enteran de que los cañones han alcanzado a los gigantes, a Galley-La y a la Familia Franky, y Luffy vuelve a activar el Gear Second.",
+        "en": "The crew, minus Luffy, reach safety while he keeps fighting Lucci on the Bridge of Hesitation. They hear the giants, Galley-La and the Franky Family were hit by battleship fire, and Luffy enters Gear Second again.",
+        "ja": "ルフィ以外の一味は無事に逃れるが、ルフィはためらいの橋でルッチと戦い続ける。巨人やガレーラ、フランキー一家が砲撃を受けたと知る中、ルフィは再びギア2に。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1281,7 +1589,14 @@
     {
       "number": 308,
       "title": {
-        "en": "Wait for Luffy! Mortal Combat on the Bridge of Hesitation!"
+        "es": "¡Esperad a Luffy! ¡Lucha a muerte en el Puente de la Duda!",
+        "en": "Wait for Luffy! Mortal Combat on the Bridge of Hesitation!",
+        "ja": "ルフィを待て！ためらいの橋の死闘！"
+      },
+      "summary": {
+        "es": "Sin Chopper, que no puede moverse, ni Sanji, que ha desaparecido, la tripulación se enfrenta a un ejército de marines. Lucci derriba a Luffy con su ataque más fuerte, el Rokuogan, y Usopp se quita la máscara de Sogeking para gritar su nombre.",
+        "en": "Without Chopper, who can't move, or the missing Sanji, the crew faces a massive Marine army. Lucci floors Luffy with his strongest attack, the Rokuogan, and Usopp pulls off his Sogeking mask to shout Luffy's name.",
+        "ja": "動けないチョッパーと行方不明のサンジを除く一味は海兵の大軍と戦う。ルッチの最強技・六王銃に倒れたルフィに、ウソップは仮面を外して名前を叫ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1310,7 +1625,14 @@
     {
       "number": 309,
       "title": {
-        "en": "Fists Full of Emotion! Luffy Unleashes Gatling With All His Might!"
+        "es": "¡La fuerza de un puño! ¡El Gatling con todo de Luffy!",
+        "en": "Fists Full of Emotion! Luffy Unleashes Gatling With All His Might!",
+        "ja": "拳に込めた想い！ルフィ渾身の銃乱打"
+      },
+      "summary": {
+        "es": "Usopp anima a Luffy a levantarse mientras la tripulación lucha contra los marines y Zoro pierde la Yubashiri. Lucci vuelve a golpearlo con todo, pero Luffy se levanta pensando en Robin y lo derrota con el Gomu Gomu no Jet Gatling.",
+        "en": "Usopp urges Luffy to stand as the crew battles the Marines and Zoro loses his Yubashiri. Lucci hits Luffy with everything he has, but Luffy rises with Robin in mind and defeats him with the Gomu Gomu no Jet Gatling.",
+        "ja": "海兵と戦う一味の中でゾロは雪走を失う。ウソップに励まされたルフィは、ロビンを思い立ち上がり、ゴムゴムのJETガトリングでルッチを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1339,7 +1661,14 @@
     {
       "number": 310,
       "title": {
-        "en": "From the Sea, a Friend Arrives! The Straw Hats Share the Strongest Bond!"
+        "es": "¡Un amigo llega por mar! El vínculo más fuerte de los Sombrero de Paja",
+        "en": "From the Sea, a Friend Arrives! The Straw Hats Share the Strongest Bond!",
+        "ja": "友、海より来る！麦わら一味最強の絆"
+      },
+      "summary": {
+        "es": "Tras vencer a Lucci, Luffy no puede moverse. La Familia Franky, Galley-La, Yokozuna y los gigantes siguen vivos tras el Buster Call. Cuando parece que no hay salida, una voz conocida les pide que salten al mar: es el Going Merry.",
+        "en": "After beating Lucci, Luffy can't move. The Franky Family, Galley-La, Yokozuna and the giants have survived the Buster Call. When all seems lost, a familiar voice tells the crew to jump into the sea: it's the Going Merry.",
+        "ja": "ルッチを倒したルフィは動けない。フランキー一家やガレーラ、ヨコヅナ、巨人たちはバスターコールを生き延びていた。絶体絶命の一味に「海へ飛べ」と呼ぶ声、それはメリー号だった。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1368,7 +1697,14 @@
     {
       "number": 311,
       "title": {
-        "en": "Everyone Makes a Great Escape! The Road to Victory Is for the Pirates!"
+        "es": "¡Gran huida de todos! El camino del vencedor es para los piratas",
+        "en": "Everyone Makes a Great Escape! The Road to Victory Is for the Pirates!",
+        "ja": "全員大脱出！勝者の道は海賊のために"
+      },
+      "summary": {
+        "es": "Con el Going Merry, los Sombrero de Paja escapan de Enies Lobby. Sanji ha cerrado las Puertas de la Justicia para que la Marina no pueda apuntar bien, y la tripulación le da las gracias al Merry. Robin se venga por fin de Spandam.",
+        "en": "Aboard the Going Merry, the Straw Hats escape Enies Lobby. Sanji's trick of closing the Gates of Justice keeps the Marines from getting a clear shot, and the crew thanks the Merry. Robin finally gets her revenge on Spandam.",
+        "ja": "メリー号に乗り一味はエニエス・ロビーを脱出。サンジが正義の門を閉じたおかげで海軍は狙いを定められない。一味はメリー号に感謝し、ロビンはスパンダムに仕返しする。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1397,7 +1733,14 @@
     {
       "number": 312,
       "title": {
-        "en": "Thank You, Merry! Snow Falls Over the Parting Sea!"
+        "es": "¡Gracias, Merry! Una despedida en el mar bajo la nieve",
+        "en": "Thank You, Merry! Snow Falls Over the Parting Sea!",
+        "ja": "ありがとうメリー！雪に煙る別れの海"
+      },
+      "summary": {
+        "es": "De vuelta a Water 7, Galley-La sale a recibirlos y el Going Merry se parte. La tripulación le da un funeral vikingo y, entre las llamas, el Merry se disculpa y les da las gracias por cuidarlo tanto tiempo.",
+        "en": "Heading back to Water 7, they meet Galley-La sailing out to greet them, and the Going Merry breaks apart. The crew gives her a Viking funeral, and as she burns, Merry apologizes and thanks them for treasuring her so long.",
+        "ja": "帰路、迎えに来たガレーラと会うが、メリー号はついに割れる。一味は火葬で見送り、炎の中のメリーは謝り、大切にしてくれたことに礼を言う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -1726,6 +2069,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide",
       "field": "episodes[].adaptsChapters (adaptsChapters reconstruido de memoria sobre One Piece Wiki (Cloudflare bloqueó la descarga); reparto aproximado ±1 capítulo)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_264",
+      "field": "episodes.title.ja (caja del episodio), episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

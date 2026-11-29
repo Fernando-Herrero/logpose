@@ -1,43 +1,56 @@
 {
   "episodes": {
     "313": {
-      "name": "Peace Interrupted! A Navy Vice Admiral With a Fist of Love!"
+      "name": "破られた安息！愛の拳を持つ海軍中将",
+      "description": "ウォーターセブンで休む一味。新しい船はフランキーとガレーラが建造中だ。そこへルフィが「じいちゃん」と呼ぶ海軍中将ガープが襲来する。"
     },
     "314": {
-      "name": "The Strongest Family? Luffy's Father Revealed!"
+      "name": "最強の家系？明かされたルフィの父！",
+      "description": "ガープはルフィの幼少期、シャンクス、そして父モンキー・D・ドラゴンのことを明かす。一方、ガープの部下コビーとヘルメッポが一味と再会を喜ぶ。"
     },
     "315": {
-      "name": "Its Name Is the New World! The Fate of the Grand Line!"
+      "name": "その名は新世界！偉大なる航路の行方",
+      "description": "コビーは修行と偉大なる航路に来た経緯、そして海賊王になる者が制する新世界のことを語る。ガープは一味を見逃し、宴の最中ロビンの前に青キジが現れる。"
     },
     "316": {
-      "name": "Shanks Makes a Move! The Linchpin to the Reckless Era!"
+      "name": "シャンクス動く！暴走する時代への楔",
+      "description": "シャンクスは白ひげを訪ね、エースに黒ひげを追わせるなと頼むが断られ、二人の衝突で空が割れる。ウォーターセブンではフランキー一家がエニエス・ロビーの報告から消されていると知る。"
     },
     "317": {
-      "name": "The Girl in Search of Her Yagara! Great Search in the City of Water!"
+      "name": "ヤガラを探す少女！水の都大捜査線！",
+      "description": "町を歩くルフィとチョッパーは、アクア・ラグナ以来行方不明のヤガラ、アオビレを探す少女アビに出会う。"
     },
     "318": {
-      "name": "Mothers Are Strong! Zoro's Hectic Household Chores!"
+      "name": "母は強し！ゾロのドタバタ家事手伝い",
+      "description": "雪走を直してくれる店はなく、ゾロはだまされてある一家の「兄貴」に。家事をこなし仲間から隠れつつ、借金取りから一家を守る。"
     },
     "319": {
-      "name": "Sanji's Shock! Mysterious Old Man and His Super Yummy Cooking!"
+      "name": "サンジ衝撃！謎の爺さんと激ウマ料理",
+      "description": "チムニーと買い物中のサンジは、彼女が「じいちゃん」と呼ぶ料理人を訪ねる。料理のうまさの秘密はアクア・ラグナが生む塩だった。"
     },
     "320": {
-      "name": "Everyone Finally Has a Bounty! A Pirate Group Worth Over 600 Million!"
+      "name": "ついに全員賞金首！6億超えの一味！",
+      "description": "ウソップが戻る方法を考える中、フランキーたちは魔の三角地帯を越える新しい船を仕上げる。フランキー一家は一味の新たな手配書を持ち込み、フランキーを連れて行ってくれとルフィに頼む。"
     },
     "321": {
-      "name": "The King of Animals That Overlooks the Sea! The Dream Ship Magnificently Completed!"
+      "name": "海を臨む百獣の王！夢の船堂々完成！",
+      "description": "新たな手配書に文句を言うサンジ、ナミ、チョッパー。一味は新しい船を見に行く。フランキーを一味に入れようと、一家は彼の海パンを盗み、追いかけっこで町の建物が壊れる。"
     },
     "322": {
-      "name": "Goodbye My Dear Underlings! Franky Departs!"
+      "name": "さらば愛しき子分達！フランキー発つ",
+      "description": "海パンを追って船まで来たフランキーはまだ乗船を拒み、ロビンとアイスバーグが「説得」する。一方、ゾロとサンジは出航の時が迫っていると知る。"
     },
     "323": {
-      "name": "Departing the City of Water! Usopp Mans up and Brings Closure to the Duel!"
+      "name": "出港水の都！男ウソップ決闘のケジメ",
+      "description": "ガープ中将の襲撃で一味の出航は早まる。ウソップは一味に戻るために本当に必要なことと向き合う。"
     },
     "324": {
-      "name": "Wanted Posters Make It Around the World! Celebrations in Their Hometowns as the Ship Moves Forward!"
+      "name": "めぐる手配書！故郷は踊る船は進む！",
+      "description": "新しい船はサウザンド・サニー号と名づけられ、一味はガープから逃れる。故郷には新たな手配書が届く。"
     },
     "325": {
-      "name": "The Most Heinous Power! Blackbeard’s Darkness Attacks Ace!"
+      "name": "最凶の能力！エースを襲う黒ひげの闇",
+      "description": "ルフィ出航の3日前、エースはバナロ島で黒ひげに追いつき、最も凶悪とされるヤミヤミの実の力を知る。炎と闇の激突で島は崩れ、地面にはエースの帽子が残る。"
     }
   },
   "events": {

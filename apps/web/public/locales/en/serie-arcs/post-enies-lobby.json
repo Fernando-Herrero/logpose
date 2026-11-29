@@ -1,43 +1,56 @@
 {
   "episodes": {
     "313": {
-      "name": "Peace Interrupted! A Navy Vice Admiral With a Fist of Love!"
+      "name": "Peace Interrupted! A Navy Vice Admiral With a Fist of Love!",
+      "description": "Back from Enies Lobby, the Straw Hats rest in Water 7 while Franky and Galley-La build their new ship. Suddenly they are attacked by Vice Admiral Garp, whom Luffy calls Grandpa."
     },
     "314": {
-      "name": "The Strongest Family? Luffy's Father Revealed!"
+      "name": "The Strongest Family? Luffy's Father Revealed!",
+      "description": "Garp sheds light on Luffy's early childhood, Shanks and the identity of Luffy's father, Monkey D. Dragon. Meanwhile, Koby and Helmeppo, under his command, have a joyful reunion with the Straw Hats."
     },
     "315": {
-      "name": "Its Name Is the New World! The Fate of the Grand Line!"
+      "name": "Its Name Is the New World! The Fate of the Grand Line!",
+      "description": "Koby tells Luffy about his training and how he reached the Grand Line, and about the New World, which the future Pirate King must conquer. Garp lets the Straw Hats go, and while everyone celebrates, Aokiji confronts Robin."
     },
     "316": {
-      "name": "Shanks Makes a Move! The Linchpin to the Reckless Era!"
+      "name": "Shanks Makes a Move! The Linchpin to the Reckless Era!",
+      "description": "Shanks visits Whitebeard to ask him to stop Ace from chasing Blackbeard. Whitebeard refuses, and their clash splits the sky. In Water 7, the Franky Family finds they've been left out of the Enies Lobby report."
     },
     "317": {
-      "name": "The Girl in Search of Her Yagara! Great Search in the City of Water!"
+      "name": "The Girl in Search of Her Yagara! Great Search in the City of Water!",
+      "description": "Wandering Water 7, Luffy and Chopper meet Abi, a young girl searching for her pet Yagara, Aobire, missing since the Aqua Laguna."
     },
     "318": {
-      "name": "Mothers Are Strong! Zoro's Hectic Household Chores!"
+      "name": "Mothers Are Strong! Zoro's Hectic Household Chores!",
+      "description": "No sword shop will repair the Yubashiri, and Zoro is tricked into becoming the new \"big brother\" of a family. Between chores and hiding from his crewmates, he defends them from a gang of loan sharks."
     },
     "319": {
-      "name": "Sanji's Shock! Mysterious Old Man and His Super Yummy Cooking!"
+      "name": "Sanji's Shock! Mysterious Old Man and His Super Yummy Cooking!",
+      "description": "Out shopping with Chimney, Sanji visits a great cook she calls Grandpa. The old man reveals why his food tastes so good: salt produced by the Aqua Laguna."
     },
     "320": {
-      "name": "Everyone Finally Has a Bounty! A Pirate Group Worth Over 600 Million!"
+      "name": "Everyone Finally Has a Bounty! A Pirate Group Worth Over 600 Million!",
+      "description": "Usopp plots his return as Franky, Iceburg and the foremen finish the new ship, which must cross the Florian Triangle. The Franky Family brings everyone's new bounties and begs Luffy to take Franky with him."
     },
     "321": {
-      "name": "The King of Animals That Overlooks the Sea! The Dream Ship Magnificently Completed!"
+      "name": "The King of Animals That Overlooks the Sea! The Dream Ship Magnificently Completed!",
+      "description": "Sanji, Nami and Chopper complain about their new bounties before heading off to see their new ship. To force Franky to join the crew, his family steals his swim briefs, and the chase wrecks several buildings in Water 7."
     },
     "322": {
-      "name": "Goodbye My Dear Underlings! Franky Departs!"
+      "name": "Goodbye My Dear Underlings! Franky Departs!",
+      "description": "Franky chases his swim briefs to the new ship but still refuses to join, so Robin and Iceburg apply some extra \"persuasion.\" Meanwhile, Zoro and Sanji learn their time in Water 7 is running out."
     },
     "323": {
-      "name": "Departing the City of Water! Usopp Mans up and Brings Closure to the Duel!"
+      "name": "Departing the City of Water! Usopp Mans up and Brings Closure to the Duel!",
+      "description": "An attack by Vice Admiral Garp hastens the Straw Hats' departure, and Usopp must search his soul for what he really needs to do to rejoin the crew."
     },
     "324": {
-      "name": "Wanted Posters Make It Around the World! Celebrations in Their Hometowns as the Ship Moves Forward!"
+      "name": "Wanted Posters Make It Around the World! Celebrations in Their Hometowns as the Ship Moves Forward!",
+      "description": "The Thousand Sunny finally gets its name, and the Straw Hats escape Vice Admiral Garp as word of their new bounties reaches their hometowns."
     },
     "325": {
-      "name": "The Most Heinous Power! Blackbeard’s Darkness Attacks Ace!"
+      "name": "The Most Heinous Power! Blackbeard’s Darkness Attacks Ace!",
+      "description": "Three days before Luffy leaves Water 7, Ace finally catches Blackbeard on Banaro Island and discovers his darkest secret: the Yami Yami no Mi, said to be the most evil Devil Fruit. Their clash destroys the island, leaving Ace's hat on the ground."
     }
   },
   "events": {

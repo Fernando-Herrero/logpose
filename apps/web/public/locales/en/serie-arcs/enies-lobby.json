@@ -1,151 +1,200 @@
 {
   "episodes": {
     "264": {
-      "name": "Landing Operations Start! Charge in, Straw Hats!"
+      "name": "Landing Operations Start! Charge in, Straw Hats!",
+      "description": "The Rocketman catches up with Sanji and Sogeking near Enies Lobby, and Luffy and Chopper don't recognize Usopp. Ignoring the plan, Luffy slingshots himself past the gate. CP9's Fukurou, Jabra and Kumadori appear."
     },
     "265": {
-      "name": "Luffy Cuts Through! Big Showdown on the Judicial Island!"
+      "name": "Luffy Cuts Through! Big Showdown on the Judicial Island!",
+      "description": "Spandam hears of an intruder as Luffy confuses the gate's Marines by turning one of them against the rest. The Franky Family and Galley-La push in together, and the giant gatekeepers Kashii and Oimo come out to fight."
     },
     "266": {
-      "name": "Battle Against Giants! Open the Second Gate!"
+      "name": "Battle Against Giants! Open the Second Gate!",
+      "description": "In a David-and-Goliath upset, the Franky Family and Galley-La bring down Kashii. An incomplete report convinces Spandam that Luffy is no threat, and his meeting with CP9 turns into a comedy act. The Rocketman is ready to enter the island."
     },
     "267": {
-      "name": "Find a Way Out! Rocketman Takes Flight!"
+      "name": "Find a Way Out! Rocketman Takes Flight!",
+      "description": "As Robin and Franky are brought before Spandam, Luffy blasts through another wave of Marines. Yokozuna bends the gate into a ramp, and the Rocketman flies over it and slams into Oimo. Below, Paulie is stabbed."
     },
     "268": {
-      "name": "Catch up With Luffy! The Straw Hats' All-Out Battle"
+      "name": "Catch up With Luffy! The Straw Hats' All-Out Battle",
+      "description": "The crew fights all-out to catch up with Luffy: Sanji and Zoro argue over who's stronger, Nami hurts her own allies with her new weapon and Sogeking fails as a decoy. The Watchdog Unit of the Law arrives, and Galley-La's foremen stay behind to fight."
     },
     "269": {
-      "name": "Robin Betrayed! The Motive of the World Government!"
+      "name": "Robin Betrayed! The Motive of the World Government!",
+      "description": "Robin asks why Spandam holds the authority to call a Buster Call, and he beats her in a rage. CP9 plans to kill the Straw Hats for breaking the deal by following her. Chopper translates for Franky's bulls, and Blueno appears before Luffy."
     },
     "270": {
-      "name": "Give Robin Back! Luffy vs. Blueno!"
+      "name": "Give Robin Back! Luffy vs. Blueno!",
+      "description": "Sogeking talks with Oimo and learns why he and Kashii serve the Marines, a story tied to Dorry and Brogy of Little Garden. Sodom the bull is badly hurt, and on the courthouse roof Luffy throws the first punch at Blueno."
     },
     "271": {
-      "name": "Don’t Stop! Hoist the Counterattack Signal!"
+      "name": "Don’t Stop! Hoist the Counterattack Signal!",
+      "description": "Kokoro calls via Den Den Mushi, and the Franky Family decides to lower the bridge to the courthouse. Sogeking arrives with the giants as backup, and Gomorrah the bull rises again to carry them. In the Tower of Justice, Kaku and Kalifa each eat a Devil Fruit."
     },
     "272": {
-      "name": "Almost to Luffy! Gather at the Courthouse Plaza!"
+      "name": "Almost to Luffy! Gather at the Courthouse Plaza!",
+      "description": "Chopper realizes Gomorrah has gone blind, but the bull keeps charging. Spandam hears of their advance just as they reach the gate, which Zoro slices through. On the roof, Luffy activates Gear Second for the first time."
     },
     "273": {
-      "name": "Everything Is To Protect My Friends! Second Gear Activated!"
+      "name": "Everything Is To Protect My Friends! Second Gear Activated!",
+      "description": "The Straw Hats storm the courthouse as Yokozuna and the Franky Family guard their backs and hold off the three-headed judge. On the roof, Luffy puts Gear Second into action and defeats Blueno."
     },
     "274": {
-      "name": "Give Us Your Answer, Robin! The Straw Hats' Outcry!"
+      "name": "Give Us Your Answer, Robin! The Straw Hats' Outcry!",
+      "description": "Franky helps Robin break away and they get outside to see Luffy, but she tells him to stay back: she only wants to die. The giants cover for the fallen Yokozuna, and the whole crew reaches the roof to ask her to return."
     },
     "275": {
-      "name": "Robin's Past! The Girl Was Called a Devil!"
+      "name": "Robin's Past! The Girl Was Called a Devil!",
+      "description": "Twenty years ago on Ohara, in the West Blue, Robin becomes an archaeologist, but Professor Clover forbids her from studying the Void Century. On the beach she meets Saul, a shipwrecked giant, as Spandine nears the island."
     },
     "276": {
-      "name": "Fated Mother and Daughter! The Mother's Name Is Olvia!"
+      "name": "Fated Mother and Daughter! The Mother's Name Is Olvia!",
+      "description": "Saul learns that Robin is Nico Olvia's daughter. Olvia returns to Ohara to warn the scholars that the World Government is coming, but hides from Robin so her daughter won't be branded a criminal. CP9 lands, captures Olvia and rounds up the scholars."
     },
     "277": {
-      "name": "The Tragedy of Ohara! The Terror of the Buster Call!"
+      "name": "The Tragedy of Ohara! The Terror of the Buster Call!",
+      "description": "Clover explains that an ancient kingdom carved the Poneglyphs so its enemy, the World Government, couldn't erase its history; Spandine shoots him and triggers the Buster Call. Robin recognizes her mother, and after a tearful reunion Olvia entrusts her to Saul."
     },
     "278": {
-      "name": "Say You Want To Live! We Are Your Friends!!"
+      "name": "Say You Want To Live! We Are Your Friends!!",
+      "description": "Robin fears the crew can't protect her forever, or will betray her like everyone else. When Spandam warns that saving her means making the whole world their enemy, Luffy has Sogeking burn the World Government flag, and Robin cries out that she wants to live."
     },
     "279": {
-      "name": "Jump Towards the Falls! Luffy’s Feelings!"
+      "name": "Jump Towards the Falls! Luffy’s Feelings!",
+      "description": "A look back at Luffy's past: Shanks, the man who gave him his straw hat, stands up to a band of mountain bandits and saves Luffy's life when a Sea King is about to eat him."
     },
     "280": {
-      "name": "The Ways of Men! Zoro's Techniques, Usopp's Dream!"
+      "name": "The Ways of Men! Zoro's Techniques, Usopp's Dream!",
+      "description": "A flashback to Luffy rescuing Zoro from Captain Morgan and saving Usopp's village from Kuro. Both see their own story in what Robin is going through now."
     },
     "281": {
-      "name": "A Bond of Friendship Woven by Tears! Nami's World Map!"
+      "name": "A Bond of Friendship Woven by Tears! Nami's World Map!",
+      "description": "Nami recalls Arlong Park, comparing how Luffy saved her then with what Robin is going through now."
     },
     "282": {
-      "name": "Parting Builds a Man's Character! Sanji and Chopper!"
+      "name": "Parting Builds a Man's Character! Sanji and Chopper!",
+      "description": "Sanji and Chopper look back on their childhoods and how they met Luffy and joined his crew."
     },
     "283": {
-      "name": "Everything Is for Her Friends! Robin in the Darkness!"
+      "name": "Everything Is for Her Friends! Robin in the Darkness!",
+      "description": "A recap of Robin's past and the reasons she gave herself up to the Government."
     },
     "284": {
-      "name": "I'm Not Gonna Hand Over the Blueprints! Franky's Decision!"
+      "name": "I'm Not Gonna Hand Over the Blueprints! Franky's Decision!",
+      "description": "As the crew waits for the bridge to face CP9, Franky reveals he has the Pluton blueprints and burns them in front of Spandam, betting everything on the Straw Hats. With unexpected help from Kokoro, they make a dramatic entrance into the Tower of Justice."
     },
     "285": {
-      "name": "Obtain the Five Keys! The Straw Hat Pirates vs. CP9!"
+      "name": "Obtain the Five Keys! The Straw Hat Pirates vs. CP9!",
+      "description": "In the Tower of Justice, Fukurou reveals that one CP9 member holds the key to Robin's cuffs but won't say who, so the Straw Hats must fight them all. Chimney follows Spandam, Lucci and Robin down a secret passage."
     },
     "286": {
-      "name": "Devil Fruit Powers! Kaku and Jabra Transform!"
+      "name": "Devil Fruit Powers! Kaku and Jabra Transform!",
+      "description": "Zoro begins his fierce fight with Kaku, while Sogeking fails to take the key from a sleeping Jabra. Kaku reveals his Devil Fruit and brings down the floor. Luffy searches the whole tower and tries to cross the whirlpools to the Bridge of Hesitation."
     },
     "287": {
-      "name": "I Won't Kick Even if It Costs Me My Life! Sanji's Chivalry!"
+      "name": "I Won't Kick Even if It Costs Me My Life! Sanji's Chivalry!",
+      "description": "Nami barely escapes Kumadori, stealing his key along the way. Kaku slices the Tower of Justice in half, leaving Zoro and Sogeking cuffed together with Seastone. Sanji fails to get Kalifa's key because he will never kick a woman."
     },
     "288": {
-      "name": "Fukurou's Miscalculation! My Cola Is the Water of Life!"
+      "name": "Fukurou's Miscalculation! My Cola Is the Water of Life!",
+      "description": "Nami takes on Kalifa, Kumadori goes after Chopper and Luffy unleashes a new power. Franky spars with Fukurou while trying to reach the kitchen to refuel on cola."
     },
     "289": {
-      "name": "Zoro Busts Out a New Technique! The Sword's Name Is Sniperking?"
+      "name": "Zoro Busts Out a New Technique! The Sword's Name Is Sniperking?",
+      "description": "Cuffed to Sogeking by his right hand, Zoro must fight Kaku and Jabra using him as a sword. Franky defeats Fukurou."
     },
     "290": {
-      "name": "Uncontrollable! Chopper's Forbidden Rumble!"
+      "name": "Uncontrollable! Chopper's Forbidden Rumble!",
+      "description": "Chopper keeps fighting Kumadori and, after taking too many Rumble Balls, turns into Monster Point."
     },
     "291": {
-      "name": "Boss Luffy Returns! Is It a Dream or Reality? Lottery Ruckus!"
+      "name": "Boss Luffy Returns! Is It a Dream or Reality? Lottery Ruckus!",
+      "description": "The Straw Hats and the Buggy Pirates return to Jipangu, a world based on feudal Japan. Buggy tries to sell Rika to cover the debts of Pandaman, whom he takes for her father."
     },
     "292": {
-      "name": "A Big Rice Cake Tossing Race at the Castle! Red Nose's Plot!"
+      "name": "A Big Rice Cake Tossing Race at the Castle! Red Nose's Plot!",
+      "description": "A festival race is on to catch a mochi with a great treasure inside, and Buggy plots to steal it before the festival starts. Luffy fights with a jitte in hand, and in the end Zoro catches the prize mochi but throws it away."
     },
     "293": {
-      "name": "Bubble Master Kalifa! The Soap Trap Closes in on Nami!"
+      "name": "Bubble Master Kalifa! The Soap Trap Closes in on Nami!",
+      "description": "Chopper in Monster Point easily defeats Kumadori, while Nami struggles against Kalifa's Devil Fruit. Luffy finally catches up with Spandam, Lucci and Robin."
     },
     "294": {
-      "name": "Resounding Bad News! The Buster Call Invoked!"
+      "name": "Resounding Bad News! The Buster Call Invoked!",
+      "description": "While bragging to Robin, Spandam accidentally triggers the Buster Call. Marines and agents evacuate, leaving Galley-La's foremen and the Franky Family tied up, and the rematch between Luffy and Lucci begins."
     },
     "295": {
-      "name": "Five Namis? Nami Strikes Back With Mirages!"
+      "name": "Five Namis? Nami Strikes Back With Mirages!",
+      "description": "Nami seems outmatched, but a distraction from Chopper's Monster Point shows her the weakness of Kalifa's power: water. Back to normal, she uses her Perfect Clima-Tact to make five copies of herself."
     },
     "296": {
-      "name": "Nami's Decision! Fire at the Out-of-Control Chopper!"
+      "name": "Nami's Decision! Fire at the Out-of-Control Chopper!",
+      "description": "Nami finishes her fight with Kalifa. Franky shoots down the rampaging Chopper, and Zoro and Sogeking are freed from their cuffs."
     },
     "297": {
-      "name": "Hunter Sanji Makes an Entrance? Elegy for a Lying Wolf!"
+      "name": "Hunter Sanji Makes an Entrance? Elegy for a Lying Wolf!",
+      "description": "Jabra beats Sogeking down, and Sanji saves him at the last second and takes on the wolf. Zoro keeps fighting Kaku, while Franky tries to catch up with Robin."
     },
     "298": {
-      "name": "Fiery Kicks! Sanji's Full Course of Foot Techniques!"
+      "name": "Fiery Kicks! Sanji's Full Course of Foot Techniques!",
+      "description": "Jabra's Tekkai Kenpo puts Sanji on the back foot, until he debuts Diable Jambe and finishes Jabra off with a flurry of kicks."
     },
     "299": {
-      "name": "Fierce Sword Attacks! Zoro vs. Kaku, Powerful Sword Fighting Showdown!"
+      "name": "Fierce Sword Attacks! Zoro vs. Kaku, Powerful Sword Fighting Showdown!",
+      "description": "The sword duel between Zoro and giraffe-man Kaku intensifies. Meanwhile, Franky finally reaches Luffy."
     },
     "300": {
-      "name": "Demon God Zoro! An Incarnation of Asura Born From Fighting Spirit!"
+      "name": "Demon God Zoro! An Incarnation of Asura Born From Fighting Spirit!",
+      "description": "Zoro finally defeats Kaku with his new technique, Asura, while Luffy activates Gear Second against Lucci, who takes his half-leopard form."
     },
     "301": {
-      "name": "Spandam Frightened! The Hero on the Tower of Law!"
+      "name": "Spandam Frightened! The Hero on the Tower of Law!",
+      "description": "Robin learns Spandam is the son of Spandine, who called the Buster Call on Ohara. Sogeking snipes Spandam, Franky frees Robin from her Seastone cuffs, and she unleashes her anger on him. The Buster Call on Enies Lobby begins."
     },
     "302": {
-      "name": "Robin Freed! Luffy vs. Lucci, Showdown Between Leaders!"
+      "name": "Robin Freed! Luffy vs. Lucci, Showdown Between Leaders!",
+      "description": "Robin and Franky take down some Marines as the Buster Call fleet arrives. In Luffy's fight with Lucci, the Gear Second effect wears off."
     },
     "303": {
-      "name": "Boss Luffy Is the Culprit? Track Down the Missing Great Cherry Tree!"
+      "name": "Boss Luffy Is the Culprit? Track Down the Missing Great Cherry Tree!",
+      "description": "The cherry trees are in bloom, but Ninjin is sick and can't go to the festival. The next day the park's biggest cherry tree vanishes, and Usopp suspects Luffy, but the culprits turn out to be Foxy and Buggy."
     },
     "304": {
-      "name": "I Can't Protect Anyone Unless I Win! Third Gear Activated!"
+      "name": "I Can't Protect Anyone Unless I Win! Third Gear Activated!",
+      "description": "The battle between Luffy and Lucci rages on and, his anger growing, Luffy activates Gear Third."
     },
     "305": {
-      "name": "Shivering Past! Dark Justice and Rob Lucci!"
+      "name": "Shivering Past! Dark Justice and Rob Lucci!",
+      "description": "Lucci barely gets up after Luffy's Gigant Pistol and keeps fighting. Vice Admiral Doberman tells of Lucci's past and how he became the enforcer of his \"dark justice.\""
     },
     "306": {
-      "name": "A Mysterious Mermaid Appears? As Consciousness Fades Away..."
+      "name": "A Mysterious Mermaid Appears? As Consciousness Fades Away...",
+      "description": "Kokoro turns out to be a mermaid, and Franky flattens Spandam with an entire elephant, then snaps Robin out of her memories of Ohara's Buster Call. The giants break out with the Franky Family and Galley-La, only to face three Marine ships."
     },
     "307": {
-      "name": "Cannon Fire Sinks the Island! Franky's Lamentation!"
+      "name": "Cannon Fire Sinks the Island! Franky's Lamentation!",
+      "description": "The crew, minus Luffy, reach safety while he keeps fighting Lucci on the Bridge of Hesitation. They hear the giants, Galley-La and the Franky Family were hit by battleship fire, and Luffy enters Gear Second again."
     },
     "308": {
-      "name": "Wait for Luffy! Mortal Combat on the Bridge of Hesitation!"
+      "name": "Wait for Luffy! Mortal Combat on the Bridge of Hesitation!",
+      "description": "Without Chopper, who can't move, or the missing Sanji, the crew faces a massive Marine army. Lucci floors Luffy with his strongest attack, the Rokuogan, and Usopp pulls off his Sogeking mask to shout Luffy's name."
     },
     "309": {
-      "name": "Fists Full of Emotion! Luffy Unleashes Gatling With All His Might!"
+      "name": "Fists Full of Emotion! Luffy Unleashes Gatling With All His Might!",
+      "description": "Usopp urges Luffy to stand as the crew battles the Marines and Zoro loses his Yubashiri. Lucci hits Luffy with everything he has, but Luffy rises with Robin in mind and defeats him with the Gomu Gomu no Jet Gatling."
     },
     "310": {
-      "name": "From the Sea, a Friend Arrives! The Straw Hats Share the Strongest Bond!"
+      "name": "From the Sea, a Friend Arrives! The Straw Hats Share the Strongest Bond!",
+      "description": "After beating Lucci, Luffy can't move. The Franky Family, Galley-La, Yokozuna and the giants have survived the Buster Call. When all seems lost, a familiar voice tells the crew to jump into the sea: it's the Going Merry."
     },
     "311": {
-      "name": "Everyone Makes a Great Escape! The Road to Victory Is for the Pirates!"
+      "name": "Everyone Makes a Great Escape! The Road to Victory Is for the Pirates!",
+      "description": "Aboard the Going Merry, the Straw Hats escape Enies Lobby. Sanji's trick of closing the Gates of Justice keeps the Marines from getting a clear shot, and the crew thanks the Merry. Robin finally gets her revenge on Spandam."
     },
     "312": {
-      "name": "Thank You, Merry! Snow Falls Over the Parting Sea!"
+      "name": "Thank You, Merry! Snow Falls Over the Parting Sea!",
+      "description": "Heading back to Water 7, they meet Galley-La sailing out to greet them, and the Going Merry breaks apart. The crew gives her a Viking funeral, and as she burns, Merry apologizes and thanks them for treasuring her so long."
     }
   },
   "events": {

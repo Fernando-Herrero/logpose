@@ -1,151 +1,200 @@
 {
   "episodes": {
     "264": {
-      "name": "Landing Operations Start! Charge in, Straw Hats!"
+      "name": "上陸作戦始動！麦わら一味突入せよ！",
+      "description": "エニエス・ロビー目前でサンジとそげキングに合流。ルフィとチョッパーは正体に気づかない。作戦を無視したルフィは門の向こうへ飛ぶ。CP9のフクロウ、ジャブラ、クマドリが登場。"
     },
     "265": {
-      "name": "Luffy Cuts Through! Big Showdown on the Judicial Island!"
+      "name": "ルフィ快進撃！司法の島で大決戦！！",
+      "description": "侵入者の報せを受けるスパンダム。ルフィは海兵の一人を操って門番たちを混乱させる。突入したフランキー一家とガレーラの前に、巨人の門番オイモとカーシーが立ちはだかる。"
     },
     "266": {
-      "name": "Battle Against Giants! Open the Second Gate!"
+      "name": "巨人族との攻防！第2の門を開けろ！",
+      "description": "フランキー一家とガレーラが巨人カーシーを倒す。不完全な報告でルフィを侮るスパンダム。CP9との会議はまるで漫才。ロケットマンが島へ突入の構え。"
     },
     "267": {
-      "name": "Find a Way Out! Rocketman Takes Flight!"
+      "name": "活路を開け！空を飛ぶロケットマン！",
+      "description": "ロビンとフランキーがスパンダムの前へ連行される頃、ルフィは海兵をなぎ倒す。ヨコヅナが門を曲げて坂にし、ロケットマンは門を飛び越えオイモに激突。地上ではパウリーが刺される。"
     },
     "268": {
-      "name": "Catch up With Luffy! The Straw Hats' All-Out Battle"
+      "name": "ルフィに追いつけ！麦わら一味総力戦",
+      "description": "ルフィに追いつこうと一味は総力戦。サンジとゾロは強さを張り合い、ナミは新しい武器で味方を巻き込み、そげキングは囮に失敗。法の番犬部隊が現れ、ガレーラの職長たちが迎え撃つ。"
     },
     "269": {
-      "name": "Robin Betrayed! The Motive of the World Government!"
+      "name": "裏切られたロビン！世界政府の思惑！",
+      "description": "バスターコールの権限を問うロビンをスパンダムは殴りつける。取引を破って追ってきた一味をCP9は始末すると決める。チョッパーはフランキーのキングブルの言葉を訳し、ルフィの前にブルーノが現れる。"
     },
     "270": {
-      "name": "Give Robin Back! Luffy vs. Blueno!"
+      "name": "ロビンを返せ！ルフィVSブルーノ！",
+      "description": "そげキングはオイモから海軍に仕える理由を聞き、リトルガーデンのドリーとブロギーの話と知る。キングブルのソドムは深手を負い、裁判所の屋上ではルフィがブルーノに先制の一撃。"
     },
     "271": {
-      "name": "Don’t Stop! Hoist the Counterattack Signal!"
+      "name": "立ち止まるな！反撃の狼煙を上げろ！",
+      "description": "ココロから電伝虫で連絡が入り、フランキー一家は裁判所への跳ね橋を下ろすと決める。そげキングが巨人を連れて加勢し、ゴモラは再び立ち上がる。司法の塔ではカクとカリファが悪魔の実を食べる。"
     },
     "272": {
-      "name": "Almost to Luffy! Gather at the Courthouse Plaza!"
+      "name": "ルフィ目前！裁判所前広場へ集結せよ",
+      "description": "チョッパーはゴモラが目を失ったと気づくが、ゴモラは走り続ける。門に着いた一味をゾロが斬り開く。屋上ではルフィが初めてギア2を発動。"
     },
     "273": {
-      "name": "Everything Is To Protect My Friends! Second Gear Activated!"
+      "name": "全ては仲間を守る為に！ギア2発動！",
+      "description": "ヨコヅナとフランキー一家が背後を守り、三つ首の裁判長を食い止める間に一味は裁判所へ。屋上ではルフィがギア2でブルーノを倒す。"
     },
     "274": {
-      "name": "Give Us Your Answer, Robin! The Straw Hats' Outcry!"
+      "name": "答えろロビン！麦わら一味の叫び！！",
+      "description": "フランキーの助けで外へ出たロビンは、ルフィに来るな、死にたいのだと告げる。倒れたヨコヅナを巨人がかばい、屋上に揃った一味はロビンに戻れと叫ぶ。"
     },
     "275": {
-      "name": "Robin's Past! The Girl Was Called a Devil!"
+      "name": "ロビンの過去！悪魔と呼ばれた少女！",
+      "description": "20年前、西の海のオハラで考古学者となったロビンは、クローバー博士に空白の100年の研究を禁じられる。浜辺で巨人サウロと出会う頃、スパンダインが島に迫る。"
     },
     "276": {
-      "name": "Fated Mother and Daughter! The Mother's Name Is Olvia!"
+      "name": "宿命の母娘！その母の名はオルビア！",
+      "description": "サウロはロビンがニコ・オルビアの娘と知る。政府の襲来を学者たちに知らせに戻ったオルビアは、娘を巻き込まぬよう名乗らない。CP9が上陸し、オルビアと学者たちを捕らえる。"
     },
     "277": {
-      "name": "The Tragedy of Ohara! The Terror of the Buster Call!"
+      "name": "オハラの悲劇！バスターコールの恐怖",
+      "description": "クローバー博士は古代の王国が歴史を守るためポーネグリフを刻んだと語るが、スパンダインに撃たれバスターコールが発動。母と再会したロビンを、オルビアはサウロに託す。"
     },
     "278": {
-      "name": "Say You Want To Live! We Are Your Friends!!"
+      "name": "生きたいと言え！オレたちは仲間だ！！",
+      "description": "いつか守りきれなくなる、裏切られると恐れるロビン。世界を敵に回すぞと言うスパンダムを前に、ルフィはそげキングに政府の旗を撃ち抜かせる。ロビンは「生きたい」と叫ぶ。"
     },
     "279": {
-      "name": "Jump Towards the Falls! Luffy’s Feelings!"
+      "name": "滝に向かって飛べ！ルフィの想い！！",
+      "description": "ルフィの回想。麦わら帽子をくれたシャンクスは山賊と対峙し、海王類に襲われたルフィの命を救う。"
     },
     "280": {
-      "name": "The Ways of Men! Zoro's Techniques, Usopp's Dream!"
+      "name": "男の生き様！ゾロの業・ウソップの夢",
+      "description": "モーガンから救われたゾロ、クロから村を守ってもらったウソップの回想。二人は今のロビンに自分を重ねる。"
     },
     "281": {
-      "name": "A Bond of Friendship Woven by Tears! Nami's World Map!"
+      "name": "涙が紡いだ仲間の絆！ナミの世界地図",
+      "description": "ナミはアーロンパークを思い出し、あの日の自分と今のロビンを重ねる。"
     },
     "282": {
-      "name": "Parting Builds a Man's Character! Sanji and Chopper!"
+      "name": "別れが男を磨く！サンジとチョッパー",
+      "description": "サンジとチョッパーが幼い日々と、ルフィと出会い一味に加わった日を振り返る。"
     },
     "283": {
-      "name": "Everything Is for Her Friends! Robin in the Darkness!"
+      "name": "全ては仲間の為に！闇の中のロビン！",
+      "description": "ロビンの過去と、政府に身を差し出した理由を振り返る。"
     },
     "284": {
-      "name": "I'm Not Gonna Hand Over the Blueprints! Franky's Decision!"
+      "name": "設計図は渡さない！フランキーの決断",
+      "description": "跳ね橋を待つ一味の前で、フランキーはプルトンの設計図をスパンダムの目の前で燃やし、麦わらの一味に全てを賭ける。ココロの助けで一味は司法の塔へ。"
     },
     "285": {
-      "name": "Obtain the Five Keys! The Straw Hat Pirates vs. CP9!"
+      "name": "5つの鍵を奪え！麦わら一味対CP9",
+      "description": "司法の塔でフクロウは、ロビンの手錠の鍵はCP9の誰かが持つと明かす。一味は全員と戦うしかない。チムニーはスパンダムたちを追って隠し通路へ。"
     },
     "286": {
-      "name": "Devil Fruit Powers! Kaku and Jabra Transform!"
+      "name": "悪魔の実の力！カクとジャブラ大変身",
+      "description": "ゾロとカクの戦いが始まり、そげキングは眠るジャブラから鍵を盗み損ねる。カクの能力で床が崩れる。ルフィは塔中を探し、渦を越えてためらいの橋へ向かおうとする。"
     },
     "287": {
-      "name": "I Won't Kick Even if It Costs Me My Life! Sanji's Chivalry!"
+      "name": "死んでも蹴らん！サンジ男の騎士道！",
+      "description": "ナミはクマドリから逃げつつ鍵を奪う。カクは司法の塔を両断し、ゾロとそげキングは海楼石の手錠でつながれる。サンジは女は蹴らない信念でカリファに敗れる。"
     },
     "288": {
-      "name": "Fukurou's Miscalculation! My Cola Is the Water of Life!"
+      "name": "フクロウの誤算！俺のコーラは命の水",
+      "description": "ナミはカリファと、クマドリはチョッパーと対決。ルフィは新たな力を解き放つ。フランキーはコーラを補給しようと台所を目指しフクロウと戦う。"
     },
     "289": {
-      "name": "Zoro Busts Out a New Technique! The Sword's Name Is Sniperking?"
+      "name": "ゾロ新技炸裂！刀の名はそげキング?",
+      "description": "右手にそげキングをつながれたままのゾロは、彼を刀代わりにカクとジャブラに挑む。フランキーがフクロウを倒す。"
     },
     "290": {
-      "name": "Uncontrollable! Chopper's Forbidden Rumble!"
+      "name": "制御不能！チョッパー禁断のランブル！",
+      "description": "クマドリと戦うチョッパーはランブルボールを飲みすぎ、モンスターポイントに変身する。"
     },
     "291": {
-      "name": "Boss Luffy Returns! Is It a Dream or Reality? Lottery Ruckus!"
+      "name": "ルフィ親分再び！夢か現か富くじ騒動",
+      "description": "麦わらの一味とバギー一味が江戸風の世界ジパングに再び登場。バギーはパンダマンを父と思い込み、その借金のかたにリカを売ろうとする。"
     },
     "292": {
-      "name": "A Big Rice Cake Tossing Race at the Castle! Red Nose's Plot!"
+      "name": "お城で餅まき大レース！赤い鼻の陰謀",
+      "description": "宝入りの餅を奪い合う餅まき大レース。バギーは祭りの前に宝を盗もうと企む。ルフィは十手を手に戦い、当たり餅を取ったゾロはそれを放り投げる。"
     },
     "293": {
-      "name": "Bubble Master Kalifa! The Soap Trap Closes in on Nami!"
+      "name": "泡使いカリファ！ナミに迫る石鹸の罠",
+      "description": "モンスターポイントのチョッパーがクマドリを一蹴。ナミはカリファの能力に苦戦する。ルフィはついにスパンダム、ルッチ、ロビンに追いつく。"
     },
     "294": {
-      "name": "Resounding Bad News! The Buster Call Invoked!"
+      "name": "響き渡る凶報！発動バスターコール！",
+      "description": "ロビンに自慢するスパンダムがうっかりバスターコールを発動。海兵たちは縛られたガレーラの職長とフランキー一家を残して退避し、ルフィとルッチの再戦が始まる。"
     },
     "295": {
-      "name": "Five Namis? Nami Strikes Back With Mirages!"
+      "name": "5人のナミ？反撃は蜃気楼とともに！",
+      "description": "劣勢のナミは、暴れるチョッパーのおかげでカリファの能力の弱点は水だと知る。元に戻ったナミは完成版天候棒で5人に分身する。"
     },
     "296": {
-      "name": "Nami's Decision! Fire at the Out-of-Control Chopper!"
+      "name": "ナミの決断！暴走チョッパーを撃て！",
+      "description": "ナミがカリファとの戦いに決着。暴走するチョッパーをフランキーが撃ち落とし、ゾロとそげキングは手錠から解放される。"
     },
     "297": {
-      "name": "Hunter Sanji Makes an Entrance? Elegy for a Lying Wolf!"
+      "name": "狩人サンジ登場?嘘つき狼に贈る挽歌",
+      "description": "ジャブラに痛めつけられたそげキングを、間一髪でサンジが救い狼と対決。ゾロはカクと戦い続け、フランキーはロビンを追う。"
     },
     "298": {
-      "name": "Fiery Kicks! Sanji's Full Course of Foot Techniques!"
+      "name": "灼熱の蹴り！サンジ足技のフルコース",
+      "description": "ジャブラの鉄塊拳法に押されるサンジだが、悪魔風脚を初披露し、蹴り技の連続でジャブラを倒す。"
     },
     "299": {
-      "name": "Fierce Sword Attacks! Zoro vs. Kaku, Powerful Sword Fighting Showdown!"
+      "name": "白刃の猛襲！ゾロ対カク強力斬撃対決",
+      "description": "キリン人間カクとゾロの剣の勝負は激しさを増す。一方、フランキーはついにルフィのもとへ。"
     },
     "300": {
-      "name": "Demon God Zoro! An Incarnation of Asura Born From Fighting Spirit!"
+      "name": "鬼神ゾロ！気迫が見せた阿修羅の化身",
+      "description": "ゾロは新技・阿修羅でついにカクを倒す。ルフィはギア2を発動し、ルッチは人獣型に変身する。"
     },
     "301": {
-      "name": "Spandam Frightened! The Hero on the Tower of Law!"
+      "name": "スパンダム驚愕！司法の塔に立つ英雄",
+      "description": "スパンダムがオハラにバスターコールを発動したスパンダインの息子と知るロビン。そげキングの狙撃とフランキーの助けで海楼石の手錠が外れ、ロビンは怒りをぶつける。エニエス・ロビーへのバスターコールが始まる。"
     },
     "302": {
-      "name": "Robin Freed! Luffy vs. Lucci, Showdown Between Leaders!"
+      "name": "ロビン解放！ルフィ対ルッチ頂上決戦",
+      "description": "ロビンとフランキーは海兵を倒し、バスターコールの艦隊が到着。ルッチと戦うルフィのギア2が切れる。"
     },
     "303": {
-      "name": "Boss Luffy Is the Culprit? Track Down the Missing Great Cherry Tree!"
+      "name": "犯人はルフィ親分？消えた大桜を追え",
+      "description": "桜が満開だが、病気のニンジンは祭りに行けない。翌日、公園一の大桜が消え、ウソップはルフィを疑う。犯人はフォクシーとバギーだった。"
     },
     "304": {
-      "name": "I Can't Protect Anyone Unless I Win! Third Gear Activated!"
+      "name": "勝てなきゃ誰も守れない！ギア3始動",
+      "description": "ルッチとの戦いは激しさを増し、怒りを募らせたルフィはギア3を発動する。"
     },
     "305": {
-      "name": "Shivering Past! Dark Justice and Rob Lucci!"
+      "name": "戦慄の過去！闇の正義とロブ・ルッチ",
+      "description": "ギガントピストルを受けたルッチはなんとか立ち上がる。ドーベルマン中将が、ルッチが「闇の正義」の執行者となった過去を語る。"
     },
     "306": {
-      "name": "A Mysterious Mermaid Appears? As Consciousness Fades Away..."
+      "name": "幻の人魚現る？薄れゆく意識のなかで",
+      "description": "ココロの正体は人魚だった。フランキーは象ごとスパンダムを叩きつけ、オハラの記憶に怯えるロビンを奮い立たせる。脱出した巨人たちの前に軍艦3隻が立ちふさがる。"
     },
     "307": {
-      "name": "Cannon Fire Sinks the Island! Franky's Lamentation!"
+      "name": "砲火に沈む島！フランキー無念の叫び",
+      "description": "ルフィ以外の一味は無事に逃れるが、ルフィはためらいの橋でルッチと戦い続ける。巨人やガレーラ、フランキー一家が砲撃を受けたと知る中、ルフィは再びギア2に。"
     },
     "308": {
-      "name": "Wait for Luffy! Mortal Combat on the Bridge of Hesitation!"
+      "name": "ルフィを待て！ためらいの橋の死闘！",
+      "description": "動けないチョッパーと行方不明のサンジを除く一味は海兵の大軍と戦う。ルッチの最強技・六王銃に倒れたルフィに、ウソップは仮面を外して名前を叫ぶ。"
     },
     "309": {
-      "name": "Fists Full of Emotion! Luffy Unleashes Gatling With All His Might!"
+      "name": "拳に込めた想い！ルフィ渾身の銃乱打",
+      "description": "海兵と戦う一味の中でゾロは雪走を失う。ウソップに励まされたルフィは、ロビンを思い立ち上がり、ゴムゴムのJETガトリングでルッチを倒す。"
     },
     "310": {
-      "name": "From the Sea, a Friend Arrives! The Straw Hats Share the Strongest Bond!"
+      "name": "友、海より来る！麦わら一味最強の絆",
+      "description": "ルッチを倒したルフィは動けない。フランキー一家やガレーラ、ヨコヅナ、巨人たちはバスターコールを生き延びていた。絶体絶命の一味に「海へ飛べ」と呼ぶ声、それはメリー号だった。"
     },
     "311": {
-      "name": "Everyone Makes a Great Escape! The Road to Victory Is for the Pirates!"
+      "name": "全員大脱出！勝者の道は海賊のために",
+      "description": "メリー号に乗り一味はエニエス・ロビーを脱出。サンジが正義の門を閉じたおかげで海軍は狙いを定められない。一味はメリー号に感謝し、ロビンはスパンダムに仕返しする。"
     },
     "312": {
-      "name": "Thank You, Merry! Snow Falls Over the Parting Sea!"
+      "name": "ありがとうメリー！雪に煙る別れの海",
+      "description": "帰路、迎えに来たガレーラと会うが、メリー号はついに割れる。一味は火葬で見送り、炎の中のメリーは謝り、大切にしてくれたことに礼を言う。"
     }
   },
   "events": {

@@ -25,7 +25,14 @@
     {
       "number": 313,
       "title": {
-        "en": "Peace Interrupted! A Navy Vice Admiral With a Fist of Love!"
+        "es": "¡Descanso interrumpido! Un vicealmirante con el puño del amor",
+        "en": "Peace Interrupted! A Navy Vice Admiral With a Fist of Love!",
+        "ja": "破られた安息！愛の拳を持つ海軍中将"
+      },
+      "summary": {
+        "es": "Tras Enies Lobby, los Sombrero de Paja descansan en Water 7 mientras Franky y Galley-La construyen su barco nuevo. De pronto los ataca el vicealmirante Garp, al que Luffy llama abuelo.",
+        "en": "Back from Enies Lobby, the Straw Hats rest in Water 7 while Franky and Galley-La build their new ship. Suddenly they are attacked by Vice Admiral Garp, whom Luffy calls Grandpa.",
+        "ja": "ウォーターセブンで休む一味。新しい船はフランキーとガレーラが建造中だ。そこへルフィが「じいちゃん」と呼ぶ海軍中将ガープが襲来する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -52,7 +59,14 @@
     {
       "number": 314,
       "title": {
-        "en": "The Strongest Family? Luffy's Father Revealed!"
+        "es": "¿La familia más fuerte? ¡Se revela el padre de Luffy!",
+        "en": "The Strongest Family? Luffy's Father Revealed!",
+        "ja": "最強の家系？明かされたルフィの父！"
+      },
+      "summary": {
+        "es": "Garp habla de la infancia de Luffy, de Shanks y de quién es su padre: Monkey D. Dragon. Mientras, Koby y Helmeppo, a sus órdenes, se reencuentran con los Sombrero de Paja.",
+        "en": "Garp sheds light on Luffy's early childhood, Shanks and the identity of Luffy's father, Monkey D. Dragon. Meanwhile, Koby and Helmeppo, under his command, have a joyful reunion with the Straw Hats.",
+        "ja": "ガープはルフィの幼少期、シャンクス、そして父モンキー・D・ドラゴンのことを明かす。一方、ガープの部下コビーとヘルメッポが一味と再会を喜ぶ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -79,7 +93,14 @@
     {
       "number": 315,
       "title": {
-        "en": "Its Name Is the New World! The Fate of the Grand Line!"
+        "es": "¡Se llama Nuevo Mundo! El rumbo del Grand Line",
+        "en": "Its Name Is the New World! The Fate of the Grand Line!",
+        "ja": "その名は新世界！偉大なる航路の行方"
+      },
+      "summary": {
+        "es": "Koby le cuenta a Luffy cómo se entrenó y llegó al Grand Line, y le habla del Nuevo Mundo, que conquistará el futuro Rey de los Piratas. Garp deja libres a los Sombrero de Paja y, mientras todos celebran, Aokiji se presenta ante Robin.",
+        "en": "Koby tells Luffy about his training and how he reached the Grand Line, and about the New World, which the future Pirate King must conquer. Garp lets the Straw Hats go, and while everyone celebrates, Aokiji confronts Robin.",
+        "ja": "コビーは修行と偉大なる航路に来た経緯、そして海賊王になる者が制する新世界のことを語る。ガープは一味を見逃し、宴の最中ロビンの前に青キジが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -106,7 +127,14 @@
     {
       "number": 316,
       "title": {
-        "en": "Shanks Makes a Move! The Linchpin to the Reckless Era!"
+        "es": "¡Shanks se mueve! Una cuña contra una era desbocada",
+        "en": "Shanks Makes a Move! The Linchpin to the Reckless Era!",
+        "ja": "シャンクス動く！暴走する時代への楔"
+      },
+      "summary": {
+        "es": "Shanks visita a Barbablanca para pedirle que impida que Ace persiga a Barbanegra. Barbablanca se niega y el choque entre los dos parte el cielo. En Water 7, la Familia Franky descubre que no aparece en el informe sobre Enies Lobby.",
+        "en": "Shanks visits Whitebeard to ask him to stop Ace from chasing Blackbeard. Whitebeard refuses, and their clash splits the sky. In Water 7, the Franky Family finds they've been left out of the Enies Lobby report.",
+        "ja": "シャンクスは白ひげを訪ね、エースに黒ひげを追わせるなと頼むが断られ、二人の衝突で空が割れる。ウォーターセブンではフランキー一家がエニエス・ロビーの報告から消されていると知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -130,7 +158,14 @@
     {
       "number": 317,
       "title": {
-        "en": "The Girl in Search of Her Yagara! Great Search in the City of Water!"
+        "es": "¡La chica que busca su Yagara! ¡Gran búsqueda en la ciudad del agua!",
+        "en": "The Girl in Search of Her Yagara! Great Search in the City of Water!",
+        "ja": "ヤガラを探す少女！水の都大捜査線！"
+      },
+      "summary": {
+        "es": "Paseando por Water 7, Luffy y Chopper conocen a Abi, una niña que busca a su Yagara, Aobire, desaparecida desde el Aqua Laguna.",
+        "en": "Wandering Water 7, Luffy and Chopper meet Abi, a young girl searching for her pet Yagara, Aobire, missing since the Aqua Laguna.",
+        "ja": "町を歩くルフィとチョッパーは、アクア・ラグナ以来行方不明のヤガラ、アオビレを探す少女アビに出会う。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -150,7 +185,14 @@
     {
       "number": 318,
       "title": {
-        "en": "Mothers Are Strong! Zoro's Hectic Household Chores!"
+        "es": "¡Las madres son fuertes! Zoro y sus líos con las tareas de casa",
+        "en": "Mothers Are Strong! Zoro's Hectic Household Chores!",
+        "ja": "母は強し！ゾロのドタバタ家事手伝い"
+      },
+      "summary": {
+        "es": "Ninguna tienda quiere arreglar la Yubashiri y Zoro acaba, engañado, como nuevo «hermano mayor» de una familia. Entre tareas de casa y escondiéndose de sus compañeros, la defiende de unos usureros.",
+        "en": "No sword shop will repair the Yubashiri, and Zoro is tricked into becoming the new \"big brother\" of a family. Between chores and hiding from his crewmates, he defends them from a gang of loan sharks.",
+        "ja": "雪走を直してくれる店はなく、ゾロはだまされてある一家の「兄貴」に。家事をこなし仲間から隠れつつ、借金取りから一家を守る。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -170,7 +212,14 @@
     {
       "number": 319,
       "title": {
-        "en": "Sanji's Shock! Mysterious Old Man and His Super Yummy Cooking!"
+        "es": "¡Sanji, impresionado! Un anciano misterioso y una comida deliciosa",
+        "en": "Sanji's Shock! Mysterious Old Man and His Super Yummy Cooking!",
+        "ja": "サンジ衝撃！謎の爺さんと激ウマ料理"
+      },
+      "summary": {
+        "es": "De compras con Chimney, Sanji va a ver a un gran cocinero al que ella llama abuelo. El anciano le revela por qué su comida sabe tan bien: la sal que trae el Aqua Laguna.",
+        "en": "Out shopping with Chimney, Sanji visits a great cook she calls Grandpa. The old man reveals why his food tastes so good: salt produced by the Aqua Laguna.",
+        "ja": "チムニーと買い物中のサンジは、彼女が「じいちゃん」と呼ぶ料理人を訪ねる。料理のうまさの秘密はアクア・ラグナが生む塩だった。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -190,7 +239,14 @@
     {
       "number": 320,
       "title": {
-        "en": "Everyone Finally Has a Bounty! A Pirate Group Worth Over 600 Million!"
+        "es": "¡Al fin todos tienen recompensa! ¡Una tripulación de más de 600 millones!",
+        "en": "Everyone Finally Has a Bounty! A Pirate Group Worth Over 600 Million!",
+        "ja": "ついに全員賞金首！6億超えの一味！"
+      },
+      "summary": {
+        "es": "Usopp busca cómo volver mientras Franky, Iceburg y los capataces rematan el barco nuevo, que deberá cruzar el Triángulo de Florian. La Familia Franky trae las nuevas recompensas de todos y pide a Luffy que se lleve a Franky.",
+        "en": "Usopp plots his return as Franky, Iceburg and the foremen finish the new ship, which must cross the Florian Triangle. The Franky Family brings everyone's new bounties and begs Luffy to take Franky with him.",
+        "ja": "ウソップが戻る方法を考える中、フランキーたちは魔の三角地帯を越える新しい船を仕上げる。フランキー一家は一味の新たな手配書を持ち込み、フランキーを連れて行ってくれとルフィに頼む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -216,7 +272,14 @@
     {
       "number": 321,
       "title": {
-        "en": "The King of Animals That Overlooks the Sea! The Dream Ship Magnificently Completed!"
+        "es": "¡El rey de las bestias mira al mar! ¡El barco soñado, terminado!",
+        "en": "The King of Animals That Overlooks the Sea! The Dream Ship Magnificently Completed!",
+        "ja": "海を臨む百獣の王！夢の船堂々完成！"
+      },
+      "summary": {
+        "es": "Sanji, Nami y Chopper protestan por sus nuevas recompensas antes de ir a ver el barco. Para obligar a Franky a unirse a la tripulación, su familia le roba el bañador, y la persecución destroza varios edificios de Water 7.",
+        "en": "Sanji, Nami and Chopper complain about their new bounties before heading off to see their new ship. To force Franky to join the crew, his family steals his swim briefs, and the chase wrecks several buildings in Water 7.",
+        "ja": "新たな手配書に文句を言うサンジ、ナミ、チョッパー。一味は新しい船を見に行く。フランキーを一味に入れようと、一家は彼の海パンを盗み、追いかけっこで町の建物が壊れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -242,7 +305,14 @@
     {
       "number": 322,
       "title": {
-        "en": "Goodbye My Dear Underlings! Franky Departs!"
+        "es": "¡Adiós, mis queridos subordinados! Franky se marcha",
+        "en": "Goodbye My Dear Underlings! Franky Departs!",
+        "ja": "さらば愛しき子分達！フランキー発つ"
+      },
+      "summary": {
+        "es": "Franky persigue su bañador hasta el barco nuevo, pero sigue negándose a ir con ellos, y Robin e Iceburg tienen que «convencerlo». Mientras, Zoro y Sanji descubren que les queda poco tiempo en Water 7.",
+        "en": "Franky chases his swim briefs to the new ship but still refuses to join, so Robin and Iceburg apply some extra \"persuasion.\" Meanwhile, Zoro and Sanji learn their time in Water 7 is running out.",
+        "ja": "海パンを追って船まで来たフランキーはまだ乗船を拒み、ロビンとアイスバーグが「説得」する。一方、ゾロとサンジは出航の時が迫っていると知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -268,7 +338,14 @@
     {
       "number": 323,
       "title": {
-        "en": "Departing the City of Water! Usopp Mans up and Brings Closure to the Duel!"
+        "es": "¡Zarpan de la ciudad del agua! Usopp asume lo que pide el duelo",
+        "en": "Departing the City of Water! Usopp Mans up and Brings Closure to the Duel!",
+        "ja": "出港水の都！男ウソップ決闘のケジメ"
+      },
+      "summary": {
+        "es": "El ataque del vicealmirante Garp precipita la partida de los Sombrero de Paja, y Usopp tiene que reconocer lo que de verdad necesita hacer para volver a la tripulación.",
+        "en": "An attack by Vice Admiral Garp hastens the Straw Hats' departure, and Usopp must search his soul for what he really needs to do to rejoin the crew.",
+        "ja": "ガープ中将の襲撃で一味の出航は早まる。ウソップは一味に戻るために本当に必要なことと向き合う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -295,7 +372,14 @@
     {
       "number": 324,
       "title": {
-        "en": "Wanted Posters Make It Around the World! Celebrations in Their Hometowns as the Ship Moves Forward!"
+        "es": "¡Las recompensas viajan! ¡Los pueblos lo celebran y el barco avanza!",
+        "en": "Wanted Posters Make It Around the World! Celebrations in Their Hometowns as the Ship Moves Forward!",
+        "ja": "めぐる手配書！故郷は踊る船は進む！"
+      },
+      "summary": {
+        "es": "El barco recibe por fin su nombre, Thousand Sunny, y los Sombrero de Paja escapan de Garp mientras sus pueblos natales se enteran de las nuevas recompensas.",
+        "en": "The Thousand Sunny finally gets its name, and the Straw Hats escape Vice Admiral Garp as word of their new bounties reaches their hometowns.",
+        "ja": "新しい船はサウザンド・サニー号と名づけられ、一味はガープから逃れる。故郷には新たな手配書が届く。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -322,7 +406,14 @@
     {
       "number": 325,
       "title": {
-        "en": "The Most Heinous Power! Blackbeard’s Darkness Attacks Ace!"
+        "es": "¡El poder más temible! ¡La oscuridad de Barbanegra cae sobre Ace!",
+        "en": "The Most Heinous Power! Blackbeard’s Darkness Attacks Ace!",
+        "ja": "最凶の能力！エースを襲う黒ひげの闇"
+      },
+      "summary": {
+        "es": "Tres días antes de que Luffy salga de Water 7, Ace alcanza a Barbanegra en la isla Banaro y descubre su secreto: la Yami Yami no Mi, la más malvada de las frutas del diablo. Su choque destroza la isla y el sombrero de Ace queda en el suelo.",
+        "en": "Three days before Luffy leaves Water 7, Ace finally catches Blackbeard on Banaro Island and discovers his darkest secret: the Yami Yami no Mi, said to be the most evil Devil Fruit. Their clash destroys the island, leaving Ace's hat on the ground.",
+        "ja": "ルフィ出航の3日前、エースはバナロ島で黒ひげに追いつき、最も凶悪とされるヤミヤミの実の力を知る。炎と闇の激突で島は崩れ、地面にはエースの帽子が残る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -478,6 +569,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide",
       "field": "episodes[].adaptsChapters (adaptsChapters reconstruido de memoria sobre One Piece Wiki (Cloudflare bloqueó la descarga); reparto aproximado ±1 capítulo)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_313",
+      "field": "episodes.title.ja (caja del episodio), episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

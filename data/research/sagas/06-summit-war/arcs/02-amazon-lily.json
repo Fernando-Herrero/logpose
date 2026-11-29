@@ -25,9 +25,14 @@
     {
       "number": 408,
       "title": {
-        "es": null,
+        "es": "¡Desembarco! Amazon Lily, la isla prohibida a los hombres",
         "en": "Landing! No-Boys-Allowed Island Amazon Lily",
         "ja": "上陸！男子禁制の島アマゾン・リリー"
+      },
+      "summary": {
+        "es": "Kuma manda a Luffy a una isla desconocida, donde se come unas setas que le crecen por el cuerpo. Tres guerreras kuja lo llevan a su ciudad para curarlo y descubren que es un hombre.",
+        "en": "Kuma sends Luffy to an unknown island, where he eats mushrooms that start growing all over his body. Three Kuja warriors take him to their city to cure him and discover that he's a man.",
+        "ja": "見知らぬ島で毒キノコを食べたルフィ。九蛇の戦士たちが治療のため国へ運ぶが、男だと発覚する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -57,9 +62,14 @@
     {
       "number": 409,
       "title": {
-        "es": null,
+        "es": "¡Deprisa, con los compañeros! Aventura en la isla de las mujeres",
         "en": "Hurry! Back to the Crew - Adventure on the Isle of Women",
         "ja": "急げ！仲間のもとへ 女ヶ島の冒険"
+      },
+      "summary": {
+        "es": "Luffy está en Amazon Lily, donde solo viven las guerreras kuja y los hombres tienen prohibida la entrada. Tras enfadarlas, huye tomando como rehén a Marguerite para recuperar su Vivre Card.",
+        "en": "Luffy is on Amazon Lily, home only to the Kuja warrior women, where men are forbidden. After angering them, he flees, taking Marguerite hostage to get his Vivre Card back.",
+        "ja": "男子禁制の女ヶ島アマゾン・リリー。怒らせた戦士たちから逃げ、ルフィはマーガレットを人質にビブルカードを取り戻す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -87,9 +97,14 @@
     {
       "number": 410,
       "title": {
-        "es": null,
+        "es": "¡Todas enamoradas! La emperatriz pirata Hancock",
         "en": "Everyone's Drunk on Love! Pirate Empress Hancock",
         "ja": "みんなメロメロ！海賊女帝ハンコック"
+      },
+      "summary": {
+        "es": "Luffy quiere pedir prestado un barco para volver con su tripulación. Mientras, el vicealmirante Momonga informa a Boa Hancock, Señora de la Guerra, de la ejecución de Ace y le ordena acudir a la guerra.",
+        "en": "Luffy wants to borrow a ship to get back to his crew. Meanwhile, Vice Admiral Momonga tells Boa Hancock, a Warlord of the Sea, about Ace's execution and orders her to join the war.",
+        "ja": "ルフィは船を借りて仲間の元へ戻ろうとする。モモンガ中将は七武海ハンコックにエース処刑と招集を伝える。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -115,9 +130,14 @@
     {
       "number": 411,
       "title": {
-        "es": null,
+        "es": "El secreto que esconden en la espalda: Luffy se encuentra con la princesa serpiente",
         "en": "The Secret Hidden on Their Backs - Luffy Encounters the Snake Princess",
         "ja": "背中に隠された秘密 遭遇ルフィと蛇姫"
+      },
+      "summary": {
+        "es": "Hancock vuelve a su palacio y se niega a acudir a la llamada de la Marina. Buscando un barco, Luffy cae en su baño y ve en su espalda una marca que ya conoce.",
+        "en": "Hancock returns to her palace and refuses the Marines' summons. Searching for a ship, Luffy falls into her bath and sees a mark on her back that he recognizes.",
+        "ja": "ハンコックは招集を拒む。船を探すルフィは彼女の浴場に落ち、背中の印を見てしまう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -136,9 +156,14 @@
     {
       "number": 412,
       "title": {
-        "es": null,
+        "es": "¡Un juicio sin piedad! ¡Marguerite, convertida en piedra!",
         "en": "The Heartless Judgment! Marguerite Turned to Stone!!",
         "ja": "非情の裁き！石にされたマーガレット！！"
+      },
+      "summary": {
+        "es": "La fruta Mero Mero de Hancock no petrifica a Luffy. Lo capturan para ejecutarlo, Hancock convierte en piedra a Marguerite y sus amigas por haberlo ayudado y Luffy, furioso, vence a la pantera Bacura.",
+        "en": "Hancock's Mero Mero Fruit fails to turn Luffy to stone. He is captured for execution, Hancock petrifies Marguerite and her friends for helping him, and an enraged Luffy beats the panther Bacura.",
+        "ja": "メロメロの実が効かないルフィは処刑場へ。ハンコックはマーガレットたちを石にし、怒ったルフィは豹のバクラを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -157,9 +182,14 @@
     {
       "number": 413,
       "title": {
-        "es": null,
+        "es": "¡Luffy, en apuros! ¡El poder del Haki de las hermanas serpiente!",
         "en": "Luffy's Hard Trial! The Power of the Snake Sisters' Haki!!",
-        "ja": "ルフィ第苦戦！ヘビ姉妹の覇気の力！！"
+        "ja": "ルフィ大苦戦！ヘビ姉妹の覇気の力！！"
+      },
+      "summary": {
+        "es": "Luffy se enfrenta a Sandersonia y Marigold, las hermanas de Hancock, que usan la estatua de Marguerite para hacerle daño. Luffy libera el Haki del Rey y sorprende a todos.",
+        "en": "Luffy faces Sandersonia and Marigold, Hancock's sisters, who use Marguerite's statue to hurt him. Luffy unleashes Conqueror's Haki, stunning everyone.",
+        "ja": "ルフィはサンダーソニア、マリーゴールドと対決。石のマーガレットを盾にされ、覇王色の覇気を放つ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -179,9 +209,14 @@
     {
       "number": 414,
       "title": {
-        "es": null,
+        "es": "¡Una batalla a máxima potencia! Gomu Gomu vs. Hebi Hebi",
         "en": "Battle with Full-Powered Abilities!! Gomu Gomu vs. Hebi Hebi",
         "ja": "能力全開バトル！！ゴムゴムVSヘビヘビ"
+      },
+      "summary": {
+        "es": "Con el Gear Second, Luffy toma ventaja. Cuando un ataque de fuego de Marigold quema la ropa de Sandersonia y deja ver su espalda, Luffy la tapa con su cuerpo, y Hancock desaloja la arena.",
+        "en": "With Gear Second, Luffy takes the lead. When Marigold's fire attack burns Sandersonia's clothes and exposes her back, Luffy covers it with his body, and Hancock clears the arena.",
+        "ja": "ギア2で優位に立つルフィ。服が焼けたソニアの背中を隠し、ハンコックは観客を闘技場から退かせる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -200,9 +235,14 @@
     {
       "number": 415,
       "title": {
-        "es": null,
+        "es": "La confesión de Hancock: el pasado terrible de las hermanas",
         "en": "Hancock's Confession - The Sisters' Disgusting Past",
         "ja": "ハンコックの告白　姉妹の忌まわしき過去"
+      },
+      "summary": {
+        "es": "Luffy le pide a Hancock que devuelva a la normalidad a Marguerite sin pensar en el barco. Sorprendida, Hancock le enseña la marca de su espalda, y las hermanas le cuentan que fueron esclavas de los Dragones Celestiales.",
+        "en": "Luffy asks Hancock to restore Marguerite without a thought for the ship. Surprised, Hancock shows him the mark on her back, and the sisters tell him they were once slaves of the Celestial Dragons.",
+        "ja": "迷わず石化を解けと言うルフィに驚くハンコック。姉妹は背中の印と天竜人の奴隷だった過去を明かす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -228,9 +268,14 @@
     {
       "number": 416,
       "title": {
-        "es": null,
+        "es": "¡Salvad a Ace! El nuevo destino es la gran prisión",
         "en": "Rescue Ace! The New Destination is the Great Prison",
         "ja": "エースを救え！新たな目的地は大監獄"
+      },
+      "summary": {
+        "es": "Luffy se entera de que la Marina va a ejecutar a su hermano Ace en Marineford para atraer a Barbablanca. Decide rescatarlo de Impel Down, pero necesita que Hancock acuda a la llamada, y ella cae enferma.",
+        "en": "Luffy learns the Marines will execute his brother Ace at Marineford to lure out Whitebeard. He decides to rescue him from Impel Down, but needs Hancock to answer the summons, and she has fallen ill.",
+        "ja": "兄エースがマリンフォードで処刑されると知り、ルフィは大監獄インペルダウンへ行くと決める。だがハンコックは病に倒れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -267,9 +312,14 @@
     {
       "number": 417,
       "title": {
-        "es": null,
+        "es": "¡El amor es un huracán! Hancock, enamorada",
         "en": "Love is a Hurricane! Hancock in Love",
         "ja": "恋はハリケーン！メロメロハンコック"
+      },
+      "summary": {
+        "es": "La enfermedad de Hancock es mal de amores: se ha enamorado de Luffy. Acepta ayudarlo y los dos suben al barco del vicealmirante Momonga rumbo a Impel Down.",
+        "en": "Hancock's illness is lovesickness: she has fallen in love with Luffy. She agrees to help him, and the two board Vice Admiral Momonga's ship bound for Impel Down.",
+        "ja": "ハンコックの病は恋の病だった。ルフィを助けると決め、二人はモモンガの軍艦でインペルダウンへ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -307,9 +357,14 @@
     {
       "number": 418,
       "title": {
-        "es": null,
+        "es": "El paradero de los compañeros: la ciencia del clima y la isla Karakuri",
         "en": "The Crewmates' Whereabouts - Weather Science and Karakuri Island",
         "ja": "仲間達の行方　天候の科学とからくり島"
+      },
+      "summary": {
+        "es": "Kuma ha mandado lejos a cada miembro de la tripulación. Nami aterriza en Weatheria, una isla del cielo donde estudian el clima, y Franky, en una isla nevada.",
+        "en": "Kuma has sent each crewmate far away. Nami lands on Weatheria, a sky island where the weather is studied, and Franky on a snowy island.",
+        "ja": "くまに飛ばされたナミは空島ウェザリアへ、フランキーは雪の島へ落ちる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -334,9 +389,14 @@
     {
       "number": 419,
       "title": {
-        "es": null,
+        "es": "El paradero de los compañeros: la isla de las aves gigantes y el paraíso rosa",
         "en": "The Crewmates' Whereabouts - The Island of Giant Birds and the Pink Paradise!",
         "ja": "仲間達の行方　巨鳥の島と桃色の楽園"
+      },
+      "summary": {
+        "es": "Chopper escapa de unas aves gigantes que lo usan de juguete y de unos nativos que quieren comérselo. Sanji despierta en una isla donde todo es muy femenino y nota algo raro en su gente.",
+        "en": "Chopper escapes giant birds that want him as a toy and natives who want to eat him. Sanji wakes up on an island where everything is girly and notices something strange about its people.",
+        "ja": "チョッパーは巨鳥と原住民に追われる。サンジは何もかも乙女チックな島で、住人の異変に気づく。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -364,9 +424,14 @@
     {
       "number": 420,
       "title": {
-        "es": null,
+        "es": "El paradero de los compañeros: el puente que une islas y las plantas carnívoras",
         "en": "The Crewmates' Whereabouts - The Bridge that Connects Islands and Man-Eating Plants",
         "ja": "仲間達の行方　島をつなぐ橋と食人植物"
+      },
+      "summary": {
+        "es": "Robin despierta en Tequila Wolf, un puente gigante que construyen esclavos desde hace 700 años. Usopp huye de un escarabajo enorme en una isla de plantas carnívoras y lo salva un hombre llamado Heracles.",
+        "en": "Robin wakes up in Tequila Wolf, a giant bridge slaves have been building for 700 years. Usopp flees a huge beetle on an island of man-eating plants and is saved by a man called Heracles.",
+        "ja": "ロビンは700年続く奴隷の橋テキーラウルフへ。ウソップは食人植物の島でヘラクレスンに救われる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -391,9 +456,14 @@
     {
       "number": 421,
       "title": {
-        "es": null,
-        "en": " The Crewmates' Whereabouts - The Negative Princess and the Devil King!",
+        "es": "El paradero de los compañeros: ¡la princesa negativa y el rey demonio!",
+        "en": "The Crewmates' Whereabouts - The Negative Princess and the Devil King!",
         "ja": "仲間達の行方！ネガティブ王女と悪魔王！"
+      },
+      "summary": {
+        "es": "Zoro cae en la isla a la que Kuma mandó a Perona, que lo cura pero lo humilla. A Brook lo toman por Satán en otra isla. Los Señores de la Guerra se reúnen en el cuartel general y Ace le pide a Garp que lo mate.",
+        "en": "Zoro lands on the island where Kuma sent Perona, who treats his wounds but humiliates him. On another island Brook is mistaken for Satan. The Warlords gather at Marine Headquarters, and Ace begs Garp to kill him.",
+        "ja": "ゾロはペローナのいる島に、ブルックは悪魔と間違えられる。七武海が集結し、エースはガープに殺してくれと頼む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -530,6 +600,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_408",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

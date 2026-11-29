@@ -1,73 +1,96 @@
 {
   "episodes": {
     "385": {
-      "name": "Arriving at Halfway Through the Grand Line! The Red Line"
+      "name": "¡Medio Grand Line recorrido! La Red Line",
+      "description": "La tripulación llega a la Red Line, a mitad del Grand Line, y recuerda todo lo que ha recorrido. Al buscar el camino a la isla Gyojin, un conejo marino les escupe a la sirena Camie y su estrella de mar Pappag."
     },
     "386": {
-      "name": "Hatred of the Straw Hat Crew - Enter Iron Mask Duval"
+      "name": "¡Odio a los Sombrero de Paja! Aparece Duval, el de la máscara de hierro",
+      "description": "Camie cuenta que Duval, el de la máscara de hierro, y la banda Macro han secuestrado a su amigo hombre-pez. Los Jinetes de Peces Voladores de Duval reconocen la bandera de los Sombrero de Paja y avisan a su jefe, que busca venganza."
     },
     "387": {
-      "name": "The Fated Reunion! Save the Imprisoned Fishman"
+      "name": "¡Un reencuentro marcado por el destino! Salvad al hombre-pez prisionero",
+      "description": "Duval se emociona al saber que quienes salvaron a Camie son los Sombrero de Paja, porque uno de ellos le arruinó la vida. Y el amigo de Camie resulta ser Hachi."
     },
     "388": {
-      "name": "Tragedy! The Truth of the Unmasked Duval"
+      "name": "¡Tragedia! La verdad de Duval sin máscara",
+      "description": "Los Sombrero de Paja se enfrentan a los Jinetes de Peces Voladores y a los Piratas Macro. Duval se quita la máscara y revela contra quién es su rencor: Sanji."
     },
     "389": {
-      "name": "Explosion! The Sunny's Super Secret Weapon: Gaon Cannon"
+      "name": "¡Explosión! El arma supersecreta del Sunny: el cañón Gaon",
+      "description": "El cartel de Sanji, mal dibujado, se parecía a Duval y le arruinó la vida. El cañón Gaon del Sunny acaba con los Jinetes, Luffy frena al toro de Duval con Haki sin darse cuenta y Sanji le da una paliza."
     },
     "390": {
-      "name": "Landing to Get to Fishman Island - The Sabaody Archipelago"
+      "name": "Desembarco rumbo a la isla Gyojin: el archipiélago Sabaody",
+      "description": "Hachi los invita a takoyaki. Duval, encantado con la cara que le han dejado las patadas de Sanji, se va con sus nuevos Rosy Life Riders. Rumbo a Sabaody, Hachi explica que el barco necesita un recubrimiento para bajar a la isla Gyojin."
     },
     "391": {
-      "name": "Tyranny! The Rulers of Sabaody, the Celestial Dragons"
+      "name": "¡Tiranía! Los amos de Sabaody, los Dragones Celestiales",
+      "description": "En Sabaody buscan a un conocido de Hachi que recubra el barco. Hachi les explica que los Dragones Celestiales son nobles intocables y que en el archipiélago abundan piratas famosos, cazarrecompensas y traficantes de esclavos."
     },
     "392": {
-      "name": "New Rivals Gather! The 11 Supernovas"
+      "name": "¡Se reúnen nuevos rivales! Las 11 Supernovas",
+      "description": "Tras vencer a unos cazarrecompensas, entran en el bar de Shakky y se enteran de que Luffy y Zoro son de las once Supernovas, novatos con recompensas de más de 100 millones que están todos en Sabaody."
     },
     "393": {
-      "name": "The Target is Camie!! The Kidnappers' Evil Draws Near"
+      "name": "¡El objetivo es Camie! Se acerca la mano de los secuestradores",
+      "description": "En el parque, Zoro le falta al respeto al Dragón Celestial Charlos, que le dispara, y Jewelry Bonney lo aparta y finge que ha muerto. Chopper avisa a Sanji de que han secuestrado a Camie."
     },
     "394": {
-      "name": "Rescue Camie - The Dark History of the Archipelago"
+      "name": "Salvad a Camie: la historia oscura del archipiélago",
+      "description": "Duval reúne a los Sombrero de Paja para ir a la casa de subastas donde está Camie. Robin explica la discriminación que han sufrido los hombres-pez y las sirenas. En la sala esperan Law, Kid y los Dragones Celestiales."
     },
     "395": {
-      "name": "Time Limit - The Human Auction Begins"
+      "name": "Contrarreloj: empieza la subasta de personas",
+      "description": "Empieza la subasta y Nami decide comprar a Camie, porque el Gobierno Mundial y los Dragones Celestiales están detrás del tráfico de esclavos. Llega la noticia de que van a ejecutar a Portgas D. Ace."
     },
     "396": {
-      "name": "The Fist Explodes! Destroy the Auction"
+      "name": "¡Explota el puño! Destrozad la subasta",
+      "description": "Charlos puja una fortuna por Camie. Luffy irrumpe en la sala, Charlos dispara a Hachi al ver que es un hombre-pez y Luffy le da un puñetazo en la cara."
     },
     "397": {
-      "name": "Huge Panic! Struggle in the Auction Hall"
+      "name": "¡Pánico! La lucha en la sala de subastas",
+      "description": "Los guardias atacan y la Marina rodea la casa de subastas. Shalria intenta matar a Camie, pero cae ante una oleada de Haki de Rayleigh, que sale de entre bastidores."
     },
     "398": {
-      "name": "Admiral Kizaru Moves! The Sabaody Archipelago in Chaos"
+      "name": "¡El almirante Kizaru se pone en marcha! Revuelo en Sabaody",
+      "description": "Sengoku envía al almirante Kizaru a Sabaody por el ataque a un Dragón Celestial. Rayleigh libera a Camie, y Luffy, Kid y Law salen a enfrentarse a la Marina que rodea la casa de subastas."
     },
     "399": {
-      "name": "Break Through the Encirclement! Marines vs. Three Captains"
+      "name": "¡Romped el cerco! La Marina vs. tres capitanes",
+      "description": "Luffy, Law y Kid vencen a los marines y prometen volver a verse en el Nuevo Mundo. Los Sombrero de Paja escapan con los Rosy Life Riders, mientras alguien que parece Kuma ataca a Kid y Law con láseres."
     },
     "400": {
-      "name": "Roger and Rayleigh - The Pirate King and His Right Hand"
+      "name": "Roger y Rayleigh: el Rey de los Piratas y su mano derecha",
+      "description": "En el bar de Shakky, Rayleigh cuenta que fue el segundo de Gol D. Roger y cómo se disolvió su tripulación. Les da un trozo de su Vivre Card y promete tener el barco listo en tres días. Kizaru llega al archipiélago."
     },
     "401": {
-      "name": "Impossible to Avoid!? Admiral Kizaru's Speed of Light Kick!!"
+      "name": "¿Imposible de esquivar? ¡La patada a la velocidad de la luz del almirante Kizaru!",
+      "description": "Kizaru muestra su poder de la luz contra Basil Hawkins, mientras otras Supernovas luchan contra varios Pacifista. Los Sombrero de Paja se topan con uno."
     },
     "402": {
-      "name": "Overwhelming! The Marine Combat Weapon Pacifista"
+      "name": "¡Abrumador! El arma de combate de la Marina: el Pacifista",
+      "description": "El Pacifista no tiene la fruta de Kuma, pero aguanta los mejores ataques de la tripulación y dispara láseres. Kizaru vence sin esfuerzo a Hawkins, Urouge, Drake y Apoo, y a Zoro le pesan sus heridas."
     },
     "403": {
-      "name": "Another Strong Enemy Appears! Broadaxe-Wielding Sentomaru"
+      "name": "¡Aparece otro enemigo fuerte! Sentomaru, el del hacha",
+      "description": "La tripulación derrota al Pacifista uniendo sus ataques, pero queda agotada. Sentomaru llega con otro, Luffy los divide en tres grupos para huir y Kizaru está a punto de acabar con Zoro."
     },
     "404": {
-      "name": "Admiral Kizaru's Fierce Attack - The Straw Hat Crew's Desperate Situation!"
+      "name": "La ofensiva del almirante Kizaru: ¡los Sombrero de Paja, contra las cuerdas!",
+      "description": "Rayleigh detiene a Kizaru justo a tiempo. Luffy ordena huir, pero Sentomaru y el Pacifista les cortan el paso, ni el Monster Point de Chopper basta y llega el Kuma de verdad, que hace desaparecer a Zoro."
     },
     "405": {
-      "name": "Disappearing Crew - The Final Day of the Straw Hat Crew"
+      "name": "Los compañeros desaparecen: el último día de los Sombrero de Paja",
+      "description": "Kuma manda volando a sitios lejanos a la tripulación, uno a uno, mientras Luffy intenta protegerlos sin conseguirlo y Rayleigh pelea con Kizaru. Al final, Luffy también desaparece."
     },
     "406": {
-      "name": "Special Historical Arc - Boss Luffy Appears Again"
+      "name": "Especial de época: vuelve el jefe Luffy",
+      "description": "En un Japón de la época Edo, el jefe Luffy y sus amigos encargan a Franky un mikoshi para una carrera, mientras Thriller LTD sabotea a los demás. Conocen a Brook, que solo recuerda su nombre."
     },
     "407": {
-      "name": "Special Historical Arc - Destroy! Thriller Company's Trap"
+      "name": "Especial de época: ¡romped la trampa de la compañía Thriller!",
+      "description": "Rescatan a Brook de Thriller LTD, reconstruyen el mikoshi con forma de Thousand Sunny y ganan la carrera. Luffy manda volando a Hogback, Perona y Absalom, pero Igaram confisca el premio para pagar los destrozos."
     }
   },
   "events": {

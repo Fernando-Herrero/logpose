@@ -1,46 +1,60 @@
 {
   "episodes": {
     "408": {
-      "name": "Landing! No-Boys-Allowed Island Amazon Lily"
+      "name": "Landing! No-Boys-Allowed Island Amazon Lily",
+      "description": "Kuma sends Luffy to an unknown island, where he eats mushrooms that start growing all over his body. Three Kuja warriors take him to their city to cure him and discover that he's a man."
     },
     "409": {
-      "name": "Hurry! Back to the Crew - Adventure on the Isle of Women"
+      "name": "Hurry! Back to the Crew - Adventure on the Isle of Women",
+      "description": "Luffy is on Amazon Lily, home only to the Kuja warrior women, where men are forbidden. After angering them, he flees, taking Marguerite hostage to get his Vivre Card back."
     },
     "410": {
-      "name": "Everyone's Drunk on Love! Pirate Empress Hancock"
+      "name": "Everyone's Drunk on Love! Pirate Empress Hancock",
+      "description": "Luffy wants to borrow a ship to get back to his crew. Meanwhile, Vice Admiral Momonga tells Boa Hancock, a Warlord of the Sea, about Ace's execution and orders her to join the war."
     },
     "411": {
-      "name": "The Secret Hidden on Their Backs - Luffy Encounters the Snake Princess"
+      "name": "The Secret Hidden on Their Backs - Luffy Encounters the Snake Princess",
+      "description": "Hancock returns to her palace and refuses the Marines' summons. Searching for a ship, Luffy falls into her bath and sees a mark on her back that he recognizes."
     },
     "412": {
-      "name": "The Heartless Judgment! Marguerite Turned to Stone!!"
+      "name": "The Heartless Judgment! Marguerite Turned to Stone!!",
+      "description": "Hancock's Mero Mero Fruit fails to turn Luffy to stone. He is captured for execution, Hancock petrifies Marguerite and her friends for helping him, and an enraged Luffy beats the panther Bacura."
     },
     "413": {
-      "name": "Luffy's Hard Trial! The Power of the Snake Sisters' Haki!!"
+      "name": "Luffy's Hard Trial! The Power of the Snake Sisters' Haki!!",
+      "description": "Luffy faces Sandersonia and Marigold, Hancock's sisters, who use Marguerite's statue to hurt him. Luffy unleashes Conqueror's Haki, stunning everyone."
     },
     "414": {
-      "name": "Battle with Full-Powered Abilities!! Gomu Gomu vs. Hebi Hebi"
+      "name": "Battle with Full-Powered Abilities!! Gomu Gomu vs. Hebi Hebi",
+      "description": "With Gear Second, Luffy takes the lead. When Marigold's fire attack burns Sandersonia's clothes and exposes her back, Luffy covers it with his body, and Hancock clears the arena."
     },
     "415": {
-      "name": "Hancock's Confession - The Sisters' Disgusting Past"
+      "name": "Hancock's Confession - The Sisters' Disgusting Past",
+      "description": "Luffy asks Hancock to restore Marguerite without a thought for the ship. Surprised, Hancock shows him the mark on her back, and the sisters tell him they were once slaves of the Celestial Dragons."
     },
     "416": {
-      "name": "Rescue Ace! The New Destination is the Great Prison"
+      "name": "Rescue Ace! The New Destination is the Great Prison",
+      "description": "Luffy learns the Marines will execute his brother Ace at Marineford to lure out Whitebeard. He decides to rescue him from Impel Down, but needs Hancock to answer the summons, and she has fallen ill."
     },
     "417": {
-      "name": "Love is a Hurricane! Hancock in Love"
+      "name": "Love is a Hurricane! Hancock in Love",
+      "description": "Hancock's illness is lovesickness: she has fallen in love with Luffy. She agrees to help him, and the two board Vice Admiral Momonga's ship bound for Impel Down."
     },
     "418": {
-      "name": "The Crewmates' Whereabouts - Weather Science and Karakuri Island"
+      "name": "The Crewmates' Whereabouts - Weather Science and Karakuri Island",
+      "description": "Kuma has sent each crewmate far away. Nami lands on Weatheria, a sky island where the weather is studied, and Franky on a snowy island."
     },
     "419": {
-      "name": "The Crewmates' Whereabouts - The Island of Giant Birds and the Pink Paradise!"
+      "name": "The Crewmates' Whereabouts - The Island of Giant Birds and the Pink Paradise!",
+      "description": "Chopper escapes giant birds that want him as a toy and natives who want to eat him. Sanji wakes up on an island where everything is girly and notices something strange about its people."
     },
     "420": {
-      "name": "The Crewmates' Whereabouts - The Bridge that Connects Islands and Man-Eating Plants"
+      "name": "The Crewmates' Whereabouts - The Bridge that Connects Islands and Man-Eating Plants",
+      "description": "Robin wakes up in Tequila Wolf, a giant bridge slaves have been building for 700 years. Usopp flees a huge beetle on an island of man-eating plants and is saved by a man called Heracles."
     },
     "421": {
-      "name": " The Crewmates' Whereabouts - The Negative Princess and the Devil King!"
+      "name": "The Crewmates' Whereabouts - The Negative Princess and the Devil King!",
+      "description": "Zoro lands on the island where Kuma sent Perona, who treats his wounds but humiliates him. On another island Brook is mistaken for Satan. The Warlords gather at Marine Headquarters, and Ace begs Garp to kill him."
     }
   },
   "events": {

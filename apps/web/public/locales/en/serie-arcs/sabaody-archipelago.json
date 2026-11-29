@@ -1,73 +1,96 @@
 {
   "episodes": {
     "385": {
-      "name": "Arriving at Halfway Through the Grand Line! The Red Line"
+      "name": "Arriving at Halfway Through the Grand Line! The Red Line",
+      "description": "The crew reaches the Red Line, halfway through the Grand Line, and looks back on how far they've come. Searching for the way to Fish-Man Island, they meet a Sea Rabbit that spits out the mermaid Camie and her starfish Pappag."
     },
     "386": {
-      "name": "Hatred of the Straw Hat Crew - Enter Iron Mask Duval"
+      "name": "Hatred of the Straw Hat Crew - Enter Iron Mask Duval",
+      "description": "Camie explains that Iron Mask Duval and the Macro Gang have kidnapped her fish-man friend. Duval's Flying Fish Riders recognize the Straw Hats' flag and warn their boss, who wants revenge."
     },
     "387": {
-      "name": "The Fated Reunion! Save the Imprisoned Fishman"
+      "name": "The Fated Reunion! Save the Imprisoned Fishman",
+      "description": "Duval gets excited to learn that the crew who saved Camie are the Straw Hats, since one of them ruined his life. And Camie's friend turns out to be Hachi."
     },
     "388": {
-      "name": "Tragedy! The Truth of the Unmasked Duval"
+      "name": "Tragedy! The Truth of the Unmasked Duval",
+      "description": "The Straw Hats battle the Flying Fish Riders and the Macro Pirates. Duval takes off his mask and reveals who his grudge is against: Sanji."
     },
     "389": {
-      "name": "Explosion! The Sunny's Super Secret Weapon: Gaon Cannon"
+      "name": "Explosion! The Sunny's Super Secret Weapon: Gaon Cannon",
+      "description": "Sanji's badly drawn wanted poster looked like Duval and ruined his life. The Sunny's Gaon Cannon wipes out the Riders, Luffy stops Duval's bull with Haki without realizing it, and Sanji beats him up."
     },
     "390": {
-      "name": "Landing to Get to Fishman Island - The Sabaody Archipelago"
+      "name": "Landing to Get to Fishman Island - The Sabaody Archipelago",
+      "description": "Hachi treats them to takoyaki. Duval, delighted with the face Sanji's kicks gave him, leaves with his new Rosy Life Riders. On the way to Sabaody, Hachi explains the ship needs a coating to reach Fish-Man Island."
     },
     "391": {
-      "name": "Tyranny! The Rulers of Sabaody, the Celestial Dragons"
+      "name": "Tyranny! The Rulers of Sabaody, the Celestial Dragons",
+      "description": "On Sabaody they look for a man Hachi knows who can coat the ship. Hachi explains that the Celestial Dragons are untouchable nobles and that the archipelago is full of famous pirates, bounty hunters and slave traders."
     },
     "392": {
-      "name": "New Rivals Gather! The 11 Supernovas"
+      "name": "New Rivals Gather! The 11 Supernovas",
+      "description": "After beating some bounty hunters, they enter Shakky's bar and learn that Luffy and Zoro are among the Eleven Supernovas, rookies with bounties over 100 million who are all on Sabaody."
     },
     "393": {
-      "name": "The Target is Camie!! The Kidnappers' Evil Draws Near"
+      "name": "The Target is Camie!! The Kidnappers' Evil Draws Near",
+      "description": "In the park, Zoro disrespects the Celestial Dragon Charlos, who shoots at him, and Jewelry Bonney pushes him aside and pretends he's dead. Chopper calls Sanji to report that Camie has been kidnapped."
     },
     "394": {
-      "name": "Rescue Camie - The Dark History of the Archipelago"
+      "name": "Rescue Camie - The Dark History of the Archipelago",
+      "description": "Duval gathers the Straw Hats to head for the auction house where Camie is held. Robin explains the discrimination fish-men and merfolk have suffered. Law, Kid and the Celestial Dragons are already inside."
     },
     "395": {
-      "name": "Time Limit - The Human Auction Begins"
+      "name": "Time Limit - The Human Auction Begins",
+      "description": "The auction begins and Nami decides to buy Camie back, since the World Government and the Celestial Dragons are behind the slave trade. News spreads that Portgas D. Ace is going to be executed."
     },
     "396": {
-      "name": "The Fist Explodes! Destroy the Auction"
+      "name": "The Fist Explodes! Destroy the Auction",
+      "description": "Charlos bids a fortune for Camie. Luffy crashes into the hall, Charlos shoots Hachi when he sees he's a fish-man, and Luffy punches him in the face."
     },
     "397": {
-      "name": "Huge Panic! Struggle in the Auction Hall"
+      "name": "Huge Panic! Struggle in the Auction Hall",
+      "description": "The guards attack and the Marines surround the auction house. Shalria tries to kill Camie, but is knocked out by a burst of Haki from Rayleigh, who steps out from backstage."
     },
     "398": {
-      "name": "Admiral Kizaru Moves! The Sabaody Archipelago in Chaos"
+      "name": "Admiral Kizaru Moves! The Sabaody Archipelago in Chaos",
+      "description": "Sengoku sends Admiral Kizaru to Sabaody over the attack on a Celestial Dragon. Rayleigh frees Camie, and Luffy, Kid and Law head out to face the Marines surrounding the auction house."
     },
     "399": {
-      "name": "Break Through the Encirclement! Marines vs. Three Captains"
+      "name": "Break Through the Encirclement! Marines vs. Three Captains",
+      "description": "Luffy, Law and Kid defeat the Marines and promise to meet again in the New World. The Straw Hats escape with the Rosy Life Riders, while someone who looks like Kuma attacks Kid and Law with lasers."
     },
     "400": {
-      "name": "Roger and Rayleigh - The Pirate King and His Right Hand"
+      "name": "Roger and Rayleigh - The Pirate King and His Right Hand",
+      "description": "At Shakky's bar, Rayleigh reveals he was Gol D. Roger's first mate and how their crew disbanded. He gives them a piece of his Vivre Card and promises the ship will be ready in three days. Kizaru arrives."
     },
     "401": {
-      "name": "Impossible to Avoid!? Admiral Kizaru's Speed of Light Kick!!"
+      "name": "Impossible to Avoid!? Admiral Kizaru's Speed of Light Kick!!",
+      "description": "Kizaru shows off his light powers against Basil Hawkins, while other Supernovas fight several Pacifistas. The Straw Hats run into one of their own."
     },
     "402": {
-      "name": "Overwhelming! The Marine Combat Weapon Pacifista"
+      "name": "Overwhelming! The Marine Combat Weapon Pacifista",
+      "description": "The Pacifista lacks Kuma's Devil Fruit, but withstands the crew's strongest attacks and fires lasers. Kizaru easily beats Hawkins, Urouge, Drake and Apoo, and Zoro's wounds start to hurt."
     },
     "403": {
-      "name": "Another Strong Enemy Appears! Broadaxe-Wielding Sentomaru"
+      "name": "Another Strong Enemy Appears! Broadaxe-Wielding Sentomaru",
+      "description": "The crew defeats the Pacifista by combining their attacks, but is left exhausted. Sentomaru arrives with another one, Luffy splits them into three groups to flee, and Kizaru is about to finish off Zoro."
     },
     "404": {
-      "name": "Admiral Kizaru's Fierce Attack - The Straw Hat Crew's Desperate Situation!"
+      "name": "Admiral Kizaru's Fierce Attack - The Straw Hat Crew's Desperate Situation!",
+      "description": "Rayleigh stops Kizaru just in time. Luffy orders a retreat, but Sentomaru and the Pacifista block the way, not even Chopper's Monster Point is enough, and the real Kuma arrives and makes Zoro vanish."
     },
     "405": {
-      "name": "Disappearing Crew - The Final Day of the Straw Hat Crew"
+      "name": "Disappearing Crew - The Final Day of the Straw Hat Crew",
+      "description": "Kuma sends the crew flying to faraway places one by one while Luffy tries and fails to protect them and Rayleigh is busy with Kizaru. In the end, Luffy vanishes too."
     },
     "406": {
-      "name": "Special Historical Arc - Boss Luffy Appears Again"
+      "name": "Special Historical Arc - Boss Luffy Appears Again",
+      "description": "In an Edo-period Japan, Boss Luffy and his friends get Franky to build them a mikoshi for a race, while Thriller LTD sabotages the other teams. They meet Brook, who remembers nothing but his own name."
     },
     "407": {
-      "name": "Special Historical Arc - Destroy! Thriller Company's Trap"
+      "name": "Special Historical Arc - Destroy! Thriller Company's Trap",
+      "description": "They rescue Brook from Thriller LTD, rebuild their mikoshi in the shape of the Thousand Sunny and win the race. Luffy sends Hogback, Perona and Absalom flying, but Igaram takes the prize money to pay for the damage."
     }
   },
   "events": {

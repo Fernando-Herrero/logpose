@@ -1,16 +1,20 @@
 {
   "episodes": {
     "426": {
-      "name": "Movie-connected Special: The 'Gold Lion's' Ambition Moves Forward"
+      "name": "Movie-connected Special: The 'Gold Lion's' Ambition Moves Forward",
+      "description": "Luffy, Zoro, Usopp and Sanji arrive on Little East Blue, an island that is a smaller version of the East Blue where they met."
     },
     "427": {
-      "name": "Movie-connected Special: 'Little East Blue' is Targeted"
+      "name": "Movie-connected Special: 'Little East Blue' is Targeted",
+      "description": "Each of them visits their favorite spot from the East Blue, and Nami meets her fan club. The Amigo Pirates arrive, and Luffy fights Corto until their captain, Largo, shows up."
     },
     "428": {
-      "name": "Movie-connected Special: The Amigo Pirate Crew's Vicious Assault"
+      "name": "Movie-connected Special: The Amigo Pirate Crew's Vicious Assault",
+      "description": "Largo traps Zoro and Sanji in nets with his Devil Fruit. Boss, in the middle of molting, frees them and tries to give himself up to protect the villagers, but Luffy won't let him."
     },
     "429": {
-      "name": "Movie-connected Special: The Decisive Battle! Luffy vs. Largo"
+      "name": "Movie-connected Special: The Decisive Battle! Luffy vs. Largo",
+      "description": "Luffy defeats Largo and Nami surprises the Amigo Pirates with the villagers. Luffy and Boss fight an hours-long rematch, and Boss turns out to be a creature created by Shiki."
     }
   },
   "events": {},

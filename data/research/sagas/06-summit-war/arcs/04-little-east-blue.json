@@ -22,9 +22,14 @@
     {
       "number": 426,
       "title": {
-        "es": null,
+        "es": "Especial ligado a la película: se pone en marcha la ambición del León Dorado",
         "en": "Movie-connected Special: The 'Gold Lion's' Ambition Moves Forward",
         "ja": "映画連動特別編　動き出す金獅子の野望"
+      },
+      "summary": {
+        "es": "Luffy, Zoro, Usopp y Sanji llegan a Little East Blue, una isla que es una versión en pequeño del East Blue donde se conocieron.",
+        "en": "Luffy, Zoro, Usopp and Sanji arrive on Little East Blue, an island that is a smaller version of the East Blue where they met.",
+        "ja": "ルフィたちは、出会った東の海を小さくしたような島リトルイーストブルーにたどり着く。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -48,9 +53,14 @@
     {
       "number": 427,
       "title": {
-        "es": null,
+        "es": "Especial ligado a la película: Little East Blue, en el punto de mira",
         "en": "Movie-connected Special: 'Little East Blue' is Targeted",
         "ja": "映画連動特別編　狙われた小さな東の海"
+      },
+      "summary": {
+        "es": "Cada uno visita su rincón favorito del East Blue y Nami conoce a su club de fans. Llegan los Piratas Amigo y Luffy pelea con Corto hasta que aparece su capitán, Largo.",
+        "en": "Each of them visits their favorite spot from the East Blue, and Nami meets her fan club. The Amigo Pirates arrive, and Luffy fights Corto until their captain, Largo, shows up.",
+        "ja": "それぞれ東の海の思い出の場所へ。そこへアミーゴ海賊団が現れ、ルフィは船長ラルゴと戦う。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -72,9 +82,14 @@
     {
       "number": 428,
       "title": {
-        "es": null,
+        "es": "Especial ligado a la película: el feroz asalto de los Piratas Amigo",
         "en": "Movie-connected Special: The Amigo Pirate Crew's Vicious Assault",
         "ja": "映画連動特別編　アミーゴ海賊団の猛攻"
+      },
+      "summary": {
+        "es": "Largo atrapa a Zoro y Sanji en redes con su fruta del diablo. Boss, que está mudando la piel, los libera e intenta entregarse para proteger al pueblo, pero Luffy no se lo permite.",
+        "en": "Largo traps Zoro and Sanji in nets with his Devil Fruit. Boss, in the middle of molting, frees them and tries to give himself up to protect the villagers, but Luffy won't let him.",
+        "ja": "ラルゴの網の能力にゾロとサンジが捕まる。脱皮したボスが解放し、ルフィたちは戦いに挑む。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -95,9 +110,14 @@
     {
       "number": 429,
       "title": {
-        "es": null,
+        "es": "Especial ligado a la película: ¡la batalla final! Luffy vs. Largo",
         "en": "Movie-connected Special: The Decisive Battle! Luffy vs. Largo",
         "ja": "映画連動特別編　決戦！ルフィVSラルゴ"
+      },
+      "summary": {
+        "es": "Luffy derrota a Largo y Nami sorprende a los Piratas Amigo con los vecinos. Luffy y Boss pelean una revancha de horas, y se descubre que Boss es una criatura creada por Shiki.",
+        "en": "Luffy defeats Largo and Nami surprises the Amigo Pirates with the villagers. Luffy and Boss fight an hours-long rematch, and Boss turns out to be a creature created by Shiki.",
+        "ja": "ルフィはラルゴを倒し、ボスと再戦。ボスは金獅子のシキが作った生き物だった。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -139,6 +159,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_426",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

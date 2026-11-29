@@ -25,9 +25,14 @@
     {
       "number": 385,
       "title": {
-        "es": null,
+        "es": "¡Medio Grand Line recorrido! La Red Line",
         "en": "Arriving at Halfway Through the Grand Line! The Red Line",
         "ja": "偉大なる航路半周到達！赤い土の大陸"
+      },
+      "summary": {
+        "es": "La tripulación llega a la Red Line, a mitad del Grand Line, y recuerda todo lo que ha recorrido. Al buscar el camino a la isla Gyojin, un conejo marino les escupe a la sirena Camie y su estrella de mar Pappag.",
+        "en": "The crew reaches the Red Line, halfway through the Grand Line, and looks back on how far they've come. Searching for the way to Fish-Man Island, they meet a Sea Rabbit that spits out the mermaid Camie and her starfish Pappag.",
+        "ja": "一味は偉大なる航路の半分、赤い土の大陸に到着。海ウサギの口から人魚ケイミーとヒトデのパッパグが現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -55,9 +60,14 @@
     {
       "number": 386,
       "title": {
-        "es": null,
+        "es": "¡Odio a los Sombrero de Paja! Aparece Duval, el de la máscara de hierro",
         "en": "Hatred of the Straw Hat Crew - Enter Iron Mask Duval",
         "ja": "麦わら一味憎し　鉄仮面のデュバル登場"
+      },
+      "summary": {
+        "es": "Camie cuenta que Duval, el de la máscara de hierro, y la banda Macro han secuestrado a su amigo hombre-pez. Los Jinetes de Peces Voladores de Duval reconocen la bandera de los Sombrero de Paja y avisan a su jefe, que busca venganza.",
+        "en": "Camie explains that Iron Mask Duval and the Macro Gang have kidnapped her fish-man friend. Duval's Flying Fish Riders recognize the Straw Hats' flag and warn their boss, who wants revenge.",
+        "ja": "ケイミーの友達の魚人が鉄仮面のデュバルにさらわれた。救出に向かう一味の旗を見て、デュバルは復讐に燃える。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -84,9 +94,14 @@
     {
       "number": 387,
       "title": {
-        "es": null,
+        "es": "¡Un reencuentro marcado por el destino! Salvad al hombre-pez prisionero",
         "en": "The Fated Reunion! Save the Imprisoned Fishman",
         "ja": "因縁の再会！囚われの魚人を救い出せ"
+      },
+      "summary": {
+        "es": "Duval se emociona al saber que quienes salvaron a Camie son los Sombrero de Paja, porque uno de ellos le arruinó la vida. Y el amigo de Camie resulta ser Hachi.",
+        "en": "Duval gets excited to learn that the crew who saved Camie are the Straw Hats, since one of them ruined his life. And Camie's friend turns out to be Hachi.",
+        "ja": "デュバルは一味の一人に人生を壊されたと言う。ケイミーの友達とは、はっちゃんだった。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -112,9 +127,14 @@
     {
       "number": 388,
       "title": {
-        "es": null,
+        "es": "¡Tragedia! La verdad de Duval sin máscara",
         "en": "Tragedy! The Truth of the Unmasked Duval",
         "ja": "悲劇！仮面に隠されたデュバルの真実"
+      },
+      "summary": {
+        "es": "Los Sombrero de Paja se enfrentan a los Jinetes de Peces Voladores y a los Piratas Macro. Duval se quita la máscara y revela contra quién es su rencor: Sanji.",
+        "en": "The Straw Hats battle the Flying Fish Riders and the Macro Pirates. Duval takes off his mask and reveals who his grudge is against: Sanji.",
+        "ja": "トビウオライダーズとマクロ一味との戦い。仮面を外したデュバルの恨みの相手はサンジだった。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -140,9 +160,14 @@
     {
       "number": 389,
       "title": {
-        "es": null,
+        "es": "¡Explosión! El arma supersecreta del Sunny: el cañón Gaon",
         "en": "Explosion! The Sunny's Super Secret Weapon: Gaon Cannon",
         "ja": "炸裂！サニー号の超秘密兵器ガオン砲"
+      },
+      "summary": {
+        "es": "El cartel de Sanji, mal dibujado, se parecía a Duval y le arruinó la vida. El cañón Gaon del Sunny acaba con los Jinetes, Luffy frena al toro de Duval con Haki sin darse cuenta y Sanji le da una paliza.",
+        "en": "Sanji's badly drawn wanted poster looked like Duval and ruined his life. The Sunny's Gaon Cannon wipes out the Riders, Luffy stops Duval's bull with Haki without realizing it, and Sanji beats him up.",
+        "ja": "似顔絵の手配書のせいで人生を狂わされたデュバル。サニー号のガオン砲が炸裂し、サンジがデュバルを蹴り倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -168,9 +193,14 @@
     {
       "number": 390,
       "title": {
-        "es": null,
+        "es": "Desembarco rumbo a la isla Gyojin: el archipiélago Sabaody",
         "en": "Landing to Get to Fishman Island - The Sabaody Archipelago",
         "ja": "魚人島を目指して上陸　シャボンディ諸島"
+      },
+      "summary": {
+        "es": "Hachi los invita a takoyaki. Duval, encantado con la cara que le han dejado las patadas de Sanji, se va con sus nuevos Rosy Life Riders. Rumbo a Sabaody, Hachi explica que el barco necesita un recubrimiento para bajar a la isla Gyojin.",
+        "en": "Hachi treats them to takoyaki. Duval, delighted with the face Sanji's kicks gave him, leaves with his new Rosy Life Riders. On the way to Sabaody, Hachi explains the ship needs a coating to reach Fish-Man Island.",
+        "ja": "はっちゃんのたこ焼きで一息。蹴られて男前になったと喜ぶデュバルは去り、一味は船のコーティングのためシャボンディ諸島へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -196,9 +226,14 @@
     {
       "number": 391,
       "title": {
-        "es": null,
+        "es": "¡Tiranía! Los amos de Sabaody, los Dragones Celestiales",
         "en": "Tyranny! The Rulers of Sabaody, the Celestial Dragons",
         "ja": "暴虐！シャボンディの支配者天竜人"
+      },
+      "summary": {
+        "es": "En Sabaody buscan a un conocido de Hachi que recubra el barco. Hachi les explica que los Dragones Celestiales son nobles intocables y que en el archipiélago abundan piratas famosos, cazarrecompensas y traficantes de esclavos.",
+        "en": "On Sabaody they look for a man Hachi knows who can coat the ship. Hachi explains that the Celestial Dragons are untouchable nobles and that the archipelago is full of famous pirates, bounty hunters and slave traders.",
+        "ja": "シャボンディ諸島でコーティング職人を探す一味。はっちゃんは天竜人や人攫い屋の危険を語る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -224,9 +259,14 @@
     {
       "number": 392,
       "title": {
-        "es": null,
+        "es": "¡Se reúnen nuevos rivales! Las 11 Supernovas",
         "en": "New Rivals Gather! The 11 Supernovas",
         "ja": "新たなライバル集結！11人の超新星"
+      },
+      "summary": {
+        "es": "Tras vencer a unos cazarrecompensas, entran en el bar de Shakky y se enteran de que Luffy y Zoro son de las once Supernovas, novatos con recompensas de más de 100 millones que están todos en Sabaody.",
+        "en": "After beating some bounty hunters, they enter Shakky's bar and learn that Luffy and Zoro are among the Eleven Supernovas, rookies with bounties over 100 million who are all on Sabaody.",
+        "ja": "賞金稼ぎを退けた一味はシャッキーの店で、ルフィとゾロが億超えの超新星11人に数えられていると知る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -247,9 +287,14 @@
     {
       "number": 393,
       "title": {
-        "es": null,
+        "es": "¡El objetivo es Camie! Se acerca la mano de los secuestradores",
         "en": "The Target is Camie!! The Kidnappers' Evil Draws Near",
-        "ja": "標的はケイミー<nowiki>！！</nowiki>迫る人攫い屋の魔手"
+        "ja": "標的はケイミー！！迫る人攫い屋の魔手"
+      },
+      "summary": {
+        "es": "En el parque, Zoro le falta al respeto al Dragón Celestial Charlos, que le dispara, y Jewelry Bonney lo aparta y finge que ha muerto. Chopper avisa a Sanji de que han secuestrado a Camie.",
+        "en": "In the park, Zoro disrespects the Celestial Dragon Charlos, who shoots at him, and Jewelry Bonney pushes him aside and pretends he's dead. Chopper calls Sanji to report that Camie has been kidnapped.",
+        "ja": "ゾロはチャルロス聖に撃たれかけ、ボニーが救う。そこへケイミーがさらわれたと連絡が入る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -273,9 +318,14 @@
     {
       "number": 394,
       "title": {
-        "es": null,
+        "es": "Salvad a Camie: la historia oscura del archipiélago",
         "en": "Rescue Camie - The Dark History of the Archipelago",
         "ja": "ケイミーを救え 諸島に残る暗黒の歴史"
+      },
+      "summary": {
+        "es": "Duval reúne a los Sombrero de Paja para ir a la casa de subastas donde está Camie. Robin explica la discriminación que han sufrido los hombres-pez y las sirenas. En la sala esperan Law, Kid y los Dragones Celestiales.",
+        "en": "Duval gathers the Straw Hats to head for the auction house where Camie is held. Robin explains the discrimination fish-men and merfolk have suffered. Law, Kid and the Celestial Dragons are already inside.",
+        "ja": "デュバルが一味を集めオークション会場へ。ロビンは魚人と人魚への差別の歴史を語る。会場にはローとキッドの姿も。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -303,9 +353,14 @@
     {
       "number": 395,
       "title": {
-        "es": null,
+        "es": "Contrarreloj: empieza la subasta de personas",
         "en": "Time Limit - The Human Auction Begins",
         "ja": "タイムリミット 人間オークション開幕"
+      },
+      "summary": {
+        "es": "Empieza la subasta y Nami decide comprar a Camie, porque el Gobierno Mundial y los Dragones Celestiales están detrás del tráfico de esclavos. Llega la noticia de que van a ejecutar a Portgas D. Ace.",
+        "en": "The auction begins and Nami decides to buy Camie back, since the World Government and the Celestial Dragons are behind the slave trade. News spreads that Portgas D. Ace is going to be executed.",
+        "ja": "人間オークション開幕。ナミはケイミーを買い戻すと決める。世界にはエース公開処刑の報せが流れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -336,9 +391,14 @@
     {
       "number": 396,
       "title": {
-        "es": null,
+        "es": "¡Explota el puño! Destrozad la subasta",
         "en": "The Fist Explodes! Destroy the Auction",
         "ja": "鉄拳炸裂！オークションをぶっつぶせ"
+      },
+      "summary": {
+        "es": "Charlos puja una fortuna por Camie. Luffy irrumpe en la sala, Charlos dispara a Hachi al ver que es un hombre-pez y Luffy le da un puñetazo en la cara.",
+        "en": "Charlos bids a fortune for Camie. Luffy crashes into the hall, Charlos shoots Hachi when he sees he's a fish-man, and Luffy punches him in the face.",
+        "ja": "チャルロス聖が法外な値をつける。乱入したルフィは、はっちゃんを撃ったチャルロス聖を殴り飛ばす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -364,9 +424,14 @@
     {
       "number": 397,
       "title": {
-        "es": null,
+        "es": "¡Pánico! La lucha en la sala de subastas",
         "en": "Huge Panic! Struggle in the Auction Hall",
         "ja": "大パニック！オークション会場の死闘"
+      },
+      "summary": {
+        "es": "Los guardias atacan y la Marina rodea la casa de subastas. Shalria intenta matar a Camie, pero cae ante una oleada de Haki de Rayleigh, que sale de entre bastidores.",
+        "en": "The guards attack and the Marines surround the auction house. Shalria tries to kill Camie, but is knocked out by a burst of Haki from Rayleigh, who steps out from backstage.",
+        "ja": "警備兵と戦う一味を海軍が包囲。ケイミーを撃とうとしたシャルリア宮は、現れたレイリーの覇気で気絶する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -394,9 +459,14 @@
     {
       "number": 398,
       "title": {
-        "es": null,
+        "es": "¡El almirante Kizaru se pone en marcha! Revuelo en Sabaody",
         "en": "Admiral Kizaru Moves! The Sabaody Archipelago in Chaos",
         "ja": "大将黄猿動く！騒然シャボンディ諸島"
+      },
+      "summary": {
+        "es": "Sengoku envía al almirante Kizaru a Sabaody por el ataque a un Dragón Celestial. Rayleigh libera a Camie, y Luffy, Kid y Law salen a enfrentarse a la Marina que rodea la casa de subastas.",
+        "en": "Sengoku sends Admiral Kizaru to Sabaody over the attack on a Celestial Dragon. Rayleigh frees Camie, and Luffy, Kid and Law head out to face the Marines surrounding the auction house.",
+        "ja": "センゴクは大将黄猿を派遣。レイリーがケイミーを救い、ルフィ、キッド、ローが外の海軍に挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -428,9 +498,14 @@
     {
       "number": 399,
       "title": {
-        "es": null,
+        "es": "¡Romped el cerco! La Marina vs. tres capitanes",
         "en": "Break Through the Encirclement! Marines vs. Three Captains",
         "ja": "包囲網を突破せよ！海軍VS三人の船長"
+      },
+      "summary": {
+        "es": "Luffy, Law y Kid vencen a los marines y prometen volver a verse en el Nuevo Mundo. Los Sombrero de Paja escapan con los Rosy Life Riders, mientras alguien que parece Kuma ataca a Kid y Law con láseres.",
+        "en": "Luffy, Law and Kid defeat the Marines and promise to meet again in the New World. The Straw Hats escape with the Rosy Life Riders, while someone who looks like Kuma attacks Kid and Law with lasers.",
+        "ja": "三人の船長は海軍を退け、新世界での再会を誓う。逃げる一味をよそに、くまに似た男がキッドとローを襲う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -459,9 +534,14 @@
     {
       "number": 400,
       "title": {
-        "es": null,
+        "es": "Roger y Rayleigh: el Rey de los Piratas y su mano derecha",
         "en": "Roger and Rayleigh - The Pirate King and His Right Hand",
         "ja": "ロジャーとレイリー　海賊王とその右腕"
+      },
+      "summary": {
+        "es": "En el bar de Shakky, Rayleigh cuenta que fue el segundo de Gol D. Roger y cómo se disolvió su tripulación. Les da un trozo de su Vivre Card y promete tener el barco listo en tres días. Kizaru llega al archipiélago.",
+        "en": "At Shakky's bar, Rayleigh reveals he was Gol D. Roger's first mate and how their crew disbanded. He gives them a piece of his Vivre Card and promises the ship will be ready in three days. Kizaru arrives.",
+        "ja": "レイリーはロジャーの右腕だったと明かし、海賊団解散の真実を語る。船は3日で仕上げると約束する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -493,9 +573,14 @@
     {
       "number": 401,
       "title": {
-        "es": null,
+        "es": "¿Imposible de esquivar? ¡La patada a la velocidad de la luz del almirante Kizaru!",
         "en": "Impossible to Avoid!? Admiral Kizaru's Speed of Light Kick!!",
         "ja": "回避不可能！？大将黄猿の光速の蹴り！！"
+      },
+      "summary": {
+        "es": "Kizaru muestra su poder de la luz contra Basil Hawkins, mientras otras Supernovas luchan contra varios Pacifista. Los Sombrero de Paja se topan con uno.",
+        "en": "Kizaru shows off his light powers against Basil Hawkins, while other Supernovas fight several Pacifistas. The Straw Hats run into one of their own.",
+        "ja": "黄猿は光の能力でホーキンスを圧倒。超新星たちはパシフィスタと戦い、一味の前にも一体が現れる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -526,9 +611,14 @@
     {
       "number": 402,
       "title": {
-        "es": null,
+        "es": "¡Abrumador! El arma de combate de la Marina: el Pacifista",
         "en": "Overwhelming! The Marine Combat Weapon Pacifista",
         "ja": "圧倒的！海軍の戦闘兵器パシフィスタ"
+      },
+      "summary": {
+        "es": "El Pacifista no tiene la fruta de Kuma, pero aguanta los mejores ataques de la tripulación y dispara láseres. Kizaru vence sin esfuerzo a Hawkins, Urouge, Drake y Apoo, y a Zoro le pesan sus heridas.",
+        "en": "The Pacifista lacks Kuma's Devil Fruit, but withstands the crew's strongest attacks and fires lasers. Kizaru easily beats Hawkins, Urouge, Drake and Apoo, and Zoro's wounds start to hurt.",
+        "ja": "パシフィスタは一味の大技にも耐え、レーザーを放つ。黄猿は超新星4人を一蹴し、ゾロは傷に苦しむ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -556,9 +646,14 @@
     {
       "number": 403,
       "title": {
-        "es": null,
+        "es": "¡Aparece otro enemigo fuerte! Sentomaru, el del hacha",
         "en": "Another Strong Enemy Appears! Broadaxe-Wielding Sentomaru",
         "ja": "さらなる強敵現る！鉞かついだ戦桃丸"
+      },
+      "summary": {
+        "es": "La tripulación derrota al Pacifista uniendo sus ataques, pero queda agotada. Sentomaru llega con otro, Luffy los divide en tres grupos para huir y Kizaru está a punto de acabar con Zoro.",
+        "en": "The crew defeats the Pacifista by combining their attacks, but is left exhausted. Sentomaru arrives with another one, Luffy splits them into three groups to flee, and Kizaru is about to finish off Zoro.",
+        "ja": "総力でパシフィスタを倒すも疲れ果てる一味。戦桃丸と新たな一体が現れ、黄猿はゾロにとどめを刺そうとする。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -587,9 +682,14 @@
     {
       "number": 404,
       "title": {
-        "es": null,
+        "es": "La ofensiva del almirante Kizaru: ¡los Sombrero de Paja, contra las cuerdas!",
         "en": "Admiral Kizaru's Fierce Attack - The Straw Hat Crew's Desperate Situation!",
         "ja": "大将黄猿の猛攻 麦わら一味絶体絶命！"
+      },
+      "summary": {
+        "es": "Rayleigh detiene a Kizaru justo a tiempo. Luffy ordena huir, pero Sentomaru y el Pacifista les cortan el paso, ni el Monster Point de Chopper basta y llega el Kuma de verdad, que hace desaparecer a Zoro.",
+        "en": "Rayleigh stops Kizaru just in time. Luffy orders a retreat, but Sentomaru and the Pacifista block the way, not even Chopper's Monster Point is enough, and the real Kuma arrives and makes Zoro vanish.",
+        "ja": "レイリーが黄猿を止める。退却を命じるルフィだが逃げ道を断たれ、本物のくまがゾロを消す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -619,9 +719,14 @@
     {
       "number": 405,
       "title": {
-        "es": null,
+        "es": "Los compañeros desaparecen: el último día de los Sombrero de Paja",
         "en": "Disappearing Crew - The Final Day of the Straw Hat Crew",
         "ja": "消された仲間たち 麦わら一味最後の日"
+      },
+      "summary": {
+        "es": "Kuma manda volando a sitios lejanos a la tripulación, uno a uno, mientras Luffy intenta protegerlos sin conseguirlo y Rayleigh pelea con Kizaru. Al final, Luffy también desaparece.",
+        "en": "Kuma sends the crew flying to faraway places one by one while Luffy tries and fails to protect them and Rayleigh is busy with Kizaru. In the end, Luffy vanishes too.",
+        "ja": "くまは仲間を一人ずつ遠くへ飛ばしていく。守れなかったルフィも最後に消され、一味は全滅する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -649,9 +754,14 @@
     {
       "number": 406,
       "title": {
-        "es": null,
+        "es": "Especial de época: vuelve el jefe Luffy",
         "en": "Special Historical Arc - Boss Luffy Appears Again",
         "ja": "時代劇特別編 ルフィ親分再び見参"
+      },
+      "summary": {
+        "es": "En un Japón de la época Edo, el jefe Luffy y sus amigos encargan a Franky un mikoshi para una carrera, mientras Thriller LTD sabotea a los demás. Conocen a Brook, que solo recuerda su nombre.",
+        "en": "In an Edo-period Japan, Boss Luffy and his friends get Franky to build them a mikoshi for a race, while Thriller LTD sabotages the other teams. They meet Brook, who remembers nothing but his own name.",
+        "ja": "江戸の町で神輿レース。ルフィ親分たちはフランキーに神輿を作らせる。妨害するスリラー商会と、記憶のないブルック。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -672,9 +782,14 @@
     {
       "number": 407,
       "title": {
-        "es": null,
+        "es": "Especial de época: ¡romped la trampa de la compañía Thriller!",
         "en": "Special Historical Arc - Destroy! Thriller Company's Trap",
         "ja": "時代劇特別編 破れ！スリラー商会の罠"
+      },
+      "summary": {
+        "es": "Rescatan a Brook de Thriller LTD, reconstruyen el mikoshi con forma de Thousand Sunny y ganan la carrera. Luffy manda volando a Hogback, Perona y Absalom, pero Igaram confisca el premio para pagar los destrozos.",
+        "en": "They rescue Brook from Thriller LTD, rebuild their mikoshi in the shape of the Thousand Sunny and win the race. Luffy sends Hogback, Perona and Absalom flying, but Igaram takes the prize money to pay for the damage.",
+        "ja": "ブルックを救い、サニー号型の神輿でレースに勝つ。ホグバックたちを吹き飛ばすが、賞金はイガラムに没収される。"
       },
       "canon": "filler",
       "adaptsChapters": [],
@@ -860,6 +975,10 @@
     {
       "url": "https://www.animefillerlist.com/shows/one-piece",
       "field": "episodes.canon"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_385",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

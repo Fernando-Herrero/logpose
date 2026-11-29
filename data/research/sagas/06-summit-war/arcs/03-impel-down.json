@@ -25,9 +25,14 @@
     {
       "number": 422,
       "title": {
-        "es": null,
+        "es": "¡Infiltración a vida o muerte! Impel Down, la prisión submarina",
         "en": "A deadly Infiltration! The Underwater Prison Impel Down!",
         "ja": "決死の潜入！海底監獄インペルダウン"
+      },
+      "summary": {
+        "es": "Garp habla con Ace en Impel Down, donde también está preso Buggy. Luffy llega escondido bajo la capa de Hancock, pero ella tiene que pasar un registro de cuerpo entero.",
+        "en": "Garp talks with Ace in Impel Down, where Buggy is also imprisoned. Luffy arrives hidden under Hancock's cloak, but she has to go through a full-body search.",
+        "ja": "ガープがエースと面会。ハンコックのマントに隠れて海底監獄に着いたルフィだが、身体検査が待っていた。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -51,9 +56,14 @@
     {
       "number": 423,
       "title": {
-        "es": null,
+        "es": "¿Reencuentro en el infierno? ¡El usuario de la Bara Bara!",
         "en": "Reunion in Hell!? The User of the Bara Bara No Mi!",
         "ja": "地獄で再会！？バラバラの実の能力者！"
+      },
+      "summary": {
+        "es": "Hancock petrifica a la guardia Domino para que Luffy se cuele en la prisión. En el nivel 1, Luffy se encuentra con Buggy, que intenta fugarse.",
+        "en": "Hancock turns the guard Domino to stone so Luffy can slip into the prison. On Level 1, Luffy runs into Buggy, who is trying to escape.",
+        "ja": "ハンコックがドミノを石にし、ルフィは監獄へ潜入。LV1で脱獄中のバギーと再会する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -77,9 +87,14 @@
     {
       "number": 424,
       "title": {
-        "es": null,
+        "es": "¡Atravesad el Infierno Carmesí! El gran plan escandaloso de Buggy",
         "en": "Break through Crimson Hell! Buggys great Uproar Plan",
         "ja": "破れ！紅蓮地獄　バギーのド派手大作戦"
+      },
+      "summary": {
+        "es": "Luffy y Buggy cruzan el nivel 1, el Infierno Carmesí, donde están los presos de menor rango. Para que Buggy lo ayude, Luffy le da un brazalete del tesoro de Nami, que es una pista del tesoro que Buggy busca.",
+        "en": "Luffy and Buggy cross Level 1, Crimson Hell, home of the lowest-ranking prisoners. To get Buggy's help, Luffy gives him an armband from Nami's treasure, a clue to the treasure Buggy is after.",
+        "ja": "紅蓮地獄LV1を突破するルフィとバギー。ナミの宝の腕輪はバギーが探す宝の手がかりだった。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -99,9 +114,14 @@
     {
       "number": 425,
       "title": {
-        "es": null,
+        "es": "¡El hombre más fuerte de la prisión! Aparece Magellan, el hombre veneno",
         "en": "The Prison's strongest Man! Introduction of the Poison-Man Magellan",
         "ja": "監獄最強の男！毒人間・マゼラン登場"
+      },
+      "summary": {
+        "es": "Hancock llega al despacho de Magellan, que comió la fruta Doku Doku. Luffy se abre paso entre las bestias del nivel 2, y Buggy libera a varios presos, entre ellos Mr. 3.",
+        "en": "Hancock reaches the office of Magellan, who ate the Doku Doku Fruit. Luffy fights his way through the beasts of Level 2, and Buggy frees several prisoners, including Mr. 3.",
+        "ja": "ハンコックはドクドクの実の署長マゼランの部屋へ。LV2で猛獣を退けるルフィたちに、Mr.3が加わる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -127,9 +147,14 @@
     {
       "number": 430,
       "title": {
-        "es": null,
+        "es": "¡Un Señor de la Guerra prisionero! Jinbe, el caballero del mar",
         "en": "The Imprisoned Royal Shichibukai! Jinbe, Knight of the Sea",
         "ja": "囚われの王下七武海！海侠のジンベエ"
+      },
+      "summary": {
+        "es": "En el nivel 6, Jinbe, encerrado con Ace por oponerse a la guerra, dice que no le importa perder su título. En el nivel 2, Luffy, Buggy y Mr. 3 huyen de una esfinge gigante que rompe el suelo y caen al nivel 3.",
+        "en": "On Level 6, Jinbe, locked up with Ace for opposing the war, says he doesn't care about losing his title. On Level 2, Luffy, Buggy and Mr. 3 flee a giant Sphinx that breaks the floor, and they fall to Level 3.",
+        "ja": "戦争に反対しLV6でエースと同じ牢に入れられたジンベエ。LV2のルフィたちはスフィンクスに床を壊されLV3へ落ちる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -153,9 +178,14 @@
     {
       "number": 431,
       "title": {
-        "es": null,
+        "es": "La trampa del jefe de guardias Saldeath: nivel 3, el Infierno del Hambre",
         "en": "The Trap of Chief Guard Saldeath - Level 3 Starvation Hell",
         "ja": "牢番長サルデスの罠　LV3・飢餓地獄"
+      },
+      "summary": {
+        "es": "En el nivel 3, un desierto abrasador, Saldeath atrapa a los tres con una red de Kairoseki, pero escapan gracias a la esfinge. Buggy y Mr. 3 se separan de Luffy y encuentran a Bon Clay.",
+        "en": "On Level 3, a scorching wasteland, Saldeath catches the three in a Seastone net, but they escape thanks to the Sphinx. Buggy and Mr. 3 split from Luffy and find Bon Clay.",
+        "ja": "灼熱のLV3でサルデスの海楼石の網に捕まるが脱出。バギーとMr.3はボン・クレーと出会う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -184,9 +214,14 @@
     {
       "number": 432,
       "title": {
-        "es": null,
+        "es": "¡El cisne liberado! ¡Reencuentro con Bon Clay!",
         "en": "The Liberated Swan! Reunion! Bon Kurei",
         "ja": "解き放たれた白鳥！再会！ボン・クレー"
+      },
+      "summary": {
+        "es": "Magellan silencia a los presos con una hidra de veneno, y Hancock aprovecha para decirle a Ace que Luffy viene a salvarlo. En el nivel 3, Luffy se reencuentra con Bon Clay y deciden bajar juntos.",
+        "en": "Magellan silences the prisoners with a poison Hydra, and Hancock uses the moment to tell Ace that Luffy is coming to save him. On Level 3, Luffy reunites with Bon Clay and they head deeper together.",
+        "ja": "ハンコックはエースにルフィが助けに来ると伝える。LV3でボン・クレーと再会したルフィは共に下を目指す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -216,9 +251,14 @@
     {
       "number": 433,
       "title": {
-        "es": null,
+        "es": "El alcaide Magellan entra en acción: ¡el cerco al Sombrero de Paja está listo!",
         "en": "Chief Warden Magellan Moves - The Net to Trap Straw Hat Is Complete!",
         "ja": "署長マゼラン動く 完成！麦わら包囲網"
+      },
+      "summary": {
+        "es": "Magellan reúne a sus fuerzas en el nivel 4. Bon Clay quiere ver a Emporio Ivankov, preso en el nivel 5, y los cuatro fugados derrotan juntos a un minotauro gigante.",
+        "en": "Magellan gathers his forces on Level 4. Bon Clay wants to meet Emporio Ivankov, imprisoned on Level 5, and the four fugitives work together to take down a giant Minotaur.",
+        "ja": "マゼランはLV4に戦力を集める。ボン・クレーはLV5のイワンコフを探し、4人でミノタウロスを倒す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -242,9 +282,14 @@
     {
       "number": 434,
       "title": {
-        "es": null,
+        "es": "¡Todas las fuerzas reunidas! La batalla decisiva en el nivel 4, el Infierno Abrasador",
         "en": "Preparations for War! A Decisive Battle in Level 4 - Blazing Hell",
         "ja": "全戦力集結！ LV4·焦熱地獄の決戦"
+      },
+      "summary": {
+        "es": "Luffy y los demás caen hacia el fuego del nivel 4 y se salvan saltando a unas escaleras, mientras Magellan prepara su captura y los carceleros los persiguen.",
+        "en": "Luffy and the others fall toward the flames of Level 4 and save themselves by leaping onto some stairs, while Magellan plans their capture and the jailers give chase.",
+        "ja": "灼熱のLV4へ落ちたルフィたちは階段に飛び移って逃げ、マゼランは捕獲の手を打つ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -274,9 +319,14 @@
     {
       "number": 435,
       "title": {
-        "es": null,
+        "es": "¡Magellan es muy fuerte! Bon Clay huye ante el enemigo",
         "en": "Magellan's Strength! Bon Kurei Flees Before His Enemy",
         "ja": "マゼラン強し！ボン・クレー敵前逃亡"
+      },
+      "summary": {
+        "es": "Luffy se enfrenta a Magellan, pero su cuerpo venenoso le impide atacar. Bon Clay huye sabiendo que moriría, y Buggy y Mr. 3 desconfían de Hannyabal y lo atacan.",
+        "en": "Luffy takes on Magellan, but his poisonous body keeps Luffy from attacking. Bon Clay flees, knowing he would die, while Buggy and Mr. 3 distrust Hannyabal and attack him.",
+        "ja": "毒の体のマゼランに攻められないルフィ。ボン・クレーは逃げ出し、バギーたちはハンニャバルと戦う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -298,9 +348,14 @@
     {
       "number": 436,
       "title": {
-        "es": null,
+        "es": "¡Se decide el combate! El último ataque suicida de Luffy",
         "en": "The Fight Finished! Luffy's Final Life Risking Attack",
         "ja": "雌雄決す！捨て身のルフィ最後の一撃"
+      },
+      "summary": {
+        "es": "Magellan acorrala a Luffy con su niebla venenosa. Bon Clay, culpable por haberlo abandonado, se enfrenta al subalcaide Hannyabal para rescatar a Buggy y Mr. 3.",
+        "en": "Magellan corners Luffy with his poison fog. Bon Clay, guilty for abandoning him, takes on Vice Warden Hannyabal to rescue Buggy and Mr. 3.",
+        "ja": "マゼランの毒霧に追い詰められるルフィ。罪悪感に苦しむボン・クレーは、ハンニャバルに挑む。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -323,9 +378,14 @@
     {
       "number": 437,
       "title": {
-        "es": null,
+        "es": "Porque es mi amigo: el rescate a vida o muerte de Bon Clay",
         "en": "Because He's My Friend - Bon Kurei's Do-or-Die Rescue",
         "ja": "友達だから　ボン・クレー決死の救出行"
+      },
+      "summary": {
+        "es": "Luffy, envenenado, queda encerrado en una celda para que muera. Bon Clay, que ha copiado el aspecto de Hannyabal, lo busca por la prisión.",
+        "en": "The poisoned Luffy is thrown into a cell and left to die. Bon Clay, who has copied Hannyabal's appearance, searches the prison for him.",
+        "ja": "毒に侵されたルフィは牢に放り込まれる。ハンニャバルに化けたボン・クレーが彼を探す。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -348,9 +408,14 @@
     {
       "number": 438,
       "title": {
-        "es": null,
+        "es": "Un paraíso en el infierno: Impel Down, nivel 5.5",
         "en": "Paradise in Hell - Impel Down Level 5.5",
         "ja": "地獄に楽園 インペルダウンLV5.5"
+      },
+      "summary": {
+        "es": "Bon Clay lleva a Luffy en busca de Ivankov. Inazuma los salva de los lobos del nivel 5 y Bon Clay despierta en Newkama Land, el nivel 5.5, un paraíso escondido para los presos.",
+        "en": "Bon Clay carries Luffy in search of Ivankov. Inazuma saves them from the wolves of Level 5, and Bon Clay wakes up in Newkama Land, Level 5.5, a hidden paradise for prisoners.",
+        "ja": "ボン・クレーはルフィを背負いイワンコフを探す。イナズマに救われ、LV5.5ニューカマーランドで目覚める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -373,9 +438,14 @@
     {
       "number": 439,
       "title": {
-        "es": null,
+        "es": "Empieza el tratamiento de Luffy: ¡el poder milagroso de Iva!",
         "en": "Luffy's Treatment Begins - Iva's Miraculous Power!!",
         "ja": "ルフィ治療開始 イワさん奇跡の能力！！"
+      },
+      "summary": {
+        "es": "Ivankov cura a Luffy con su poder sobre las hormonas, que solo funciona si hay muchas ganas de vivir. Le quita diez años de vida y le causa un dolor atroz, y la ejecución de Ace es en 16 horas.",
+        "en": "Ivankov treats Luffy with his hormone powers, which only work on those with a strong will to live. It costs Luffy ten years of his life and agonizing pain, and Ace's execution is only 16 hours away.",
+        "ja": "イワンコフはホルモンの力でルフィを治療する。寿命が10年縮む激痛の治療で、エース処刑まで16時間。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -397,9 +467,14 @@
     {
       "number": 440,
       "title": {
-        "es": null,
+        "es": "¡Cree en los milagros! Bon Clay lo anima con toda su alma",
         "en": "Believe in Miracles! Bon Kurei Cheers From His Heart",
         "ja": "奇跡を信じて！ボン・クレー魂の声援"
+      },
+      "summary": {
+        "es": "Bon Clay descubre los poderes de Ivankov y se entera de que en el nivel 6 están Ace, Crocodile y Jinbe. Mientras Luffy sufre el tratamiento, Bon Clay lo anima sin descanso.",
+        "en": "Bon Clay learns about Ivankov's powers and that Ace, Crocodile and Jinbe are held on Level 6. While Luffy suffers through the treatment, Bon Clay cheers him on nonstop.",
+        "ja": "ボン・クレーはLV6にエース、クロコダイル、ジンベエがいると知り、治療に耐えるルフィを応援し続ける。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -430,9 +505,14 @@
     {
       "number": 441,
       "title": {
-        "es": null,
+        "es": "¡Luffy revive! ¡Empieza el plan de fuga de Iva!",
         "en": "Luffy Revives! Iva-san's Jailbreak Plan Begins!!",
         "ja": "ルフィ復活！イワさん脱獄計画始動！！"
+      },
+      "summary": {
+        "es": "Luffy se recupera e Ivankov le cuenta que es del Ejército Revolucionario, como su padre, Dragon. Mientras sacan a Ace del nivel 6 rumbo a Marineford, Luffy, Ivankov e Inazuma bajan hacia allí.",
+        "en": "Luffy recovers, and Ivankov tells him he belongs to the Revolutionary Army, like Luffy's father, Dragon. As Ace is taken from Level 6 to Marineford, Luffy, Ivankov and Inazuma head down there.",
+        "ja": "回復したルフィ。イワンコフは革命軍の幹部で父ドラゴンの仲間だった。3人はエースのいるLV6へ向かう。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -460,9 +540,14 @@
     {
       "number": 442,
       "title": {
-        "es": null,
+        "es": "Empieza el traslado de Ace: ¡la lucha en el nivel 6, el más profundo!",
         "en": "Ace's Convoy Starts - The Offense and Defense of the Lowest Level, Level 6!",
         "ja": "エース護送開始 最下層LV6の攻防！"
+      },
+      "summary": {
+        "es": "En el nivel 6, Luffy encuentra a Jinbe, que compartía celda con Ace, pero Ace ya no está: se lo han entregado al vicealmirante Onigumo. Luffy también se cruza con Crocodile.",
+        "en": "On Level 6, Luffy finds Jinbe, Ace's former cellmate, but Ace is gone: he has been handed over to Vice Admiral Onigumo. Luffy also comes face to face with Crocodile.",
+        "ja": "LV6でジンベエと会うが、エースは鬼蜘蛛中将に引き渡された後。ルフィはクロコダイルとも再会する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -503,9 +588,14 @@
     {
       "number": 443,
       "title": {
-        "es": null,
+        "es": "Se forma el equipo más fuerte: ¡Impel Down tiembla!",
         "en": "The Strongest Team is Formed - Shake Impel Down to it's Core!",
         "ja": "最強チーム結成 震撼！インペルダウン"
+      },
+      "summary": {
+        "es": "Luffy acepta liberar a Crocodile porque Ivankov conoce su punto débil, y Jinbe se une para parar la guerra. En el nivel 4, Crocodile recluta a Mr. 1, mientras Ace va en barco hacia las Puertas de la Justicia.",
+        "en": "Luffy agrees to free Crocodile since Ivankov knows his weakness, and Jinbe joins to stop the war. On Level 4, Crocodile recruits Mr. 1, while Ace is shipped toward the Gates of Justice.",
+        "ja": "クロコダイルとジンベエを加えた脱獄チームが上を目指す。エースは船で正義の門へ。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -531,9 +621,14 @@
     {
       "number": 444,
       "title": {
-        "es": null,
+        "es": "¡Aún más caos! Llega Barbanegra",
         "en": "Even More Chaos! Blackbeard Teach Invades",
         "ja": "さらなる混乱！黒ひげ・ティーチ襲来"
+      },
+      "summary": {
+        "es": "Buggy y Mr. 3 desatan un motín en el nivel 2 para escapar. Barbanegra asalta la prisión y Magellan libera al preso Shiryu para frenarlo, pero Shiryu mata a los guardias en cuanto recibe su espada.",
+        "en": "Buggy and Mr. 3 start a riot on Level 2 to cover their escape. Blackbeard storms the prison, and Magellan releases the prisoner Shiryu to stop him, but Shiryu kills the guards as soon as he gets his sword.",
+        "ja": "バギーたちはLV2で暴動を起こす。黒ひげが襲来し、マゼランが放ったシリュウは看守たちを斬り捨てる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -562,9 +657,14 @@
     {
       "number": 445,
       "title": {
-        "es": null,
+        "es": "¡Un encuentro peligroso! Barbanegra y Shiryu de la Lluvia",
         "en": "A Dangerous Meeting! Blackbeard and Shiryu of the Rain",
         "ja": "危険な出会い！黒ひげと雨のシリュウ"
+      },
+      "summary": {
+        "es": "Luffy, Jinbe y Crocodile derrotan de un golpe a las bestias carceleras. En el nivel 1, Shiryu se encuentra con Barbanegra y lo deja pasar, e Ivankov se convierte en mujer para enfrentarse a Sadi.",
+        "en": "Luffy, Jinbe and Crocodile each defeat a Jailer Beast in one blow. On Level 1, Shiryu meets Blackbeard and lets him through, and Ivankov turns into a woman to fight Sadi.",
+        "ja": "獄卒獣を一撃で倒すルフィたち。シリュウは黒ひげと出会い、イワンコフは女になってサディと戦う。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -590,9 +690,14 @@
     {
       "number": 446,
       "title": {
-        "es": null,
+        "es": "¡No caerá cueste lo que cueste! Hannyabal va en serio",
         "en": "His Spirit Won't Break! Hannyabal Goes All Out",
         "ja": "意地でも倒れぬ！本気のハンニャバル"
+      },
+      "summary": {
+        "es": "Luffy pelea con Hannyabal hasta que aparece Barbanegra. Al saber cómo capturó a Ace, Luffy, furioso, activa el Gear Second y le da un puñetazo.",
+        "en": "Luffy fights Hannyabal until Blackbeard shows up. Learning how he captured Ace, a furious Luffy activates Gear Second and punches him.",
+        "ja": "ハンニャバルと戦うルフィの前に黒ひげが現れる。エースを捕らえた経緯を知ったルフィはギア2で殴りかかる。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -620,9 +725,14 @@
     {
       "number": 447,
       "title": {
-        "es": null,
+        "es": "La Jet Pistol de la ira: Luffy vs. Barbanegra",
         "en": "The Jet Pistol of Rage - Luffy vs. Blackbeard",
         "ja": "怒りのJETピストル　ルフィVS黒ひげ"
+      },
+      "summary": {
+        "es": "Jinbe le recuerda a Luffy que no hay tiempo para luchar contra Barbanegra, porque la ejecución de Ace es en pocas horas. Siguen adelante y Magellan le da una paliza a la tripulación de Barbanegra.",
+        "en": "Jinbe reminds Luffy there's no time to fight Blackbeard, as Ace's execution is only hours away. They push on, and Magellan beats Blackbeard's crew to a pulp.",
+        "ja": "時間がないとジンベエに諭され先を急ぐルフィ。追ってきたマゼランは黒ひげ一味を叩きのめす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -650,9 +760,14 @@
     {
       "number": 448,
       "title": {
-        "es": null,
+        "es": "¡Detened a Magellan! Iva desata su técnica secreta",
         "en": "Stop Magellan! Iva-san Unleashes His Secret Attack",
         "ja": "マゼランを止めろ！イワさん奥義炸裂"
+      },
+      "summary": {
+        "es": "Para frenar a Magellan, Ivankov e Inazuma se quedan atrás, pero Magellan los derrota a los dos. Luffy se reúne con Buggy, Mr. 3 y los amotinados en el nivel 2.",
+        "en": "To stall Magellan, Ivankov and Inazuma stay behind, but Magellan defeats them both. Luffy meets up with Buggy, Mr. 3 and the rioters on Level 2.",
+        "ja": "マゼランを止めるため残ったイワンコフとイナズマも敗れる。ルフィはバギーたち暴徒と合流する。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -675,9 +790,14 @@
     {
       "number": 449,
       "title": {
-        "es": null,
+        "es": "¡La astuta jugada de Magellan! El plan de fuga, bloqueado",
         "en": "Magellan's Clever Scheme! The Jailbreak Plan is Obstructed",
         "ja": "マゼランの奇策！はばまれた脱獄計画"
+      },
+      "summary": {
+        "es": "Magellan aleja los barcos de la Marina para atrapar a los fugados. Mr. 3 cubre de cera los puños de Luffy para que pueda golpear a Magellan, y Jinbe lanza a Buggy, Crocodile y Mr. 1 hasta un barco con una corriente.",
+        "en": "Magellan moves the Marine ships away to trap the escapees. Mr. 3 coats Luffy's fists in wax so he can hit Magellan, and Jinbe launches Buggy, Crocodile and Mr. 1 onto a ship with a sea current.",
+        "ja": "マゼランは軍艦を遠ざける。ルフィはMr.3の蝋で拳を守り、ジンベエは海流でクロコダイルたちを軍艦へ送る。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -701,9 +821,14 @@
     {
       "number": 450,
       "title": {
-        "es": null,
+        "es": "El equipo de fuga, acorralado: la técnica prohibida «Venom Demon»",
         "en": "The Jailbreak Team Driven Into a Corner - Forbidden Move 'Venom Demon'",
         "ja": "脱獄チーム絶体絶命 禁じ手\"毒の巨兵\""
+      },
+      "summary": {
+        "es": "Jinbe, Crocodile y Mr. 1 se hacen con un barco. Luffy pelea contra Magellan con la cera de Mr. 3, pero Magellan saca su técnica definitiva, tan tóxica que envenena hasta la cera.",
+        "en": "Jinbe, Crocodile and Mr. 1 secure a ship. Luffy fights Magellan with Mr. 3's wax, but Magellan unleashes his ultimate technique, so toxic it poisons even the wax.",
+        "ja": "ジンベエたちは軍艦を確保。ルフィはMr.3の蝋で戦うが、マゼランの奥義は蝋さえ溶かす猛毒だった。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -727,9 +852,14 @@
     {
       "number": 451,
       "title": {
-        "es": null,
+        "es": "Haced el último milagro: atravesad las Puertas de la Justicia",
         "en": "Cause the Last Miracle - Breaking Through the Gate of Justice",
         "ja": "起こせ最後の奇跡 正義の門を突破せよ"
+      },
+      "summary": {
+        "es": "Bon Clay se hace pasar por Magellan para abrir las Puertas de la Justicia y deja escapar a Luffy y los demás, aunque eso le cuesta su propia libertad.",
+        "en": "Bon Clay disguises himself as Magellan to open the Gates of Justice and lets Luffy and the others escape, at the cost of his own freedom.",
+        "ja": "ボン・クレーはマゼランに化けて正義の門を開け、自分を犠牲にしてルフィたちを逃がす。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -758,9 +888,14 @@
     {
       "number": 452,
       "title": {
-        "es": null,
+        "es": "Rumbo al cuartel general de la Marina: ¡zarpan a rescatar a Ace!",
         "en": "The Destination is Marine Headquarters - The Ship Sets Out to Rescue Ace!",
         "ja": "目指せ海軍本部 エース救出への船出！"
+      },
+      "summary": {
+        "es": "Shiryu se une a Barbanegra. Los fugados lo celebran, pero se enteran de que van hacia el cuartel general de la Marina. Se descubre que Buggy fue de los Piratas de Roger y los presos se ponen de su parte.",
+        "en": "Shiryu joins Blackbeard. The escapees celebrate, then learn they're headed for Marine Headquarters. Buggy's past with the Roger Pirates comes out, and the prisoners rally behind him.",
+        "ja": "シリュウは黒ひげ一味に加わる。脱獄囚たちは海軍本部へ。バギーがロジャー海賊団の元船員と知れ、囚人たちは彼を崇める。"
       },
       "canon": "canon",
       "adaptsChapters": [
@@ -796,9 +931,14 @@
     {
       "number": 453,
       "title": {
-        "es": null,
+        "es": "El paradero de los compañeros: crónica de Weatheria y animales cíborg",
         "en": "The Crewmates' Whereabouts - Weatheria Report and Cyborg Animals",
         "ja": "仲間達の行方 空島リポートと改造動物"
+      },
+      "summary": {
+        "es": "En Weatheria, Nami ve cómo los científicos del clima hacen llover. Franky huye de unos animales cíborg en la isla Karakuri y encuentra un laboratorio abandonado de Vegapunk.",
+        "en": "On Weatheria, Nami watches the weather scientists make it rain. Franky flees cyborg animals on Karakuri Island and stumbles upon an abandoned Vegapunk lab.",
+        "ja": "ナミはウェザリアで天候の技術を学ぶ。フランキーは改造動物から逃げ、ベガパンクの研究所を見つける。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -821,9 +961,14 @@
     {
       "number": 454,
       "title": {
-        "es": null,
+        "es": "El paradero de los compañeros: crías de ave gigante y un duelo rosa",
         "en": "The Crewmates' Whereabouts - Giant Bird Chicks and a Pink Showdown",
         "ja": "仲間達の行方 巨鳥のヒナと桃色の対決"
+      },
+      "summary": {
+        "es": "Para poder salir de la isla, Sanji acepta un duelo con Caroline, la luchadora más temida del reino Kamabakka. Chopper cuida de una cría de ave gigante que se ha caído del nido.",
+        "en": "To get off the island, Sanji agrees to a duel with Caroline, the most feared fighter in the Kamabakka Kingdom. Chopper nurses a giant baby bird that fell from its nest.",
+        "ja": "島を出るため、サンジはカマバッカ王国最強のキャロラインと対決。チョッパーは巣から落ちた巨鳥のヒナを世話する。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -854,9 +999,14 @@
     {
       "number": 455,
       "title": {
-        "es": null,
+        "es": "El paradero de los compañeros: ¡el Ejército Revolucionario y la trampa del bosque glotón!",
         "en": "The Crewmates' Whereabouts - The Revolutionary Army and the Forest of Gluttony's Trap!",
         "ja": "仲間達の行方 革命軍と暴食の森の罠！"
+      },
+      "summary": {
+        "es": "En Tequila Wolf encierran a Robin en la torre prisión, hasta que el Ejército Revolucionario la libera con los demás presos. Heracles le enseña a Usopp dónde crece comida de verdad, y Usopp engorda.",
+        "en": "In Tequila Wolf, Robin is locked in the Prison Tower until the Revolutionary Army frees her along with the other prisoners. Heracles shows Usopp where real food grows, and Usopp gets fat.",
+        "ja": "テキーラウルフで捕まったロビンは革命軍に救われる。ウソップはヘラクレスンに食べ物を教わり太る。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -885,9 +1035,14 @@
     {
       "number": 456,
       "title": {
-        "es": null,
+        "es": "El paradero de los compañeros: la lápida gigante y las bragas de la gratitud",
         "en": "The Crewmates' Whereabouts - The Giant Gravestone and Panties of Gratitude",
         "ja": "仲間達の行方 巨大な墓標とパンツの恩"
+      },
+      "summary": {
+        "es": "De camino al mar para volver a Sabaody, Zoro y Perona se topan con una lápida enorme. Brook decide esperar para reunirse con los demás hasta saldar su deuda con la gente de Harahettania.",
+        "en": "On their way to the sea to return to Sabaody, Zoro and Perona come across an enormous gravestone. Brook decides to put off rejoining the others until he repays his debt to the people of Harahettania.",
+        "ja": "シャボンディを目指すゾロとペローナは巨大な墓標を見つける。ブルックはハラヘッタニアへの恩を返すまで残ると決める。"
       },
       "canon": "mixed",
       "adaptsChapters": [
@@ -1060,6 +1215,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Episode_Guide/Summit_War_Saga",
       "field": "episodeRange: incluye 422-425 y 430-456; 426-429 son Little East Blue"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Episode_422",
+      "field": "episodes.summary (a partir del Short Summary de cada episodio)"
     }
   ]
 }

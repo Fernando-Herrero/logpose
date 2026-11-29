@@ -1,97 +1,128 @@
 {
   "episodes": {
     "422": {
-      "name": "A deadly Infiltration! The Underwater Prison Impel Down!"
+      "name": "A deadly Infiltration! The Underwater Prison Impel Down!",
+      "description": "Garp talks with Ace in Impel Down, where Buggy is also imprisoned. Luffy arrives hidden under Hancock's cloak, but she has to go through a full-body search."
     },
     "423": {
-      "name": "Reunion in Hell!? The User of the Bara Bara No Mi!"
+      "name": "Reunion in Hell!? The User of the Bara Bara No Mi!",
+      "description": "Hancock turns the guard Domino to stone so Luffy can slip into the prison. On Level 1, Luffy runs into Buggy, who is trying to escape."
     },
     "424": {
-      "name": "Break through Crimson Hell! Buggys great Uproar Plan"
+      "name": "Break through Crimson Hell! Buggys great Uproar Plan",
+      "description": "Luffy and Buggy cross Level 1, Crimson Hell, home of the lowest-ranking prisoners. To get Buggy's help, Luffy gives him an armband from Nami's treasure, a clue to the treasure Buggy is after."
     },
     "425": {
-      "name": "The Prison's strongest Man! Introduction of the Poison-Man Magellan"
+      "name": "The Prison's strongest Man! Introduction of the Poison-Man Magellan",
+      "description": "Hancock reaches the office of Magellan, who ate the Doku Doku Fruit. Luffy fights his way through the beasts of Level 2, and Buggy frees several prisoners, including Mr. 3."
     },
     "430": {
-      "name": "The Imprisoned Royal Shichibukai! Jinbe, Knight of the Sea"
+      "name": "The Imprisoned Royal Shichibukai! Jinbe, Knight of the Sea",
+      "description": "On Level 6, Jinbe, locked up with Ace for opposing the war, says he doesn't care about losing his title. On Level 2, Luffy, Buggy and Mr. 3 flee a giant Sphinx that breaks the floor, and they fall to Level 3."
     },
     "431": {
-      "name": "The Trap of Chief Guard Saldeath - Level 3 Starvation Hell"
+      "name": "The Trap of Chief Guard Saldeath - Level 3 Starvation Hell",
+      "description": "On Level 3, a scorching wasteland, Saldeath catches the three in a Seastone net, but they escape thanks to the Sphinx. Buggy and Mr. 3 split from Luffy and find Bon Clay."
     },
     "432": {
-      "name": "The Liberated Swan! Reunion! Bon Kurei"
+      "name": "The Liberated Swan! Reunion! Bon Kurei",
+      "description": "Magellan silences the prisoners with a poison Hydra, and Hancock uses the moment to tell Ace that Luffy is coming to save him. On Level 3, Luffy reunites with Bon Clay and they head deeper together."
     },
     "433": {
-      "name": "Chief Warden Magellan Moves - The Net to Trap Straw Hat Is Complete!"
+      "name": "Chief Warden Magellan Moves - The Net to Trap Straw Hat Is Complete!",
+      "description": "Magellan gathers his forces on Level 4. Bon Clay wants to meet Emporio Ivankov, imprisoned on Level 5, and the four fugitives work together to take down a giant Minotaur."
     },
     "434": {
-      "name": "Preparations for War! A Decisive Battle in Level 4 - Blazing Hell"
+      "name": "Preparations for War! A Decisive Battle in Level 4 - Blazing Hell",
+      "description": "Luffy and the others fall toward the flames of Level 4 and save themselves by leaping onto some stairs, while Magellan plans their capture and the jailers give chase."
     },
     "435": {
-      "name": "Magellan's Strength! Bon Kurei Flees Before His Enemy"
+      "name": "Magellan's Strength! Bon Kurei Flees Before His Enemy",
+      "description": "Luffy takes on Magellan, but his poisonous body keeps Luffy from attacking. Bon Clay flees, knowing he would die, while Buggy and Mr. 3 distrust Hannyabal and attack him."
     },
     "436": {
-      "name": "The Fight Finished! Luffy's Final Life Risking Attack"
+      "name": "The Fight Finished! Luffy's Final Life Risking Attack",
+      "description": "Magellan corners Luffy with his poison fog. Bon Clay, guilty for abandoning him, takes on Vice Warden Hannyabal to rescue Buggy and Mr. 3."
     },
     "437": {
-      "name": "Because He's My Friend - Bon Kurei's Do-or-Die Rescue"
+      "name": "Because He's My Friend - Bon Kurei's Do-or-Die Rescue",
+      "description": "The poisoned Luffy is thrown into a cell and left to die. Bon Clay, who has copied Hannyabal's appearance, searches the prison for him."
     },
     "438": {
-      "name": "Paradise in Hell - Impel Down Level 5.5"
+      "name": "Paradise in Hell - Impel Down Level 5.5",
+      "description": "Bon Clay carries Luffy in search of Ivankov. Inazuma saves them from the wolves of Level 5, and Bon Clay wakes up in Newkama Land, Level 5.5, a hidden paradise for prisoners."
     },
     "439": {
-      "name": "Luffy's Treatment Begins - Iva's Miraculous Power!!"
+      "name": "Luffy's Treatment Begins - Iva's Miraculous Power!!",
+      "description": "Ivankov treats Luffy with his hormone powers, which only work on those with a strong will to live. It costs Luffy ten years of his life and agonizing pain, and Ace's execution is only 16 hours away."
     },
     "440": {
-      "name": "Believe in Miracles! Bon Kurei Cheers From His Heart"
+      "name": "Believe in Miracles! Bon Kurei Cheers From His Heart",
+      "description": "Bon Clay learns about Ivankov's powers and that Ace, Crocodile and Jinbe are held on Level 6. While Luffy suffers through the treatment, Bon Clay cheers him on nonstop."
     },
     "441": {
-      "name": "Luffy Revives! Iva-san's Jailbreak Plan Begins!!"
+      "name": "Luffy Revives! Iva-san's Jailbreak Plan Begins!!",
+      "description": "Luffy recovers, and Ivankov tells him he belongs to the Revolutionary Army, like Luffy's father, Dragon. As Ace is taken from Level 6 to Marineford, Luffy, Ivankov and Inazuma head down there."
     },
     "442": {
-      "name": "Ace's Convoy Starts - The Offense and Defense of the Lowest Level, Level 6!"
+      "name": "Ace's Convoy Starts - The Offense and Defense of the Lowest Level, Level 6!",
+      "description": "On Level 6, Luffy finds Jinbe, Ace's former cellmate, but Ace is gone: he has been handed over to Vice Admiral Onigumo. Luffy also comes face to face with Crocodile."
     },
     "443": {
-      "name": "The Strongest Team is Formed - Shake Impel Down to it's Core!"
+      "name": "The Strongest Team is Formed - Shake Impel Down to it's Core!",
+      "description": "Luffy agrees to free Crocodile since Ivankov knows his weakness, and Jinbe joins to stop the war. On Level 4, Crocodile recruits Mr. 1, while Ace is shipped toward the Gates of Justice."
     },
     "444": {
-      "name": "Even More Chaos! Blackbeard Teach Invades"
+      "name": "Even More Chaos! Blackbeard Teach Invades",
+      "description": "Buggy and Mr. 3 start a riot on Level 2 to cover their escape. Blackbeard storms the prison, and Magellan releases the prisoner Shiryu to stop him, but Shiryu kills the guards as soon as he gets his sword."
     },
     "445": {
-      "name": "A Dangerous Meeting! Blackbeard and Shiryu of the Rain"
+      "name": "A Dangerous Meeting! Blackbeard and Shiryu of the Rain",
+      "description": "Luffy, Jinbe and Crocodile each defeat a Jailer Beast in one blow. On Level 1, Shiryu meets Blackbeard and lets him through, and Ivankov turns into a woman to fight Sadi."
     },
     "446": {
-      "name": "His Spirit Won't Break! Hannyabal Goes All Out"
+      "name": "His Spirit Won't Break! Hannyabal Goes All Out",
+      "description": "Luffy fights Hannyabal until Blackbeard shows up. Learning how he captured Ace, a furious Luffy activates Gear Second and punches him."
     },
     "447": {
-      "name": "The Jet Pistol of Rage - Luffy vs. Blackbeard"
+      "name": "The Jet Pistol of Rage - Luffy vs. Blackbeard",
+      "description": "Jinbe reminds Luffy there's no time to fight Blackbeard, as Ace's execution is only hours away. They push on, and Magellan beats Blackbeard's crew to a pulp."
     },
     "448": {
-      "name": "Stop Magellan! Iva-san Unleashes His Secret Attack"
+      "name": "Stop Magellan! Iva-san Unleashes His Secret Attack",
+      "description": "To stall Magellan, Ivankov and Inazuma stay behind, but Magellan defeats them both. Luffy meets up with Buggy, Mr. 3 and the rioters on Level 2."
     },
     "449": {
-      "name": "Magellan's Clever Scheme! The Jailbreak Plan is Obstructed"
+      "name": "Magellan's Clever Scheme! The Jailbreak Plan is Obstructed",
+      "description": "Magellan moves the Marine ships away to trap the escapees. Mr. 3 coats Luffy's fists in wax so he can hit Magellan, and Jinbe launches Buggy, Crocodile and Mr. 1 onto a ship with a sea current."
     },
     "450": {
-      "name": "The Jailbreak Team Driven Into a Corner - Forbidden Move 'Venom Demon'"
+      "name": "The Jailbreak Team Driven Into a Corner - Forbidden Move 'Venom Demon'",
+      "description": "Jinbe, Crocodile and Mr. 1 secure a ship. Luffy fights Magellan with Mr. 3's wax, but Magellan unleashes his ultimate technique, so toxic it poisons even the wax."
     },
     "451": {
-      "name": "Cause the Last Miracle - Breaking Through the Gate of Justice"
+      "name": "Cause the Last Miracle - Breaking Through the Gate of Justice",
+      "description": "Bon Clay disguises himself as Magellan to open the Gates of Justice and lets Luffy and the others escape, at the cost of his own freedom."
     },
     "452": {
-      "name": "The Destination is Marine Headquarters - The Ship Sets Out to Rescue Ace!"
+      "name": "The Destination is Marine Headquarters - The Ship Sets Out to Rescue Ace!",
+      "description": "Shiryu joins Blackbeard. The escapees celebrate, then learn they're headed for Marine Headquarters. Buggy's past with the Roger Pirates comes out, and the prisoners rally behind him."
     },
     "453": {
-      "name": "The Crewmates' Whereabouts - Weatheria Report and Cyborg Animals"
+      "name": "The Crewmates' Whereabouts - Weatheria Report and Cyborg Animals",
+      "description": "On Weatheria, Nami watches the weather scientists make it rain. Franky flees cyborg animals on Karakuri Island and stumbles upon an abandoned Vegapunk lab."
     },
     "454": {
-      "name": "The Crewmates' Whereabouts - Giant Bird Chicks and a Pink Showdown"
+      "name": "The Crewmates' Whereabouts - Giant Bird Chicks and a Pink Showdown",
+      "description": "To get off the island, Sanji agrees to a duel with Caroline, the most feared fighter in the Kamabakka Kingdom. Chopper nurses a giant baby bird that fell from its nest."
     },
     "455": {
-      "name": "The Crewmates' Whereabouts - The Revolutionary Army and the Forest of Gluttony's Trap!"
+      "name": "The Crewmates' Whereabouts - The Revolutionary Army and the Forest of Gluttony's Trap!",
+      "description": "In Tequila Wolf, Robin is locked in the Prison Tower until the Revolutionary Army frees her along with the other prisoners. Heracles shows Usopp where real food grows, and Usopp gets fat."
     },
     "456": {
-      "name": "The Crewmates' Whereabouts - The Giant Gravestone and Panties of Gratitude"
+      "name": "The Crewmates' Whereabouts - The Giant Gravestone and Panties of Gratitude",
+      "description": "On their way to the sea to return to Sabaody, Zoro and Perona come across an enormous gravestone. Brook decides to put off rejoining the others until he repays his debt to the people of Harahettania."
     }
   },
   "events": {

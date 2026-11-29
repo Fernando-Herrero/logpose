@@ -1,46 +1,60 @@
 {
   "episodes": {
     "408": {
-      "name": "Landing! No-Boys-Allowed Island Amazon Lily"
+      "name": "¡Desembarco! Amazon Lily, la isla prohibida a los hombres",
+      "description": "Kuma manda a Luffy a una isla desconocida, donde se come unas setas que le crecen por el cuerpo. Tres guerreras kuja lo llevan a su ciudad para curarlo y descubren que es un hombre."
     },
     "409": {
-      "name": "Hurry! Back to the Crew - Adventure on the Isle of Women"
+      "name": "¡Deprisa, con los compañeros! Aventura en la isla de las mujeres",
+      "description": "Luffy está en Amazon Lily, donde solo viven las guerreras kuja y los hombres tienen prohibida la entrada. Tras enfadarlas, huye tomando como rehén a Marguerite para recuperar su Vivre Card."
     },
     "410": {
-      "name": "Everyone's Drunk on Love! Pirate Empress Hancock"
+      "name": "¡Todas enamoradas! La emperatriz pirata Hancock",
+      "description": "Luffy quiere pedir prestado un barco para volver con su tripulación. Mientras, el vicealmirante Momonga informa a Boa Hancock, Señora de la Guerra, de la ejecución de Ace y le ordena acudir a la guerra."
     },
     "411": {
-      "name": "The Secret Hidden on Their Backs - Luffy Encounters the Snake Princess"
+      "name": "El secreto que esconden en la espalda: Luffy se encuentra con la princesa serpiente",
+      "description": "Hancock vuelve a su palacio y se niega a acudir a la llamada de la Marina. Buscando un barco, Luffy cae en su baño y ve en su espalda una marca que ya conoce."
     },
     "412": {
-      "name": "The Heartless Judgment! Marguerite Turned to Stone!!"
+      "name": "¡Un juicio sin piedad! ¡Marguerite, convertida en piedra!",
+      "description": "La fruta Mero Mero de Hancock no petrifica a Luffy. Lo capturan para ejecutarlo, Hancock convierte en piedra a Marguerite y sus amigas por haberlo ayudado y Luffy, furioso, vence a la pantera Bacura."
     },
     "413": {
-      "name": "Luffy's Hard Trial! The Power of the Snake Sisters' Haki!!"
+      "name": "¡Luffy, en apuros! ¡El poder del Haki de las hermanas serpiente!",
+      "description": "Luffy se enfrenta a Sandersonia y Marigold, las hermanas de Hancock, que usan la estatua de Marguerite para hacerle daño. Luffy libera el Haki del Rey y sorprende a todos."
     },
     "414": {
-      "name": "Battle with Full-Powered Abilities!! Gomu Gomu vs. Hebi Hebi"
+      "name": "¡Una batalla a máxima potencia! Gomu Gomu vs. Hebi Hebi",
+      "description": "Con el Gear Second, Luffy toma ventaja. Cuando un ataque de fuego de Marigold quema la ropa de Sandersonia y deja ver su espalda, Luffy la tapa con su cuerpo, y Hancock desaloja la arena."
     },
     "415": {
-      "name": "Hancock's Confession - The Sisters' Disgusting Past"
+      "name": "La confesión de Hancock: el pasado terrible de las hermanas",
+      "description": "Luffy le pide a Hancock que devuelva a la normalidad a Marguerite sin pensar en el barco. Sorprendida, Hancock le enseña la marca de su espalda, y las hermanas le cuentan que fueron esclavas de los Dragones Celestiales."
     },
     "416": {
-      "name": "Rescue Ace! The New Destination is the Great Prison"
+      "name": "¡Salvad a Ace! El nuevo destino es la gran prisión",
+      "description": "Luffy se entera de que la Marina va a ejecutar a su hermano Ace en Marineford para atraer a Barbablanca. Decide rescatarlo de Impel Down, pero necesita que Hancock acuda a la llamada, y ella cae enferma."
     },
     "417": {
-      "name": "Love is a Hurricane! Hancock in Love"
+      "name": "¡El amor es un huracán! Hancock, enamorada",
+      "description": "La enfermedad de Hancock es mal de amores: se ha enamorado de Luffy. Acepta ayudarlo y los dos suben al barco del vicealmirante Momonga rumbo a Impel Down."
     },
     "418": {
-      "name": "The Crewmates' Whereabouts - Weather Science and Karakuri Island"
+      "name": "El paradero de los compañeros: la ciencia del clima y la isla Karakuri",
+      "description": "Kuma ha mandado lejos a cada miembro de la tripulación. Nami aterriza en Weatheria, una isla del cielo donde estudian el clima, y Franky, en una isla nevada."
     },
     "419": {
-      "name": "The Crewmates' Whereabouts - The Island of Giant Birds and the Pink Paradise!"
+      "name": "El paradero de los compañeros: la isla de las aves gigantes y el paraíso rosa",
+      "description": "Chopper escapa de unas aves gigantes que lo usan de juguete y de unos nativos que quieren comérselo. Sanji despierta en una isla donde todo es muy femenino y nota algo raro en su gente."
     },
     "420": {
-      "name": "The Crewmates' Whereabouts - The Bridge that Connects Islands and Man-Eating Plants"
+      "name": "El paradero de los compañeros: el puente que une islas y las plantas carnívoras",
+      "description": "Robin despierta en Tequila Wolf, un puente gigante que construyen esclavos desde hace 700 años. Usopp huye de un escarabajo enorme en una isla de plantas carnívoras y lo salva un hombre llamado Heracles."
     },
     "421": {
-      "name": " The Crewmates' Whereabouts - The Negative Princess and the Devil King!"
+      "name": "El paradero de los compañeros: ¡la princesa negativa y el rey demonio!",
+      "description": "Zoro cae en la isla a la que Kuma mandó a Perona, que lo cura pero lo humilla. A Brook lo toman por Satán en otra isla. Los Señores de la Guerra se reúnen en el cuartel general y Ace le pide a Garp que lo mate."
     }
   },
   "events": {

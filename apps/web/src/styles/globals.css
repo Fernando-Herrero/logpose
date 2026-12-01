@@ -35,6 +35,19 @@
   background-color: --alpha(var(--color-highlight) / 12%);
 }
 
+/* Las barras de XP se llenan desde cero al aparecer y poco a poco al cambiar, también en móvil (ADR 0023). */
+@media (prefers-reduced-motion: no-preference) {
+  .profile-xp-progress .rt-ProgressIndicator {
+    transition: transform 0.8s ease-out;
+  }
+
+  @starting-style {
+    .profile-xp-progress .rt-ProgressIndicator {
+      transform: scaleX(0);
+    }
+  }
+}
+
 @keyframes profile-fade-up {
   from {
     opacity: 0;

@@ -15,6 +15,7 @@ import { Suspense } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
+import { useAuthSession } from '@/features/auth/api/use-auth';
 import { getPirateRank } from '@/features/profile/profile.constants';
 import type { ProfileUser } from '@/features/profile/profile.types';
 import {
@@ -139,6 +140,12 @@ export function ProfileProgressCard({
   isOwner = true,
 }: ProfileProgressCardProps) {
   const { t } = useTranslation();
+  const { user: viewer } = useAuthSession();
+  // Positivo: quien mira va por delante del perfil.
+  const lead =
+    viewer && !isOwner
+      ? viewer.lastWatchedEpisode - user.lastWatchedEpisode
+      : undefined;
 
   return (
     <Card asChild className="card p-4">
@@ -163,16 +170,32 @@ export function ProfileProgressCard({
         </Flex>
 
         {user.lastWatchedEpisode > 0 ? (
-          <ErrorBoundary FallbackComponent={QueryErrorFallback}>
-            <Suspense fallback={<Skeleton height="160px" />}>
-              <Flex direction="column" gap="3">
+          <Flex direction="column" gap="3">
+            <ErrorBoundary FallbackComponent={QueryErrorFallback}>
+              <Suspense fallback={<Skeleton height="96px" />}>
                 <ProfileSerieStats
                   lastWatchedEpisode={user.lastWatchedEpisode}
                 />
+              </Suspense>
+            </ErrorBoundary>
+            {lead === undefined ? null : (
+              <Text as="p" size="2" className="text-foreground/85">
+                {t(
+                  lead === 0
+                    ? 'profile.progress_compare_same'
+                    : lead > 0
+                      ? 'profile.progress_compare_ahead'
+                      : 'profile.progress_compare_behind',
+                  { count: Math.abs(lead) },
+                )}
+              </Text>
+            )}
+            <ErrorBoundary FallbackComponent={QueryErrorFallback}>
+              <Suspense fallback={<Skeleton height="64px" />}>
                 <ProfileXpProgress experience={user.experience} />
-              </Flex>
-            </Suspense>
-          </ErrorBoundary>
+              </Suspense>
+            </ErrorBoundary>
+          </Flex>
         ) : (
           <Text as="p" size="2" className="text-foreground/50 italic">
             {t(

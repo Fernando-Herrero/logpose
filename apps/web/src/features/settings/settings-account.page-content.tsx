@@ -95,7 +95,7 @@ export default function SettingsAccountPageContent() {
 
               <Flex gap="3" mt="4" justify="end">
                 <AlertDialog.Cancel>
-                  <Button variant="soft" color="gray">
+                  <Button variant="outline" color="gray">
                     {t('settings.danger_zone.confirm_cancel')}
                   </Button>
                 </AlertDialog.Cancel>

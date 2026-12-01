@@ -147,7 +147,7 @@ export function CardPaymentForm({
         <Flex gap="3" mt="2" justify="end">
           <Button
             type="button"
-            variant="soft"
+            variant="outline"
             color="gray"
             disabled={isProcessing}
             onClick={onCancel}

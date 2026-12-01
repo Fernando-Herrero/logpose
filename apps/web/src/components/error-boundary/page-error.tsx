@@ -51,7 +51,7 @@ export function PageError({
         </Flex>
       </Callout.Root>
       {onRetry ? (
-        <Button type="button" color="red" onClick={onRetry}>
+        <Button type="button" onClick={onRetry}>
           {retryText}
         </Button>
       ) : null}

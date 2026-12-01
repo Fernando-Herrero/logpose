@@ -53,7 +53,7 @@ export function ProfileAvatar({ user, isOwner }: ProfileAvatarProps) {
                 variant="ghost"
                 color="gray"
                 aria-label={t('profile.change_avatar')}
-                className="h-auto rounded-full p-0 hover:bg-transparent active:bg-transparent"
+                className="button-bare h-auto rounded-full p-0"
               >
                 {avatar}
               </Button>

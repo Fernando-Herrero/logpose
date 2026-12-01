@@ -93,6 +93,7 @@ export function ProfileEditableField({
           <Button
             type="button"
             size="1"
+            variant="outline"
             color="gray"
             disabled={isSaving}
             onClick={onCancel}

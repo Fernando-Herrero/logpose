@@ -60,9 +60,8 @@ function CommunityFeed({
         <Flex justify="center" pt="2">
           <Button
             type="button"
-            variant="soft"
+            variant="outline"
             color="gray"
-            highContrast
             disabled={isFetchingNextPage}
             onClick={() => void fetchNextPage()}
           >

@@ -75,7 +75,7 @@ export function LandingDesktopNav() {
         variant="outline"
         size="2"
         radius="full"
-        className="text-highlight hover:bg-highlight/15 shrink-0 shadow-[inset_0_0_0_1px_--alpha(var(--color-highlight)/70%)]"
+        className="text-highlight shrink-0 shadow-[inset_0_0_0_1px_--alpha(var(--color-highlight)/70%)]"
         asChild
       >
         <Link href="/login">{t('landing.nav.sign_in')}</Link>
@@ -84,7 +84,7 @@ export function LandingDesktopNav() {
         variant="outline"
         size="2"
         radius="full"
-        className="shrink-0 hover:bg-(--orange-a4)"
+        className="shrink-0"
         asChild
       >
         <Link href="/register">{t('landing.nav.sign_up')}</Link>

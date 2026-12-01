@@ -60,8 +60,8 @@ export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
         </Text>
         <Button
           mt="4"
-          variant="soft"
-          color="orange"
+          variant="outline"
+          color="gray"
           onClick={() => setSubmitted(false)}
         >
           {t('contact.send_another')}

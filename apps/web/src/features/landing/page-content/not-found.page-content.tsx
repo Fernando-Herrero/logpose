@@ -79,7 +79,7 @@ export default function NotFoundPageContent() {
               height={200}
               className="h-auto w-48 md:w-56"
             />
-            <Button asChild variant="soft" size="3" className="text-xl">
+            <Button asChild size="3" className="text-xl">
               <Link href="/">{t('not_found.back_home')}</Link>
             </Button>
           </Flex>

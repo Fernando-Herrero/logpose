@@ -145,7 +145,7 @@ export function CreatePostForm({
           <Flex gap="2">
             <Button
               type="button"
-              variant="soft"
+              variant="outline"
               color="gray"
               onClick={handleCancel}
             >

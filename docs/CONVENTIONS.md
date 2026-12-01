@@ -53,6 +53,16 @@ pages/<ruta>.page.tsx              → thin: routing + getServerSideProps + getL
 - Componentes custom + Tailwind solo cuando Radix no lo dé: `<picture>` multi-breakpoint, flip de carta, acordeón serie, banners con URL externa arbitraria, hover swap en avatar picker.
 - Mantener identidad visual legacy (fuentes One Piece, paleta naranja/crema) **encima** de Radix, no sustituirla por un look genérico de backoffice.
 - Colores: los tokens por rol de `@theme` en `globals.css` (`deep`, `page`, `raised`, `foreground`, `highlight`, `trim`, `shade`), nunca hex arbitrarios; en CSS, `var(--color-…)` y `--alpha()`. No usar nombres que ya define Radix (`surface`, `panel`, `background`, `overlay`) ni sus escalas, ni los que chocan con una utilidad de Tailwind: un `--color-cover` haría que `bg-cover` pintase también ese color. Tarjeta y baldosa interior: utilidades `card` y `tile`. Títulos con relieve y brillo: `title-glow`.
+- Botones: un papel por botón y ningún hover propio (lo pone Radix). Todos se ven en `/dashboard/dev/ui`, que solo existe en desarrollo.
+
+| Papel               | Cómo                                                     | Ejemplos                               |
+| ------------------- | -------------------------------------------------------- | -------------------------------------- |
+| Principal           | `Button` sin `variant` ni `color` (naranja macizo)       | Guardar, Publicar, Reintentar          |
+| Secundaria          | `variant="outline" color="gray"`                         | Cancelar, Cargar más                   |
+| Fantasma            | `variant="ghost" color="gray"`; crema con `highContrast` | Menú «…», Ver más                      |
+| Peligro             | `color="red"`                                            | Borrar la cuenta                       |
+| Navegación          | `DashboardNavButton` con `active`                        | Raíl, barra superior, buscador         |
+| Superficie clicable | `variant="ghost"` + utilidad `button-bare` (sin fondo)   | Avatar, portada, cabecera del acordeón |
 
 ### Imágenes — `next/image` vs `<img>`
 
@@ -69,7 +79,7 @@ No migrar todo a `next/image` de golpe: aplicar la tabla en código nuevo y al t
 ### Convención de páginas
 
 - Archivos en `src/pages/` con sufijo `.page.tsx`
-- `next.config.mjs`: `pageExtensions: ['page.tsx', 'page.ts']`
+- `next.config.mjs`: `pageExtensions: ['page.tsx', 'page.ts']`, más `dev.tsx` solo en desarrollo (páginas de muestra que no llegan a producción)
 - Ejemplo: `dashboard/community.page.tsx` → ruta `/dashboard/community`
 
 ### Estado

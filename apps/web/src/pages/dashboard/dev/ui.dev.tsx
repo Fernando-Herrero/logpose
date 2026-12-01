@@ -9,7 +9,6 @@ import {
   Card,
   Flex,
   Heading,
-  IconButton,
   Table,
   Text,
 } from '@radix-ui/themes';
@@ -21,6 +20,7 @@ import { toast } from 'sonner';
 
 import { Icon } from '@/components/icons/icon';
 import { toastAvatarUnlocked } from '@/features/avatar/ui/avatar-unlocked-toast';
+import { DashboardNavButton } from '@/features/dashboard/ui/dashboard-nav-button.component';
 import { withDashboardLayout } from '@/features/dashboard/with-dashboard-layout';
 import { getDashboardPageProps } from '@/integrations/auth/server';
 
@@ -114,27 +114,16 @@ function DevUiPage() {
           Navegación, superficie clicable y enlace
         </Heading>
         <Flex gap="4" align="center" wrap="wrap">
-          <IconButton
-            variant="ghost"
-            color="gray"
-            className="m-0! box-border size-9 p-0"
-            aria-label="Inactivo"
-          >
+          <DashboardNavButton active={false} aria-label="Inactivo">
             <Icon.Serie />
-          </IconButton>
-          <IconButton
-            variant="soft"
-            color="orange"
-            highContrast
-            className="m-0! box-border size-9 p-0"
-            aria-label="Activo"
-          >
+          </DashboardNavButton>
+          <DashboardNavButton active aria-label="Activo">
             <Icon.Serie />
-          </IconButton>
+          </DashboardNavButton>
           <Button
             variant="ghost"
             color="gray"
-            className="h-auto rounded-full p-0 hover:bg-transparent active:bg-transparent"
+            className="button-bare h-auto rounded-full p-0"
             aria-label="Cambiar avatar"
           >
             <Avatar
@@ -144,7 +133,7 @@ function DevUiPage() {
               radius="full"
             />
           </Button>
-          <Button asChild variant="soft" color="gray">
+          <Button asChild variant="outline" color="gray">
             <Link href="/dashboard">Ir al inicio</Link>
           </Button>
         </Flex>
@@ -190,14 +179,14 @@ function DevUiPage() {
       <Block id="feedback" title="Avisos">
         <Flex gap="3" wrap="wrap" mb="4">
           <Button
-            variant="soft"
+            variant="outline"
             color="gray"
             onClick={() => toast(t('serie.level_up', { level: 24 }))}
           >
             Aviso de nivel
           </Button>
           <Button
-            variant="soft"
+            variant="outline"
             color="gray"
             onClick={() => toastAvatarUnlocked('chopper', t)}
           >

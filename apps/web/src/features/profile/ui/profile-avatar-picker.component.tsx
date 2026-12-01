@@ -57,7 +57,7 @@ export function ProfileAvatarPicker({
         <Dialog.Close>
           <Button
             type="button"
-            variant="soft"
+            variant="outline"
             color="gray"
             disabled={updateProfile.isPending}
           >

@@ -1,4 +1,4 @@
-import { Flex, IconButton, Text } from '@radix-ui/themes';
+import { Flex, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next/pages';
@@ -6,6 +6,7 @@ import { useTranslation } from 'next-i18next/pages';
 import { Icon } from '@/components/icons/icon';
 import { DASHBOARD_TOPBAR_NAV_ITEMS } from '@/features/dashboard/dashboard-navigation';
 import { DashboardAccountMenu } from '@/features/dashboard/ui/dashboard-account-menu.component';
+import { DashboardNavButton } from '@/features/dashboard/ui/dashboard-nav-button.component';
 import { DashboardSearchBar } from '@/features/dashboard/ui/dashboard-search-bar.component';
 
 type DashboardTopBarProps = {
@@ -45,13 +46,10 @@ export function DashboardTopBar({ sectionLabel }: DashboardTopBarProps) {
             const NavIcon = Icon[item.icon];
 
             return (
-              <IconButton
+              <DashboardNavButton
                 key={item.id}
                 asChild
-                variant={active ? 'soft' : 'ghost'}
-                color={active ? 'orange' : 'gray'}
-                highContrast={active}
-                className="m-0! box-border size-9 p-0"
+                active={active}
                 aria-label={t(item.labelKey)}
               >
                 <Link
@@ -60,7 +58,7 @@ export function DashboardTopBar({ sectionLabel }: DashboardTopBarProps) {
                 >
                   <NavIcon />
                 </Link>
-              </IconButton>
+              </DashboardNavButton>
             );
           })}
 

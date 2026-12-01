@@ -74,7 +74,7 @@ export function ProfileCover({
             <Button
               type="button"
               size="1"
-              variant="soft"
+              variant="outline"
               color="gray"
               disabled={isSaving}
               onClick={onCancel}
@@ -131,7 +131,7 @@ export function ProfileCover({
                 variant="ghost"
                 color="gray"
                 aria-label={t('profile.change_cover_img')}
-                className="absolute inset-0 z-20 h-full w-full rounded-none hover:bg-transparent active:bg-transparent"
+                className="button-bare absolute inset-0 z-20 h-full w-full rounded-none"
                 onClick={startEdit}
               />
             </>

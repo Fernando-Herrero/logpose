@@ -52,7 +52,7 @@ export function SerieAccordion({
               aria-expanded={isOpen}
               aria-controls={panelId}
               onClick={onToggle}
-              className="m-0! flex h-auto flex-wrap items-baseline justify-start gap-2 p-0 text-left after:absolute after:inset-0 hover:bg-transparent"
+              className="button-bare m-0! flex h-auto flex-wrap items-baseline justify-start gap-2 p-0 text-left after:absolute after:inset-0"
             >
               <Text
                 as="span"

@@ -117,9 +117,8 @@ function ProfilePostList({
             <Flex justify="center" py="2">
               <Button
                 type="button"
-                variant="soft"
+                variant="outline"
                 color="gray"
-                highContrast
                 onClick={() => void fetchNextPage()}
               >
                 {t('errors.retry')}

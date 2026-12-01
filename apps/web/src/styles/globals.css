@@ -141,6 +141,11 @@
   @apply border-highlight/10 bg-deep/40 rounded-md border px-3 py-2;
 }
 
+/* Ghost button with no hover or pressed fill: avatars, covers and headers show their own feedback */
+@utility button-bare {
+  @apply hover:bg-transparent active:bg-transparent;
+}
+
 @utility title-glow {
   text-shadow:
     0 2px 0 var(--color-shade),

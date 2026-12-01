@@ -55,9 +55,8 @@ export function PostImagePicker({
       <Flex align="center" gap="2" wrap="wrap">
         <Button
           type="button"
-          variant="soft"
+          variant="outline"
           color="gray"
-          highContrast
           disabled={pickDisabled}
           onClick={onOpenPicker}
         >

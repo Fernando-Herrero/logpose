@@ -1,10 +1,10 @@
-import { IconButton } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next/pages';
 import { useEffect, useRef, useState } from 'react';
 
 import { Icon } from '@/components/icons/icon';
+import { DashboardNavButton } from '@/features/dashboard/ui/dashboard-nav-button.component';
 
 export function DashboardSearchBar() {
   const router = useRouter();
@@ -62,12 +62,6 @@ export function DashboardSearchBar() {
     close();
   }
 
-  const buttonVisualProps = {
-    variant: active ? ('soft' as const) : ('ghost' as const),
-    color: active ? ('orange' as const) : ('gray' as const),
-    highContrast: active,
-  };
-
   const isCloseAction = isOpen && !query.trim();
   const desktopButtonLabel = t(
     isCloseAction ? 'dashboard.topbar.search_close' : 'dashboard.nav.search',
@@ -75,16 +69,16 @@ export function DashboardSearchBar() {
 
   return (
     <>
-      <IconButton
+      <DashboardNavButton
         asChild
-        {...buttonVisualProps}
-        className="m-0! box-border size-9 p-0 md:hidden"
+        active={active}
+        className="md:hidden"
         aria-label={t('dashboard.nav.search')}
       >
         <Link href="/dashboard/search">
           <Icon.Search />
         </Link>
-      </IconButton>
+      </DashboardNavButton>
 
       <form
         ref={formRef}
@@ -112,16 +106,16 @@ export function DashboardSearchBar() {
             }
           }}
         />
-        <IconButton
+        <DashboardNavButton
           ref={buttonRef}
           type="submit"
-          {...buttonVisualProps}
-          className="m-0! box-border size-9 shrink-0 p-0"
+          active={active}
+          className="shrink-0"
           aria-label={desktopButtonLabel}
           aria-expanded={isOpen}
         >
           <Icon.Search />
-        </IconButton>
+        </DashboardNavButton>
       </form>
     </>
   );

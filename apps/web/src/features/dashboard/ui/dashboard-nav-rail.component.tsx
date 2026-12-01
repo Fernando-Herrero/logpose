@@ -1,4 +1,4 @@
-import { Box, Button, Flex, IconButton, Tooltip } from '@radix-ui/themes';
+import { Box, Flex, IconButton, Tooltip } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 
@@ -8,6 +8,7 @@ import {
   type DashboardNavItem,
   getDashboardNavItems,
 } from '@/features/dashboard/dashboard-navigation';
+import { DashboardNavButton } from '@/features/dashboard/ui/dashboard-nav-button.component';
 
 type DashboardNavRailProps = {
   activeTab: string;
@@ -82,18 +83,11 @@ function NavRailLink({
 
   return (
     <Tooltip side="right" content={t(item.labelKey)}>
-      <Button
-        asChild
-        variant={active ? 'soft' : 'ghost'}
-        color={active ? 'orange' : 'gray'}
-        highContrast={active}
-        className="m-0! box-border size-9 p-0"
-        aria-label={t(item.labelKey)}
-      >
+      <DashboardNavButton asChild active={active} aria-label={t(item.labelKey)}>
         <Link href={item.href} aria-current={active ? 'page' : undefined}>
           <NavIcon />
         </Link>
-      </Button>
+      </DashboardNavButton>
     </Tooltip>
   );
 }

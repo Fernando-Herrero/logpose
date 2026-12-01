@@ -136,7 +136,7 @@ export default function SettingsPremiumPageContent() {
       {sessionUser.verified ? (
         <AlertDialog.Root>
           <AlertDialog.Trigger>
-            <Button variant="soft" color="gray" className="w-fit">
+            <Button variant="outline" color="gray" className="w-fit">
               {t('settings.premium.cancel_button')}
             </Button>
           </AlertDialog.Trigger>
@@ -149,7 +149,7 @@ export default function SettingsPremiumPageContent() {
             </AlertDialog.Description>
             <Flex gap="3" mt="4" justify="end">
               <AlertDialog.Cancel>
-                <Button variant="soft" color="gray">
+                <Button variant="outline" color="gray">
                   {t('settings.premium.cancel_keep')}
                 </Button>
               </AlertDialog.Cancel>

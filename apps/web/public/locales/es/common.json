@@ -226,13 +226,6 @@
       "inspiration": "Inspira a otras series y juegos por su mundo detallado y creativo"
     }
   },
-  "home": {
-    "title": "One Piece LogPose v3",
-    "api_ok": "API OK — {{count}} usuarios",
-    "checking_api": "Comprobando API…",
-    "login": "Login",
-    "register": "Register"
-  },
   "landing": {
     "meta_title": "LogPose — Sigue tu viaje por One Piece",
     "meta_description": "Sigue tu progreso, colecciona cartas y conecta con otros fans de One Piece en un único diario de tripulación.",

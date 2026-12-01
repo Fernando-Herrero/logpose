@@ -97,7 +97,7 @@ export function LandingCtaComponent() {
         wrap="wrap"
         justify="center"
         gap="4"
-        className="`*:min-w-44"
+        className="*:min-w-44"
       >
         <Button
           size="3"
@@ -110,11 +110,11 @@ export function LandingCtaComponent() {
             onMouseMove={magnetize}
             onMouseLeave={demagnetize}
           >
-            {t('home.register')}
+            {t('landing.nav.sign_up')}
           </Link>
         </Button>
         <Button size="3" variant="outline" highContrast asChild>
-          <Link href="/login">{t('home.login')}</Link>
+          <Link href="/login">{t('landing.nav.sign_in')}</Link>
         </Button>
       </Flex>
     </section>

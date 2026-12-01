@@ -225,13 +225,6 @@
       "inspiration": "詳細で創造的な世界のおかげで他のシリーズやゲームにインスピレーションを与えています"
     }
   },
-  "home": {
-    "title": "One Piece LogPose v3",
-    "api_ok": "API OK — {{count}} ユーザー",
-    "checking_api": "APIを確認中…",
-    "login": "ログイン",
-    "register": "登録"
-  },
   "landing": {
     "meta_title": "LogPose — ワンピースの旅を追おう",
     "meta_description": "進捗を追跡し、カードを集め、仲間とつながる。麦わらの一味の航海日誌。",

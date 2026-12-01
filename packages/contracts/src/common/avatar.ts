@@ -57,15 +57,15 @@ export const AVATAR_OPTIONS: AvatarOption[] = AVATAR_CHARACTER_IDS.map(id => ({
   previewPath: avatarPreviewPath(id),
 }));
 
-/** First episode where each unlockable character appears (from data/research). */
+/** Episode where each character joins the crew (from data/research): unlocking on first appearance would spoil who joins. */
 export const AVATAR_PROGRESS_UNLOCK_RULES: Record<
   AvatarProgressUnlockCharacterId,
   number
 > = {
-  robin: 67,
-  chopper: 81,
-  brook: 337,
-  jimbe: 416,
+  chopper: 91,
+  robin: 130,
+  brook: 381,
+  jimbe: 980,
 };
 
 export function getProgressUnlockedAvatarIds(

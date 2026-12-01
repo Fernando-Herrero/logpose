@@ -314,29 +314,29 @@ describe('getPendingEpisodes', () => {
 describe('getNextAvatar', () => {
   it.each([
     // [descripción, último visto, skipFiller, total, avatar, faltan]
-    // Robin (67): del 54 al 67 son 14.
-    ['apagado, tras el 53', 53, false, 91, 'robin', 14],
-    // Del 54 al 67 son 14; el 54-60 (7) se salta: 14 - 7 = 7.
-    ['encendido, tras el 53', 53, true, 91, 'robin', 7],
-    // Del 46 al 67 son 22.
-    ['apagado, tras el 45', 45, false, 91, 'robin', 22],
-    // Del 46 al 67 son 22; el 50 y el 54-60 (8) se saltan: 22 - 8 = 14.
-    ['encendido, tras el 45', 45, true, 91, 'robin', 14],
-    // Solo queda el 67.
-    ['apagado, a un episodio de Robin', 66, false, 91, 'robin', 1],
-    ['encendido, a un episodio de Robin', 66, true, 91, 'robin', 1],
-    // Robin ya está (67 >= 67); Chopper (81): del 68 al 81 son 14.
-    ['justo al desbloquear a Robin', 67, false, 91, 'chopper', 14],
-    // Chopper ya está; Brook (337): del 82 al 337 son 256. En estos arcos nada
-    // es saltable; con la serie entera serían 200.
-    ['apagado, tras el 81', 81, false, 1155, 'brook', 256],
-    ['encendido, tras el 81', 81, true, 1155, 'brook', 256],
-    // Brook ya está; Jimbe (416): del 338 al 416 son 79.
-    ['justo al desbloquear a Brook', 337, false, 1155, 'jimbe', 79],
-    // Usuario nuevo: del 1 al 67 son 67.
-    ['apagado, sin nada visto', 0, false, 91, 'robin', 67],
-    // Del 1 al 67 son 67; el 50 y el 54-60 (8) se saltan: 67 - 8 = 59.
-    ['encendido, sin nada visto', 0, true, 91, 'robin', 59],
+    // Chopper (91): del 54 al 91 son 38.
+    ['apagado, tras el 53', 53, false, 91, 'chopper', 38],
+    // Del 54 al 91 son 38; el 54-60 (7) se salta: 38 - 7 = 31.
+    ['encendido, tras el 53', 53, true, 91, 'chopper', 31],
+    // Del 46 al 91 son 46.
+    ['apagado, tras el 45', 45, false, 91, 'chopper', 46],
+    // Del 46 al 91 son 46; el 50 y el 54-60 (8) se saltan: 46 - 8 = 38.
+    ['encendido, tras el 45', 45, true, 91, 'chopper', 38],
+    // Solo queda el 91.
+    ['apagado, a un episodio de Chopper', 90, false, 91, 'chopper', 1],
+    ['encendido, a un episodio de Chopper', 90, true, 91, 'chopper', 1],
+    // Chopper ya está (91 >= 91); Robin (130): del 92 al 130 son 39.
+    ['justo al desbloquear a Chopper', 91, false, 1155, 'robin', 39],
+    // Robin ya está; Brook (381): del 131 al 381 son 251. En estos arcos nada
+    // es saltable.
+    ['apagado, tras el 130', 130, false, 1155, 'brook', 251],
+    ['encendido, tras el 130', 130, true, 1155, 'brook', 251],
+    // Brook ya está; Jimbe (980): del 382 al 980 son 599.
+    ['justo al desbloquear a Brook', 381, false, 1155, 'jimbe', 599],
+    // Usuario nuevo: del 1 al 91 son 91.
+    ['apagado, sin nada visto', 0, false, 91, 'chopper', 91],
+    // Del 1 al 91 son 91; el 50 y el 54-60 (8) se saltan: 91 - 8 = 83.
+    ['encendido, sin nada visto', 0, true, 91, 'chopper', 83],
   ])(
     '%s',
     (_, lastWatchedEpisode, skipFiller, totalEpisodes, id, remaining) => {
@@ -347,8 +347,8 @@ describe('getNextAvatar', () => {
   );
 
   it.each([
-    ['justo al desbloquear a Jimbe', 416],
-    ['pasado Jimbe', 500],
+    ['justo al desbloquear a Jimbe', 980],
+    ['pasado Jimbe', 1000],
   ])('no da avatar %s', (_, lastWatchedEpisode) => {
     expect(
       getNextAvatar({
@@ -426,27 +426,27 @@ describe('getUnlockedAvatars', () => {
 
   it.each([
     [
-      'al pasar Drum Island solo desbloquea a Chopper',
-      state(80, ['robin']),
-      state(81, ['chopper', 'robin']),
-      ['chopper'],
+      'al unirse Robin solo desbloquea a Robin',
+      state(129, ['chopper']),
+      state(130, ['chopper', 'robin']),
+      ['robin'],
     ],
     [
-      'del 0 al 500 desbloquea los cuatro, por orden de aparición',
+      'del 0 al 1000 desbloquea los cuatro, por orden de unión',
       state(0, []),
-      state(500, ['chopper', 'robin', 'brook', 'jimbe']),
-      ['robin', 'chopper', 'brook', 'jimbe'],
+      state(1000, ['chopper', 'robin', 'brook', 'jimbe']),
+      ['chopper', 'robin', 'brook', 'jimbe'],
     ],
     [
       'al desmarcar no desbloquea ninguno',
-      state(81, ['robin', 'chopper']),
-      state(80, ['robin']),
+      state(130, ['chopper', 'robin']),
+      state(129, ['chopper']),
       [],
     ],
     [
       'sin cambio en los avatares no desbloquea ninguno',
-      state(80, ['robin']),
-      state(80, ['robin']),
+      state(129, ['chopper']),
+      state(129, ['chopper']),
       [],
     ],
   ])('%s', (_, before, after, expected) => {

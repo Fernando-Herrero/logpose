@@ -113,18 +113,18 @@ describe('ProgressService.set', () => {
       lastWatchedEpisode: 500,
       experience: 63_480,
       level: 65,
-      avatars: ['chopper', 'robin', 'brook', 'jimbe'],
+      avatars: ['chopper', 'robin', 'brook'],
     });
   });
 
-  it('llegar al 81 desbloquea a Chopper', async () => {
+  it('llegar al 91 desbloquea a Chopper', async () => {
     const id = await newUserId();
-    await service.set(id, 80);
+    await service.set(id, 90);
 
-    const { before, after } = await service.set(id, 81);
+    const { before, after } = await service.set(id, 91);
 
-    expect(before.avatars).toEqual(['robin']);
-    expect(after.avatars).toEqual(['chopper', 'robin']);
+    expect(before.avatars).toEqual([]);
+    expect(after.avatars).toEqual(['chopper']);
   });
 
   it('0 reinicia el progreso', async () => {

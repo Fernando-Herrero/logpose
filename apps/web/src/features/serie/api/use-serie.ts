@@ -13,6 +13,7 @@ import {
 } from '@/features/auth/api/session-user';
 import { profileKeys } from '@/features/profile/api/profile.keys';
 import { serieKeys } from '@/features/serie/api/serie.keys';
+import { getProgressCelebration } from '@/features/serie/serie.selectors';
 import { useLocale } from '@/integrations/next-i18next/use-locale';
 import { client } from '@/integrations/orpc/orpc.client';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
@@ -77,7 +78,16 @@ export function useSetProgressMutation() {
     mutationKey: serieKeys.progress(),
     mutationFn: (lastWatchedEpisode: number) =>
       client.progress.set({ lastWatchedEpisode }),
-    onSuccess: ({ after }) => {
+    onSuccess: ({ before, after }) => {
+      const celebration = getProgressCelebration(before, after);
+      if (celebration) {
+        toast(t('serie.level_up', { level: celebration.level }), {
+          description:
+            celebration.rank &&
+            t('serie.rank_up', { rank: t(`profile.rank.${celebration.rank}`) }),
+        });
+      }
+
       const sessionUser = getSessionUser(queryClient);
 
       if (sessionUser) {

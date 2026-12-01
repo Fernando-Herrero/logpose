@@ -3,7 +3,11 @@ import {
   AVATAR_PROGRESS_UNLOCK_RULES,
 } from '@logpose/contracts/common/avatar';
 
-import type { SerieArc } from '@/features/serie/serie.types';
+import { getPirateRank } from '@/features/profile/profile.constants';
+import type {
+  SerieArc,
+  SerieProgressState,
+} from '@/features/serie/serie.types';
 
 export function getSerieXpPercent(experience: number, totalExperience: number) {
   return Math.min(100, Math.round((experience / totalExperience) * 100));
@@ -112,4 +116,18 @@ const EPISODE_MINUTES = 24;
 
 export function getWatchedHours(lastWatchedEpisode: number) {
   return Math.round((lastWatchedEpisode * EPISODE_MINUTES) / 60);
+}
+
+// Un salto de varios niveles se celebra una vez, con el nivel y el rango finales.
+export function getProgressCelebration(
+  before: SerieProgressState,
+  after: SerieProgressState,
+) {
+  if (after.level <= before.level) return null;
+
+  const rank = getPirateRank(after.level);
+  return {
+    level: after.level,
+    rank: rank === getPirateRank(before.level) ? null : rank,
+  };
 }

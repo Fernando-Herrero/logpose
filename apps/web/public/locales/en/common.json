@@ -483,6 +483,8 @@
     "loading": "Loading…",
     "error": "Could not load the timeline",
     "progress_error": "Could not save your progress",
+    "level_up": "Level {{level}}!",
+    "rank_up": "New rank: {{rank}}",
     "sagas_heading": "Sagas ({{count}})",
     "saga_meta": "{{arcs}} arcs · {{episodes}} episodes",
     "arcs_heading": "{{saga}} arcs",

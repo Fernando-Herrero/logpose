@@ -6,6 +6,7 @@ import {
   getNextAvatar,
   getNextStop,
   getPendingEpisodes,
+  getProgressCelebration,
   getWatchedHours,
 } from '@/features/serie/serie.selectors';
 import type { SerieArc } from '@/features/serie/serie.types';
@@ -373,5 +374,37 @@ describe('getWatchedHours', () => {
     [500, 200],
   ])('con el %i visto lleva %i horas', (lastWatchedEpisode, expected) => {
     expect(getWatchedHours(lastWatchedEpisode)).toBe(expected);
+  });
+});
+
+describe('getProgressCelebration', () => {
+  const state = (level: number) => ({
+    lastWatchedEpisode: 0,
+    experience: 0,
+    level,
+    avatars: [],
+  });
+
+  it.each([
+    ['sube del 23 al 24: celebra el nivel sin rango', 23, 24, null],
+    ['sube del 24 al 25: celebra el nivel y el rango pirate', 24, 25, 'pirate'],
+    [
+      'salta del 1 al 65: un solo resultado con el rango supernova',
+      1,
+      65,
+      'supernova',
+    ],
+  ])('%s', (_, before, after, rank) => {
+    expect(getProgressCelebration(state(before), state(after))).toEqual({
+      level: after,
+      rank,
+    });
+  });
+
+  it.each([
+    ['baja del 24 al 23 al desmarcar', 24, 23],
+    ['se queda en el mismo nivel', 24, 24],
+  ])('no celebra nada si %s', (_, before, after) => {
+    expect(getProgressCelebration(state(before), state(after))).toBeNull();
   });
 });

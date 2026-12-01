@@ -386,6 +386,17 @@
     "progress_share_label": "Of the series",
     "progress_share": "{{value}}%",
     "progress_arc_label": "Current arc",
+    "progress_level_rank": "Level {{level}} · {{rank}}",
+    "rank": {
+      "cabin_boy": "Cabin Boy",
+      "sailor": "Sailor",
+      "pirate": "Pirate",
+      "captain": "Captain",
+      "supernova": "Supernova",
+      "warlord": "Warlord",
+      "emperor": "Emperor",
+      "pirate_king": "Pirate King"
+    },
     "progress_xp_label": "Experience",
     "progress_xp_of_total": "{{current}} / {{total}} XP from catalog",
     "progress_empty": "No episodes marked yet — explore the timeline to start",

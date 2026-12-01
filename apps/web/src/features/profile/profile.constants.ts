@@ -23,6 +23,26 @@ export function getUserDisplayName(user: UserDisplayNameFields): string {
   return fullName || user.username;
 }
 
+// Cada tramo empieza en el nivel con el que se cierra una saga; 98 es el máximo.
+const PIRATE_RANKS = [
+  { minLevel: 98, rank: 'pirate_king' },
+  { minLevel: 86, rank: 'emperor' },
+  { minLevel: 70, rank: 'warlord' },
+  { minLevel: 58, rank: 'supernova' },
+  { minLevel: 44, rank: 'captain' },
+  { minLevel: 25, rank: 'pirate' },
+  { minLevel: 10, rank: 'sailor' },
+  { minLevel: 1, rank: 'cabin_boy' },
+] as const;
+
+export type PirateRank = (typeof PIRATE_RANKS)[number]['rank'];
+
+export function getPirateRank(level: number): PirateRank {
+  return (
+    PIRATE_RANKS.find(({ minLevel }) => level >= minLevel)?.rank ?? 'cabin_boy'
+  );
+}
+
 export const PROFILE_UNLOCKED_CARD_KEYS = [
   'characters',
   'items',

@@ -41,6 +41,9 @@ Experiencia del usuario: la suma de `episode.experience` de los episodios vistos
 **Nivel**:
 Sale de la XP: el mayor L con `15·L·(L−1)` menor o igual que ella. No se guarda.
 
+**Rango pirata** (`PirateRank`):
+Título que acompaña al nivel en el perfil, por tramos que empiezan en el nivel con el que se cierra una saga: Grumete, Marinero, Pirata, Capitán, Supernova, Shichibukai, Emperador y Rey de los Piratas (98, el máximo). Tabla en `features/profile/profile.constants.ts`. No se guarda.
+
 **Berries**:
 Moneda blanda del juego. Sin implementar.
 

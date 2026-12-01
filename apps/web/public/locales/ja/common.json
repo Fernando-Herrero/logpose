@@ -385,6 +385,17 @@
     "progress_share_label": "シリーズ達成率",
     "progress_share": "{{value}}%",
     "progress_arc_label": "現在のアーク",
+    "progress_level_rank": "レベル {{level}} · {{rank}}",
+    "rank": {
+      "cabin_boy": "見習い",
+      "sailor": "船員",
+      "pirate": "海賊",
+      "captain": "船長",
+      "supernova": "超新星",
+      "warlord": "七武海",
+      "emperor": "四皇",
+      "pirate_king": "海賊王"
+    },
     "progress_xp_label": "経験値",
     "progress_xp_of_total": "カタログ {{total}} XP 中 {{current}} XP",
     "progress_empty": "まだエピソードがありません — 年表から始めましょう",

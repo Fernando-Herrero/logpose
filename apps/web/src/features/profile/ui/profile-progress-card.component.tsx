@@ -1,3 +1,4 @@
+import { levelFromExperience } from '@logpose/contracts/common/level';
 import {
   Card,
   Flex,
@@ -14,6 +15,7 @@ import { Suspense } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
+import { getPirateRank } from '@/features/profile/profile.constants';
 import type { ProfileUser } from '@/features/profile/profile.types';
 import {
   useSerieTotalEpisodes,
@@ -101,12 +103,16 @@ function ProfileSerieStats({
 function ProfileXpProgress({ experience }: { experience: number }) {
   const { t } = useTranslation();
   const totalExperience = useSerieTotalExperience();
+  const level = levelFromExperience(experience);
 
   return (
     <Flex direction="column" gap="2">
       <Flex align="center" justify="between" gap="3">
         <Text as="span" size="2" className="text-foreground/85">
-          {t('profile.progress_xp_label')}
+          {t('profile.progress_level_rank', {
+            level,
+            rank: t(`profile.rank.${getPirateRank(level)}`),
+          })}
         </Text>
         <Text as="span" size="2" weight="bold" className="text-highlight">
           {t('profile.experience', { value: experience })}

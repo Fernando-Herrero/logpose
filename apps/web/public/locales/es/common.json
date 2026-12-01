@@ -386,6 +386,17 @@
     "progress_share_label": "De la serie",
     "progress_share": "{{value}} %",
     "progress_arc_label": "Arco actual",
+    "progress_level_rank": "Nivel {{level}} · {{rank}}",
+    "rank": {
+      "cabin_boy": "Grumete",
+      "sailor": "Marinero",
+      "pirate": "Pirata",
+      "captain": "Capitán",
+      "supernova": "Supernova",
+      "warlord": "Shichibukai",
+      "emperor": "Emperador",
+      "pirate_king": "Rey de los Piratas"
+    },
     "progress_xp_label": "Experiencia",
     "progress_xp_of_total": "{{current}} / {{total}} XP del catálogo",
     "progress_empty": "Sin episodios marcados — explora la cronología para empezar",

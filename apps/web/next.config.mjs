@@ -9,7 +9,12 @@ const monorepoRoot = path.join(appDir, '..', '..');
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  pageExtensions: ['page.tsx', 'page.ts'],
+  // `*.dev.tsx`: pages that only exist in development (never built for production).
+  pageExtensions: [
+    'page.tsx',
+    'page.ts',
+    ...(process.env.NODE_ENV === 'development' ? ['dev.tsx'] : []),
+  ],
   outputFileTracingRoot: monorepoRoot,
   outputFileTracingIncludes: {
     '/**/*': ['./next-i18next.config.js', './public/locales/**/*'],

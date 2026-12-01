@@ -5,6 +5,7 @@ import {
   useSerieTotalEpisodes,
   useSetProgressMutation,
 } from '@/features/serie/api/use-serie';
+import { ExperienceFloat } from '@/features/serie/ui/experience-float.component';
 
 export function SerieCatchUp({
   lastWatchedEpisode,
@@ -39,9 +40,11 @@ export function SerieCatchUp({
             className="mt-1 w-28"
           />
         </Text>
-        <Button type="submit" loading={setProgress.isPending}>
-          {t('serie.catch_up_submit')}
-        </Button>
+        <ExperienceFloat progress={setProgress.data}>
+          <Button type="submit" loading={setProgress.isPending}>
+            {t('serie.catch_up_submit')}
+          </Button>
+        </ExperienceFloat>
       </Flex>
     </form>
   );

@@ -25,6 +25,7 @@ import {
   useSuspenseSerieAllArcs,
 } from '@/features/serie/api/use-serie';
 import { getNextStop } from '@/features/serie/serie.selectors';
+import { ExperienceFloat } from '@/features/serie/ui/experience-float.component';
 import { useLocale } from '@/integrations/next-i18next/use-locale';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
 
@@ -81,14 +82,17 @@ function NextEpisode({
         className="profile-xp-progress h-2"
       />
       {compass && <ArcCompass {...compass} />}
-      <Button
-        size="3"
-        mt="4"
-        loading={setProgress.isPending}
-        onClick={() => setProgress.mutate(number)}
-      >
-        {t('serie.next_mark_watched')}
-      </Button>
+      <Box mt="4">
+        <ExperienceFloat progress={setProgress.data}>
+          <Button
+            size="3"
+            loading={setProgress.isPending}
+            onClick={() => setProgress.mutate(number)}
+          >
+            {t('serie.next_mark_watched')}
+          </Button>
+        </ExperienceFloat>
+      </Box>
     </>
   );
 }

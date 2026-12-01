@@ -17,6 +17,7 @@ import { serieKeys } from '@/features/serie/api/serie.keys';
 import { useSetProgressMutation } from '@/features/serie/api/use-serie';
 import { getChapterRanges } from '@/features/serie/serie.selectors';
 import type { SerieArcTexts, SerieEpisode } from '@/features/serie/serie.types';
+import { ExperienceFloat } from '@/features/serie/ui/experience-float.component';
 import { SerieEpisodeRewards } from '@/features/serie/ui/serie-episode-rewards.component';
 import { useLocale } from '@/integrations/next-i18next/use-locale';
 
@@ -76,16 +77,18 @@ export function SerieEpisodeCard({
 
               <Tooltip content={t('serie.viewed_chapter')}>
                 <Box>
-                  <Checkbox
-                    checked={watched}
-                    disabled={isSavingProgress}
-                    aria-label={`${t('serie.viewed_chapter')}: ${t('serie.episode_number', { number: episode.number })}`}
-                    onCheckedChange={() =>
-                      setProgress.mutate(
-                        watched ? episode.number - 1 : episode.number,
-                      )
-                    }
-                  />
+                  <ExperienceFloat progress={setProgress.data}>
+                    <Checkbox
+                      checked={watched}
+                      disabled={isSavingProgress}
+                      aria-label={`${t('serie.viewed_chapter')}: ${t('serie.episode_number', { number: episode.number })}`}
+                      onCheckedChange={() =>
+                        setProgress.mutate(
+                          watched ? episode.number - 1 : episode.number,
+                        )
+                      }
+                    />
+                  </ExperienceFloat>
                 </Box>
               </Tooltip>
             </Flex>

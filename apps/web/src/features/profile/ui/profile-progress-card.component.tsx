@@ -1,11 +1,13 @@
 import {
   Card,
   Flex,
+  Grid,
   Heading,
   Progress,
   Skeleton,
   Text,
 } from '@radix-ui/themes';
+import { usePrefetchQuery, useSuspenseQuery } from '@tanstack/react-query';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import { Suspense } from 'react';
@@ -13,13 +15,88 @@ import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
 import type { ProfileUser } from '@/features/profile/profile.types';
-import { useSerieTotalExperience } from '@/features/serie/api/use-serie';
-import { getSerieXpPercent } from '@/features/serie/serie.selectors';
+import {
+  useSerieTotalEpisodes,
+  useSerieTotalExperience,
+} from '@/features/serie/api/use-serie';
+import {
+  getSerieXpPercent,
+  getWatchedHours,
+} from '@/features/serie/serie.selectors';
+import { useLocale } from '@/integrations/next-i18next/use-locale';
+import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
 
 type ProfileProgressCardProps = {
   user: ProfileUser;
   isOwner?: boolean;
 };
+
+function ProfileSerieStats({
+  lastWatchedEpisode,
+}: {
+  lastWatchedEpisode: number;
+}) {
+  const { t } = useTranslation();
+  const locale = useLocale();
+  // Cada hook de suspense para el componente hasta tener su dato: sin esto, el
+  // episodio no se pediría hasta que llegaran las sagas, aunque no dependa de ellas.
+  usePrefetchQuery(allQueriesOptions.serie.episode(lastWatchedEpisode));
+  const totalEpisodes = useSerieTotalEpisodes();
+  const { data: episode } = useSuspenseQuery(
+    allQueriesOptions.serie.episode(lastWatchedEpisode),
+  );
+  const { data: arc } = useSuspenseQuery(
+    allQueriesOptions.serie.arcTexts(episode.arcSlug, locale),
+  );
+
+  const items = [
+    {
+      label: t('profile.progress_episode_label'),
+      value: t('serie.episode_number', { number: lastWatchedEpisode }),
+    },
+    {
+      label: t('profile.progress_hours_label'),
+      value: t('profile.progress_hours', {
+        value: getWatchedHours(lastWatchedEpisode),
+      }),
+    },
+    {
+      label: t('profile.progress_share_label'),
+      value: t('profile.progress_share', {
+        // Hasta el 5 redondea a 0, y aquí siempre hay algún episodio visto.
+        value: Math.round((lastWatchedEpisode / totalEpisodes) * 100) || '< 1',
+      }),
+    },
+    {
+      label: t('profile.progress_arc_label'),
+      value: arc.name,
+    },
+  ];
+
+  return (
+    <Grid asChild columns={{ initial: '2', sm: '4' }} gap="3">
+      <dl className="m-0">
+        {items.map(item => (
+          <Flex asChild key={item.label} direction="column" gap="1">
+            <div className="tile">
+              <Text asChild size="1" color="gray">
+                <dt>{item.label}</dt>
+              </Text>
+              <Text
+                asChild
+                size="2"
+                weight="medium"
+                className="text-foreground"
+              >
+                <dd className="m-0">{item.value}</dd>
+              </Text>
+            </div>
+          </Flex>
+        ))}
+      </dl>
+    </Grid>
+  );
+}
 
 function ProfileXpProgress({ experience }: { experience: number }) {
   const { t } = useTranslation();
@@ -80,27 +157,16 @@ export function ProfileProgressCard({
         </Flex>
 
         {user.lastWatchedEpisode > 0 ? (
-          <Flex direction="column" gap="3">
-            <Flex direction="column" gap="1" className="tile">
-              <Text as="span" size="1" color="gray">
-                {t('profile.progress_episode_label')}
-              </Text>
-              <Text
-                as="span"
-                size="2"
-                weight="medium"
-                className="text-foreground"
-              >
-                {t('serie.episode_number', { number: user.lastWatchedEpisode })}
-              </Text>
-            </Flex>
-
-            <ErrorBoundary FallbackComponent={QueryErrorFallback}>
-              <Suspense fallback={<Skeleton height="64px" />}>
+          <ErrorBoundary FallbackComponent={QueryErrorFallback}>
+            <Suspense fallback={<Skeleton height="160px" />}>
+              <Flex direction="column" gap="3">
+                <ProfileSerieStats
+                  lastWatchedEpisode={user.lastWatchedEpisode}
+                />
                 <ProfileXpProgress experience={user.experience} />
-              </Suspense>
-            </ErrorBoundary>
-          </Flex>
+              </Flex>
+            </Suspense>
+          </ErrorBoundary>
         ) : (
           <Text as="p" size="2" className="text-foreground/50 italic">
             {t(

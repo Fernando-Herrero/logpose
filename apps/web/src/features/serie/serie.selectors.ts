@@ -107,3 +107,9 @@ export function getChapterRanges(chapters: number[]) {
   });
   return ranges;
 }
+
+const EPISODE_MINUTES = 24;
+
+export function getWatchedHours(lastWatchedEpisode: number) {
+  return Math.round((lastWatchedEpisode * EPISODE_MINUTES) / 60);
+}

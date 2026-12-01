@@ -6,6 +6,7 @@ import {
   getNextAvatar,
   getNextStop,
   getPendingEpisodes,
+  getWatchedHours,
 } from '@/features/serie/serie.selectors';
 import type { SerieArc } from '@/features/serie/serie.types';
 
@@ -360,5 +361,17 @@ describe('getChapterRanges', () => {
     expect(getChapterRanges([700])).toEqual(['700']);
     expect(getChapterRanges([700, 701, 702])).toEqual(['700–702']);
     expect(getChapterRanges([890, 891, 894])).toEqual(['890–891', '894']);
+  });
+});
+
+describe('getWatchedHours', () => {
+  // 24 minutos por episodio, redondeado a horas enteras.
+  it.each([
+    // 53 × 24 = 1272 min = 21,2 h.
+    [53, 21],
+    // 500 × 24 = 12000 min = 200 h.
+    [500, 200],
+  ])('con el %i visto lleva %i horas', (lastWatchedEpisode, expected) => {
+    expect(getWatchedHours(lastWatchedEpisode)).toBe(expected);
   });
 });

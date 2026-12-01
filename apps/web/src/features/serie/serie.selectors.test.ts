@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import {
   getArcArrivalDate,
+  getChapterRanges,
   getNextAvatar,
   getNextStop,
   getPendingEpisodes,
@@ -351,5 +352,13 @@ describe('getNextAvatar', () => {
         skipFiller: false,
       }),
     ).toBeUndefined();
+  });
+});
+
+describe('getChapterRanges', () => {
+  it('junta los capítulos seguidos en tramos', () => {
+    expect(getChapterRanges([700])).toEqual(['700']);
+    expect(getChapterRanges([700, 701, 702])).toEqual(['700–702']);
+    expect(getChapterRanges([890, 891, 894])).toEqual(['890–891', '894']);
   });
 });

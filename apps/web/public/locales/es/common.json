@@ -480,6 +480,8 @@
     "select_arc": "Selecciona un arco",
     "episode_number": "Ep. {{number}}",
     "episode_xp": "+{{xp}} XP",
+    "adapts_chapters_one": "Capítulo {{chapters}}",
+    "adapts_chapters_other": "Capítulos {{chapters}}",
     "no_episodes": "Aún no hay episodios importados para este arco",
     "filler": "Relleno",
     "rewards_heading": "Recompensas",

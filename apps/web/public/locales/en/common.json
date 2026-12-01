@@ -480,6 +480,8 @@
     "select_arc": "Select an arc",
     "episode_number": "Ep. {{number}}",
     "episode_xp": "+{{xp}} XP",
+    "adapts_chapters_one": "Chapter {{chapters}}",
+    "adapts_chapters_other": "Chapters {{chapters}}",
     "no_episodes": "No episodes imported for this arc yet",
     "filler": "Filler",
     "rewards_heading": "Rewards",

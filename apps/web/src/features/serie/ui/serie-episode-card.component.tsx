@@ -15,8 +15,10 @@ import { useState } from 'react';
 
 import { serieKeys } from '@/features/serie/api/serie.keys';
 import { useSetProgressMutation } from '@/features/serie/api/use-serie';
+import { getChapterRanges } from '@/features/serie/serie.selectors';
 import type { SerieArcTexts, SerieEpisode } from '@/features/serie/serie.types';
 import { SerieEpisodeRewards } from '@/features/serie/ui/serie-episode-rewards.component';
+import { useLocale } from '@/integrations/next-i18next/use-locale';
 
 type SerieEpisodeCardProps = {
   episode: SerieEpisode;
@@ -32,6 +34,7 @@ export function SerieEpisodeCard({
   skipped,
 }: SerieEpisodeCardProps) {
   const { t } = useTranslation();
+  const locale = useLocale();
   const [showRewards, setShowRewards] = useState(false);
   const episodeTexts = texts.episodes[episode.number];
   const setProgress = useSetProgressMutation();
@@ -91,6 +94,16 @@ export function SerieEpisodeCard({
               <Badge color="orange" variant="soft" size="1">
                 {t('serie.episode_xp', { xp: episode.experience })}
               </Badge>
+              {episode.adaptsChapters.length > 0 ? (
+                <Text as="p" size="1" className="text-foreground/60">
+                  {t('serie.adapts_chapters', {
+                    count: episode.adaptsChapters.length,
+                    chapters: new Intl.ListFormat(locale).format(
+                      getChapterRanges(episode.adaptsChapters),
+                    ),
+                  })}
+                </Text>
+              ) : null}
               <Button
                 type="button"
                 variant="ghost"

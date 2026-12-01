@@ -95,3 +95,15 @@ export function getNextAvatar(input: PendingEpisodesInput) {
       .length,
   };
 }
+
+// [890, 891, 894] → ['890–891', '894']
+export function getChapterRanges(chapters: number[]) {
+  const ranges: string[] = [];
+  let start = chapters[0];
+  chapters.forEach((chapter, index) => {
+    if (chapters[index + 1] === chapter + 1) return;
+    ranges.push(start === chapter ? `${chapter}` : `${start}–${chapter}`);
+    start = chapters[index + 1];
+  });
+  return ranges;
+}

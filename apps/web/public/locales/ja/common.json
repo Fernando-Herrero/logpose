@@ -479,6 +479,7 @@
     "select_arc": "アークを選択",
     "episode_number": "第{{number}}話",
     "episode_xp": "+{{xp}} XP",
+    "adapts_chapters_other": "原作 第{{chapters}}話",
     "no_episodes": "このアークのエピソードはまだインポートされていません",
     "filler": "フィラー",
     "rewards_heading": "報酬",

@@ -120,7 +120,6 @@ function ProfilePostList({
                 variant="soft"
                 color="gray"
                 highContrast
-                className="cursor-pointer"
                 onClick={() => void fetchNextPage()}
               >
                 {t('errors.retry')}

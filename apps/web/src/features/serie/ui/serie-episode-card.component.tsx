@@ -111,7 +111,7 @@ export function SerieEpisodeCard({
                 highContrast
                 aria-expanded={showRewards}
                 aria-controls={`episode-${episode.number}-rewards`}
-                className="text-highlight/80 hover:text-highlight h-auto cursor-pointer px-1"
+                className="text-highlight/80 h-auto px-1"
                 onClick={() => setShowRewards(open => !open)}
               >
                 {showRewards

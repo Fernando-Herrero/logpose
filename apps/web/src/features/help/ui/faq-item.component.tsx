@@ -26,7 +26,7 @@ export function FaqItem({ question, answer }: FaqItemProps) {
           aria-expanded={open}
           aria-controls={panelId}
           onClick={() => setOpen(value => !value)}
-          className="font-road-captain text-highlight/90 h-auto w-full max-w-full min-w-0 cursor-pointer justify-between gap-3 px-4 py-3 text-left text-lg font-bold tracking-wide"
+          className="font-road-captain text-highlight/90 h-auto w-full max-w-full min-w-0 justify-between gap-3 px-4 py-3 text-left text-lg font-bold tracking-wide"
         >
           <Text as="span" className="min-w-0 flex-1 text-left">
             {question}

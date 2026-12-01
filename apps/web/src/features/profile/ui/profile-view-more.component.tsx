@@ -34,7 +34,7 @@ export function ProfileViewMore({
         variant="ghost"
         color="gray"
         highContrast
-        className="flex h-auto w-full cursor-pointer justify-between p-0 hover:bg-transparent active:bg-transparent"
+        className="w-full justify-between"
         aria-expanded={open}
         onClick={() => setOpen(current => !current)}
       >

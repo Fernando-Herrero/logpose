@@ -59,7 +59,6 @@ export function PostImagePicker({
           color="gray"
           highContrast
           disabled={pickDisabled}
-          className={pickDisabled ? 'cursor-not-allowed' : 'cursor-pointer'}
           onClick={onOpenPicker}
         >
           <ImageIcon size={16} aria-hidden />
@@ -93,7 +92,7 @@ export function PostImagePicker({
                   color="gray"
                   highContrast
                   aria-label={t('posts.create_images_remove')}
-                  className="absolute top-1 right-1 cursor-pointer opacity-90"
+                  className="absolute top-1 right-1 opacity-90"
                   onClick={() => onRemove(item.previewUrl)}
                 >
                   <XIcon size={12} aria-hidden />

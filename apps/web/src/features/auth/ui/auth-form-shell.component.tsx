@@ -83,7 +83,7 @@ export function AuthSubmitButton({
       type="submit"
       size="3"
       disabled={disabled}
-      className="font-road-captain tracking-wider uppercase transition hover:-translate-y-0.5"
+      className="font-road-captain tracking-wider uppercase"
     >
       {pending ? pendingLabel : label}
     </Button>

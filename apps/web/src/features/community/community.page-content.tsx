@@ -64,7 +64,6 @@ function CommunityFeed({
             color="gray"
             highContrast
             disabled={isFetchingNextPage}
-            className="cursor-pointer"
             onClick={() => void fetchNextPage()}
           >
             {isFetchingNextPage

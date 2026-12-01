@@ -113,7 +113,7 @@ export function ProfileEditableField({
       color="gray"
       highContrast={hasValue}
       aria-label={`${label}: ${hasValue ? value.trim() : emptyText}`}
-      className="group hover:border-highlight/20 hover:bg-highlight/5 active:bg-highlight/8 h-auto w-full max-w-full cursor-pointer justify-between rounded-md border border-transparent px-2 py-1 text-left"
+      className="group h-auto w-full max-w-full justify-between px-2 py-1 text-left"
       onClick={startEdit}
     >
       {hasValue ? (

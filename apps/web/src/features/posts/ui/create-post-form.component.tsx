@@ -147,7 +147,6 @@ export function CreatePostForm({
               type="button"
               variant="soft"
               color="gray"
-              className="cursor-pointer"
               onClick={handleCancel}
             >
               {t('posts.create_cancel')}
@@ -157,11 +156,7 @@ export function CreatePostForm({
               selector={state => state.values.text.trim().length > 0}
             >
               {hasText => (
-                <Button
-                  type="submit"
-                  disabled={!hasText}
-                  className={!hasText ? 'cursor-not-allowed' : 'cursor-pointer'}
-                >
+                <Button type="submit" disabled={!hasText}>
                   {t('posts.create_submit')}
                 </Button>
               )}

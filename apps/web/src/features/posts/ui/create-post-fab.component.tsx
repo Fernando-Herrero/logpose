@@ -20,7 +20,7 @@ export function CreatePostFab({ onClick }: CreatePostFabProps) {
       type="button"
       aria-label={t('posts.create_fab_label')}
       onClick={onClick}
-      className="community-create-fab group border-highlight/35 bg-page/90 text-highlight fixed right-5 bottom-6 z-40 flex size-14 cursor-pointer items-center justify-center rounded-full border shadow-[0_0_0_1px_--alpha(var(--color-highlight)/8%),0_12px_40px_rgb(0_0_0_/_0.45)] backdrop-blur-md transition-transform duration-300 hover:scale-105 active:scale-95 motion-safe:animate-[community-fab-enter_0.6s_cubic-bezier(0.16,1,0.3,1)_both] sm:right-8"
+      className="community-create-fab group border-highlight/35 bg-page/90 text-highlight fixed right-5 bottom-6 z-40 flex size-14 items-center justify-center rounded-full border shadow-[0_0_0_1px_--alpha(var(--color-highlight)/8%),0_12px_40px_rgb(0_0_0_/_0.45)] backdrop-blur-md transition-transform duration-300 hover:scale-105 active:scale-95 motion-safe:animate-[community-fab-enter_0.6s_cubic-bezier(0.16,1,0.3,1)_both] sm:right-8"
     >
       <span
         aria-hidden

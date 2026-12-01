@@ -50,7 +50,6 @@ export function CreatePostModal({
               color="gray"
               size="2"
               aria-label={t('posts.create_close')}
-              className="cursor-pointer"
             >
               <span aria-hidden>✕</span>
             </IconButton>

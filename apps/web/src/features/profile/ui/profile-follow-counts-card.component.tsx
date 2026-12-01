@@ -179,11 +179,7 @@ export function ProfileFollowCountsCard({
                 highContrast={isActive}
                 aria-expanded={isActive}
                 aria-controls={`profile-follow-list-${item.kind}`}
-                className={`h-auto flex-1 cursor-pointer flex-col items-center gap-1 px-3 py-3 ${
-                  isActive
-                    ? 'border-highlight/40 bg-highlight/10'
-                    : 'border-highlight/10 bg-deep/40 hover:border-highlight/25'
-                }`}
+                className="h-auto flex-1 flex-col items-center gap-1 px-3 py-3"
                 onClick={() =>
                   setExpandedList(current =>
                     current === item.kind ? null : item.kind,

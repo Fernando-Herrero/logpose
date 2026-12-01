@@ -7,10 +7,14 @@ import { useLocale } from '@/integrations/next-i18next/use-locale';
 
 type LandingLocaleToggleComponentProps = {
   compactLabel?: boolean;
+  variant?: 'soft' | 'ghost';
+  className?: string;
 };
 
 export function LandingLocaleToggleComponent({
   compactLabel = false,
+  variant = 'soft',
+  className,
 }: LandingLocaleToggleComponentProps) {
   const router = useRouter();
   const { t } = useTranslation();
@@ -30,9 +34,10 @@ export function LandingLocaleToggleComponent({
       }
     >
       <Select.Trigger
-        variant="soft"
+        variant={variant}
         color="gray"
         aria-label={t('landing.nav.language')}
+        className={className}
       >
         <Flex as="span" align="center" gap="2">
           <span aria-hidden>{LOCALE_FLAGS[activeLocale]}</span>

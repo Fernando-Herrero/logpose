@@ -146,6 +146,11 @@
   @apply hover:bg-transparent active:bg-transparent;
 }
 
+/* Clickable card or tile: the one hover they all share */
+@utility clickable {
+  @apply hover:border-highlight/40 transition-colors;
+}
+
 @utility title-glow {
   text-shadow:
     0 2px 0 var(--color-shade),

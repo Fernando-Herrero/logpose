@@ -44,7 +44,7 @@ export function SerieEpisodeCard({
   return (
     <Box asChild>
       <li className={skipped ? 'opacity-50' : undefined}>
-        <Card className="bg-deep/55 hover:border-highlight/25 hover:bg-deep/75 border border-white/10 p-3 shadow-sm transition-colors duration-300">
+        <Card className="card p-3">
           <Flex direction="column" gap="2">
             <Flex align="start" gap="2">
               <Text

@@ -54,7 +54,7 @@ export function PostCard({
   return (
     <Card
       asChild
-      className={`border-highlight/10 bg-deep/40 border transition-opacity ${
+      className={`card transition-opacity ${
         isCompact ? 'post-card--compact p-2.5' : 'p-4'
       } ${isPending ? 'opacity-85' : ''}`}
     >

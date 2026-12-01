@@ -109,7 +109,7 @@ export default function SettingsPageContent() {
             const isActive = 'href' in item;
             const MenuIcon = Icon[item.icon];
             const cardClassName =
-              'settings-hub-card flex h-full min-h-32 flex-col gap-3 border border-highlight/12 bg-linear-to-br from-raised/50 to-page/70 p-4 backdrop-blur-sm transition-[border-color,box-shadow] duration-300';
+              'settings-hub-card card flex h-full min-h-32 flex-col gap-3 p-4';
 
             const content = (
               <>
@@ -152,7 +152,7 @@ export default function SettingsPageContent() {
                     asChild
                     onMouseMove={tilt.onMouseMove}
                     onMouseLeave={tilt.onMouseLeave}
-                    className={`${cardClassName} hover:border-highlight/40 hover:shadow-[0_20px_50px_rgba(0,0,0,0.45)]`}
+                    className={`${cardClassName} clickable`}
                   >
                     <Link href={item.href}>{content}</Link>
                   </Card>

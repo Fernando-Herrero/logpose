@@ -148,7 +148,7 @@ function DevUiPage() {
           <div className="tile">Baldosa</div>
           <Link
             href="/dashboard"
-            className="tile hover:border-highlight/25 flex items-center gap-3 transition-colors"
+            className="tile clickable flex items-center gap-3"
           >
             Baldosa clicable
           </Link>

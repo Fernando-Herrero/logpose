@@ -49,7 +49,7 @@ function ProfileRankingRow({
   return (
     <Link
       href={`/dashboard/users/${entry._id}`}
-      className={`hover:border-highlight/25 flex items-center gap-3 rounded-md border px-3 py-2 transition-colors ${
+      className={`clickable flex items-center gap-3 rounded-md border px-3 py-2 ${
         isCurrentUser
           ? 'border-highlight/40 bg-highlight/10'
           : 'border-highlight/10 bg-deep/40'

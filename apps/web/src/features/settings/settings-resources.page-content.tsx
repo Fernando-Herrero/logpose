@@ -99,10 +99,7 @@ export default function SettingsResourcesPageContent() {
 
             return (
               <li key={resource.id}>
-                <Card
-                  asChild
-                  className="border-highlight/12 hover:border-highlight/35 bg-raised/30 border p-3 transition-colors"
-                >
+                <Card asChild className="card clickable p-3">
                   {resource.external ? (
                     <a
                       href={resource.href}

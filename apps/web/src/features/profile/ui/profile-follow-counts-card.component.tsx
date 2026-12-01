@@ -39,7 +39,7 @@ function ProfileFollowUserRow({ user }: { user: UserSummary }) {
   return (
     <Link
       href={`/dashboard/users/${user._id}`}
-      className="tile hover:border-highlight/25 flex items-center gap-3 transition-colors"
+      className="tile clickable flex items-center gap-3"
     >
       <Avatar
         src={avatarSrc}

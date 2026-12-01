@@ -485,6 +485,8 @@
     "progress_error": "Could not save your progress",
     "level_up": "Level {{level}}!",
     "rank_up": "New rank: {{rank}}",
+    "avatar_unlocked": "New avatar: {{name}}",
+    "avatar_unlocked_link": "Use it on your profile",
     "sagas_heading": "Sagas ({{count}})",
     "saga_meta": "{{arcs}} arcs · {{episodes}} episodes",
     "arcs_heading": "{{saga}} arcs",

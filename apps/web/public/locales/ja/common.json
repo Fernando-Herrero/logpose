@@ -482,6 +482,8 @@
     "progress_error": "進行状況を保存できませんでした",
     "level_up": "レベル{{level}}！",
     "rank_up": "{{rank}}に昇格",
+    "avatar_unlocked": "新しいアバター：{{name}}",
+    "avatar_unlocked_link": "プロフィールで設定する",
     "sagas_heading": "サガ ({{count}})",
     "saga_meta": "{{arcs}} アーク · {{episodes}} 話",
     "arcs_heading": "{{saga}} のアーク",

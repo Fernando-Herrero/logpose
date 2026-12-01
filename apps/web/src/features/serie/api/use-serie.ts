@@ -11,9 +11,13 @@ import {
   getSessionUser,
   useSessionUserWriter,
 } from '@/features/auth/api/session-user';
+import { toastAvatarUnlocked } from '@/features/avatar/ui/avatar-unlocked-toast';
 import { profileKeys } from '@/features/profile/api/profile.keys';
 import { serieKeys } from '@/features/serie/api/serie.keys';
-import { getProgressCelebration } from '@/features/serie/serie.selectors';
+import {
+  getProgressCelebration,
+  getUnlockedAvatars,
+} from '@/features/serie/serie.selectors';
 import { useLocale } from '@/integrations/next-i18next/use-locale';
 import { client } from '@/integrations/orpc/orpc.client';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
@@ -87,6 +91,9 @@ export function useSetProgressMutation() {
             t('serie.rank_up', { rank: t(`profile.rank.${celebration.rank}`) }),
         });
       }
+      getUnlockedAvatars(before, after).forEach(id =>
+        toastAvatarUnlocked(id, t),
+      );
 
       const sessionUser = getSessionUser(queryClient);
 

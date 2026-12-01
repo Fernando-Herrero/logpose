@@ -20,7 +20,14 @@ export default function NoSSRProviders({ children }: PropsWithChildren) {
   return (
     <RadixThemesProvider>
       {children}
-      <Toaster position="top-right" theme="dark" richColors closeButton />
+      {/* 5: un salto grande de progreso avisa del nivel y de hasta 4 avatares a la vez. */}
+      <Toaster
+        position="top-right"
+        theme="dark"
+        richColors
+        closeButton
+        visibleToasts={5}
+      />
       {process.env.NODE_ENV === 'development' ? (
         <ReactQueryDevtools initialIsOpen={false} />
       ) : null}

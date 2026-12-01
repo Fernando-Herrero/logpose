@@ -131,3 +131,15 @@ export function getProgressCelebration(
     rank: rank === getPirateRank(before.level) ? null : rank,
   };
 }
+
+export function getUnlockedAvatars(
+  before: SerieProgressState,
+  after: SerieProgressState,
+) {
+  return after.avatars
+    .filter(id => !before.avatars.includes(id))
+    .toSorted(
+      (a, b) =>
+        AVATAR_PROGRESS_UNLOCK_RULES[a] - AVATAR_PROGRESS_UNLOCK_RULES[b],
+    );
+}

@@ -7,9 +7,13 @@ import {
   getNextStop,
   getPendingEpisodes,
   getProgressCelebration,
+  getUnlockedAvatars,
   getWatchedHours,
 } from '@/features/serie/serie.selectors';
-import type { SerieArc } from '@/features/serie/serie.types';
+import type {
+  SerieArc,
+  SerieProgressState,
+} from '@/features/serie/serie.types';
 
 // Las fechas se construyen con hora local: sin fijar la zona, el caso del
 // cambio de hora solo tendría sentido en máquinas configuradas en Europa.
@@ -406,5 +410,46 @@ describe('getProgressCelebration', () => {
     ['se queda en el mismo nivel', 24, 24],
   ])('no celebra nada si %s', (_, before, after) => {
     expect(getProgressCelebration(state(before), state(after))).toBeNull();
+  });
+});
+
+describe('getUnlockedAvatars', () => {
+  const state = (
+    lastWatchedEpisode: number,
+    avatars: SerieProgressState['avatars'],
+  ) => ({
+    lastWatchedEpisode,
+    experience: 0,
+    level: 1,
+    avatars,
+  });
+
+  it.each([
+    [
+      'al pasar Drum Island solo desbloquea a Chopper',
+      state(80, ['robin']),
+      state(81, ['chopper', 'robin']),
+      ['chopper'],
+    ],
+    [
+      'del 0 al 500 desbloquea los cuatro, por orden de aparición',
+      state(0, []),
+      state(500, ['chopper', 'robin', 'brook', 'jimbe']),
+      ['robin', 'chopper', 'brook', 'jimbe'],
+    ],
+    [
+      'al desmarcar no desbloquea ninguno',
+      state(81, ['robin', 'chopper']),
+      state(80, ['robin']),
+      [],
+    ],
+    [
+      'sin cambio en los avatares no desbloquea ninguno',
+      state(80, ['robin']),
+      state(80, ['robin']),
+      [],
+    ],
+  ])('%s', (_, before, after, expected) => {
+    expect(getUnlockedAvatars(before, after)).toEqual(expected);
   });
 });

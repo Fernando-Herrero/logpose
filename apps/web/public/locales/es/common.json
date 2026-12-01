@@ -485,6 +485,8 @@
     "progress_error": "No se pudo guardar tu progreso",
     "level_up": "¡Nivel {{level}}!",
     "rank_up": "Ahora eres {{rank}}",
+    "avatar_unlocked": "Nuevo avatar: {{name}}",
+    "avatar_unlocked_link": "Póntelo en tu perfil",
     "sagas_heading": "Sagas ({{count}})",
     "saga_meta": "{{arcs}} arcos · {{episodes}} episodios",
     "arcs_heading": "Arcos de {{saga}}",

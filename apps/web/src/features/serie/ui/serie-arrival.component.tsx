@@ -55,7 +55,7 @@ export function SerieArrival({
           {t('serie.arrival_arc_label')}
           <Select.Root value={arc.slug} onValueChange={setArcSlug}>
             <Select.Trigger className="mt-1 flex" />
-            <Select.Content position="popper">
+            <Select.Content position="popper" highContrast>
               {aheadArcs.map(item => (
                 <Select.Item key={item.slug} value={item.slug}>
                   {arcName(item.slug)}

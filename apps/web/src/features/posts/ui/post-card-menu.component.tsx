@@ -55,12 +55,12 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
           highContrast
           aria-label={t('posts.menu_label')}
           disabled={isBusy}
-          className="text-foreground/60 hover:text-highlight cursor-pointer"
+          className="text-foreground/60"
         >
           <DotsThreeIcon size={20} weight="bold" aria-hidden />
         </IconButton>
       </DropdownMenu.Trigger>
-      <DropdownMenu.Content align="end" sideOffset={4}>
+      <DropdownMenu.Content align="end" sideOffset={4} highContrast>
         {showAuthorActions ? (
           <>
             <DropdownMenu.Item asChild>

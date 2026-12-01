@@ -119,7 +119,7 @@ export function LandingMobileMenuPanel({
               {t('landing.nav.sign_in')}
             </Link>
           </Button>
-          <Button color="orange" className="flex-1" asChild>
+          <Button color="orange" highContrast className="flex-1" asChild>
             <Link href="/register" onClick={onClose}>
               {t('landing.nav.sign_up')}
             </Link>

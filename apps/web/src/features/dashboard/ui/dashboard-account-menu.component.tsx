@@ -66,7 +66,7 @@ export function DashboardAccountMenu() {
         </IconButton>
       </DropdownMenu.Trigger>
 
-      <DropdownMenu.Content align="end" className="min-w-48">
+      <DropdownMenu.Content align="end" highContrast className="min-w-48">
         <DropdownMenu.Label>
           <Flex direction="column" gap="1" className="max-w-48">
             <Flex align="center" gap="1">

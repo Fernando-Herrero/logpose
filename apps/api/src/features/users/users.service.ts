@@ -16,6 +16,7 @@ import {
   accessTo,
   canSeeTab,
   type PrivacyKey,
+  requireAdmin,
   type UserViewer,
   type Viewer,
   visiblePostsFilter,
@@ -207,10 +208,7 @@ export class UsersService {
 
   /** Lista de usuarios del panel; solo el admin. */
   async list(viewer: UserViewer, input: z.infer<typeof listUsersInputSchema>) {
-    if (viewer.role !== 'admin') {
-      throw new ORPCError('FORBIDDEN');
-    }
-
+    requireAdmin(viewer);
     const page = await this.usersPersistence.findPage(input);
 
     return { ...page, users: page.users.map(serializeUserListEntry) };

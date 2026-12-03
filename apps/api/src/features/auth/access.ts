@@ -1,3 +1,4 @@
+import { ORPCError } from '@orpc/server';
 import { type Filter, ObjectId, type WithId } from 'mongodb';
 
 import type { PostDocument } from '../posts/posts.mappers.js';
@@ -19,6 +20,12 @@ export function accessTo(viewer: Viewer, ownerId: string): 'full' | 'public' {
     (viewer.id === ownerId || viewer.role === 'admin')
     ? 'full'
     : 'public';
+}
+
+export function requireAdmin(viewer: UserViewer) {
+  if (viewer.role !== 'admin') {
+    throw new ORPCError('FORBIDDEN');
+  }
 }
 
 export function canSeeTab(

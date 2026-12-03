@@ -58,7 +58,7 @@ pages/<ruta>.page.tsx              → thin: routing + getServerSideProps + getL
 | Papel               | Cómo                                                     | Ejemplos                               |
 | ------------------- | -------------------------------------------------------- | -------------------------------------- |
 | Principal           | `Button` sin `variant` ni `color` (naranja macizo)       | Guardar, Publicar, Reintentar          |
-| Destacada           | `color="gray"` (crema macizo, en `globals.css`)          | Aún sin uso                            |
+| Destacada           | `color="gray"` (crema macizo, en `globals.css`)          | «Login» de la portada                  |
 | Secundaria          | `variant="outline" color="gray"`                         | Cancelar, Cargar más                   |
 | Fantasma            | `variant="ghost" color="gray"`; crema con `highContrast` | Menú «…», Ver más                      |
 | Peligro             | `color="red"`                                            | Borrar la cuenta                       |

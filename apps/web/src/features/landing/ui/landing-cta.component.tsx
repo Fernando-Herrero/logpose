@@ -113,7 +113,7 @@ export function LandingCtaComponent() {
             {t('landing.nav.sign_up')}
           </Link>
         </Button>
-        <Button size="3" variant="outline" highContrast asChild>
+        <Button size="3" color="gray" asChild>
           <Link href="/login">{t('landing.nav.sign_in')}</Link>
         </Button>
       </Flex>

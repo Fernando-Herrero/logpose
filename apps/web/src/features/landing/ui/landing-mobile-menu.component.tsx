@@ -114,12 +114,12 @@ export function LandingMobileMenuPanel({
           py="6"
           className="mt-auto w-full border-t border-white/15"
         >
-          <Button variant="outline" highContrast className="flex-1" asChild>
+          <Button color="gray" className="flex-1" asChild>
             <Link href="/login" onClick={onClose}>
               {t('landing.nav.sign_in')}
             </Link>
           </Button>
-          <Button color="orange" highContrast className="flex-1" asChild>
+          <Button color="orange" className="flex-1" asChild>
             <Link href="/register" onClick={onClose}>
               {t('landing.nav.sign_up')}
             </Link>

@@ -91,7 +91,7 @@ export function ProfileCover({
               <img
                 src={value}
                 alt=""
-                className="h-full w-full object-cover opacity-80"
+                className="size-full object-cover opacity-80"
                 onError={() => setLoadError(true)}
               />
               <Box
@@ -131,7 +131,7 @@ export function ProfileCover({
                 variant="ghost"
                 color="gray"
                 aria-label={t('profile.change_cover_img')}
-                className="button-bare absolute inset-0 z-20 h-full w-full rounded-none"
+                className="button-bare absolute inset-0 z-20 size-full rounded-none"
                 onClick={startEdit}
               />
             </>

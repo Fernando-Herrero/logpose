@@ -45,7 +45,7 @@ export function FaqItem({ question, answer }: FaqItemProps) {
             as="p"
             size="2"
             color="gray"
-            className="faq-answer px-4 py-4 leading-relaxed"
+            className="faq-answer p-4 leading-relaxed"
           >
             {answer}
           </Text>

@@ -14,7 +14,7 @@ export default function NotFoundPageContent() {
           <title>{t('not_found.meta_title')}</title>
         </Head>
 
-        <picture className="fixed inset-0 h-full w-full">
+        <picture className="fixed inset-0 size-full">
           <source
             srcSet="/landing/not-found/background-not-found-1024.webp"
             media="(min-width: 1024px)"
@@ -33,7 +33,7 @@ export default function NotFoundPageContent() {
           <img
             src="/landing/not-found/background-not-found-400.webp"
             alt=""
-            className="not-found-bg h-full w-full object-cover object-center"
+            className="not-found-bg size-full object-cover object-center"
           />
         </picture>
 

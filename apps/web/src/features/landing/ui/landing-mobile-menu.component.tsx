@@ -152,7 +152,7 @@ export function LandingMenuToggleButton({
       aria-label={
         open ? t('landing.nav.close_menu') : t('landing.nav.open_menu')
       }
-      className={`relative z-60 -m-0.5 h-10 w-10 shrink-0 rounded-full p-0 md:hidden ${
+      className={`relative z-60 -m-0.5 size-10 shrink-0 rounded-full p-0 md:hidden ${
         open
           ? 'border-highlight/50 bg-deep/90 hover:bg-deep border shadow-[0_0_20px_rgba(0,0,0,0.45)]'
           : 'hover:bg-white/10'

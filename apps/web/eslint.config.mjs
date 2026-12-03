@@ -1,6 +1,7 @@
 import tanstackQueryPlugin from '@tanstack/eslint-plugin-query';
 import nextCoreWebVitals from 'eslint-config-next/core-web-vitals';
 import eslintConfigPrettier from 'eslint-config-prettier';
+import betterTailwindcss from 'eslint-plugin-better-tailwindcss';
 import jsxA11y from 'eslint-plugin-jsx-a11y';
 import simpleImportSort from 'eslint-plugin-simple-import-sort';
 import unusedImports from 'eslint-plugin-unused-imports';
@@ -26,6 +27,33 @@ export default [
   // Next ya registra el plugin con seis reglas; aquí van las recomendadas enteras.
   { rules: jsxA11y.flatConfigs.recommended.rules },
   ...tseslint.configs.recommended,
+  {
+    settings: {
+      'better-tailwindcss': {
+        cwd: import.meta.dirname,
+        entryPoint: 'src/styles/globals.css',
+        rootFontSize: 16,
+      },
+    },
+    plugins: { 'better-tailwindcss': betterTailwindcss },
+    rules: {
+      'better-tailwindcss/enforce-canonical-classes': 'error',
+      // Clases propias de globals.css, que no son utilidades de Tailwind.
+      'better-tailwindcss/no-unknown-classes': [
+        'error',
+        {
+          ignore: [
+            '^landing',
+            '^faq-',
+            '^profile-',
+            '^community-',
+            '^not-found-',
+            '^post-card--',
+          ],
+        },
+      ],
+    },
+  },
   {
     settings: {
       'import/resolver': {

@@ -1,5 +1,6 @@
 import * as z from 'zod/v4';
 
+import { mongoIdSchema } from '../../common/id.schemas.js';
 import { postPageQuerySchema } from '../../common/post.schemas.js';
 import {
   accessibilityPreferencesSchema,
@@ -10,6 +11,7 @@ import {
   updateUserSchema,
   userIdParamsSchema,
   userProfileSchema,
+  userSummarySchema,
 } from '../../common/user.schemas.js';
 
 /** Un contador cuya pestaña oculta `privacy` al viewer no viene. */
@@ -79,4 +81,20 @@ export const followOutputSchema = z.object({
   following: z.boolean(),
   followersCount: z.number(),
   followingCount: z.number(),
+});
+
+/** Una fila de la lista del admin: lleva el email, que es privado (ADR 0006). */
+export const userListEntrySchema = userSummarySchema.extend({
+  email: z.string(),
+  createdAt: z.string().optional(),
+});
+
+export const listUsersInputSchema = z.object({
+  cursor: mongoIdSchema.optional(),
+  search: z.string().trim().min(1).max(50).optional(),
+});
+
+export const userPageSchema = z.object({
+  users: z.array(userListEntrySchema),
+  nextCursor: mongoIdSchema.nullable(),
 });

@@ -1,4 +1,5 @@
 import { InjectCollection } from '@jperezmart/nest-mongodb';
+import type { listUsersInputSchema } from '@logpose/contracts/features/users/schemas';
 import { Injectable, type OnModuleInit } from '@nestjs/common';
 import {
   type ClientSession,
@@ -6,8 +7,11 @@ import {
   ObjectId,
   type WithId,
 } from 'mongodb';
+import type * as z from 'zod/v4';
 
 import type { UserDocument, UserPreferences } from './user.mappers.js';
+
+const USER_LIST_PAGE_SIZE = 20;
 
 @Injectable()
 export class UsersPersistence implements OnModuleInit {
@@ -122,6 +126,42 @@ export class UsersPersistence implements OnModuleInit {
       { _id: new ObjectId(id) },
       { $set: { password: hashedPassword, updatedAt: new Date() } },
     );
+  }
+
+  /**
+   * Una página de usuarios, del más nuevo al más viejo: el `_id` lleva la fecha.
+   * simplificación: buscar recorre la colección; vale hasta miles de usuarios.
+   */
+  async findPage({ cursor, search }: z.infer<typeof listUsersInputSchema>) {
+    // Lo que escribe el admin se busca tal cual: «.» es un punto, no un comodín.
+    const pattern =
+      search && new RegExp(search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+
+    const rows = await this.users
+      .find({
+        ...(cursor && { _id: { $lt: new ObjectId(cursor) } }),
+        ...(pattern && {
+          $or: [
+            { username: pattern },
+            { firstName: pattern },
+            { lastName: pattern },
+            { displayName: pattern },
+            { email: pattern },
+          ],
+        }),
+      })
+      .sort({ _id: -1 })
+      .limit(USER_LIST_PAGE_SIZE + 1)
+      .toArray();
+
+    const users = rows.slice(0, USER_LIST_PAGE_SIZE);
+    const last = users.at(-1);
+
+    return {
+      users,
+      nextCursor:
+        rows.length > USER_LIST_PAGE_SIZE && last ? last._id.toString() : null,
+    };
   }
 
   async findRanking(limit: number): Promise<WithId<UserDocument>[]> {

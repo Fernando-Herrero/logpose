@@ -2,7 +2,10 @@ import { MongoTransactionService } from '@jperezmart/nest-mongodb';
 import { isAvatarPathSelectable } from '@logpose/contracts/common/avatar';
 import type { PostPageQuery } from '@logpose/contracts/common/post.schemas';
 import { updateUserSchema } from '@logpose/contracts/common/user.schemas';
-import type { updatePreferencesSchema } from '@logpose/contracts/features/users/schemas';
+import type {
+  listUsersInputSchema,
+  updatePreferencesSchema,
+} from '@logpose/contracts/features/users/schemas';
 import { Injectable } from '@nestjs/common';
 import { ORPCError } from '@orpc/server';
 import { type Filter, ObjectId } from 'mongodb';
@@ -27,6 +30,7 @@ import {
 import { PostsPersistence } from '../posts/posts.persistence.js';
 import {
   serializeSessionUser,
+  serializeUserListEntry,
   serializeUserProfile,
   serializeUserRankingEntry,
   serializeUserSummary,
@@ -197,6 +201,17 @@ export class UsersService {
       ...(bookmarkedPosts !== null && { bookmarkedPosts }),
       ...comments,
     };
+  }
+
+  /** Lista de usuarios del panel; solo el admin. */
+  async list(viewer: UserViewer, input: z.infer<typeof listUsersInputSchema>) {
+    if (viewer.role !== 'admin') {
+      throw new ORPCError('FORBIDDEN');
+    }
+
+    const page = await this.usersPersistence.findPage(input);
+
+    return { ...page, users: page.users.map(serializeUserListEntry) };
   }
 
   /** Top 20 usuarios por experiencia (sidebar ranking del perfil). */

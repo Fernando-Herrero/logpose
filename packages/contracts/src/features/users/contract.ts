@@ -10,9 +10,11 @@ import {
 import {
   deleteUserOutputSchema,
   followOutputSchema,
+  listUsersInputSchema,
   updatePreferencesInputSchema,
   updateUserInputSchema,
   userByIdOutputSchema,
+  userPageSchema,
   userPostPageInputSchema,
   userRankingEntrySchema,
   userStatsSchema,
@@ -50,6 +52,17 @@ export const usersContract = oc
   .tag('Users')
   .prefix('/users')
   .router({
+    list: oc
+      .route({
+        method: 'GET',
+        path: '/',
+        description:
+          'List or search users, newest first (admin only, cursor pagination)',
+      })
+      .input(listUsersInputSchema)
+      .errors(usersErrors)
+      .output(userPageSchema),
+
     ranking: oc
       .route({
         method: 'GET',

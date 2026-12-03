@@ -258,6 +258,81 @@ describe('UsersService, pestaña privada del perfil', () => {
   });
 });
 
+describe('UsersService.list', () => {
+  const admin: UserViewer = {
+    kind: 'user',
+    id: new ObjectId().toString(),
+    role: 'admin',
+  };
+  const usernames = Array.from({ length: 21 }, (_, i) => `recluta${i}`);
+
+  beforeAll(async () => {
+    for (const username of usernames) {
+      await usersPersistence.insert({
+        ...newUser(username),
+        lastName: 'Marine',
+      });
+    }
+    await usersPersistence.insert({
+      ...newUser('crocodile'),
+      firstName: 'Sir',
+      lastName: 'Alabasta',
+      displayName: 'Mr. 0',
+      email: 'jefe@baroque.test',
+    });
+  });
+
+  it('un usuario normal recibe FORBIDDEN', async () => {
+    await expect(
+      service.list({ ...admin, role: 'user' }, {}),
+    ).rejects.toMatchObject({ code: 'FORBIDDEN' });
+  });
+
+  it('sin búsqueda llegan 20, con el más nuevo primero y sin contraseña', async () => {
+    const page = await service.list(admin, {});
+
+    expect(page.users).toHaveLength(20);
+    expect(page.users[0]).toMatchObject({
+      username: 'crocodile',
+      email: 'jefe@baroque.test',
+      createdAt: expect.any(String),
+    });
+    expect(page.users[0]).not.toHaveProperty('password');
+  });
+
+  it('con el cursor llega el que falta, sin repetidos y sin nextCursor', async () => {
+    const first = await service.list(admin, { search: 'marine' });
+    const second = await service.list(admin, {
+      search: 'marine',
+      cursor: first.nextCursor ?? undefined,
+    });
+
+    expect(first.users.map(user => user.username)).toEqual(
+      usernames.slice(1).reverse(),
+    );
+    expect(second.users.map(user => user.username)).toEqual(['recluta0']);
+    expect(second.nextCursor).toBeNull();
+  });
+
+  it.each([
+    ['username', 'CROCO'],
+    ['nombre', 'sir'],
+    ['apellido', 'alabasta'],
+    ['nombre visible', 'mr. 0'],
+    ['email', 'baroque'],
+  ])('busca por %s sin distinguir mayúsculas', async (_field, search) => {
+    const page = await service.list(admin, { search });
+
+    expect(page.users.map(user => user.username)).toEqual(['crocodile']);
+  });
+
+  it('un punto se busca como punto, no como comodín', async () => {
+    const page = await service.list(admin, { search: 'cr.codile' });
+
+    expect(page).toEqual({ users: [], nextCursor: null });
+  });
+});
+
 describe('UsersService.getById', () => {
   let namiId: string;
   let otherId: string;

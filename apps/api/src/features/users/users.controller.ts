@@ -10,6 +10,13 @@ import { UsersService } from './users.service.js';
 export class UsersController {
   constructor(private readonly usersService: UsersService) {}
 
+  @Implement(contract.users.list)
+  list() {
+    return implement(contract.users.list).handler(({ input, context }) =>
+      this.usersService.list(requireViewer(context.request), input),
+    );
+  }
+
   /** Rutas estáticas antes de `/{id}` — si no, `/ranking` matchea como id. */
   @Implement(contract.users.ranking)
   ranking() {

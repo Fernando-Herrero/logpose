@@ -131,6 +131,14 @@ export function serializeUserSummary(user: WithId<UserDocument>) {
   };
 }
 
+export function serializeUserListEntry(user: WithId<UserDocument>) {
+  return {
+    ...serializeUserSummary(user),
+    email: user.email,
+    createdAt: user.createdAt?.toISOString(),
+  };
+}
+
 export function serializeUserRankingEntry(user: WithId<UserDocument>) {
   return {
     _id: user._id.toString(),

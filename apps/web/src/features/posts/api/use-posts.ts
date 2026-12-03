@@ -22,6 +22,7 @@ import {
 } from '@/features/posts/api/posts-cache';
 import { uploadPostImages } from '@/features/posts/api/upload-post-images';
 import type { PostPublic } from '@/features/posts/posts.types';
+import { profileKeys } from '@/features/profile/api/profile.keys';
 import type { ProfilePostsTab } from '@/features/profile/profile.types';
 import { client } from '@/integrations/orpc/orpc.client';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
@@ -112,15 +113,8 @@ export function useDeletePostMutation() {
     },
     onSuccess: (_post, postId) => {
       removePostFromCaches(queryClient, postId);
-
-      const userId = getSessionUser(queryClient)?._id;
-      if (userId) {
-        invalidateProfilePostQueries(queryClient, userId, [
-          'posts',
-          'liked',
-          'bookmarked',
-        ]);
-      }
+      // El autor puede ser otro (borra el admin) y sus retweets salen de más perfiles.
+      void queryClient.invalidateQueries({ queryKey: profileKeys.all });
 
       toast.success(t('posts.delete_success'));
     },

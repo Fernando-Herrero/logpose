@@ -13,7 +13,13 @@
       "joined": "Joined: {{date}}",
       "empty": "No users match the search.",
       "load_more": "Load more",
-      "load_more_pending": "Loading…"
+      "load_more_pending": "Loading…",
+      "back": "Back to users",
+      "view_profile": "View their profile",
+      "private_title": "Private details",
+      "progress_title": "Progress",
+      "level": "Level",
+      "activity_title": "Activity"
     }
   },
   "auth": {

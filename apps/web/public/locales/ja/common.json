@@ -13,7 +13,13 @@
       "joined": "登録日：{{date}}",
       "empty": "該当するユーザーはいません。",
       "load_more": "もっと見る",
-      "load_more_pending": "読み込み中…"
+      "load_more_pending": "読み込み中…",
+      "back": "ユーザー一覧に戻る",
+      "view_profile": "プロフィールを見る",
+      "private_title": "非公開情報",
+      "progress_title": "進捗",
+      "level": "レベル",
+      "activity_title": "アクティビティ"
     }
   },
   "auth": {

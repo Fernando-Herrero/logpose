@@ -1,15 +1,15 @@
 import type { userListEntrySchema } from '@logpose/contracts/features/users/schemas';
-import { Avatar, Badge, Button, Flex, Skeleton, Text } from '@radix-ui/themes';
+import { Avatar, Button, Flex, Skeleton, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import type * as z from 'zod/v4';
 
 import { useAdminUsers } from '@/features/admin/api/use-admin-users';
+import { AdminUserStatus } from '@/features/admin/ui/admin-user-status.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import { getUserDisplayName } from '@/features/profile/profile.constants';
 
 function AdminUserRow({ user }: { user: z.infer<typeof userListEntrySchema> }) {
-  const { t, i18n } = useTranslation();
   const name = getUserDisplayName(user);
 
   return (
@@ -34,16 +34,7 @@ function AdminUserRow({ user }: { user: z.infer<typeof userListEntrySchema> }) {
         </Text>
       </Flex>
       <Flex direction="column" align="end" gap="1" className="shrink-0">
-        <Badge color={user.isActive ? 'green' : 'red'}>
-          {t(user.isActive ? 'admin.users.active' : 'admin.users.inactive')}
-        </Badge>
-        {user.createdAt ? (
-          <Text as="span" size="1" color="gray">
-            {t('admin.users.joined', {
-              date: new Date(user.createdAt).toLocaleDateString(i18n.language),
-            })}
-          </Text>
-        ) : null}
+        <AdminUserStatus user={user} />
       </Flex>
     </Link>
   );

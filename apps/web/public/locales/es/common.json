@@ -13,7 +13,13 @@
       "joined": "Alta: {{date}}",
       "empty": "Ningún usuario coincide con la búsqueda.",
       "load_more": "Cargar más",
-      "load_more_pending": "Cargando…"
+      "load_more_pending": "Cargando…",
+      "back": "Volver a usuarios",
+      "view_profile": "Ver su perfil",
+      "private_title": "Datos privados",
+      "progress_title": "Progreso",
+      "level": "Nivel",
+      "activity_title": "Actividad"
     }
   },
   "auth": {

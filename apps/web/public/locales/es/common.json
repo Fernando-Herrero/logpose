@@ -126,7 +126,8 @@
     "button": "Enviar",
     "message": "Mensaje",
     "success_message": "¡Mensaje recibido, nakama! Gracias por escribirnos. La tripulación revisará tu mensaje y nos pondremos en contacto contigo lo antes posible.",
-    "send_another": "Enviar otro mensaje"
+    "send_another": "Enviar otro mensaje",
+    "too_many_messages": "Has enviado demasiados mensajes. Inténtalo de nuevo dentro de una hora."
   },
   "dashboard": {
     "auth": {

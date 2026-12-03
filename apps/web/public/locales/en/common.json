@@ -126,7 +126,8 @@
     "button": "Send",
     "message": "Message",
     "success_message": "Message received, nakama! Thanks for reaching out. The crew will review your message and get back to you as soon as possible.",
-    "send_another": "Send another message"
+    "send_another": "Send another message",
+    "too_many_messages": "You've sent too many messages. Try again in an hour."
   },
   "dashboard": {
     "auth": {

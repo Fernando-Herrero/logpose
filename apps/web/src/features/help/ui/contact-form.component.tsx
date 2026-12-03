@@ -1,21 +1,17 @@
-import {
-  Button,
-  Card,
-  Heading,
-  Text,
-  TextArea,
-  TextField,
-} from '@radix-ui/themes';
+import { createContactMessageSchema } from '@logpose/contracts/features/contact/schemas';
+import { Button, Card, Heading, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import { type FormEvent, useState } from 'react';
+import type * as z from 'zod/v4';
 
-type ContactFormValues = {
-  name: string;
-  surname: string;
-  email: string;
-  subject: string;
-  message: string;
-};
+import {
+  getContactErrorMessage,
+  useSendContactMessageMutation,
+} from '@/features/help/api/use-contact';
+import {
+  ContactField,
+  type ContactFormValues,
+} from '@/features/help/ui/contact-field.component';
 
 const EMPTY_FORM: ContactFormValues = {
   name: '',
@@ -32,27 +28,29 @@ type ContactFormProps = {
   titleAs?: 'h1';
 };
 
-/**
- * Formulario de contacto compartido por /contact y ajustes › recursos.
- * El envío sigue siendo simulado (se guarda en localStorage): no hay endpoint
- * de soporte todavía.
- */
+/** Formulario de contacto compartido por /contact y ajustes › recursos. */
 export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
   const { t } = useTranslation();
   const [form, setForm] = useState<ContactFormValues>({
     ...EMPTY_FORM,
     ...initialValues,
   });
-  const [submitted, setSubmitted] = useState(false);
+  const [issues, setIssues] = useState<z.core.$ZodIssue[]>([]);
+  const sendMessage = useSendContactMessageMutation();
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    localStorage.setItem('logpose-contact-form', JSON.stringify(form));
-    setForm({ ...EMPTY_FORM, ...initialValues });
-    setSubmitted(true);
+    const result = createContactMessageSchema.safeParse(form);
+    setIssues(result.error?.issues ?? []);
+
+    if (result.success) {
+      sendMessage.mutate(result.data, {
+        onSuccess: () => setForm({ ...EMPTY_FORM, ...initialValues }),
+      });
+    }
   };
 
-  if (submitted) {
+  if (sendMessage.isSuccess) {
     return (
       <Card size="3" className="border-highlight/25 w-full max-w-md border">
         <Text as="p" size="3" className="leading-relaxed">
@@ -62,13 +60,20 @@ export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
           mt="4"
           variant="outline"
           color="gray"
-          onClick={() => setSubmitted(false)}
+          onClick={() => sendMessage.reset()}
         >
           {t('contact.send_another')}
         </Button>
       </Card>
     );
   }
+
+  const fieldProps = (name: keyof ContactFormValues) => ({
+    name,
+    value: form[name],
+    issues,
+    onChange: (value: string) => setForm(prev => ({ ...prev, [name]: value })),
+  });
 
   return (
     <Card
@@ -87,79 +92,44 @@ export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
           </Heading>
         ) : null}
 
-        <label className="flex flex-col gap-1">
-          <Text as="span" size="2" weight="bold">
-            {t('auth.first_name')}
-          </Text>
-          <TextField.Root
-            required
-            value={form.name}
-            placeholder={t('auth.first_name_placeholder')}
-            onChange={event =>
-              setForm(prev => ({ ...prev, name: event.target.value }))
-            }
-          />
-        </label>
+        <ContactField
+          {...fieldProps('name')}
+          label={t('auth.first_name')}
+          placeholder={t('auth.first_name_placeholder')}
+        />
+        <ContactField
+          {...fieldProps('surname')}
+          label={t('auth.last_name')}
+          placeholder={t('auth.last_name_placeholder')}
+        />
+        <ContactField
+          {...fieldProps('email')}
+          label={t('auth.email')}
+          placeholder={t('auth.email_placeholder')}
+        />
+        <ContactField
+          {...fieldProps('subject')}
+          label={t('contact.subject')}
+          placeholder={t('contact.subject_placeholder')}
+        />
+        <ContactField
+          {...fieldProps('message')}
+          label={t('contact.message')}
+          placeholder={t('contact.area_message')}
+        />
 
-        <label className="flex flex-col gap-1">
-          <Text as="span" size="2" weight="bold">
-            {t('auth.last_name')}
+        {sendMessage.isError ? (
+          <Text as="p" role="alert" size="2" color="red">
+            {getContactErrorMessage(sendMessage.error, t)}
           </Text>
-          <TextField.Root
-            required
-            value={form.surname}
-            placeholder={t('auth.last_name_placeholder')}
-            onChange={event =>
-              setForm(prev => ({ ...prev, surname: event.target.value }))
-            }
-          />
-        </label>
+        ) : null}
 
-        <label className="flex flex-col gap-1">
-          <Text as="span" size="2" weight="bold">
-            {t('auth.email')}
-          </Text>
-          <TextField.Root
-            required
-            type="email"
-            value={form.email}
-            placeholder={t('auth.email_placeholder')}
-            onChange={event =>
-              setForm(prev => ({ ...prev, email: event.target.value }))
-            }
-          />
-        </label>
-
-        <label className="flex flex-col gap-1">
-          <Text as="span" size="2" weight="bold">
-            {t('contact.subject')}
-          </Text>
-          <TextField.Root
-            required
-            value={form.subject}
-            placeholder={t('contact.subject_placeholder')}
-            onChange={event =>
-              setForm(prev => ({ ...prev, subject: event.target.value }))
-            }
-          />
-        </label>
-
-        <label className="flex flex-col gap-1">
-          <Text as="span" size="2" weight="bold">
-            {t('contact.message')}
-          </Text>
-          <TextArea
-            required
-            rows={5}
-            value={form.message}
-            placeholder={t('contact.area_message')}
-            onChange={event =>
-              setForm(prev => ({ ...prev, message: event.target.value }))
-            }
-          />
-        </label>
-
-        <Button type="submit" color="orange" size="3">
+        <Button
+          type="submit"
+          color="orange"
+          size="3"
+          loading={sendMessage.isPending}
+        >
           {t('contact.button')}
         </Button>
       </form>

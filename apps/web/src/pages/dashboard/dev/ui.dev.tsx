@@ -26,6 +26,7 @@ import { getDashboardPageProps } from '@/integrations/auth/server';
 
 const ROLES: { name: string; props: ComponentProps<typeof Button> }[] = [
   { name: 'Principal', props: {} },
+  { name: 'Destacada', props: { color: 'gray' } },
   { name: 'Secundaria', props: { variant: 'outline', color: 'gray' } },
   { name: 'Fantasma', props: { variant: 'ghost', color: 'gray' } },
   {

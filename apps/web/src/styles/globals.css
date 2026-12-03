@@ -6,6 +6,40 @@
   --red-contrast: var(--color-deep);
 }
 
+/* In this layer so a Tailwind utility on the button (the landing glow) still wins */
+@layer components {
+  /* Solid gray is the cream button */
+  .rt-Button.rt-variant-solid[data-accent-color='gray'] {
+    --accent-9: var(--color-highlight);
+    --accent-10: color-mix(in oklab, var(--color-highlight), white 30%);
+    --accent-contrast: var(--color-deep);
+  }
+
+  /* The light on every solid fill; on a Switch the gradient is the fill, so it only takes the lines */
+  .rt-Button.rt-variant-solid:not([data-disabled]),
+  .rt-CheckboxRoot[data-state='checked']:not([data-disabled])::before,
+  .profile-posts-segmented .rt-SegmentedControlIndicator::before,
+  .profile-xp-progress .rt-ProgressIndicator {
+    background-image: linear-gradient(
+      var(--black-a1),
+      transparent,
+      var(--white-a2)
+    );
+  }
+
+  .rt-Button.rt-variant-solid:not([data-disabled]),
+  .rt-CheckboxRoot[data-state='checked']:not([data-disabled])::before,
+  .rt-SwitchRoot[data-state='checked']:not([data-disabled])::before,
+  .profile-posts-segmented .rt-SegmentedControlIndicator::before,
+  .profile-xp-progress .rt-ProgressIndicator {
+    box-shadow:
+      inset 0 0 0 1px var(--white-a2),
+      inset 0 1px 1px var(--white-a6),
+      inset 0 3px 3px -1px var(--white-a4),
+      inset 0 -1px 1px var(--black-a6);
+  }
+}
+
 /* Radix ghost controls: avoid flex/grid collapse (skip full-width list rows) */
 .rt-Button.rt-variant-ghost:not(.w-full),
 .rt-IconButton.rt-variant-ghost {
@@ -22,12 +56,6 @@
 
 .profile-posts-segmented :where(.rt-SegmentedControlItem[data-state='on']) {
   color: var(--orange-contrast);
-}
-
-.profile-posts-segmented
-  :where(.rt-SegmentedControlItem:not([disabled]))
-  ~ :where(.rt-SegmentedControlIndicator)::before {
-  box-shadow: 0 0 0 1px var(--orange-a7);
 }
 
 .profile-xp-progress.rt-ProgressRoot {

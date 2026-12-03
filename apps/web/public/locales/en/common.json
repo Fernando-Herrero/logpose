@@ -2,6 +2,20 @@
   "a11y": {
     "skip_to_content": "Skip to content"
   },
+  "admin": {
+    "users": {
+      "title": "Users",
+      "search_label": "Search users",
+      "search_placeholder": "Name, username or email",
+      "search_submit": "Search",
+      "active": "Active",
+      "inactive": "Inactive",
+      "joined": "Joined: {{date}}",
+      "empty": "No users match the search.",
+      "load_more": "Load more",
+      "load_more_pending": "Loading…"
+    }
+  },
   "auth": {
     "login_title": "Login",
     "register_title": "Sign up",
@@ -146,8 +160,7 @@
         "body": "Coming soon: your collection of cards unlocked by watching the series."
       },
       "admin": {
-        "title": "Admin",
-        "body": "Coming soon: moderation panel."
+        "title": "Admin"
       },
       "home": {
         "title": "Your journey",

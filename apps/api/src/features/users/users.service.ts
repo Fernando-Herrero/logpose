@@ -22,6 +22,7 @@ import {
 } from '../auth/access.js';
 import { SessionsPersistence } from '../auth/sessions.persistence.js';
 import { CommentsPersistence } from '../comments/comments.persistence.js';
+import { ContactMessagesPersistence } from '../contact/contact-messages.persistence.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
 import {
   type PostDocument,
@@ -55,6 +56,7 @@ export class UsersService {
     private readonly commentsPersistence: CommentsPersistence,
     private readonly notificationsService: NotificationsService,
     private readonly sessionsPersistence: SessionsPersistence,
+    private readonly contactMessagesPersistence: ContactMessagesPersistence,
     private readonly transactions: MongoTransactionService,
   ) {}
 
@@ -370,6 +372,7 @@ export class UsersService {
       await this.postsPersistence.syncCommentsCount(commentCounts, session);
       await this.notificationsService.deleteByUser(targetUserId, session);
       await this.sessionsPersistence.deleteByUser(targetUserId, session);
+      await this.contactMessagesPersistence.deleteByUser(targetUserId, session);
       await this.usersPersistence.deleteWithFollows(targetUserId, session);
     });
 

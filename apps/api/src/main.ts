@@ -57,6 +57,21 @@ async function bootstrap() {
   expressApp.use('/api/auth/login', authLimiter);
   expressApp.use('/api/auth/register', authLimiter);
 
+  // Solo el POST: leer la bandeja no gasta el cupo.
+  expressApp.post(
+    '/api/contact',
+    rateLimit({
+      windowMs: 60 * 60 * 1000,
+      max: 5,
+      standardHeaders: true,
+      legacyHeaders: false,
+      message: {
+        statusCode: 429,
+        message: 'Too many requests, try again later',
+      },
+    }),
+  );
+
   expressApp.use(requestLogMiddleware);
   await app.listen(port);
 

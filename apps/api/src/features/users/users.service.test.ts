@@ -13,6 +13,7 @@ import {
   type CommentDocument,
   CommentsPersistence,
 } from '../comments/comments.persistence.js';
+import { ContactMessagesPersistence } from '../contact/contact-messages.persistence.js';
 import { NotificationEventsPersistence } from '../notifications/notification-events.persistence.js';
 import { NotificationsPersistence } from '../notifications/notifications.persistence.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
@@ -95,6 +96,7 @@ beforeAll(async () => {
     new CommentsPersistence(db.collection('comments')),
     notificationsService,
     new SessionsPersistence(db.collection('sessions')),
+    new ContactMessagesPersistence(db.collection('contact_messages')),
     new MongoTransactionService(client),
   );
 }, 120_000);

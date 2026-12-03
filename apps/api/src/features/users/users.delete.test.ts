@@ -42,6 +42,7 @@ const COLLECTIONS = [
   'notifications',
   'notification_events',
   'sessions',
+  'contact_messages',
 ] as const;
 
 /** Usuario completo como lo crea `AuthService.register`. */
@@ -471,6 +472,35 @@ describe('UsersService.delete: borrado físico', () => {
         .map(String)
         .sort(),
     );
+  });
+});
+
+describe('UsersService.delete: mensajes de contacto', () => {
+  it('los de la cuenta desaparecen; los ajenos y los escritos sin cuenta siguen', async () => {
+    const message = {
+      name: 'Buggy',
+      surname: 'D.',
+      email: 'buggy@logpose.test',
+      subject: 'asunto',
+      message: 'mensaje',
+      createdAt: new Date('2026-01-01T03:00:00Z'),
+    };
+    const ofLuffy = new ObjectId();
+    const anonymous = new ObjectId();
+    await db.collection('contact_messages').insertMany([
+      { ...message, userId: ids.buggy },
+      { ...message, _id: ofLuffy, userId: ids.luffy },
+      { ...message, _id: anonymous },
+    ]);
+
+    await deleteBuggy();
+
+    await expect(
+      db.collection('contact_messages').distinct('_id'),
+    ).resolves.toEqual(expect.arrayContaining([ofLuffy, anonymous]));
+    await expect(
+      db.collection('contact_messages').countDocuments(),
+    ).resolves.toBe(2);
   });
 });
 

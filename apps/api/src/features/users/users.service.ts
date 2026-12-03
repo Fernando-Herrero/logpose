@@ -338,7 +338,8 @@ export class UsersService {
 
   /**
    * Borra la cuenta y todo lo que cuelga de ella en una transacción: si una
-   * escritura falla, no queda nada a medias. Solo el propio usuario o un admin.
+   * escritura falla, no queda nada a medias. Solo el propio usuario o el admin,
+   * cuya cuenta no se borra.
    */
   async delete(targetUserId: string, viewer: UserViewer) {
     if (accessTo(viewer, targetUserId) !== 'full') {
@@ -346,6 +347,11 @@ export class UsersService {
     }
 
     const user = await this.requireUser(targetUserId);
+
+    // Sin su único admin, el panel se queda sin nadie.
+    if (user.role === 'admin') {
+      throw new ORPCError('FORBIDDEN');
+    }
 
     await this.transactions.withTransaction(async session => {
       const postIds = await this.postsPersistence.deleteByUser(

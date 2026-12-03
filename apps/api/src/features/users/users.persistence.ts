@@ -23,6 +23,11 @@ export class UsersPersistence implements OnModuleInit {
   async onModuleInit() {
     await this.users.createIndex({ username: 1 }, { unique: true });
     await this.users.createIndex({ email: 1 }, { unique: true });
+    // Un solo admin: Mongo rechaza el segundo.
+    await this.users.createIndex(
+      { role: 1 },
+      { unique: true, partialFilterExpression: { role: 'admin' } },
+    );
   }
 
   async findById(id: string): Promise<WithId<UserDocument> | null> {

@@ -695,6 +695,37 @@ describe('UsersService.delete: escrituras que llegan durante el borrado', () => 
   });
 });
 
+describe('un solo admin', () => {
+  const admin: UserViewer = { ...viewerOf(ids.kaido), role: 'admin' };
+  const setAdmin = (id: ObjectId) =>
+    db.collection('users').updateOne({ _id: id }, { $set: { role: 'admin' } });
+
+  beforeEach(() => setAdmin(ids.kaido));
+
+  it('Mongo rechaza un segundo admin', async () => {
+    await expect(setAdmin(ids.luffy)).rejects.toMatchObject({ code: 11000 });
+  });
+
+  it('el admin no puede borrar su cuenta', async () => {
+    await expect(
+      usersService.delete(ids.kaido.toString(), admin),
+    ).rejects.toMatchObject({ code: 'FORBIDDEN' });
+    expect(await userById(ids.kaido)).not.toBeNull();
+  });
+
+  it('el admin puede borrar la cuenta de otro', async () => {
+    await usersService.delete(ids.buggy.toString(), admin);
+
+    expect(await userById(ids.buggy)).toBeNull();
+  });
+
+  it('un usuario normal no puede borrar la cuenta de otro', async () => {
+    await expect(
+      usersService.delete(ids.buggy.toString(), viewerOf(ids.luffy)),
+    ).rejects.toMatchObject({ code: 'FORBIDDEN' });
+  });
+});
+
 describe('notifications: índices', () => {
   const indexKeys = async () =>
     (await db.collection('notifications').indexes()).map(index =>

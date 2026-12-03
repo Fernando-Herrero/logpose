@@ -57,7 +57,7 @@ const userViewer = (id: string): UserViewer => ({
 });
 
 /** El admin no existe en Mongo: el rol viaja en el viewer. */
-const adminViewer = (): Viewer => ({
+const adminViewer = (): UserViewer => ({
   kind: 'user',
   id: new ObjectId().toString(),
   role: 'admin',
@@ -509,6 +509,21 @@ describe('PostsService.delete', () => {
       _id: seed.privateId,
     });
     await expect(feedIds(owner)).resolves.not.toContain(seed.privateId);
+  });
+
+  it('el admin borra un post ajeno y se lleva sus retweets', async () => {
+    const retweeter = userViewer(seed.otherId);
+    await service.toggleRetweet(seed.publicId, retweeter);
+
+    await service.delete(seed.publicId, adminViewer());
+
+    await expect(feedIds(retweeter)).resolves.not.toContain(seed.publicId);
+    // En la base: el feed ya esconde los retweets sin original.
+    await expect(
+      db
+        .collection<PostDocument>('posts')
+        .findOne({ retweetOf: new ObjectId(seed.publicId) }),
+    ).resolves.toMatchObject({ isDeleted: true });
   });
 });
 

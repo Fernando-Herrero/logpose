@@ -72,7 +72,10 @@ export default function AdminPageContent() {
                 <Icon.Search />
               </TextField.Slot>
             </TextField.Root>
-            <Button type="submit">{t('admin.users.search_submit')}</Button>
+            {/* Same width as the delete buttons, so the field lines up with the rows */}
+            <Button type="submit" className="min-w-24">
+              {t('admin.users.search_submit')}
+            </Button>
           </form>
         </Flex>
 

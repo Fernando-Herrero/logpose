@@ -31,7 +31,7 @@ export function AdminDeleteUser({
     >
       <Button
         color="red"
-        className="w-fit shrink-0"
+        className="w-fit min-w-24 shrink-0"
         aria-label={t('admin.users.delete_label', { username })}
       >
         {children}

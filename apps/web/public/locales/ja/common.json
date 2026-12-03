@@ -19,7 +19,12 @@
       "private_title": "非公開情報",
       "progress_title": "進捗",
       "level": "レベル",
-      "activity_title": "アクティビティ"
+      "activity_title": "アクティビティ",
+      "delete": "削除",
+      "delete_label": "@{{username}} のアカウントを削除",
+      "delete_title": "@{{username}} のアカウントを削除しますか？",
+      "delete_description": "アカウントと、その投稿（リツイートとコメントを含む）、コメント（返信を含む）が削除されます。この操作は取り消せません。",
+      "delete_success": "アカウントを削除しました"
     }
   },
   "auth": {

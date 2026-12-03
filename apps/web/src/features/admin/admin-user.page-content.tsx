@@ -10,12 +10,15 @@ import {
 } from '@radix-ui/themes';
 import { usePrefetchQuery } from '@tanstack/react-query';
 import Link from 'next/link';
+import Router, { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next/pages';
 import { type PropsWithChildren, Suspense, useId } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 
+import { DangerZone } from '@/components/danger-zone/danger-zone.component';
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
 import { Icon } from '@/components/icons/icon';
+import { AdminDeleteUser } from '@/features/admin/ui/admin-delete-user.component';
 import { AdminUserStatus } from '@/features/admin/ui/admin-user-status.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import {
@@ -52,7 +55,9 @@ function AdminUserSection({
   );
 }
 
-function AdminUserDetail({ userId }: { userId: string }) {
+type AdminUserDetailProps = { userId: string; onDeleted: () => unknown };
+
+function AdminUserDetail({ userId, onDeleted }: AdminUserDetailProps) {
   const { t } = useTranslation();
   // Sin esto, la actividad no se pediría hasta que llegara el usuario.
   usePrefetchQuery(allQueriesOptions.profile.stats(userId));
@@ -133,17 +138,34 @@ function AdminUserDetail({ userId }: { userId: string }) {
           value={String(stats.totalComments ?? 0)}
         />
       </AdminUserSection>
+
+      {user.role === 'admin' ? null : (
+        <DangerZone description={t('admin.users.delete_description')}>
+          <AdminDeleteUser user={user} onDeleted={onDeleted}>
+            {t('settings.danger_zone.delete_button')}
+          </AdminDeleteUser>
+        </DangerZone>
+      )}
     </Flex>
   );
 }
 
 export default function AdminUserPageContent({ userId }: { userId: string }) {
   const { t } = useTranslation();
+  const { q } = useRouter().query;
+  const listHref = { pathname: '/dashboard/admin', query: q ? { q } : {} };
+
+  async function goToList() {
+    // `Router` dice dónde está ahora: si ya se fue a otra página, no se le mueve.
+    if (Router.query.id === userId) {
+      await Router.replace(listHref);
+    }
+  }
 
   return (
     <Box className="mx-auto max-w-3xl">
       <Link
-        href="/dashboard/admin"
+        href={listHref}
         className="text-highlight/80 hover:text-highlight mb-4 inline-flex items-center gap-1 text-sm underline-offset-2 hover:underline"
       >
         <Icon.CaretLeft />
@@ -151,7 +173,7 @@ export default function AdminUserPageContent({ userId }: { userId: string }) {
       </Link>
       <ErrorBoundary key={userId} FallbackComponent={QueryErrorFallback}>
         <Suspense fallback={<Skeleton height="320px" />}>
-          <AdminUserDetail userId={userId} />
+          <AdminUserDetail userId={userId} onDeleted={goToList} />
         </Suspense>
       </ErrorBoundary>
     </Box>

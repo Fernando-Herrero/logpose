@@ -1,7 +1,7 @@
 import { Box, Button, Flex, Heading, TextField } from '@radix-ui/themes';
 import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next/pages';
-import { type SubmitEvent, Suspense } from 'react';
+import { type SubmitEvent, Suspense, useRef } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
@@ -14,6 +14,7 @@ import {
 export default function AdminPageContent() {
   const { t } = useTranslation();
   const router = useRouter();
+  const usersTitleRef = useRef<HTMLHeadingElement>(null);
   const search =
     typeof router.query.q === 'string' ? router.query.q.trim() : '';
 
@@ -23,6 +24,13 @@ export default function AdminPageContent() {
     void router.replace({ query: q ? { q } : {} }, undefined, {
       shallow: true,
     });
+  }
+
+  // El botón pulsado desaparece con su fila: el foco pasa al título, salvo que ya esté escribiendo.
+  function handleDeleted() {
+    if (!(document.activeElement instanceof HTMLInputElement)) {
+      usersTitleRef.current?.focus();
+    }
   }
 
   return (
@@ -38,7 +46,9 @@ export default function AdminPageContent() {
 
       <section aria-labelledby="admin-users-title">
         <Heading
+          ref={usersTitleRef}
           as="h2"
+          tabIndex={-1}
           id="admin-users-title"
           size="4"
           mb="3"
@@ -68,7 +78,7 @@ export default function AdminPageContent() {
 
         <ErrorBoundary key={search} FallbackComponent={QueryErrorFallback}>
           <Suspense fallback={<AdminUserListSkeleton />}>
-            <AdminUserList search={search} />
+            <AdminUserList search={search} onDeleted={handleDeleted} />
           </Suspense>
         </ErrorBoundary>
       </section>

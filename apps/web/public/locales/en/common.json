@@ -19,7 +19,12 @@
       "private_title": "Private details",
       "progress_title": "Progress",
       "level": "Level",
-      "activity_title": "Activity"
+      "activity_title": "Activity",
+      "delete": "Delete",
+      "delete_label": "Delete account of @{{username}}",
+      "delete_title": "Delete the account of @{{username}}?",
+      "delete_description": "The account, its posts (with their retweets and comments) and its comments (with their replies) will be deleted. This cannot be undone.",
+      "delete_success": "Account deleted"
     }
   },
   "auth": {

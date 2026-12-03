@@ -1,20 +1,29 @@
 import type { userListEntrySchema } from '@logpose/contracts/features/users/schemas';
-import { Avatar, Button, Flex, Skeleton, Text } from '@radix-ui/themes';
+import { Avatar, Button, Flex, Grid, Skeleton, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import type * as z from 'zod/v4';
 
 import { useAdminUsers } from '@/features/admin/api/use-admin-users';
+import { AdminDeleteUser } from '@/features/admin/ui/admin-delete-user.component';
 import { AdminUserStatus } from '@/features/admin/ui/admin-user-status.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import { getUserDisplayName } from '@/features/profile/profile.constants';
 
-function AdminUserRow({ user }: { user: z.infer<typeof userListEntrySchema> }) {
+type AdminUserRowProps = {
+  user: z.infer<typeof userListEntrySchema>;
+  search: string;
+};
+
+function AdminUserRow({ user, search }: AdminUserRowProps) {
   const name = getUserDisplayName(user);
 
   return (
     <Link
-      href={`/dashboard/admin/users/${user._id}`}
+      href={{
+        pathname: '/dashboard/admin/users/[id]',
+        query: { id: user._id, ...(search && { q: search }) },
+      }}
       className="tile clickable flex items-center gap-3"
     >
       <Avatar
@@ -40,7 +49,9 @@ function AdminUserRow({ user }: { user: z.infer<typeof userListEntrySchema> }) {
   );
 }
 
-export function AdminUserList({ search }: { search: string }) {
+type AdminUserListProps = { search: string; onDeleted: () => unknown };
+
+export function AdminUserList({ search, onDeleted }: AdminUserListProps) {
   const { t } = useTranslation();
   const { data, fetchNextPage, hasNextPage, isFetchingNextPage } =
     useAdminUsers(search);
@@ -56,15 +67,23 @@ export function AdminUserList({ search }: { search: string }) {
 
   return (
     <Flex direction="column" gap="4">
-      <Flex asChild direction="column" gap="2">
+      <Grid asChild columns="minmax(0, 1fr) auto" gap="2">
         <ul className="m-0 list-none p-0">
           {users.map(user => (
-            <li key={user._id}>
-              <AdminUserRow user={user} />
+            <li
+              key={user._id}
+              className="col-span-2 grid grid-cols-subgrid items-center"
+            >
+              <AdminUserRow user={user} search={search} />
+              {user.role === 'admin' ? null : (
+                <AdminDeleteUser user={user} onDeleted={onDeleted}>
+                  {t('admin.users.delete')}
+                </AdminDeleteUser>
+              )}
             </li>
           ))}
         </ul>
-      </Flex>
+      </Grid>
 
       {hasNextPage ? (
         <Button

@@ -19,7 +19,12 @@
       "private_title": "Datos privados",
       "progress_title": "Progreso",
       "level": "Nivel",
-      "activity_title": "Actividad"
+      "activity_title": "Actividad",
+      "delete": "Eliminar",
+      "delete_label": "Eliminar cuenta de @{{username}}",
+      "delete_title": "¿Eliminar la cuenta de @{{username}}?",
+      "delete_description": "Se borrarán la cuenta, sus posts (con sus retweets y comentarios) y sus comentarios (con sus respuestas). No se puede deshacer.",
+      "delete_success": "Cuenta eliminada"
     }
   },
   "auth": {

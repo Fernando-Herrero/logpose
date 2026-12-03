@@ -120,8 +120,6 @@
       "settings": "Settings",
       "admin": "Admin",
       "user_profile": "User profile",
-      "expand": "Expand menu",
-      "collapse": "Collapse menu",
       "label": "Main navigation"
     },
     "topbar": {

@@ -120,8 +120,6 @@
       "settings": "設定",
       "admin": "管理者",
       "user_profile": "ユーザープロフィール",
-      "expand": "メニューを展開",
-      "collapse": "メニューを折りたたむ",
       "label": "メインナビゲーション"
     },
     "topbar": {

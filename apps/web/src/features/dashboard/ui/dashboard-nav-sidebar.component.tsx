@@ -1,4 +1,4 @@
-import { Button, Flex, IconButton, Text } from '@radix-ui/themes';
+import { Button, Flex, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 
@@ -9,15 +9,7 @@ import {
   getDashboardNavItems,
 } from '@/features/dashboard/dashboard-navigation';
 
-type DashboardNavSidebarProps = {
-  activeTab: string;
-  onToggleExpanded: () => void;
-};
-
-export function DashboardNavSidebar({
-  activeTab,
-  onToggleExpanded,
-}: DashboardNavSidebarProps) {
+export function DashboardNavSidebar({ activeTab }: { activeTab: string }) {
   const { t } = useTranslation();
   const { isAdmin } = useAuthSession();
   const navItems = getDashboardNavItems(isAdmin);
@@ -46,28 +38,6 @@ export function DashboardNavSidebar({
           ))}
         </ul>
       </nav>
-
-      <Flex
-        direction="column"
-        gap="2"
-        px="3"
-        py="3"
-        className="border-highlight/15 border-t"
-      >
-        <Flex justify="end">
-          <IconButton
-            type="button"
-            variant="ghost"
-            color="orange"
-            highContrast
-            className="m-0!"
-            aria-label={t('dashboard.nav.collapse')}
-            onClick={onToggleExpanded}
-          >
-            <Icon.CaretLeft />
-          </IconButton>
-        </Flex>
-      </Flex>
     </div>
   );
 }

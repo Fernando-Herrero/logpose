@@ -6,7 +6,6 @@ import {
   CardsIcon,
   CaretDownIcon,
   CaretLeftIcon,
-  CaretRightIcon,
   ChatCircleIcon,
   ChatsCircleIcon,
   ClockIcon,
@@ -33,9 +32,6 @@ export const Icon = {
   ),
   CaretLeft: (p: IconProps) => (
     <CaretLeftIcon size={14} weight="bold" aria-hidden {...p} />
-  ),
-  CaretRight: (p: IconProps) => (
-    <CaretRightIcon size={14} weight="bold" aria-hidden {...p} />
   ),
   User: (p: IconProps) => <UserIcon size={18} aria-hidden {...p} />,
   Community: (p: IconProps) => <ChatsCircleIcon size={18} aria-hidden {...p} />,

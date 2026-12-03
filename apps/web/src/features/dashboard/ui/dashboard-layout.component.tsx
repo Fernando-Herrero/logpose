@@ -10,15 +10,13 @@ import {
   getDashboardSectionLabelKey,
 } from '@/features/dashboard/dashboard-navigation';
 import { DashboardAuthGate } from '@/features/dashboard/ui/dashboard-auth-gate.component';
-import { DashboardNavRail } from '@/features/dashboard/ui/dashboard-nav-rail.component';
+import { DashboardNavBar } from '@/features/dashboard/ui/dashboard-nav-bar.component';
 import { DashboardNavSidebar } from '@/features/dashboard/ui/dashboard-nav-sidebar.component';
 import { DashboardTopBar } from '@/features/dashboard/ui/dashboard-top-bar.component';
-import { useNavExpanded } from '@/features/dashboard/use-nav-expanded';
 
 export function DashboardLayout({ children }: PropsWithChildren) {
   const router = useRouter();
   const { t } = useTranslation();
-  const { navExpanded, toggleNavExpanded } = useNavExpanded();
 
   const activeTab = getDashboardActiveTab(router.pathname);
   const sectionLabel = t(getDashboardSectionLabelKey(router.pathname));
@@ -30,22 +28,8 @@ export function DashboardLayout({ children }: PropsWithChildren) {
       </Head>
       <SkipLink />
       <Flex direction="row" className="bg-page h-dvh min-h-0">
-        <Box
-          className={`shrink-0 overflow-hidden transition-[width] duration-200 ${
-            navExpanded ? 'w-[220px]' : 'w-14'
-          }`}
-        >
-          {navExpanded ? (
-            <DashboardNavSidebar
-              activeTab={activeTab}
-              onToggleExpanded={toggleNavExpanded}
-            />
-          ) : (
-            <DashboardNavRail
-              activeTab={activeTab}
-              onToggleExpanded={toggleNavExpanded}
-            />
-          )}
+        <Box className="hidden shrink-0 md:block">
+          <DashboardNavSidebar activeTab={activeTab} />
         </Box>
 
         <Flex direction="column" className="min-w-0 flex-1 overflow-hidden">
@@ -58,6 +42,7 @@ export function DashboardLayout({ children }: PropsWithChildren) {
               {children}
             </main>
           </Box>
+          <DashboardNavBar activeTab={activeTab} />
         </Flex>
       </Flex>
     </DashboardAuthGate>

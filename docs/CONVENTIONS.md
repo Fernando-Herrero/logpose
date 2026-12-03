@@ -61,7 +61,7 @@ pages/<ruta>.page.tsx              → thin: routing + getServerSideProps + getL
 | Secundaria          | `variant="outline" color="gray"`                         | Cancelar, Cargar más                   |
 | Fantasma            | `variant="ghost" color="gray"`; crema con `highContrast` | Menú «…», Ver más                      |
 | Peligro             | `color="red"`                                            | Borrar la cuenta                       |
-| Navegación          | `DashboardNavButton` con `active`                        | Raíl, barra superior, buscador         |
+| Navegación          | `DashboardNavButton` con `active`                        | Barra superior, buscador               |
 | Superficie clicable | `variant="ghost"` + utilidad `button-bare` (sin fondo)   | Avatar, portada, cabecera del acordeón |
 
 ### Imágenes — `next/image` vs `<img>`

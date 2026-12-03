@@ -3,6 +3,8 @@
     "skip_to_content": "Skip to content"
   },
   "admin": {
+    "load_more": "Load more",
+    "load_more_pending": "Loading…",
     "users": {
       "title": "Users",
       "search_label": "Search users",
@@ -12,8 +14,6 @@
       "inactive": "Inactive",
       "joined": "Joined: {{date}}",
       "empty": "No users match the search.",
-      "load_more": "Load more",
-      "load_more_pending": "Loading…",
       "back": "Back to users",
       "view_profile": "View their profile",
       "private_title": "Private details",
@@ -25,6 +25,23 @@
       "delete_title": "Delete the account of @{{username}}?",
       "delete_description": "The account, its posts (with their retweets and comments) and its comments (with their replies) will be deleted. This cannot be undone.",
       "delete_success": "Account deleted"
+    },
+    "messages": {
+      "title": "Messages",
+      "empty": "There are no messages.",
+      "pending": "Pending",
+      "resolved": "Resolved",
+      "reply": "Reply",
+      "resolve": "Mark as resolved",
+      "reopen": "Reopen",
+      "view_user": "View their account",
+      "update_error": "The message could not be updated.",
+      "delete": "Delete",
+      "delete_title": "Delete the message “{{subject}}”?",
+      "delete_description": "It will disappear from the inbox. This cannot be undone.",
+      "delete_cancel": "Cancel",
+      "delete_success": "Message deleted",
+      "delete_error": "The message could not be deleted."
     }
   },
   "auth": {

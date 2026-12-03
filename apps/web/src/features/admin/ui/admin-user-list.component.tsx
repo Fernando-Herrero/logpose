@@ -1,11 +1,12 @@
 import type { userListEntrySchema } from '@logpose/contracts/features/users/schemas';
-import { Avatar, Button, Flex, Grid, Skeleton, Text } from '@radix-ui/themes';
+import { Avatar, Flex, Grid, Skeleton, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import type * as z from 'zod/v4';
 
 import { useAdminUsers } from '@/features/admin/api/use-admin-users';
 import { AdminDeleteUser } from '@/features/admin/ui/admin-delete-user.component';
+import { AdminLoadMore } from '@/features/admin/ui/admin-load-more.component';
 import { AdminUserStatus } from '@/features/admin/ui/admin-user-status.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import { getUserDisplayName } from '@/features/profile/profile.constants';
@@ -86,20 +87,10 @@ export function AdminUserList({ search, onDeleted }: AdminUserListProps) {
       </Grid>
 
       {hasNextPage ? (
-        <Button
-          type="button"
-          variant="outline"
-          color="gray"
-          className="self-center"
-          disabled={isFetchingNextPage}
+        <AdminLoadMore
+          isPending={isFetchingNextPage}
           onClick={() => void fetchNextPage()}
-        >
-          {t(
-            isFetchingNextPage
-              ? 'admin.users.load_more_pending'
-              : 'admin.users.load_more',
-          )}
-        </Button>
+        />
       ) : null}
     </Flex>
   );

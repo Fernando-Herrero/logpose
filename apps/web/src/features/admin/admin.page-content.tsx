@@ -1,4 +1,4 @@
-import { Box, Button, Flex, Heading, TextField } from '@radix-ui/themes';
+import { Button, Flex, Heading, TextField } from '@radix-ui/themes';
 import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next/pages';
 import { type SubmitEvent, Suspense, useRef } from 'react';
@@ -6,6 +6,7 @@ import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
 import { Icon } from '@/components/icons/icon';
+import { AdminLayout } from '@/features/admin/ui/admin-layout.component';
 import {
   AdminUserList,
   AdminUserListSkeleton,
@@ -34,16 +35,7 @@ export default function AdminPageContent() {
   }
 
   return (
-    <Box className="mx-auto max-w-3xl">
-      <Heading
-        as="h1"
-        size="6"
-        mb="4"
-        className="font-one-piece text-highlight tracking-wide"
-      >
-        {t('dashboard.pages.admin.title')}
-      </Heading>
-
+    <AdminLayout>
       <section aria-labelledby="admin-users-title">
         <Heading
           ref={usersTitleRef}
@@ -85,6 +77,6 @@ export default function AdminPageContent() {
           </Suspense>
         </ErrorBoundary>
       </section>
-    </Box>
+    </AdminLayout>
   );
 }

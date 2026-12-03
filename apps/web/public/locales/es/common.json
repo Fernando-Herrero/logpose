@@ -3,6 +3,8 @@
     "skip_to_content": "Saltar al contenido"
   },
   "admin": {
+    "load_more": "Cargar más",
+    "load_more_pending": "Cargando…",
     "users": {
       "title": "Usuarios",
       "search_label": "Buscar usuarios",
@@ -12,8 +14,6 @@
       "inactive": "Inactiva",
       "joined": "Alta: {{date}}",
       "empty": "Ningún usuario coincide con la búsqueda.",
-      "load_more": "Cargar más",
-      "load_more_pending": "Cargando…",
       "back": "Volver a usuarios",
       "view_profile": "Ver su perfil",
       "private_title": "Datos privados",
@@ -25,6 +25,23 @@
       "delete_title": "¿Eliminar la cuenta de @{{username}}?",
       "delete_description": "Se borrarán la cuenta, sus posts (con sus retweets y comentarios) y sus comentarios (con sus respuestas). No se puede deshacer.",
       "delete_success": "Cuenta eliminada"
+    },
+    "messages": {
+      "title": "Mensajes",
+      "empty": "No hay mensajes.",
+      "pending": "Pendiente",
+      "resolved": "Resuelto",
+      "reply": "Responder",
+      "resolve": "Marcar como resuelto",
+      "reopen": "Volver a abrir",
+      "view_user": "Ver su ficha",
+      "update_error": "No se ha podido actualizar el mensaje.",
+      "delete": "Eliminar",
+      "delete_title": "¿Eliminar el mensaje «{{subject}}»?",
+      "delete_description": "Desaparecerá de la bandeja. No se puede deshacer.",
+      "delete_cancel": "Cancelar",
+      "delete_success": "Mensaje eliminado",
+      "delete_error": "No se ha podido eliminar el mensaje."
     }
   },
   "auth": {

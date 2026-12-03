@@ -3,8 +3,11 @@ import { describe, expect, it } from 'vitest';
 
 import { adminKeys } from '@/features/admin/api/admin.keys';
 import {
+  type AdminMessagesInfiniteData,
   type AdminUsersInfiniteData,
+  removeMessageFromCache,
   removeUserFromCaches,
+  replaceMessageInCache,
 } from '@/features/admin/api/admin-cache';
 
 function makeUser(id: string): AdminUsersInfiniteData['pages'][0]['users'][0] {
@@ -17,6 +20,22 @@ function makeUser(id: string): AdminUsersInfiniteData['pages'][0]['users'][0] {
     verified: false,
     role: 'user',
     isActive: true,
+  };
+}
+
+function makeMessage(
+  id: string,
+  resolved = false,
+): AdminMessagesInfiniteData['pages'][0]['messages'][0] {
+  return {
+    _id: id,
+    name: 'Monkey',
+    surname: 'D. Luffy',
+    email: 'luffy@logpose.test',
+    subject: id,
+    message: 'Carne',
+    resolved,
+    createdAt: '2026-12-03T10:00:00.000Z',
   };
 }
 
@@ -51,6 +70,53 @@ describe('removeUserFromCaches', () => {
     expect(queryClient.getQueryData(search)).toEqual({
       pages: [{ users: [], nextCursor: null }],
       pageParams: [undefined],
+    });
+  });
+});
+
+describe('mensajes de contacto', () => {
+  function makeClient() {
+    const queryClient = new QueryClient({
+      defaultOptions: { queries: { gcTime: Infinity } },
+    });
+    queryClient.setQueryData<AdminMessagesInfiniteData>(adminKeys.messages(), {
+      pages: [
+        { messages: [makeMessage('m3')], nextCursor: 'm3' },
+        { messages: [makeMessage('m2'), makeMessage('m1')], nextCursor: null },
+      ],
+      pageParams: [undefined, 'm3'],
+    });
+    return queryClient;
+  }
+
+  it('replaceMessageInCache cambia solo ese mensaje', () => {
+    const queryClient = makeClient();
+
+    replaceMessageInCache(queryClient, makeMessage('m2', true));
+
+    expect(queryClient.getQueryData(adminKeys.messages())).toEqual({
+      pages: [
+        { messages: [makeMessage('m3')], nextCursor: 'm3' },
+        {
+          messages: [makeMessage('m2', true), makeMessage('m1')],
+          nextCursor: null,
+        },
+      ],
+      pageParams: [undefined, 'm3'],
+    });
+  });
+
+  it('removeMessageFromCache quita solo ese mensaje y deja el cursor', () => {
+    const queryClient = makeClient();
+
+    removeMessageFromCache(queryClient, 'm3');
+
+    expect(queryClient.getQueryData(adminKeys.messages())).toEqual({
+      pages: [
+        { messages: [], nextCursor: 'm3' },
+        { messages: [makeMessage('m2'), makeMessage('m1')], nextCursor: null },
+      ],
+      pageParams: [undefined, 'm3'],
     });
   });
 });

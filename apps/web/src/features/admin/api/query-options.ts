@@ -12,4 +12,11 @@ export const getAdminQueriesOptions = (client: OrpcClient) => ({
       initialPageParam: undefined as string | undefined,
       getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
     }),
+  messages: () =>
+    infiniteQueryOptions({
+      queryKey: adminKeys.messages(),
+      queryFn: ({ pageParam }) => client.contact.list({ cursor: pageParam }),
+      initialPageParam: undefined as string | undefined,
+      getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
+    }),
 });

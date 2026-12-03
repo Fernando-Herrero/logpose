@@ -12,7 +12,7 @@ import { SettingsPageShell } from '@/features/settings/settings-page-shell.compo
 
 export default function SettingsAccountPageContent() {
   const { t } = useTranslation();
-  const { user } = useAuthSession();
+  const { user, isAdmin } = useAuthSession();
   const deleteAccount = useDeleteAccountMutation();
 
   if (!user) {
@@ -32,19 +32,21 @@ export default function SettingsAccountPageContent() {
       titleKey="settings.title_security"
       descriptionKey="settings.text_security"
     >
-      <DangerZone description={t('settings.danger_zone.description')}>
-        <DeleteAccountDialog
-          email={user.email}
-          title={t('settings.danger_zone.confirm_title')}
-          description={t('settings.danger_zone.confirm_description')}
-          isPending={deleteAccount.isPending}
-          onConfirm={handleDeleteAccount}
-        >
-          <Button color="red" className="w-fit">
-            {t('settings.danger_zone.delete_button')}
-          </Button>
-        </DeleteAccountDialog>
-      </DangerZone>
+      {isAdmin ? null : (
+        <DangerZone description={t('settings.danger_zone.description')}>
+          <DeleteAccountDialog
+            email={user.email}
+            title={t('settings.danger_zone.confirm_title')}
+            description={t('settings.danger_zone.confirm_description')}
+            isPending={deleteAccount.isPending}
+            onConfirm={handleDeleteAccount}
+          >
+            <Button color="red" className="w-fit">
+              {t('settings.danger_zone.delete_button')}
+            </Button>
+          </DeleteAccountDialog>
+        </DangerZone>
+      )}
     </SettingsPageShell>
   );
 }

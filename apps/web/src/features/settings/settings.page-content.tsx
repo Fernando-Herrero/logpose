@@ -5,6 +5,7 @@ import { useTranslation } from 'next-i18next/pages';
 import { useRef } from 'react';
 
 import { Icon } from '@/components/icons/icon';
+import { useAuthSession } from '@/features/auth/api/use-auth';
 import { useTilt } from '@/features/landing/motion/use-tilt';
 import { useGsapMotion } from '@/integrations/gsap/motion';
 
@@ -68,8 +69,11 @@ const SETTINGS_MENU = [
 
 export default function SettingsPageContent() {
   const { t } = useTranslation();
+  const { isAdmin } = useAuthSession();
   const sectionRef = useRef<HTMLElement>(null);
   const tilt = useTilt();
+  // The security page only holds the account deletion, which the admin cannot do
+  const menu = SETTINGS_MENU.filter(item => !isAdmin || item.id !== 'security');
 
   useGsapMotion(() => {
     const cards = gsap.utils.toArray<HTMLElement>('.settings-hub-card');
@@ -105,7 +109,7 @@ export default function SettingsPageContent() {
 
       <Grid asChild columns={{ initial: '1', sm: '2' }} gap="3">
         <ul className="m-0 list-none p-0">
-          {SETTINGS_MENU.map(item => {
+          {menu.map(item => {
             const isActive = 'href' in item;
             const MenuIcon = Icon[item.icon];
             const cardClassName =

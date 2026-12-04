@@ -5,6 +5,7 @@
   "admin": {
     "load_more": "もっと見る",
     "load_more_pending": "読み込み中…",
+    "cancel": "キャンセル",
     "users": {
       "title": "ユーザー",
       "search_label": "ユーザーを検索",
@@ -39,9 +40,36 @@
       "delete": "削除",
       "delete_title": "メッセージ「{{subject}}」を削除しますか？",
       "delete_description": "受信箱から削除されます。この操作は取り消せません。",
-      "delete_cancel": "キャンセル",
       "delete_success": "メッセージを削除しました",
       "delete_error": "メッセージを削除できませんでした。"
+    },
+    "notifications": {
+      "tab": "通知",
+      "tab_count_other": "、{{count}}件失敗",
+      "title": "失敗した通知",
+      "empty": "失敗した通知はありません。",
+      "types": {
+        "like": "いいね",
+        "bookmark": "ブックマーク",
+        "follow": "新しいフォロワー",
+        "retweet": "リツイート"
+      },
+      "row_title": "{{from}}から{{to}}への{{type}}",
+      "deleted_account": "削除されたアカウント",
+      "error": "最後のエラー：{{message}}",
+      "view_user": "{{name}}の詳細",
+      "retry": "再試行",
+      "retry_pending": "再試行中…",
+      "retry_success": "通知を再びキューに入れました",
+      "retry_error": "通知を再試行できませんでした。",
+      "retry_all": "すべて再試行",
+      "retry_all_success_other": "{{count}}件の通知を再びキューに入れました",
+      "retry_all_error": "通知を再試行できませんでした。",
+      "discard": "破棄",
+      "discard_title": "この通知を破棄しますか？",
+      "discard_description": "送信せずに削除されます。この操作は取り消せません。",
+      "discard_success": "通知を破棄しました",
+      "discard_error": "通知を破棄できませんでした。"
     }
   },
   "auth": {

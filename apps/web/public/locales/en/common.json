@@ -5,6 +5,7 @@
   "admin": {
     "load_more": "Load more",
     "load_more_pending": "Loading…",
+    "cancel": "Cancel",
     "users": {
       "title": "Users",
       "search_label": "Search users",
@@ -39,9 +40,38 @@
       "delete": "Delete",
       "delete_title": "Delete the message “{{subject}}”?",
       "delete_description": "It will disappear from the inbox. This cannot be undone.",
-      "delete_cancel": "Cancel",
       "delete_success": "Message deleted",
       "delete_error": "The message could not be deleted."
+    },
+    "notifications": {
+      "tab": "Notifications",
+      "tab_count_one": ", {{count}} failed",
+      "tab_count_other": ", {{count}} failed",
+      "title": "Failed notifications",
+      "empty": "No failed notifications.",
+      "types": {
+        "like": "Like",
+        "bookmark": "Bookmark",
+        "follow": "New follower",
+        "retweet": "Retweet"
+      },
+      "row_title": "{{type}} from {{from}} to {{to}}",
+      "deleted_account": "a deleted account",
+      "error": "Last error: {{message}}",
+      "view_user": "{{name}}'s details",
+      "retry": "Retry",
+      "retry_pending": "Retrying…",
+      "retry_success": "Notification queued again",
+      "retry_error": "Couldn't retry the notification.",
+      "retry_all": "Retry all",
+      "retry_all_success_one": "{{count}} notification queued again",
+      "retry_all_success_other": "{{count}} notifications queued again",
+      "retry_all_error": "Couldn't retry the notifications.",
+      "discard": "Discard",
+      "discard_title": "Discard this notification?",
+      "discard_description": "It will be deleted without being sent. This can't be undone.",
+      "discard_success": "Notification discarded",
+      "discard_error": "Couldn't discard the notification."
     }
   },
   "auth": {

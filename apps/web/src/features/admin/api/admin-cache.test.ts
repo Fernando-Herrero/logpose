@@ -1,16 +1,21 @@
+import type { contactMessageSchema } from '@logpose/contracts/features/contact/schemas';
+import type { failedNotificationSchema } from '@logpose/contracts/features/notifications/schemas';
+import type { userListEntrySchema } from '@logpose/contracts/features/users/schemas';
 import { QueryClient } from '@tanstack/react-query';
 import { describe, expect, it } from 'vitest';
+import type * as z from 'zod/v4';
 
-import { adminKeys } from '@/features/admin/api/admin.keys';
 import {
-  type AdminMessagesInfiniteData,
-  type AdminUsersInfiniteData,
+  removeFailedNotificationFromCache,
   removeMessageFromCache,
   removeUserFromCaches,
   replaceMessageInCache,
 } from '@/features/admin/api/admin-cache';
+import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
 
-function makeUser(id: string): AdminUsersInfiniteData['pages'][0]['users'][0] {
+const queries = allQueriesOptions.admin;
+
+function makeUser(id: string): z.infer<typeof userListEntrySchema> {
   return {
     _id: id,
     username: id,
@@ -26,7 +31,7 @@ function makeUser(id: string): AdminUsersInfiniteData['pages'][0]['users'][0] {
 function makeMessage(
   id: string,
   resolved = false,
-): AdminMessagesInfiniteData['pages'][0]['messages'][0] {
+): z.infer<typeof contactMessageSchema> {
   return {
     _id: id,
     name: 'Monkey',
@@ -44,16 +49,16 @@ describe('removeUserFromCaches', () => {
     const queryClient = new QueryClient({
       defaultOptions: { queries: { gcTime: Infinity } },
     });
-    const everyone = adminKeys.userList('');
-    const search = adminKeys.userList('bug');
-    queryClient.setQueryData<AdminUsersInfiniteData>(everyone, {
+    const everyone = queries.users('').queryKey;
+    const search = queries.users('bug').queryKey;
+    queryClient.setQueryData(everyone, {
       pages: [
         { users: [makeUser('luffy')], nextCursor: 'luffy' },
         { users: [makeUser('zoro'), makeUser('buggy')], nextCursor: 'buggy' },
       ],
       pageParams: [undefined, 'luffy'],
     });
-    queryClient.setQueryData<AdminUsersInfiniteData>(search, {
+    queryClient.setQueryData(search, {
       pages: [{ users: [makeUser('buggy')], nextCursor: null }],
       pageParams: [undefined],
     });
@@ -75,11 +80,13 @@ describe('removeUserFromCaches', () => {
 });
 
 describe('mensajes de contacto', () => {
+  const key = queries.messages().queryKey;
+
   function makeClient() {
     const queryClient = new QueryClient({
       defaultOptions: { queries: { gcTime: Infinity } },
     });
-    queryClient.setQueryData<AdminMessagesInfiniteData>(adminKeys.messages(), {
+    queryClient.setQueryData(key, {
       pages: [
         { messages: [makeMessage('m3')], nextCursor: 'm3' },
         { messages: [makeMessage('m2'), makeMessage('m1')], nextCursor: null },
@@ -94,7 +101,7 @@ describe('mensajes de contacto', () => {
 
     replaceMessageInCache(queryClient, makeMessage('m2', true));
 
-    expect(queryClient.getQueryData(adminKeys.messages())).toEqual({
+    expect(queryClient.getQueryData(key)).toEqual({
       pages: [
         { messages: [makeMessage('m3')], nextCursor: 'm3' },
         {
@@ -111,12 +118,48 @@ describe('mensajes de contacto', () => {
 
     removeMessageFromCache(queryClient, 'm3');
 
-    expect(queryClient.getQueryData(adminKeys.messages())).toEqual({
+    expect(queryClient.getQueryData(key)).toEqual({
       pages: [
         { messages: [], nextCursor: 'm3' },
         { messages: [makeMessage('m2'), makeMessage('m1')], nextCursor: null },
       ],
       pageParams: [undefined, 'm3'],
+    });
+  });
+});
+
+describe('removeFailedNotificationFromCache', () => {
+  it('quita solo esa notificación y deja el cursor', () => {
+    const queryClient = new QueryClient({
+      defaultOptions: { queries: { gcTime: Infinity } },
+    });
+    const makeFailed = (
+      id: string,
+    ): z.infer<typeof failedNotificationSchema> => ({
+      _id: id,
+      type: 'follow',
+      from: null,
+      to: null,
+      error: 'connection lost',
+      failedAt: '2026-12-04T10:00:00.000Z',
+    });
+    const key = queries.failedNotifications().queryKey;
+    queryClient.setQueryData(key, {
+      pages: [
+        { notifications: [makeFailed('n3')], nextCursor: 'n3' },
+        { notifications: [makeFailed('n2')], nextCursor: null },
+      ],
+      pageParams: [undefined, 'n3'],
+    });
+
+    removeFailedNotificationFromCache(queryClient, 'n3');
+
+    expect(queryClient.getQueryData(key)).toEqual({
+      pages: [
+        { notifications: [], nextCursor: 'n3' },
+        { notifications: [makeFailed('n2')], nextCursor: null },
+      ],
+      pageParams: [undefined, 'n3'],
     });
   });
 });

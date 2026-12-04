@@ -1,4 +1,4 @@
-import { infiniteQueryOptions } from '@tanstack/react-query';
+import { infiniteQueryOptions, queryOptions } from '@tanstack/react-query';
 
 import { adminKeys } from '@/features/admin/api/admin.keys';
 import type { OrpcClient } from '@/integrations/orpc/orpc.client';
@@ -18,5 +18,18 @@ export const getAdminQueriesOptions = (client: OrpcClient) => ({
       queryFn: ({ pageParam }) => client.contact.list({ cursor: pageParam }),
       initialPageParam: undefined as string | undefined,
       getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
+    }),
+  failedNotifications: () =>
+    infiniteQueryOptions({
+      queryKey: adminKeys.failedNotificationList(),
+      queryFn: ({ pageParam }) =>
+        client.notifications.failed.list({ cursor: pageParam }),
+      initialPageParam: undefined as string | undefined,
+      getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
+    }),
+  failedNotificationCount: () =>
+    queryOptions({
+      queryKey: adminKeys.failedNotificationCount(),
+      queryFn: () => client.notifications.failed.count(),
     }),
 });

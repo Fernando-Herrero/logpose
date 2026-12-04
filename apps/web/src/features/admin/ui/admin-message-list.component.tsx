@@ -15,9 +15,10 @@ import type * as z from 'zod/v4';
 
 import {
   useAdminMessages,
+  useDeleteMessageMutation,
   useSetMessageResolvedMutation,
 } from '@/features/admin/api/use-admin-messages';
-import { AdminDeleteMessage } from '@/features/admin/ui/admin-delete-message.component';
+import { AdminConfirmDelete } from '@/features/admin/ui/admin-confirm-delete.component';
 import { AdminLoadMore } from '@/features/admin/ui/admin-load-more.component';
 
 type AdminMessageProps = {
@@ -28,6 +29,7 @@ type AdminMessageProps = {
 function AdminMessage({ message, focusTitle }: AdminMessageProps) {
   const { t, i18n } = useTranslation();
   const setResolved = useSetMessageResolvedMutation();
+  const deleteMessage = useDeleteMessageMutation();
   const subjectId = useId();
   const { _id, resolved, userId } = message;
   const replySubject = encodeURIComponent(`Re: ${message.subject}`);
@@ -93,10 +95,15 @@ function AdminMessage({ message, focusTitle }: AdminMessageProps) {
               </Link>
             </Button>
           ) : null}
-          <AdminDeleteMessage
-            messageId={_id}
-            subject={message.subject}
+          <AdminConfirmDelete
+            label={t('admin.messages.delete')}
+            title={t('admin.messages.delete_title', {
+              subject: message.subject,
+            })}
+            description={t('admin.messages.delete_description')}
             subjectId={subjectId}
+            isPending={deleteMessage.isPending}
+            onConfirm={() => deleteMessage.mutate(_id)}
             focusTitle={focusTitle}
           />
         </Flex>

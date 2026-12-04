@@ -5,6 +5,7 @@
   "admin": {
     "load_more": "Cargar más",
     "load_more_pending": "Cargando…",
+    "cancel": "Cancelar",
     "users": {
       "title": "Usuarios",
       "search_label": "Buscar usuarios",
@@ -39,9 +40,38 @@
       "delete": "Eliminar",
       "delete_title": "¿Eliminar el mensaje «{{subject}}»?",
       "delete_description": "Desaparecerá de la bandeja. No se puede deshacer.",
-      "delete_cancel": "Cancelar",
       "delete_success": "Mensaje eliminado",
       "delete_error": "No se ha podido eliminar el mensaje."
+    },
+    "notifications": {
+      "tab": "Notificaciones",
+      "tab_count_one": ", {{count}} fallida",
+      "tab_count_other": ", {{count}} fallidas",
+      "title": "Notificaciones fallidas",
+      "empty": "No hay notificaciones fallidas.",
+      "types": {
+        "like": "Me gusta",
+        "bookmark": "Guardado",
+        "follow": "Nuevo seguidor",
+        "retweet": "Retweet"
+      },
+      "row_title": "{{type}} de {{from}} a {{to}}",
+      "deleted_account": "una cuenta borrada",
+      "error": "Último error: {{message}}",
+      "view_user": "Ficha de {{name}}",
+      "retry": "Reintentar",
+      "retry_pending": "Reintentando…",
+      "retry_success": "Notificación devuelta a la cola",
+      "retry_error": "No se ha podido reintentar la notificación.",
+      "retry_all": "Reintentar todas",
+      "retry_all_success_one": "{{count}} notificación devuelta a la cola",
+      "retry_all_success_other": "{{count}} notificaciones devueltas a la cola",
+      "retry_all_error": "No se han podido reintentar las notificaciones.",
+      "discard": "Descartar",
+      "discard_title": "¿Descartar esta notificación?",
+      "discard_description": "Se borrará sin enviarse. No se puede deshacer.",
+      "discard_success": "Notificación descartada",
+      "discard_error": "No se ha podido descartar la notificación."
     }
   },
   "auth": {

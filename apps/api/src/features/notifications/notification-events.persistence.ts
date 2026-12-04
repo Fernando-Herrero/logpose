@@ -1,6 +1,8 @@
 import { InjectCollection } from '@jperezmart/nest-mongodb';
+import type { listFailedNotificationsInputSchema } from '@logpose/contracts/features/notifications/schemas';
 import { Injectable, type OnModuleInit } from '@nestjs/common';
 import { type ClientSession, type Collection, ObjectId } from 'mongodb';
+import type * as z from 'zod/v4';
 
 import type { NewNotification } from './notifications.persistence.js';
 
@@ -8,6 +10,7 @@ import type { NewNotification } from './notifications.persistence.js';
 const LOCK_MS = 30_000;
 /** Reintentos tras el primer intento, con esperas de 2, 4, 8, 16 y 32 s. */
 const MAX_RETRIES = 5;
+const PAGE_SIZE = 20;
 
 export type NotificationEventDocument = {
   _id: ObjectId;
@@ -19,6 +22,11 @@ export type NotificationEventDocument = {
   lockedBy?: string;
   lastError?: { message: string; at: Date };
   createdAt: Date;
+};
+
+/** `fail` siempre deja `lastError` al marcarlo `failed`. */
+export type FailedNotificationEvent = NotificationEventDocument & {
+  lastError: NonNullable<NotificationEventDocument['lastError']>;
 };
 
 @Injectable()
@@ -82,6 +90,53 @@ export class NotificationEventsPersistence implements OnModuleInit {
         $unset: { lockedBy: '' },
       },
     );
+  }
+
+  async findFailedPage({
+    cursor,
+  }: z.infer<typeof listFailedNotificationsInputSchema>) {
+    const rows = await this.events
+      .find<FailedNotificationEvent>({
+        status: 'failed',
+        ...(cursor && { _id: { $lt: new ObjectId(cursor) } }),
+      })
+      .sort({ _id: -1 })
+      .limit(PAGE_SIZE + 1)
+      .toArray();
+
+    const events = rows.slice(0, PAGE_SIZE);
+    const last = events.at(-1);
+
+    return {
+      events,
+      nextCursor: rows.length > PAGE_SIZE && last ? last._id.toString() : null,
+    };
+  }
+
+  countFailed() {
+    return this.events.countDocuments({ status: 'failed' });
+  }
+
+  /** Devuelve a la cola desde cero uno o todos los fallidos; dice cuántos. */
+  async requeueFailed(id?: string) {
+    const { modifiedCount } = await this.events.updateMany(
+      { status: 'failed', ...(id && { _id: new ObjectId(id) }) },
+      {
+        $set: { status: 'pending', attempts: 0, availableAt: new Date() },
+        $unset: { lastError: '' },
+      },
+    );
+
+    return modifiedCount;
+  }
+
+  async deleteFailed(id: string) {
+    const { deletedCount } = await this.events.deleteOne({
+      _id: new ObjectId(id),
+      status: 'failed',
+    });
+
+    return deletedCount === 1;
   }
 
   async deleteByUser(userId: string, session: ClientSession) {

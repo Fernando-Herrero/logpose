@@ -77,7 +77,7 @@ Post que el usuario marca para leer después; sale en la pestaña de guardados d
 Un post borrado se marca, no se elimina, y arrastra a sus retweets. Un retweet cuyo original no aparece no se sirve.
 
 **Evento de notificación** (`notification_events`):
-Aviso pendiente que deja un like, guardado, follow o retweet. El worker lo convierte en notificación según los ajustes del destinatario y, si falla, lo reintenta ([ADR 0020](docs/adr/0020-notificaciones-por-cola-en-mongo.md)).
+Aviso pendiente que deja un like, guardado, follow o retweet. El worker lo convierte en notificación según los ajustes del destinatario y, si falla, lo reintenta. Si agota los reintentos queda **fallido** hasta que el admin lo reintenta o lo descarta ([ADR 0020](docs/adr/0020-notificaciones-por-cola-en-mongo.md)).
 
 **Verificado** (`verified`):
 Usuario premium: insignia junto al nombre y posts más largos. El pago es simulado.
@@ -91,7 +91,10 @@ Quién hace la petición: anónimo, o usuario con su rol. Lo resuelve `SessionGu
 Login abierto en un navegador: un token aleatorio en la cookie y su hash en Mongo. Dura 30 días desde el último uso y se revoca al cerrar sesión o cambiar la contraseña ([ADR 0016](docs/adr/0016-sesiones-opacas-en-mongo.md)).
 
 **Rol** (`role`):
-`user` o `admin`, leído de la base de datos. El admin ve todo de todos.
+`user` o `admin`, leído de la base de datos. El admin ve todo de todos, y solo hay uno ([ADR 0024](docs/adr/0024-un-solo-admin.md)).
+
+**Mensaje de contacto** (`contact_messages`):
+Lo que alguien escribe desde Ayuda, con cuenta o sin ella. El admin lo marca como resuelto o lo borra; si se escribió con sesión, se borra con la cuenta.
 
 **Acceso** (`access`):
 Lo que un viewer ve de un perfil: `full` (su dueño o un admin) o `public` ([ADR 0006](docs/adr/0006-que-ve-cada-audiencia.md)).

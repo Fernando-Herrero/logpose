@@ -10,8 +10,11 @@ Aplicación web para fans de **One Piece**: seguir la serie episodio a episodio,
 - Serie completa por sagas, arcos y episodios: 11 sagas, 54 arcos y 1180 episodios.
 - Comunidad: posts con imágenes, likes, guardados y retweets, con visibilidad pública, para seguidores o privada.
 - Perfiles con seguimiento y ajustes de privacidad, accesibilidad y premium (pago simulado).
+- Progreso en la serie con XP, niveles y avatares que se desbloquean.
+- Formulario de contacto, también sin cuenta.
+- Panel de admin: usuarios, mensajes de contacto y notificaciones fallidas.
 
-Pendiente: progreso con XP, cartas, comentarios, notificaciones, búsqueda y panel de admin.
+Pendiente: cartas, comentarios, página de notificaciones, búsqueda, y avisos y catálogo en el panel de admin.
 
 ## Estructura
 

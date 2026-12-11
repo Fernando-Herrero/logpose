@@ -2,8 +2,9 @@ import { MongoTransactionService } from '@jperezmart/nest-mongodb';
 import { Injectable } from '@nestjs/common';
 import { ORPCError } from '@orpc/server';
 
+import type { Viewer } from '../auth/access.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
-import { requireUser } from './require-user.js';
+import { requireUser, requireVisibleUser } from './require-user.js';
 import { serializeUserSummary } from './user.mappers.js';
 import { UsersPersistence } from './users.persistence.js';
 
@@ -17,16 +18,24 @@ export class FollowsService {
   ) {}
 
   /** Lista resumida de seguidores del usuario. */
-  async getFollowers(userId: string) {
-    const user = await requireUser(this.usersPersistence, userId);
+  async getFollowers(userId: string, viewer: Viewer) {
+    const user = await requireVisibleUser(
+      this.usersPersistence,
+      userId,
+      viewer,
+    );
 
     const followers = await this.usersPersistence.findByIds(user.followers);
     return followers.map(serializeUserSummary);
   }
 
   /** Lista resumida de cuentas que sigue el usuario. */
-  async getFollowing(userId: string) {
-    const user = await requireUser(this.usersPersistence, userId);
+  async getFollowing(userId: string, viewer: Viewer) {
+    const user = await requireVisibleUser(
+      this.usersPersistence,
+      userId,
+      viewer,
+    );
 
     const following = await this.usersPersistence.findByIds(user.following);
     return following.map(serializeUserSummary);
@@ -51,7 +60,13 @@ export class FollowsService {
       throw new ORPCError('CANNOT_FOLLOW_SELF');
     }
 
-    await requireUser(this.usersPersistence, targetUserId);
+    const target = await requireUser(this.usersPersistence, targetUserId);
+
+    // Una suspendida no existe para nadie que pueda seguir: el admin no sigue.
+    if (!target.isActive) {
+      throw new ORPCError('USER_NOT_FOUND');
+    }
+
     const viewer = await this.usersPersistence.findById(viewerId);
 
     if (!viewer) {

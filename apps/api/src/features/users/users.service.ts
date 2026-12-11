@@ -39,9 +39,17 @@ export class UsersService {
   async getById(userId: string, viewer: Viewer) {
     const user = await requireUser(this.usersPersistence, userId);
 
-    return accessTo(viewer, userId) === 'full'
-      ? { access: 'full' as const, ...serializeSessionUser(user) }
-      : { access: 'public' as const, ...serializeUserProfile(user) };
+    if (accessTo(viewer, userId) === 'full') {
+      return { access: 'full' as const, ...serializeSessionUser(user) };
+    }
+
+    return user.isActive
+      ? { access: 'public' as const, ...serializeUserProfile(user) }
+      : {
+          access: 'suspended' as const,
+          _id: user._id.toString(),
+          username: user.username,
+        };
   }
 
   /** Lista de usuarios del panel; solo el admin. */

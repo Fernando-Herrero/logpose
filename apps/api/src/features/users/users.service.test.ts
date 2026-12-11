@@ -737,6 +737,64 @@ describe('UserPostsService, likes a una cuenta suspendida', () => {
   });
 });
 
+describe('Una cuenta suspendida, vista por los demás', () => {
+  let suspendedId: string;
+  let readerId: string;
+
+  beforeAll(async () => {
+    suspendedId = (
+      await usersPersistence.insert(newUser('susp_profile'))
+    )._id.toString();
+    readerId = (
+      await usersPersistence.insert(newUser('susp_visitor'))
+    )._id.toString();
+    await usersPersistence.setActive(suspendedId, false, session);
+  });
+
+  it('su perfil solo dice quién es; el admin lo recibe completo', async () => {
+    await expect(
+      service.getById(suspendedId, userViewer(readerId)),
+    ).resolves.toEqual({
+      access: 'suspended',
+      _id: suspendedId,
+      username: 'susp_profile',
+    });
+    await expect(
+      service.getById(suspendedId, adminViewer()),
+    ).resolves.toMatchObject({ access: 'full', isActive: false });
+  });
+
+  it('sus pestañas lanzan USER_NOT_FOUND salvo al admin', async () => {
+    await expect(
+      userPosts.getPosts(suspendedId, userViewer(readerId), {}),
+    ).rejects.toMatchObject({ code: 'USER_NOT_FOUND' });
+    await expect(
+      userPosts.getPosts(suspendedId, adminViewer(), {}),
+    ).resolves.toMatchObject({ posts: [] });
+  });
+
+  it('sus contadores lanzan USER_NOT_FOUND', async () => {
+    await expect(
+      userPosts.getStats(suspendedId, userViewer(readerId)),
+    ).rejects.toMatchObject({ code: 'USER_NOT_FOUND' });
+  });
+
+  it('sus seguidores lanzan USER_NOT_FOUND salvo al admin', async () => {
+    await expect(
+      follows.getFollowers(suspendedId, userViewer(readerId)),
+    ).rejects.toMatchObject({ code: 'USER_NOT_FOUND' });
+    await expect(
+      follows.getFollowers(suspendedId, adminViewer()),
+    ).resolves.toEqual([]);
+  });
+
+  it('seguirla lanza USER_NOT_FOUND', async () => {
+    await expect(follows.follow(readerId, suspendedId)).rejects.toMatchObject({
+      code: 'USER_NOT_FOUND',
+    });
+  });
+});
+
 describe('UserPostsService.getStats con showComments en false', () => {
   let seed: Awaited<ReturnType<typeof seedProfileActivity>>;
 

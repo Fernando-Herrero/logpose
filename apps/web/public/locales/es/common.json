@@ -479,6 +479,8 @@
     "subtitle": "Tu identidad y progreso en la tripulación",
     "user_profile_title": "Perfil de @{{username}}",
     "user_profile_subtitle": "Identidad y progreso en la tripulación",
+    "suspended_title": "Cuenta suspendida",
+    "suspended_description": "Esta cuenta está suspendida por incumplir las normas de LogPose.",
     "user_not_found": "Usuario no encontrado",
     "follow_button": "Seguir",
     "unfollow_button": "Dejar de seguir",

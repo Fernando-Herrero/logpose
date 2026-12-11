@@ -15,7 +15,7 @@ import {
   serializePostsForViewer,
 } from '../posts/posts.mappers.js';
 import { PostsPersistence } from '../posts/posts.persistence.js';
-import { requireUser } from './require-user.js';
+import { requireVisibleUser } from './require-user.js';
 import { UsersPersistence } from './users.persistence.js';
 
 /** Qué posts lista y cuenta cada pestaña del perfil; comentados va aparte (pide un `distinct`). */
@@ -45,7 +45,11 @@ export class UserPostsService {
     privacyKey: PrivacyKey,
     filter: Filter<PostDocument>,
   ) {
-    const user = await requireUser(this.usersPersistence, profileUserId);
+    const user = await requireVisibleUser(
+      this.usersPersistence,
+      profileUserId,
+      viewer,
+    );
 
     if (!canSeeTab(viewer, user, privacyKey)) {
       throw new ORPCError('PRIVACY_DENIED');
@@ -122,7 +126,11 @@ export class UserPostsService {
    * viewer, su clave no viene (`showComments` cubre los dos de comentarios).
    */
   async getStats(userId: string, viewer: Viewer) {
-    const user = await requireUser(this.usersPersistence, userId);
+    const user = await requireVisibleUser(
+      this.usersPersistence,
+      userId,
+      viewer,
+    );
     const visible = await visiblePostsFilter(viewer, this.usersPersistence);
     const shows = (privacyKey: PrivacyKey) =>
       canSeeTab(viewer, user, privacyKey);

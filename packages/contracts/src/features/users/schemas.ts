@@ -35,10 +35,16 @@ export const userRankingEntrySchema = z.object({
   experience: z.number(),
 });
 
-/** `full` para uno mismo y el admin, `public` para el resto (ADR 0006). */
+/**
+ * `full` para uno mismo y el admin, `public` para el resto (ADR 0006), y
+ * `suspended`, solo con quién es, para el resto si la cuenta está suspendida.
+ */
 export const userByIdOutputSchema = z.discriminatedUnion('access', [
   sessionUserSchema.extend({ access: z.literal('full') }),
   userProfileSchema.extend({ access: z.literal('public') }),
+  userProfileSchema
+    .pick({ _id: true, username: true })
+    .extend({ access: z.literal('suspended') }),
 ]);
 
 export const deleteUserOutputSchema = z.object({

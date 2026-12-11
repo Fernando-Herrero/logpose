@@ -1,4 +1,12 @@
-import { Box, Flex, Grid, Heading, Skeleton, Text } from '@radix-ui/themes';
+import {
+  Box,
+  Card,
+  Flex,
+  Grid,
+  Heading,
+  Skeleton,
+  Text,
+} from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import { Suspense } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
@@ -31,22 +39,59 @@ type ProfilePageBodyProps = {
   isFollowing: boolean;
 };
 
+function ProfilePageTitle({ children }: { children: string }) {
+  return (
+    <Heading
+      as="h1"
+      size="6"
+      mb="2"
+      className="font-one-piece text-highlight tracking-wide"
+    >
+      {children}
+    </Heading>
+  );
+}
+
+/** Lo único que ven los demás de una cuenta suspendida, como en X. */
+function ProfileSuspended({ username }: { username: string }) {
+  const { t } = useTranslation();
+
+  return (
+    <Box className="mx-auto max-w-6xl">
+      <ProfilePageTitle>
+        {t('profile.user_profile_title', { username })}
+      </ProfilePageTitle>
+      <Card asChild className="card mt-6 p-4">
+        <section aria-labelledby="profile-suspended-title">
+          <Heading
+            as="h2"
+            id="profile-suspended-title"
+            size="3"
+            mb="2"
+            className="text-highlight"
+          >
+            {t('profile.suspended_title')}
+          </Heading>
+          <Text as="p" size="2" color="gray">
+            {t('profile.suspended_description')}
+          </Text>
+        </section>
+      </Card>
+    </Box>
+  );
+}
+
 function ProfilePageBody({ user, isOwner, isFollowing }: ProfilePageBodyProps) {
   const { t } = useTranslation();
   const showRanking = isOwner;
 
   return (
     <Box className="mx-auto max-w-6xl">
-      <Heading
-        as="h1"
-        size="6"
-        mb="2"
-        className="font-one-piece text-highlight tracking-wide"
-      >
+      <ProfilePageTitle>
         {isOwner
           ? t('profile.title')
           : t('profile.user_profile_title', { username: user.username })}
-      </Heading>
+      </ProfilePageTitle>
       <Text as="p" size="2" color="gray" mb="6" className="text-foreground/75">
         {isOwner ? t('profile.subtitle') : t('profile.user_profile_subtitle')}
       </Text>
@@ -124,6 +169,11 @@ function ProfilePageBody({ user, isOwner, isFollowing }: ProfilePageBodyProps) {
 function ProfilePageContentRemote({ userId }: { userId: string }) {
   const { user: sessionUser } = useAuthSession();
   const { data: profileUser } = useProfileUser(userId);
+
+  if (profileUser.access === 'suspended') {
+    return <ProfileSuspended username={profileUser.username} />;
+  }
+
   const isOwner = sessionUser?._id === profileUser._id;
   const isFollowing =
     !isOwner && sessionUser

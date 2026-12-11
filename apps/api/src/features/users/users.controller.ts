@@ -44,16 +44,24 @@ export class UsersController {
   @Public()
   @Implement(contract.users.getFollowers)
   getFollowers() {
-    return implement(contract.users.getFollowers).handler(({ input }) =>
-      this.followsService.getFollowers(input.params.id),
+    return implement(contract.users.getFollowers).handler(
+      ({ input, context }) =>
+        this.followsService.getFollowers(
+          input.params.id,
+          context.request.viewer,
+        ),
     );
   }
 
   @Public()
   @Implement(contract.users.getFollowing)
   getFollowing() {
-    return implement(contract.users.getFollowing).handler(({ input }) =>
-      this.followsService.getFollowing(input.params.id),
+    return implement(contract.users.getFollowing).handler(
+      ({ input, context }) =>
+        this.followsService.getFollowing(
+          input.params.id,
+          context.request.viewer,
+        ),
     );
   }
 

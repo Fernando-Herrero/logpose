@@ -475,6 +475,8 @@
     "subtitle": "クルーでのあなたの身份と進捗",
     "user_profile_title": "@{{username}} のプロフィール",
     "user_profile_subtitle": "クルーでの身份と進捗",
+    "suspended_title": "アカウント凍結中",
+    "suspended_description": "このアカウントは LogPose のルールに違反したため凍結されています。",
     "user_not_found": "ユーザーが見つかりません",
     "follow_button": "フォロー",
     "unfollow_button": "フォロー解除",

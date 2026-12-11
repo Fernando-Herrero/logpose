@@ -4,10 +4,11 @@ import { useId, useRef } from 'react';
 
 import {
   useAdminModeration,
-  useRetireWarningMutation,
   useWarnUserMutation,
 } from '@/features/admin/api/use-admin-moderation';
+import { AdminReactivateUser } from '@/features/admin/ui/admin-reactivate-user.component';
 import { AdminReasonDialog } from '@/features/admin/ui/admin-reason-dialog.component';
+import { AdminWarningItem } from '@/features/admin/ui/admin-warning-item.component';
 
 type AdminUserWarningsProps = { userId: string; username: string };
 
@@ -15,14 +16,11 @@ export function AdminUserWarnings({
   userId,
   username,
 }: AdminUserWarningsProps) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const titleId = useId();
   const titleRef = useRef<HTMLHeadingElement>(null);
   const { data } = useAdminModeration(userId);
   const warn = useWarnUserMutation(userId);
-  const retire = useRetireWarningMutation(userId);
-  const formatDate = (iso: string) =>
-    new Date(iso).toLocaleDateString(i18n.language);
   const focusTitle = () => titleRef.current?.focus({ preventScroll: true });
 
   return (
@@ -57,6 +55,12 @@ export function AdminUserWarnings({
             }
             focusTitle={focusTitle}
           />
+          <AdminReactivateUser
+            userId={userId}
+            username={username}
+            isActive={data.isActive}
+            focusTitle={focusTitle}
+          />
         </Flex>
         {data.warnings.length === 0 ? (
           <Text as="p" size="2" color="gray">
@@ -66,78 +70,13 @@ export function AdminUserWarnings({
           <Flex asChild direction="column" gap="4">
             <ol className="m-0 list-none p-0">
               {data.warnings.map(warning => (
-                <Flex asChild key={warning._id} direction="column" gap="1">
-                  <li>
-                    <Text as="p" size="2" className="wrap-anywhere">
-                      {/* Tachado y además dicho en texto: el lector de pantalla no lee el tachado. */}
-                      {warning.retired ? (
-                        <s>{warning.reason}</s>
-                      ) : (
-                        warning.reason
-                      )}
-                    </Text>
-                    {warning.post ? (
-                      <blockquote className="border-highlight/20 m-0 border-l-2 pl-3">
-                        <Text
-                          as="p"
-                          size="2"
-                          color="gray"
-                          className="wrap-anywhere whitespace-pre-wrap"
-                        >
-                          {warning.post.text}
-                        </Text>
-                      </blockquote>
-                    ) : null}
-                    <Text as="p" size="1" color="gray">
-                      <time dateTime={warning.createdAt}>
-                        {formatDate(warning.createdAt)}
-                      </time>
-                    </Text>
-                    {warning.retired ? (
-                      <Text
-                        as="p"
-                        size="1"
-                        color="gray"
-                        className="wrap-anywhere"
-                      >
-                        {t('admin.warnings.retired', {
-                          date: formatDate(warning.retired.at),
-                          reason: warning.retired.reason,
-                        })}
-                      </Text>
-                    ) : null}
-                    <AdminReasonDialog
-                      trigger={
-                        warning.retired ? null : (
-                          <Button
-                            size="1"
-                            variant="soft"
-                            color="gray"
-                            className="w-fit"
-                            aria-label={t('admin.warnings.retire_label', {
-                              date: formatDate(warning.createdAt),
-                            })}
-                          >
-                            {t('admin.warnings.retire')}
-                          </Button>
-                        )
-                      }
-                      title={t('admin.warnings.retire_title')}
-                      description={t('admin.warnings.retire_description', {
-                        username,
-                      })}
-                      submitLabel={t('admin.warnings.retire')}
-                      isPending={retire.isPending}
-                      onSubmit={(reason, close) =>
-                        retire.mutate(
-                          { id: warning._id, reason },
-                          { onSuccess: close },
-                        )
-                      }
-                      focusTitle={focusTitle}
-                    />
-                  </li>
-                </Flex>
+                <AdminWarningItem
+                  key={warning._id}
+                  warning={warning}
+                  userId={userId}
+                  username={username}
+                  focusTitle={focusTitle}
+                />
               ))}
             </ol>
           </Flex>

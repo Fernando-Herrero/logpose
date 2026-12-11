@@ -20,7 +20,7 @@ export function useAdminModeration(userId: string) {
   return useSuspenseQuery(allQueriesOptions.admin.moderation(userId));
 }
 
-/** Avisar y retirar devuelven la moderación al día: la ficha la guarda y lo demás se vuelve a pedir. */
+/** Avisar, retirar y reactivar devuelven la moderación al día: la ficha la guarda y lo demás se vuelve a pedir. */
 function useModerationCache(userId: string) {
   const queryClient = useQueryClient();
   const { queryKey } = allQueriesOptions.admin.moderation(userId);
@@ -100,6 +100,31 @@ export function useRetireWarningMutation(userId: string) {
           retired
             ? 'admin.warnings.already_retired'
             : 'admin.warnings.retire_error',
+        ),
+      );
+      cache.refresh();
+    },
+  });
+}
+
+/** Reactiva sin retirar avisos: el siguiente la vuelve a suspender. */
+export function useReactivateUserMutation(userId: string) {
+  const { t } = useTranslation();
+  const cache = useModerationCache(userId);
+
+  return useMutation({
+    mutationFn: () => client.moderation.reactivate({ params: { id: userId } }),
+    onSuccess: moderation => {
+      cache.save(moderation);
+      toast.success(t('admin.warnings.reactivate_success'));
+    },
+    onError: error => {
+      const active = getOrpcErrorCode(error) === 'USER_NOT_SUSPENDED';
+      toast.error(
+        t(
+          active
+            ? 'admin.warnings.already_active'
+            : 'admin.warnings.reactivate_error',
         ),
       );
       cache.refresh();

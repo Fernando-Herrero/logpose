@@ -94,7 +94,13 @@
       "retire_success": "Aviso retirado",
       "retire_reactivated": "Aviso retirado: la cuenta vuelve a estar activa",
       "already_retired": "El aviso ya estaba retirado",
-      "retire_error": "No se pudo retirar el aviso"
+      "retire_error": "No se pudo retirar el aviso",
+      "reactivate": "Reactivar",
+      "reactivate_title": "Reactivar a @{{username}}",
+      "reactivate_description": "Conserva sus avisos: el siguiente vuelve a suspender la cuenta. Verá que está activa al entrar.",
+      "reactivate_success": "Cuenta reactivada",
+      "already_active": "La cuenta ya está activa",
+      "reactivate_error": "No se pudo reactivar la cuenta"
     }
   },
   "auth": {

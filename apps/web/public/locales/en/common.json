@@ -94,7 +94,13 @@
       "retire_success": "Warning removed",
       "retire_reactivated": "Warning removed: the account is active again",
       "already_retired": "The warning was already removed",
-      "retire_error": "Could not remove the warning"
+      "retire_error": "Could not remove the warning",
+      "reactivate": "Reactivate",
+      "reactivate_title": "Reactivate @{{username}}",
+      "reactivate_description": "They keep their warnings: the next one suspends the account again. They will see it is active on sign-in.",
+      "reactivate_success": "Account reactivated",
+      "already_active": "The account is already active",
+      "reactivate_error": "Could not reactivate the account"
     }
   },
   "auth": {

@@ -91,7 +91,13 @@
       "retire_success": "警告を取り消しました",
       "retire_reactivated": "警告を取り消しました：アカウントは再び有効です",
       "already_retired": "この警告はすでに取り消されています",
-      "retire_error": "警告を取り消せませんでした"
+      "retire_error": "警告を取り消せませんでした",
+      "reactivate": "再開する",
+      "reactivate_title": "@{{username}}を再開する",
+      "reactivate_description": "警告は残ります：次の警告で再びアカウントが停止されます。ログイン時に有効になったことが表示されます。",
+      "reactivate_success": "アカウントを再開しました",
+      "already_active": "アカウントはすでに有効です",
+      "reactivate_error": "アカウントを再開できませんでした"
     }
   },
   "auth": {

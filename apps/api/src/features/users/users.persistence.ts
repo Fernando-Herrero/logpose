@@ -44,10 +44,10 @@ export class UsersPersistence implements OnModuleInit {
     );
   }
 
-  findAccessById(id: string) {
+  findAccessById(id: string, session?: ClientSession) {
     return this.users.findOne<Pick<UserDocument, 'role' | 'isActive'>>(
       { _id: new ObjectId(id) },
-      { projection: { role: 1, isActive: 1 } },
+      { projection: { role: 1, isActive: 1 }, session },
     );
   }
 
@@ -207,6 +207,15 @@ export class UsersPersistence implements OnModuleInit {
       { _id: new ObjectId(id) },
       { $set: { updatedAt: new Date() } },
       { returnDocument: 'after', session },
+    );
+  }
+
+  /** Suspende (`false`) o reactiva la cuenta. */
+  async setActive(id: string, isActive: boolean, session: ClientSession) {
+    await this.users.updateOne(
+      { _id: new ObjectId(id) },
+      { $set: { isActive, updatedAt: new Date() } },
+      { session },
     );
   }
 

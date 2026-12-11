@@ -4,6 +4,7 @@ import { commonErrors } from './common/errors.js';
 import { authContract } from './features/auth/contract.js';
 import { contactContract } from './features/contact/contract.js';
 import { healthContract } from './features/health/contract.js';
+import { moderationContract } from './features/moderation/contract.js';
 import { notificationsContract } from './features/notifications/contract.js';
 import { postsContract } from './features/posts/contract.js';
 import { progressContract } from './features/progress/contract.js';
@@ -19,4 +20,5 @@ export const contract = oc.errors(commonErrors).prefix('/api').router({
   progress: progressContract,
   contact: contactContract,
   notifications: notificationsContract,
+  moderation: moderationContract,
 });

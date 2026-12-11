@@ -25,6 +25,7 @@ function makeUser(id: string): z.infer<typeof userListEntrySchema> {
     verified: false,
     role: 'user',
     isActive: true,
+    warningsCount: 0,
   };
 }
 

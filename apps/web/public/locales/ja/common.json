@@ -106,7 +106,7 @@
     "errors": {
       "INVALID_CREDENTIALS": "メールまたはパスワードが正しくありません",
       "UNAUTHORIZED": "認証されていません",
-      "ACCOUNT_INACTIVE": "アカウントが有効ではありません",
+      "ACCOUNT_SUSPENDED": "アカウントが停止されています",
       "USER_NOT_FOUND": "ユーザーが見つかりません",
       "INVALID_CURRENT_PASSWORD": "現在のパスワードが正しくありません",
       "DUPLICATE_ACCOUNT": "メールまたはユーザー名は既に登録されています",

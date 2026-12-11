@@ -43,6 +43,8 @@ const COLLECTIONS = [
   'notification_events',
   'sessions',
   'contact_messages',
+  'warnings',
+  'account_notices',
 ] as const;
 
 /** Usuario completo como lo crea `AuthService.register`. */
@@ -805,4 +807,29 @@ describe('lecturas de quien interactuó con la cuenta borrada', () => {
       ).resolves.toBeDefined();
     },
   );
+});
+
+describe('UsersService.delete: avisos y novedades', () => {
+  it('los de la cuenta desaparecen y los de otras siguen', async () => {
+    const forUser = (userId: ObjectId) => ({
+      userId,
+      reason: 'Insultos',
+      createdAt: new Date(),
+    });
+    await db
+      .collection('warnings')
+      .insertMany([forUser(ids.buggy), forUser(ids.luffy)]);
+    await db.collection('account_notices').insertMany([
+      { ...forUser(ids.buggy), kind: 'warning', activeCount: 1 },
+      { ...forUser(ids.luffy), kind: 'warning', activeCount: 1 },
+    ]);
+
+    await deleteBuggy();
+
+    for (const name of ['warnings', 'account_notices']) {
+      await expect(db.collection(name).find().toArray()).resolves.toMatchObject(
+        [{ userId: ids.luffy }],
+      );
+    }
+  });
 });

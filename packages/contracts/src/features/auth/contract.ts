@@ -1,4 +1,5 @@
 import { oc } from '@orpc/contract';
+import * as z from 'zod/v4';
 
 import {
   createUserSchema,
@@ -16,9 +17,11 @@ export const authErrors = {
     status: 401,
     message: 'Invalid email or password',
   },
-  ACCOUNT_INACTIVE: {
+  ACCOUNT_SUSPENDED: {
     status: 403,
-    message: 'Account is not active',
+    message: 'Account is suspended',
+    /** Motivo del último aviso sin retirar, para que sepa qué reclamar. */
+    data: z.object({ reason: z.string().nullable() }),
   },
   USER_NOT_FOUND: {
     status: 404,

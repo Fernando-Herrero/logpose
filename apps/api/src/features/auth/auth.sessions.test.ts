@@ -13,13 +13,14 @@ import type { ContractRouterClient } from '@orpc/contract';
 import { ORPCModule } from '@orpc/nest';
 import { OpenAPILink } from '@orpc/openapi-client/fetch';
 import { type Db, MongoClient, ObjectId } from 'mongodb';
-import { MongoMemoryServer } from 'mongodb-memory-server';
+import { MongoMemoryReplSet } from 'mongodb-memory-server';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
 import { AllExceptionsFilter } from '../../integrations/http/all-exceptions.filter.js';
 import { mongoClientOptions } from '../../integrations/mongodb/mongodb.config.js';
 import { orpcModuleOptions } from '../../integrations/orpc/orpc.config.js';
 import { contract } from '../../integrations/orpc/orpc.contract.js';
+import { ModerationModule } from '../moderation/moderation.module.js';
 import { AuthModule } from './auth.module.js';
 
 type Client = ContractRouterClient<typeof contract>;
@@ -38,7 +39,7 @@ const THIRTY_DAYS_S = 30 * 24 * 60 * 60;
 const MARGIN_MS = 5_000;
 const PASSWORD = 'gomu-gomu';
 
-let mongod: MongoMemoryServer;
+let replSet: MongoMemoryReplSet;
 let app: INestApplication;
 let baseUrl: string;
 let mongo: MongoClient;
@@ -140,9 +141,11 @@ function expectThirtyDayCookie(
 }
 
 beforeAll(async () => {
-  mongod = await MongoMemoryServer.create();
+  // Avisar usa transacciones, que exigen replica set.
+  replSet = await MongoMemoryReplSet.create({ replSet: { count: 1 } });
 
   // AuthModule real (controller y guard global); solo el env y Mongo son de prueba.
+  // ModerationModule, para el recorrido de avisar hasta entrar suspendido.
   const moduleRef = await Test.createTestingModule({
     imports: [
       ConfigModule.forRoot({
@@ -151,11 +154,12 @@ beforeAll(async () => {
         load: [() => ({ NODE_ENV: 'test' })],
       }),
       ORPCModule.forRootAsync(orpcModuleOptions),
-      MongoModule.forRoot(mongod.getUri(), {
+      MongoModule.forRoot(replSet.getUri(), {
         dbName: 'test',
         ...mongoClientOptions,
       }),
       AuthModule,
+      ModerationModule,
     ],
     providers: [{ provide: APP_FILTER, useClass: AllExceptionsFilter }],
   }).compile();
@@ -165,14 +169,14 @@ beforeAll(async () => {
   baseUrl = await app.getUrl();
 
   // Cliente aparte para leer y manipular la base sin pasar por la API.
-  mongo = await MongoClient.connect(mongod.getUri(), mongoClientOptions);
+  mongo = await MongoClient.connect(replSet.getUri(), mongoClientOptions);
   db = mongo.db('test');
-});
+}, 120_000);
 
 afterAll(async () => {
   await mongo.close();
   await app.close();
-  await mongod.stop();
+  await replSet.stop();
 });
 
 describe('Sesiones opacas en Mongo por HTTP', () => {
@@ -473,5 +477,69 @@ describe('Sesión de una cuenta inactiva y ALREADY_AUTHENTICATED', () => {
     expect(
       await db.collection('users').findOne({ username: 'killer' }),
     ).toBeNull();
+  });
+});
+
+describe('Entrar con una cuenta suspendida', () => {
+  it('da ACCOUNT_SUSPENDED con el motivo del último aviso sin retirar', async () => {
+    const { userId } = await register('buggy');
+    const userObjectId = new ObjectId(userId);
+    const warning = (minute: number, reason: string, retired = false) => ({
+      _id: ObjectId.createFromTime(Date.UTC(2026, 0, 1, 0, minute) / 1000),
+      userId: userObjectId,
+      reason,
+      createdAt: new Date(),
+      ...(retired && { retired: { reason: 'Error', at: new Date() } }),
+    });
+    await db
+      .collection('warnings')
+      .insertMany([
+        warning(1, 'Primero'),
+        warning(2, 'Último'),
+        warning(3, 'Retirado', true),
+      ]);
+    await db
+      .collection('users')
+      .updateOne({ _id: userObjectId }, { $set: { isActive: false } });
+
+    const error = await clientWith()
+      .auth.login({ email: 'buggy@logpose.test', password: PASSWORD })
+      .then(
+        () => undefined,
+        (e: unknown) => e,
+      );
+
+    expect(isDefinedError(error)).toBe(true);
+    expect(error).toMatchObject({
+      code: 'ACCOUNT_SUSPENDED',
+      status: 403,
+      data: { reason: 'Último' },
+    });
+    expect(sessionCookie()).toBeUndefined();
+  });
+
+  it('tres avisos del admin la suspenden y al entrar ve el motivo del último', async () => {
+    const { userId } = await register('kuro');
+    await register('sengoku');
+    await db
+      .collection('users')
+      .updateOne({ username: 'sengoku' }, { $set: { role: 'admin' } });
+    const admin = clientWith(await login('sengoku'));
+
+    for (const reason of ['Uno', 'Dos', 'Tres']) {
+      await admin.moderation.warn({ userId, reason });
+    }
+
+    const error = await clientWith()
+      .auth.login({ email: 'kuro@logpose.test', password: PASSWORD })
+      .then(
+        () => undefined,
+        (e: unknown) => e,
+      );
+
+    expect(error).toMatchObject({
+      code: 'ACCOUNT_SUSPENDED',
+      data: { reason: 'Tres' },
+    });
   });
 });

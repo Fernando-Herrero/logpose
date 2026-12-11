@@ -4,7 +4,7 @@ import { MongoTransactionService } from '@jperezmart/nest-mongodb';
 import { DEFAULT_USER_PREFERENCES } from '@logpose/contracts/common/user.schemas';
 import { type ClientSession, type Db, MongoClient, ObjectId } from 'mongodb';
 import { MongoMemoryReplSet } from 'mongodb-memory-server';
-import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 
 import { mongoClientOptions } from '../../integrations/mongodb/mongodb.config.js';
 import type { UserViewer, Viewer } from '../auth/access.js';
@@ -14,6 +14,8 @@ import {
   CommentsPersistence,
 } from '../comments/comments.persistence.js';
 import { ContactMessagesPersistence } from '../contact/contact-messages.persistence.js';
+import { AccountNoticesPersistence } from '../moderation/account-notices.persistence.js';
+import { WarningsPersistence } from '../moderation/warnings.persistence.js';
 import { NotificationEventsPersistence } from '../notifications/notification-events.persistence.js';
 import { NotificationsPersistence } from '../notifications/notifications.persistence.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
@@ -97,6 +99,8 @@ beforeAll(async () => {
     notificationsService,
     new SessionsPersistence(db.collection('sessions')),
     new ContactMessagesPersistence(db.collection('contact_messages')),
+    new WarningsPersistence(db.collection('warnings')),
+    new AccountNoticesPersistence(db.collection('account_notices')),
     new MongoTransactionService(client),
   );
 }, 120_000);
@@ -284,6 +288,10 @@ describe('UsersService.list', () => {
     });
   });
 
+  beforeEach(async () => {
+    await db.collection('warnings').deleteMany({});
+  });
+
   it('un usuario normal recibe FORBIDDEN', async () => {
     await expect(
       service.list({ ...admin, role: 'user' }, {}),
@@ -300,6 +308,27 @@ describe('UsersService.list', () => {
       createdAt: expect.any(String),
     });
     expect(page.users[0]).not.toHaveProperty('password');
+  });
+
+  it('cuenta solo los avisos sin retirar', async () => {
+    const crocodile = await usersPersistence.findByEmail('jefe@baroque.test');
+    const warning = (retired: boolean) => ({
+      userId: crocodile!._id,
+      reason: 'Golpe de estado',
+      createdAt: new Date(),
+      ...(retired && { retired: { reason: 'Error', at: new Date() } }),
+    });
+    await db
+      .collection('warnings')
+      .insertMany([warning(false), warning(false), warning(true)]);
+
+    const page = await service.list(admin, {});
+
+    expect(page.users[0]).toMatchObject({
+      username: 'crocodile',
+      warningsCount: 2,
+    });
+    expect(page.users[1]).toMatchObject({ warningsCount: 0 });
   });
 
   it('con el cursor llega el que falta, sin repetidos y sin nextCursor', async () => {

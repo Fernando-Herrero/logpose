@@ -87,6 +87,8 @@ export const followOutputSchema = z.object({
 export const userListEntrySchema = userSummarySchema.extend({
   email: z.string(),
   createdAt: z.string().optional(),
+  /** Avisos sin retirar. */
+  warningsCount: z.number().int(),
 });
 
 export const listUsersInputSchema = z.object({

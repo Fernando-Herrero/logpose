@@ -10,6 +10,7 @@ import type { Request, Response } from 'express';
 import type * as z from 'zod/v4';
 
 import { isDuplicateKeyError } from '../../integrations/mongodb/duplicate-key-error.js';
+import { WarningsPersistence } from '../moderation/warnings.persistence.js';
 import { serializeSessionUser } from '../users/user.mappers.js';
 import { UsersPersistence } from '../users/users.persistence.js';
 import type { Viewer } from './access.js';
@@ -26,6 +27,7 @@ export class AuthService {
   constructor(
     private readonly authSession: AuthSessionService,
     private readonly usersPersistence: UsersPersistence,
+    private readonly warningsPersistence: WarningsPersistence,
   ) {}
 
   async register(
@@ -94,7 +96,12 @@ export class AuthService {
     }
 
     if (!user.isActive) {
-      throw new ORPCError('ACCOUNT_INACTIVE');
+      const last = await this.warningsPersistence.findLastActive(
+        user._id.toString(),
+      );
+      throw new ORPCError('ACCOUNT_SUSPENDED', {
+        data: { reason: last?.reason ?? null },
+      });
     }
 
     await this.authSession.open(user._id.toString(), res);

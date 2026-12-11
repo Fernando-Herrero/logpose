@@ -24,6 +24,8 @@ import {
 import { SessionsPersistence } from '../auth/sessions.persistence.js';
 import { CommentsPersistence } from '../comments/comments.persistence.js';
 import { ContactMessagesPersistence } from '../contact/contact-messages.persistence.js';
+import { AccountNoticesPersistence } from '../moderation/account-notices.persistence.js';
+import { WarningsPersistence } from '../moderation/warnings.persistence.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
 import {
   type PostDocument,
@@ -58,6 +60,8 @@ export class UsersService {
     private readonly notificationsService: NotificationsService,
     private readonly sessionsPersistence: SessionsPersistence,
     private readonly contactMessagesPersistence: ContactMessagesPersistence,
+    private readonly warningsPersistence: WarningsPersistence,
+    private readonly noticesPersistence: AccountNoticesPersistence,
     private readonly transactions: MongoTransactionService,
   ) {}
 
@@ -210,8 +214,16 @@ export class UsersService {
   async list(viewer: UserViewer, input: z.infer<typeof listUsersInputSchema>) {
     requireAdmin(viewer);
     const page = await this.usersPersistence.findPage(input);
+    const warnings = await this.warningsPersistence.countActiveByUsers(
+      page.users.map(user => user._id),
+    );
 
-    return { ...page, users: page.users.map(serializeUserListEntry) };
+    return {
+      ...page,
+      users: page.users.map(user =>
+        serializeUserListEntry(user, warnings.get(user._id.toString()) ?? 0),
+      ),
+    };
   }
 
   /** Top 20 usuarios por experiencia (sidebar ranking del perfil). */
@@ -371,6 +383,8 @@ export class UsersService {
       await this.notificationsService.deleteByUser(targetUserId, session);
       await this.sessionsPersistence.deleteByUser(targetUserId, session);
       await this.contactMessagesPersistence.deleteByUser(targetUserId, session);
+      await this.warningsPersistence.deleteByUser(targetUserId, session);
+      await this.noticesPersistence.deleteByUser(targetUserId, session);
       await this.usersPersistence.deleteWithFollows(targetUserId, session);
     });
 

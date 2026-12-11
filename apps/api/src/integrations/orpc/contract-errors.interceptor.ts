@@ -25,6 +25,7 @@ export const contractErrorsInterceptor: ProcedureInterceptor = async ({
     throw new ORPCError(error.code, {
       status: config.status,
       message: config.message,
+      data: error.data,
       cause: error,
     });
   }

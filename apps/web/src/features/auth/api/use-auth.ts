@@ -32,8 +32,8 @@ export function getAuthErrorMessage(error: unknown, t: TFunction): string {
       return t('auth.errors.INVALID_CREDENTIALS');
     case 'UNAUTHORIZED':
       return t('auth.errors.UNAUTHORIZED');
-    case 'ACCOUNT_INACTIVE':
-      return t('auth.errors.ACCOUNT_INACTIVE');
+    case 'ACCOUNT_SUSPENDED':
+      return t('auth.errors.ACCOUNT_SUSPENDED');
     case 'USER_NOT_FOUND':
       return t('auth.errors.USER_NOT_FOUND');
     case 'INVALID_CURRENT_PASSWORD':
@@ -202,7 +202,7 @@ export function useUpdatePreferencesMutation() {
 
 const SESSION_INVALID_ERROR_CODES = new Set([
   'UNAUTHORIZED',
-  'ACCOUNT_INACTIVE',
+  'ACCOUNT_SUSPENDED',
   'USER_NOT_FOUND',
 ]);
 

@@ -108,7 +108,7 @@
     "errors": {
       "INVALID_CREDENTIALS": "Invalid email or password",
       "UNAUTHORIZED": "Not authorized",
-      "ACCOUNT_INACTIVE": "Your account is not active",
+      "ACCOUNT_SUSPENDED": "Your account is suspended",
       "USER_NOT_FOUND": "User not found",
       "INVALID_CURRENT_PASSWORD": "Current password is incorrect",
       "DUPLICATE_ACCOUNT": "Email or username is already registered",

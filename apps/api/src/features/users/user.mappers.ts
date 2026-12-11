@@ -131,11 +131,15 @@ export function serializeUserSummary(user: WithId<UserDocument>) {
   };
 }
 
-export function serializeUserListEntry(user: WithId<UserDocument>) {
+export function serializeUserListEntry(
+  user: WithId<UserDocument>,
+  warningsCount: number,
+) {
   return {
     ...serializeUserSummary(user),
     email: user.email,
     createdAt: user.createdAt?.toISOString(),
+    warningsCount,
   };
 }
 

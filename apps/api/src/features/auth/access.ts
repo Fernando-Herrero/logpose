@@ -22,8 +22,12 @@ export function accessTo(viewer: Viewer, ownerId: string): 'full' | 'public' {
     : 'public';
 }
 
+export function isAdmin(viewer: Viewer) {
+  return viewer.kind === 'user' && viewer.role === 'admin';
+}
+
 export function requireAdmin(viewer: UserViewer) {
-  if (viewer.role !== 'admin') {
+  if (!isAdmin(viewer)) {
     throw new ORPCError('FORBIDDEN');
   }
 }
@@ -49,7 +53,7 @@ export async function visiblePostsFilter(
   viewer: Viewer,
   usersPersistence: UsersPersistence,
 ): Promise<Filter<PostDocument>> {
-  if (viewer.kind === 'user' && viewer.role === 'admin') {
+  if (isAdmin(viewer)) {
     return {};
   }
 

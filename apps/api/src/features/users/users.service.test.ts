@@ -788,6 +788,33 @@ describe('Una cuenta suspendida, vista por los demás', () => {
     ).resolves.toEqual([]);
   });
 
+  it('no sale entre los seguidores de nadie salvo para el admin', async () => {
+    const fanId = (
+      await usersPersistence.insert(newUser('susp_followed'))
+    )._id.toString();
+    await usersPersistence.addFollow(readerId, fanId, session);
+    await usersPersistence.addFollow(suspendedId, fanId, session);
+    const ids = async (viewer: Viewer) =>
+      (await follows.getFollowers(fanId, viewer)).map(user => user._id);
+
+    await expect(ids(userViewer(readerId))).resolves.toEqual([readerId]);
+    await expect(ids(adminViewer())).resolves.toEqual(
+      expect.arrayContaining([readerId, suspendedId]),
+    );
+  });
+
+  it('no sale en el ranking aunque tenga la XP más alta', async () => {
+    const top = await usersPersistence.insert({
+      ...newUser('susp_top'),
+      experience: 1_000_000,
+      isActive: false,
+    });
+
+    await expect(service.ranking()).resolves.not.toContainEqual(
+      expect.objectContaining({ _id: top._id.toString() }),
+    );
+  });
+
   it('seguirla lanza USER_NOT_FOUND', async () => {
     await expect(follows.follow(readerId, suspendedId)).rejects.toMatchObject({
       code: 'USER_NOT_FOUND',

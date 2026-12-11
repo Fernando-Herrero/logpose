@@ -183,7 +183,11 @@ export class UsersPersistence implements OnModuleInit {
   }
 
   async findRanking(limit: number): Promise<WithId<UserDocument>[]> {
-    return this.users.find().sort({ experience: -1 }).limit(limit).toArray();
+    return this.users
+      .find({ isActive: true })
+      .sort({ experience: -1 })
+      .limit(limit)
+      .toArray();
   }
 
   /** `false` si alguno de los dos ya no existe: su borrado se ha cruzado. */

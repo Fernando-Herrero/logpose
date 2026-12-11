@@ -1,6 +1,7 @@
 import type { userSummarySchema } from '@logpose/contracts/common/user.schemas';
 import {
   Avatar,
+  Badge,
   Box,
   Button,
   Card,
@@ -33,6 +34,7 @@ type ProfileFollowCountsCardProps = {
 type FollowListKind = 'followers' | 'following';
 
 function ProfileFollowUserRow({ user }: { user: UserSummary }) {
+  const { t } = useTranslation();
   const name = getUserDisplayName(user);
   const avatarSrc = resolveAvatarSrc(user.avatar);
 
@@ -65,12 +67,12 @@ function ProfileFollowUserRow({ user }: { user: UserSummary }) {
           @{user.username}
         </Text>
       </Flex>
-      <Box
-        className={`border-page size-2 shrink-0 rounded-full border ${
-          user.isActive ? 'bg-green-400' : 'bg-red-400'
-        }`}
-        aria-hidden
-      />
+      {/* Las suspendidas solo le llegan al admin. */}
+      {user.isActive ? null : (
+        <Badge color="red" className="shrink-0">
+          {t('admin.users.suspended')}
+        </Badge>
+      )}
     </Link>
   );
 }

@@ -1,8 +1,9 @@
 import { MongoTransactionService } from '@jperezmart/nest-mongodb';
 import { Injectable } from '@nestjs/common';
 import { ORPCError } from '@orpc/server';
+import type { ObjectId } from 'mongodb';
 
-import type { Viewer } from '../auth/access.js';
+import { isAdmin, type Viewer } from '../auth/access.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
 import { requireUser, requireVisibleUser } from './require-user.js';
 import { serializeUserSummary } from './user.mappers.js';
@@ -25,8 +26,7 @@ export class FollowsService {
       viewer,
     );
 
-    const followers = await this.usersPersistence.findByIds(user.followers);
-    return followers.map(serializeUserSummary);
+    return this.listUsers(user.followers, viewer);
   }
 
   /** Lista resumida de cuentas que sigue el usuario. */
@@ -37,8 +37,16 @@ export class FollowsService {
       viewer,
     );
 
-    const following = await this.usersPersistence.findByIds(user.following);
-    return following.map(serializeUserSummary);
+    return this.listUsers(user.following, viewer);
+  }
+
+  /** Las suspendidas solo las ve el admin. */
+  private async listUsers(ids: ObjectId[], viewer: Viewer) {
+    const users = await this.usersPersistence.findByIds(ids);
+
+    return users
+      .filter(user => user.isActive || isAdmin(viewer))
+      .map(serializeUserSummary);
   }
 
   /** El viewer sigue al target; crea la notificación de follow. */

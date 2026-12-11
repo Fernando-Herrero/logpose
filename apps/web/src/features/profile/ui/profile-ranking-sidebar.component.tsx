@@ -1,7 +1,6 @@
 import type { userRankingEntrySchema } from '@logpose/contracts/features/users/schemas';
 import {
   Avatar,
-  Box,
   Card,
   Flex,
   Heading,
@@ -64,28 +63,19 @@ function ProfileRankingRow({
         {rank}
       </Text>
 
-      <Box position="relative" className="shrink-0">
-        <Avatar
-          src={avatarSrc}
-          alt=""
-          fallback={name.slice(0, 1).toUpperCase()}
-          size="2"
-          radius="full"
-          className="border-highlight/20 border"
-          onLoadingStatusChange={status => {
-            if (status === 'error') {
-              setAvatarLoadError(true);
-            }
-          }}
-        />
-        <Box
-          position="absolute"
-          className={`border-page right-0 bottom-0 size-2 rounded-full border ${
-            entry.isActive ? 'bg-green-400' : 'bg-red-400'
-          }`}
-          aria-hidden
-        />
-      </Box>
+      <Avatar
+        src={avatarSrc}
+        alt=""
+        fallback={name.slice(0, 1).toUpperCase()}
+        size="2"
+        radius="full"
+        className="border-highlight/20 shrink-0 border"
+        onLoadingStatusChange={status => {
+          if (status === 'error') {
+            setAvatarLoadError(true);
+          }
+        }}
+      />
 
       <Flex direction="column" gap="1" className="min-w-0 flex-1">
         <Text

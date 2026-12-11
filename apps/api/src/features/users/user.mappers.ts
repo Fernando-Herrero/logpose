@@ -152,7 +152,6 @@ export function serializeUserRankingEntry(user: WithId<UserDocument>) {
     avatar: user.avatar,
     displayName: user.displayName,
     verified: user.verified,
-    isActive: user.isActive,
     experience: user.experience,
   };
 }

@@ -31,7 +31,6 @@ export const userRankingEntrySchema = z.object({
   avatar: z.string().optional(),
   displayName: z.string().optional(),
   verified: z.boolean(),
-  isActive: z.boolean(),
   experience: z.number(),
 });
 

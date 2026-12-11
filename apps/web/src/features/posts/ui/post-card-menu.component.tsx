@@ -1,18 +1,17 @@
 import { DotsThreeIcon } from '@phosphor-icons/react';
-import {
-  AlertDialog,
-  Button,
-  DropdownMenu,
-  Flex,
-  IconButton,
-} from '@radix-ui/themes';
+import { DropdownMenu, IconButton } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import { useRef, useState } from 'react';
 
+import { AdminPostWarnDialog } from '@/features/admin/ui/admin-post-warn-dialog.component';
 import { useAuthSession } from '@/features/auth/api/use-auth';
 import type { PostPublic } from '@/features/posts/posts.types';
+import { PostDeleteDialog } from '@/features/posts/ui/post-delete-dialog.component';
 import { useSetFollowingMutation } from '@/features/profile/api/use-profile';
+
+/** `kind` se queda al cerrar: así el diálogo no cambia de texto mientras se va. */
+type MenuDialog = { kind: 'delete' | 'warn' | 'delete_warn'; open: boolean };
 
 type PostCardMenuProps = {
   post: PostPublic;
@@ -23,9 +22,14 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
   const { t } = useTranslation();
   const { user, isAdmin } = useAuthSession();
   const setFollowing = useSetFollowingMutation();
-  const [confirmOpen, setConfirmOpen] = useState(false);
+  const [dialog, setDialog] = useState<MenuDialog>({
+    kind: 'delete',
+    open: false,
+  });
   const triggerRef = useRef<HTMLButtonElement>(null);
-  const isConfirmedRef = useRef(false);
+  const setDialogOpen = (open: boolean) => setDialog({ ...dialog, open });
+  const openDialog = (kind: MenuDialog['kind']) =>
+    setDialog({ kind, open: true });
 
   if (!user) {
     return null;
@@ -40,6 +44,9 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
   // En un retweet se borra el original, que se lleva sus retweets (como Twitter).
   const canDelete = isContentAuthor || isAdmin;
   const showAuthorActions = !isContentAuthor;
+  // Al admin no se le avisa, y es el único: basta con que el post no sea suyo.
+  const canWarn = isAdmin && !isContentAuthor;
+  const isOptimistic = post._id.startsWith('optimistic-');
   const isBusy = setFollowing.isPending;
 
   if (!showAuthorActions && !(canDelete && onDeletePost)) {
@@ -47,11 +54,10 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
   }
 
   function handleDelete() {
-    if (post._id.startsWith('optimistic-') || !onDeletePost) {
+    if (isOptimistic || !onDeletePost) {
       return;
     }
 
-    isConfirmedRef.current = true;
     onDeletePost(post.isRetweet && post.retweetOf ? post.retweetOf : post._id);
   }
 
@@ -99,47 +105,55 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
           {canDelete && onDeletePost ? (
             <DropdownMenu.Item
               color="red"
-              disabled={isBusy || post._id.startsWith('optimistic-')}
-              onSelect={() => setConfirmOpen(true)}
+              disabled={isBusy || isOptimistic}
+              onSelect={() => openDialog('delete')}
             >
               {t('posts.menu_delete')}
             </DropdownMenu.Item>
           ) : null}
+          {canWarn ? (
+            <>
+              <DropdownMenu.Separator />
+              <DropdownMenu.Item
+                disabled={isOptimistic}
+                onSelect={() => openDialog('warn')}
+              >
+                {t('admin.warnings.post_warn')}
+              </DropdownMenu.Item>
+              {onDeletePost ? (
+                <DropdownMenu.Item
+                  color="red"
+                  disabled={isOptimistic}
+                  onSelect={() => openDialog('delete_warn')}
+                >
+                  {t('admin.warnings.post_delete_warn')}
+                </DropdownMenu.Item>
+              ) : null}
+            </>
+          ) : null}
         </DropdownMenu.Content>
       </DropdownMenu.Root>
 
-      <AlertDialog.Root open={confirmOpen} onOpenChange={setConfirmOpen}>
-        <AlertDialog.Content
-          maxWidth="450px"
-          onCloseAutoFocus={event => {
-            event.preventDefault();
-            // Al borrar, el botón «…» desaparece con el post: el foco pasa al contenido.
-            const target = isConfirmedRef.current
-              ? document.getElementById('main')
-              : triggerRef.current;
-            target?.focus({ preventScroll: true });
-          }}
-        >
-          <AlertDialog.Title>
-            {t('posts.delete_confirm_title')}
-          </AlertDialog.Title>
-          <AlertDialog.Description size="2">
-            {t('posts.delete_confirm_description')}
-          </AlertDialog.Description>
-          <Flex gap="3" mt="4" justify="end">
-            <AlertDialog.Cancel>
-              <Button variant="outline" color="gray">
-                {t('posts.delete_confirm_cancel')}
-              </Button>
-            </AlertDialog.Cancel>
-            <AlertDialog.Action>
-              <Button color="red" onClick={handleDelete}>
-                {t('posts.delete_confirm_action')}
-              </Button>
-            </AlertDialog.Action>
-          </Flex>
-        </AlertDialog.Content>
-      </AlertDialog.Root>
+      <PostDeleteDialog
+        open={dialog.open && dialog.kind === 'delete'}
+        onOpenChange={setDialogOpen}
+        onConfirm={handleDelete}
+        triggerRef={triggerRef}
+      />
+      {canWarn ? (
+        <AdminPostWarnDialog
+          post={post}
+          deletePost={dialog.kind === 'delete_warn'}
+          open={dialog.open && dialog.kind !== 'delete'}
+          onOpenChange={setDialogOpen}
+          // Si se borró, el «…» ya no está: el foco pasa al contenido.
+          restoreFocus={() =>
+            (triggerRef.current ?? document.getElementById('main'))?.focus({
+              preventScroll: true,
+            })
+          }
+        />
+      ) : null}
     </>
   );
 }

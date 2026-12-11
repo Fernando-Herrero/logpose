@@ -51,9 +51,9 @@ export function AdminUserWarnings({
             submitLabel={t('admin.warnings.warn')}
             isPending={warn.isPending}
             onSubmit={(reason, close) =>
-              warn.mutate(reason, { onSuccess: close })
+              warn.mutate({ reason }, { onSuccess: close })
             }
-            focusTitle={focusTitle}
+            restoreFocus={focusTitle}
           />
           <AdminReactivateUser
             userId={userId}

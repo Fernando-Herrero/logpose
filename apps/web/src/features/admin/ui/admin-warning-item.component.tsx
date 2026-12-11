@@ -80,7 +80,7 @@ export function AdminWarningItem({
           onSubmit={(reason, close) =>
             retire.mutate({ id: warning._id, reason }, { onSuccess: close })
           }
-          focusTitle={focusTitle}
+          restoreFocus={focusTitle}
         />
       </li>
     </Flex>

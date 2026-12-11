@@ -100,7 +100,13 @@
       "reactivate_description": "Conserva sus avisos: el siguiente vuelve a suspender la cuenta. Verá que está activa al entrar.",
       "reactivate_success": "Cuenta reactivada",
       "already_active": "La cuenta ya está activa",
-      "reactivate_error": "No se pudo reactivar la cuenta"
+      "reactivate_error": "No se pudo reactivar la cuenta",
+      "warn_deleted": "Post borrado y aviso enviado",
+      "warn_deleted_suspended": "Post borrado y aviso enviado: la cuenta queda suspendida",
+      "post_warn": "Avisar al autor",
+      "post_delete_warn": "Borrar y avisar",
+      "post_delete_warn_description": "Se borra el post y sus retweets, y @{{username}} recibe un aviso con el motivo y el texto del post. Con tres avisos sin retirar, su cuenta queda suspendida.",
+      "post_warn_description": "Verá el motivo y el texto del post al entrar. Con tres avisos sin retirar, su cuenta queda suspendida."
     }
   },
   "auth": {

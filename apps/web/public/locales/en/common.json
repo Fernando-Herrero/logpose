@@ -100,7 +100,13 @@
       "reactivate_description": "They keep their warnings: the next one suspends the account again. They will see it is active on sign-in.",
       "reactivate_success": "Account reactivated",
       "already_active": "The account is already active",
-      "reactivate_error": "Could not reactivate the account"
+      "reactivate_error": "Could not reactivate the account",
+      "warn_deleted": "Post deleted and warning sent",
+      "warn_deleted_suspended": "Post deleted and warning sent: the account is suspended",
+      "post_warn": "Warn the author",
+      "post_delete_warn": "Delete and warn",
+      "post_delete_warn_description": "The post and its retweets are deleted, and @{{username}} gets a warning with the reason and the post's text. With three active warnings, their account is suspended.",
+      "post_warn_description": "They will see the reason and the post's text on sign-in. With three active warnings, their account is suspended."
     }
   },
   "auth": {

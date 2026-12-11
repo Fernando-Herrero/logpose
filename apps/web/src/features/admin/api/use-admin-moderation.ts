@@ -9,6 +9,7 @@ import { toast } from 'sonner';
 import type * as z from 'zod/v4';
 
 import { adminKeys } from '@/features/admin/api/admin.keys';
+import { removePostFromCaches } from '@/features/posts/api/posts-cache';
 import { profileKeys } from '@/features/profile/api/profile.keys';
 import { client } from '@/integrations/orpc/orpc.client';
 import { getOrpcErrorCode } from '@/integrations/orpc/orpc-error';
@@ -45,19 +46,43 @@ function useModerationCache(userId: string) {
   };
 }
 
+type WarnVariables = {
+  reason: string;
+  /** Si se avisa por un post; `originalId` es el que se borra (en un retweet, el original). */
+  post?: { id: string; originalId: string; delete: boolean };
+};
+
 export function useWarnUserMutation(userId: string) {
+  const queryClient = useQueryClient();
   const { t } = useTranslation();
   const cache = useModerationCache(userId);
 
   return useMutation({
-    mutationFn: (reason: string) => client.moderation.warn({ userId, reason }),
-    onSuccess: moderation => {
+    mutationFn: ({ reason, post }: WarnVariables) =>
+      client.moderation.warn(
+        post
+          ? { postId: post.id, reason, deletePost: post.delete }
+          : { userId, reason },
+      ),
+    onSuccess: (moderation, { post }) => {
       cache.save(moderation);
+
+      if (post?.delete) {
+        removePostFromCaches(queryClient, post.originalId);
+        // Sus retweets salen de más perfiles.
+        void queryClient.invalidateQueries({ queryKey: profileKeys.all });
+      }
+
+      const deleted = post?.delete === true;
       toast.success(
         t(
           moderation.isActive
-            ? 'admin.warnings.warn_success'
-            : 'admin.warnings.warn_suspended',
+            ? deleted
+              ? 'admin.warnings.warn_deleted'
+              : 'admin.warnings.warn_success'
+            : deleted
+              ? 'admin.warnings.warn_deleted_suspended'
+              : 'admin.warnings.warn_suspended',
         ),
       );
     },

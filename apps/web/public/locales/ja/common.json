@@ -97,7 +97,13 @@
       "reactivate_description": "警告は残ります：次の警告で再びアカウントが停止されます。ログイン時に有効になったことが表示されます。",
       "reactivate_success": "アカウントを再開しました",
       "already_active": "アカウントはすでに有効です",
-      "reactivate_error": "アカウントを再開できませんでした"
+      "reactivate_error": "アカウントを再開できませんでした",
+      "warn_deleted": "投稿を削除し、警告を送りました",
+      "warn_deleted_suspended": "投稿を削除し、警告を送りました：アカウントは停止されます",
+      "post_warn": "投稿者に警告",
+      "post_delete_warn": "削除して警告",
+      "post_delete_warn_description": "投稿とそのリツイートが削除され、@{{username}}に理由と投稿の本文付きの警告が届きます。取り消されていない警告が3回になると、アカウントは停止されます。",
+      "post_warn_description": "ログイン時に理由と投稿の本文が表示されます。取り消されていない警告が3回になると、アカウントは停止されます。"
     }
   },
   "auth": {

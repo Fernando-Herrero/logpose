@@ -2,7 +2,7 @@ import { AlertDialog, Button, Flex } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import { useState } from 'react';
 
-import { useReactivateUserMutation } from '@/features/admin/api/use-admin-moderation';
+import { useReactivateUserMutation } from '@/features/admin/moderation/api/use-admin-moderation';
 
 type AdminReactivateUserProps = {
   userId: string;

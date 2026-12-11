@@ -3,8 +3,8 @@ import { Button, Flex, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import type * as z from 'zod/v4';
 
-import { useRetireWarningMutation } from '@/features/admin/api/use-admin-moderation';
-import { AdminReasonDialog } from '@/features/admin/ui/admin-reason-dialog.component';
+import { useRetireWarningMutation } from '@/features/admin/moderation/api/use-admin-moderation';
+import { AdminReasonDialog } from '@/features/admin/moderation/ui/admin-reason-dialog.component';
 
 type AdminWarningItemProps = {
   warning: z.infer<typeof warningSchema>;

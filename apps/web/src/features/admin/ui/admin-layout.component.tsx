@@ -4,7 +4,7 @@ import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next/pages';
 import type { PropsWithChildren } from 'react';
 
-import { useAdminFailedNotificationCount } from '@/features/admin/api/use-admin-failed-notifications';
+import { useAdminFailedNotificationCount } from '@/features/admin/notifications/api/use-admin-failed-notifications';
 
 function FailedCountBadge() {
   const { t } = useTranslation();

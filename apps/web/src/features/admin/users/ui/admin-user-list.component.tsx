@@ -4,10 +4,10 @@ import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import type * as z from 'zod/v4';
 
-import { useAdminUsers } from '@/features/admin/api/use-admin-users';
-import { AdminDeleteUser } from '@/features/admin/ui/admin-delete-user.component';
 import { AdminLoadMore } from '@/features/admin/ui/admin-load-more.component';
-import { AdminUserStatus } from '@/features/admin/ui/admin-user-status.component';
+import { useAdminUsers } from '@/features/admin/users/api/use-admin-users';
+import { AdminDeleteUser } from '@/features/admin/users/ui/admin-delete-user.component';
+import { AdminUserStatus } from '@/features/admin/users/ui/admin-user-status.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import { getUserDisplayName } from '@/features/profile/profile.constants';
 

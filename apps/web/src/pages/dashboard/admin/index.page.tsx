@@ -1,6 +1,6 @@
 import type { GetServerSideProps } from 'next';
 
-import AdminPageContent from '@/features/admin/admin.page-content';
+import AdminPageContent from '@/features/admin/users/admin-users.page-content';
 import { withDashboardLayout } from '@/features/dashboard/with-dashboard-layout';
 import { getAdminDashboardPageProps } from '@/integrations/auth/server';
 

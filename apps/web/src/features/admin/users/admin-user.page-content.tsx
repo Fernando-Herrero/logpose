@@ -18,9 +18,9 @@ import { ErrorBoundary } from 'react-error-boundary';
 import { DangerZone } from '@/components/danger-zone/danger-zone.component';
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
 import { Icon } from '@/components/icons/icon';
-import { AdminDeleteUser } from '@/features/admin/ui/admin-delete-user.component';
-import { AdminUserStatus } from '@/features/admin/ui/admin-user-status.component';
-import { AdminUserWarnings } from '@/features/admin/ui/admin-user-warnings.component';
+import { AdminUserWarnings } from '@/features/admin/moderation/ui/admin-user-warnings.component';
+import { AdminDeleteUser } from '@/features/admin/users/ui/admin-delete-user.component';
+import { AdminUserStatus } from '@/features/admin/users/ui/admin-user-status.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import {
   useProfileStats,

@@ -17,7 +17,7 @@ import {
   useAdminMessages,
   useDeleteMessageMutation,
   useSetMessageResolvedMutation,
-} from '@/features/admin/api/use-admin-messages';
+} from '@/features/admin/messages/api/use-admin-messages';
 import { AdminConfirmDelete } from '@/features/admin/ui/admin-confirm-delete.component';
 import { AdminLoadMore } from '@/features/admin/ui/admin-load-more.component';
 

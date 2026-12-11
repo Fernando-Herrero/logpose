@@ -1,7 +1,7 @@
 import { useTranslation } from 'next-i18next/pages';
 
-import { useWarnUserMutation } from '@/features/admin/api/use-admin-moderation';
-import { AdminReasonDialog } from '@/features/admin/ui/admin-reason-dialog.component';
+import { useWarnUserMutation } from '@/features/admin/moderation/api/use-admin-moderation';
+import { AdminReasonDialog } from '@/features/admin/moderation/ui/admin-reason-dialog.component';
 import type { PostPublic } from '@/features/posts/posts.types';
 
 type AdminPostWarnDialogProps = {

@@ -4,34 +4,34 @@ import { Suspense, useRef } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
-import { AdminLayout } from '@/features/admin/ui/admin-layout.component';
 import {
-  AdminMessageList,
-  AdminMessageListSkeleton,
-} from '@/features/admin/ui/admin-message-list.component';
+  AdminFailedNotificationList,
+  AdminFailedNotificationListSkeleton,
+} from '@/features/admin/notifications/ui/admin-failed-notification-list.component';
+import { AdminLayout } from '@/features/admin/ui/admin-layout.component';
 
-export default function AdminMessagesPageContent() {
+export default function AdminFailedNotificationsPageContent() {
   const { t } = useTranslation();
   const titleRef = useRef<HTMLHeadingElement>(null);
 
   return (
     <AdminLayout>
-      <section aria-labelledby="admin-messages-title">
+      <section aria-labelledby="admin-failed-notifications-title">
         <Heading
           ref={titleRef}
           as="h2"
           tabIndex={-1}
-          id="admin-messages-title"
+          id="admin-failed-notifications-title"
           size="4"
           mb="3"
           className="text-highlight"
         >
-          {t('admin.messages.title')}
+          {t('admin.notifications.title')}
         </Heading>
 
         <ErrorBoundary FallbackComponent={QueryErrorFallback}>
-          <Suspense fallback={<AdminMessageListSkeleton />}>
-            <AdminMessageList
+          <Suspense fallback={<AdminFailedNotificationListSkeleton />}>
+            <AdminFailedNotificationList
               focusTitle={() =>
                 titleRef.current?.focus({ preventScroll: true })
               }

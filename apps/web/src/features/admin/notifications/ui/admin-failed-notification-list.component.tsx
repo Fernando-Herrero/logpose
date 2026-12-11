@@ -10,7 +10,7 @@ import {
   useDiscardFailedNotificationMutation,
   useRetryAllFailedNotificationsMutation,
   useRetryFailedNotificationMutation,
-} from '@/features/admin/api/use-admin-failed-notifications';
+} from '@/features/admin/notifications/api/use-admin-failed-notifications';
 import { AdminConfirmDelete } from '@/features/admin/ui/admin-confirm-delete.component';
 import { AdminLoadMore } from '@/features/admin/ui/admin-load-more.component';
 

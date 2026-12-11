@@ -5,10 +5,10 @@ import { useId, useRef } from 'react';
 import {
   useAdminModeration,
   useWarnUserMutation,
-} from '@/features/admin/api/use-admin-moderation';
-import { AdminReactivateUser } from '@/features/admin/ui/admin-reactivate-user.component';
-import { AdminReasonDialog } from '@/features/admin/ui/admin-reason-dialog.component';
-import { AdminWarningItem } from '@/features/admin/ui/admin-warning-item.component';
+} from '@/features/admin/moderation/api/use-admin-moderation';
+import { AdminReactivateUser } from '@/features/admin/moderation/ui/admin-reactivate-user.component';
+import { AdminReasonDialog } from '@/features/admin/moderation/ui/admin-reason-dialog.component';
+import { AdminWarningItem } from '@/features/admin/moderation/ui/admin-warning-item.component';
 
 type AdminUserWarningsProps = { userId: string; username: string };
 

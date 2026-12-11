@@ -10,7 +10,7 @@ import { AdminLayout } from '@/features/admin/ui/admin-layout.component';
 import {
   AdminUserList,
   AdminUserListSkeleton,
-} from '@/features/admin/ui/admin-user-list.component';
+} from '@/features/admin/users/ui/admin-user-list.component';
 
 export default function AdminPageContent() {
   const { t } = useTranslation();

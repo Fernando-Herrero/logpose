@@ -5,7 +5,7 @@ import type { PropsWithChildren } from 'react';
 import type * as z from 'zod/v4';
 
 import { DeleteAccountDialog } from '@/components/delete-account-dialog/delete-account-dialog.component';
-import { useDeleteUserMutation } from '@/features/admin/api/use-admin-users';
+import { useDeleteUserMutation } from '@/features/admin/users/api/use-admin-users';
 
 type AdminDeleteUserProps = PropsWithChildren<{
   user: Pick<z.infer<typeof userListEntrySchema>, '_id' | 'username' | 'email'>;

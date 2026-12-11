@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import { useRef, useState } from 'react';
 
-import { AdminPostWarnDialog } from '@/features/admin/ui/admin-post-warn-dialog.component';
+import { AdminPostWarnDialog } from '@/features/admin/moderation/ui/admin-post-warn-dialog.component';
 import { useAuthSession } from '@/features/auth/api/use-auth';
 import type { PostPublic } from '@/features/posts/posts.types';
 import { PostDeleteDialog } from '@/features/posts/ui/post-delete-dialog.component';

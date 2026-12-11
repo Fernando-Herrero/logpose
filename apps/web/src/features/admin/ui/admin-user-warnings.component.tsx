@@ -1,9 +1,13 @@
-import { Card, Flex, Heading, Text } from '@radix-ui/themes';
+import { Button, Card, Flex, Heading, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import { useId, useRef } from 'react';
 
-import { useAdminModeration } from '@/features/admin/api/use-admin-moderation';
-import { AdminWarnUser } from '@/features/admin/ui/admin-warn-user.component';
+import {
+  useAdminModeration,
+  useRetireWarningMutation,
+  useWarnUserMutation,
+} from '@/features/admin/api/use-admin-moderation';
+import { AdminReasonDialog } from '@/features/admin/ui/admin-reason-dialog.component';
 
 type AdminUserWarningsProps = { userId: string; username: string };
 
@@ -15,8 +19,11 @@ export function AdminUserWarnings({
   const titleId = useId();
   const titleRef = useRef<HTMLHeadingElement>(null);
   const { data } = useAdminModeration(userId);
+  const warn = useWarnUserMutation(userId);
+  const retire = useRetireWarningMutation(userId);
   const formatDate = (iso: string) =>
     new Date(iso).toLocaleDateString(i18n.language);
+  const focusTitle = () => titleRef.current?.focus({ preventScroll: true });
 
   return (
     <Card asChild className="card p-4">
@@ -33,11 +40,22 @@ export function AdminUserWarnings({
             {t('admin.warnings.title')}
           </Heading>
           {/* A una cuenta suspendida no se le avisa. */}
-          <AdminWarnUser
-            userId={userId}
-            username={username}
-            isActive={data.isActive}
-            focusTitle={() => titleRef.current?.focus({ preventScroll: true })}
+          <AdminReasonDialog
+            trigger={
+              data.isActive ? (
+                <Button className="w-fit min-w-24 shrink-0">
+                  {t('admin.warnings.warn')}
+                </Button>
+              ) : null
+            }
+            title={t('admin.warnings.warn_title', { username })}
+            description={t('admin.warnings.warn_description')}
+            submitLabel={t('admin.warnings.warn')}
+            isPending={warn.isPending}
+            onSubmit={(reason, close) =>
+              warn.mutate(reason, { onSuccess: close })
+            }
+            focusTitle={focusTitle}
           />
         </Flex>
         {data.warnings.length === 0 ? (
@@ -88,6 +106,36 @@ export function AdminUserWarnings({
                         })}
                       </Text>
                     ) : null}
+                    <AdminReasonDialog
+                      trigger={
+                        warning.retired ? null : (
+                          <Button
+                            size="1"
+                            variant="soft"
+                            color="gray"
+                            className="w-fit"
+                            aria-label={t('admin.warnings.retire_label', {
+                              date: formatDate(warning.createdAt),
+                            })}
+                          >
+                            {t('admin.warnings.retire')}
+                          </Button>
+                        )
+                      }
+                      title={t('admin.warnings.retire_title')}
+                      description={t('admin.warnings.retire_description', {
+                        username,
+                      })}
+                      submitLabel={t('admin.warnings.retire')}
+                      isPending={retire.isPending}
+                      onSubmit={(reason, close) =>
+                        retire.mutate(
+                          { id: warning._id, reason },
+                          { onSuccess: close },
+                        )
+                      }
+                      focusTitle={focusTitle}
+                    />
                   </li>
                 </Flex>
               ))}

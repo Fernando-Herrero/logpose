@@ -1,32 +1,37 @@
 import { warningReasonSchema } from '@logpose/contracts/features/moderation/schemas';
 import { Button, Dialog, Flex, Text, TextArea } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import { type FormEvent, useId, useState } from 'react';
+import { type FormEvent, type ReactElement, useId, useState } from 'react';
 import type * as z from 'zod/v4';
 
 import { getFieldErrorMessage } from '@/components/form/field-error-message';
-import { useWarnUserMutation } from '@/features/admin/api/use-admin-moderation';
 
-type AdminWarnUserProps = {
-  userId: string;
-  username: string;
-  /** Sin botón si está suspendida, pero montado: así el diálogo se cierra bien tras suspenderla. */
-  isActive: boolean;
+type AdminReasonDialogProps = {
+  /** Sin botón cuando ya no aplica, pero montado: así el diálogo se cierra bien y el foco pasa al título. */
+  trigger: ReactElement | null;
+  title: string;
+  description: string;
+  submitLabel: string;
+  isPending: boolean;
+  onSubmit: (reason: string, close: () => void) => void;
   focusTitle: () => void;
 };
 
-export function AdminWarnUser({
-  userId,
-  username,
-  isActive,
+/** Pide el motivo de un aviso o de su retirada: el usuario lo lee tal cual. */
+export function AdminReasonDialog({
+  trigger,
+  title,
+  description,
+  submitLabel,
+  isPending,
+  onSubmit,
   focusTitle,
-}: AdminWarnUserProps) {
+}: AdminReasonDialogProps) {
   const { t } = useTranslation();
   const errorId = useId();
   const [open, setOpen] = useState(false);
   const [reason, setReason] = useState('');
   const [issue, setIssue] = useState<z.core.$ZodIssue>();
-  const warn = useWarnUserMutation(userId);
   const error = getFieldErrorMessage(issue, t);
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -35,7 +40,7 @@ export function AdminWarnUser({
     setIssue(result.error?.issues[0]);
 
     if (result.success) {
-      warn.mutate(result.data, { onSuccess: () => setOpen(false) });
+      onSubmit(result.data, () => setOpen(false));
     }
   };
 
@@ -44,35 +49,26 @@ export function AdminWarnUser({
       open={open}
       onOpenChange={nextOpen => {
         setOpen(nextOpen);
-        // Cada aviso empieza en blanco.
+        // Cada motivo empieza en blanco.
         if (nextOpen) {
           setReason('');
           setIssue(undefined);
         }
       }}
     >
-      {isActive ? (
-        <Dialog.Trigger>
-          <Button className="w-fit min-w-24 shrink-0">
-            {t('admin.warnings.warn')}
-          </Button>
-        </Dialog.Trigger>
-      ) : null}
+      {trigger ? <Dialog.Trigger>{trigger}</Dialog.Trigger> : null}
       <Dialog.Content
         maxWidth="450px"
         onCloseAutoFocus={event => {
-          // Si el aviso la suspende, este botón desaparece: el foco pasa al título.
-          if (!isActive) {
+          if (!trigger) {
             event.preventDefault();
             focusTitle();
           }
         }}
       >
-        <Dialog.Title className="wrap-anywhere">
-          {t('admin.warnings.warn_title', { username })}
-        </Dialog.Title>
+        <Dialog.Title className="wrap-anywhere">{title}</Dialog.Title>
         <Dialog.Description size="2" mb="4">
-          {t('admin.warnings.warn_description')}
+          {description}
         </Dialog.Description>
         <form noValidate onSubmit={handleSubmit}>
           <Flex direction="column" gap="1">
@@ -102,8 +98,8 @@ export function AdminWarnUser({
                 {t('admin.cancel')}
               </Button>
             </Dialog.Close>
-            <Button type="submit" disabled={warn.isPending}>
-              {t('admin.warnings.warn')}
+            <Button type="submit" disabled={isPending}>
+              {submitLabel}
             </Button>
           </Flex>
         </form>

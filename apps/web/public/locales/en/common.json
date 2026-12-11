@@ -86,7 +86,15 @@
       "warn_success": "Warning sent",
       "warn_suspended": "Warning sent: the account is now suspended",
       "already_suspended": "The account is already suspended",
-      "warn_error": "Could not send the warning"
+      "warn_error": "Could not send the warning",
+      "retire": "Remove",
+      "retire_label": "Remove the warning from {{date}}",
+      "retire_title": "Remove warning",
+      "retire_description": "@{{username}} will see the reason on sign-in. With fewer than three warnings left, their account is active again.",
+      "retire_success": "Warning removed",
+      "retire_reactivated": "Warning removed: the account is active again",
+      "already_retired": "The warning was already removed",
+      "retire_error": "Could not remove the warning"
     }
   },
   "auth": {

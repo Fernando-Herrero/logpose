@@ -1,3 +1,4 @@
+import type { userModerationSchema } from '@logpose/contracts/features/moderation/schemas';
 import {
   useMutation,
   useQueryClient,
@@ -5,6 +6,7 @@ import {
 } from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next/pages';
 import { toast } from 'sonner';
+import type * as z from 'zod/v4';
 
 import { adminKeys } from '@/features/admin/api/admin.keys';
 import { profileKeys } from '@/features/profile/api/profile.keys';
@@ -12,26 +14,45 @@ import { client } from '@/integrations/orpc/orpc.client';
 import { getOrpcErrorCode } from '@/integrations/orpc/orpc-error';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
 
+type UserModeration = z.infer<typeof userModerationSchema>;
+
 export function useAdminModeration(userId: string) {
   return useSuspenseQuery(allQueriesOptions.admin.moderation(userId));
 }
 
-export function useWarnUserMutation(userId: string) {
+/** Avisar y retirar devuelven la moderación al día: la ficha la guarda y lo demás se vuelve a pedir. */
+function useModerationCache(userId: string) {
   const queryClient = useQueryClient();
-  const { t } = useTranslation();
   const { queryKey } = allQueriesOptions.admin.moderation(userId);
 
   // La lista cuenta sus avisos y el perfil dice si sigue activa.
-  const invalidateUser = () => {
+  const refreshUser = () => {
     void queryClient.invalidateQueries({ queryKey: adminKeys.users() });
     void queryClient.invalidateQueries({ queryKey: profileKeys.byId(userId) });
   };
 
+  return {
+    isActive: () => queryClient.getQueryData(queryKey)?.isActive,
+    save: (moderation: UserModeration) => {
+      queryClient.setQueryData(queryKey, moderation);
+      refreshUser();
+    },
+    // Tras un error, la ficha puede estar atrasada (otra pestaña la cambió).
+    refresh: () => {
+      void queryClient.invalidateQueries({ queryKey });
+      refreshUser();
+    },
+  };
+}
+
+export function useWarnUserMutation(userId: string) {
+  const { t } = useTranslation();
+  const cache = useModerationCache(userId);
+
   return useMutation({
     mutationFn: (reason: string) => client.moderation.warn({ userId, reason }),
     onSuccess: moderation => {
-      queryClient.setQueryData(queryKey, moderation);
-      invalidateUser();
+      cache.save(moderation);
       toast.success(
         t(
           moderation.isActive
@@ -41,7 +62,6 @@ export function useWarnUserMutation(userId: string) {
       );
     },
     onError: error => {
-      // Suspendida en otra pestaña: la ficha se pone al día.
       const suspended = getOrpcErrorCode(error) === 'USER_SUSPENDED';
       toast.error(
         t(
@@ -50,8 +70,39 @@ export function useWarnUserMutation(userId: string) {
             : 'admin.warnings.warn_error',
         ),
       );
-      void queryClient.invalidateQueries({ queryKey });
-      invalidateUser();
+      cache.refresh();
+    },
+  });
+}
+
+export function useRetireWarningMutation(userId: string) {
+  const { t } = useTranslation();
+  const cache = useModerationCache(userId);
+
+  return useMutation({
+    mutationFn: ({ id, reason }: { id: string; reason: string }) =>
+      client.moderation.retire({ params: { id }, body: { reason } }),
+    onSuccess: moderation => {
+      const reactivated = cache.isActive() === false && moderation.isActive;
+      cache.save(moderation);
+      toast.success(
+        t(
+          reactivated
+            ? 'admin.warnings.retire_reactivated'
+            : 'admin.warnings.retire_success',
+        ),
+      );
+    },
+    onError: error => {
+      const retired = getOrpcErrorCode(error) === 'WARNING_ALREADY_RETIRED';
+      toast.error(
+        t(
+          retired
+            ? 'admin.warnings.already_retired'
+            : 'admin.warnings.retire_error',
+        ),
+      );
+      cache.refresh();
     },
   });
 }

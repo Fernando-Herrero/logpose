@@ -83,7 +83,15 @@
       "warn_success": "警告を送信しました",
       "warn_suspended": "警告を送信しました：アカウントは停止されました",
       "already_suspended": "このアカウントはすでに停止されています",
-      "warn_error": "警告を送信できませんでした"
+      "warn_error": "警告を送信できませんでした",
+      "retire": "取り消す",
+      "retire_label": "{{date}}の警告を取り消す",
+      "retire_title": "警告を取り消す",
+      "retire_description": "@{{username}}はログイン時に理由を確認します。警告が3回未満になると、アカウントは再び有効になります。",
+      "retire_success": "警告を取り消しました",
+      "retire_reactivated": "警告を取り消しました：アカウントは再び有効です",
+      "already_retired": "この警告はすでに取り消されています",
+      "retire_error": "警告を取り消せませんでした"
     }
   },
   "auth": {

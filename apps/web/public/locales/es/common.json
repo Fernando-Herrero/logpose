@@ -86,7 +86,15 @@
       "warn_success": "Aviso enviado",
       "warn_suspended": "Aviso enviado: la cuenta queda suspendida",
       "already_suspended": "La cuenta ya está suspendida",
-      "warn_error": "No se pudo enviar el aviso"
+      "warn_error": "No se pudo enviar el aviso",
+      "retire": "Retirar",
+      "retire_label": "Retirar el aviso del {{date}}",
+      "retire_title": "Retirar aviso",
+      "retire_description": "@{{username}} verá el motivo al entrar. Si le quedan menos de tres avisos, su cuenta vuelve a estar activa.",
+      "retire_success": "Aviso retirado",
+      "retire_reactivated": "Aviso retirado: la cuenta vuelve a estar activa",
+      "already_retired": "El aviso ya estaba retirado",
+      "retire_error": "No se pudo retirar el aviso"
     }
   },
   "auth": {

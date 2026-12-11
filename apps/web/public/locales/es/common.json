@@ -12,7 +12,7 @@
       "search_placeholder": "Nombre, usuario o email",
       "search_submit": "Buscar",
       "active": "Activa",
-      "inactive": "Inactiva",
+      "suspended": "Suspendida",
       "joined": "Alta: {{date}}",
       "empty": "Ningún usuario coincide con la búsqueda.",
       "back": "Volver a usuarios",
@@ -72,6 +72,13 @@
       "discard_description": "Se borrará sin enviarse. No se puede deshacer.",
       "discard_success": "Notificación descartada",
       "discard_error": "No se ha podido descartar la notificación."
+    },
+    "warnings": {
+      "title": "Avisos",
+      "empty": "Sin avisos.",
+      "count_one": "{{count}} aviso",
+      "count_other": "{{count}} avisos",
+      "retired": "Retirado el {{date}}: {{reason}}"
     }
   },
   "auth": {

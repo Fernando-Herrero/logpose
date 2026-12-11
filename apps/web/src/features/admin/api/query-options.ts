@@ -12,6 +12,11 @@ export const getAdminQueriesOptions = (client: OrpcClient) => ({
       initialPageParam: undefined as string | undefined,
       getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
     }),
+  moderation: (userId: string) =>
+    queryOptions({
+      queryKey: adminKeys.moderation(userId),
+      queryFn: () => client.moderation.get({ params: { id: userId } }),
+    }),
   messages: () =>
     infiniteQueryOptions({
       queryKey: adminKeys.messages(),

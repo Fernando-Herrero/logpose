@@ -20,6 +20,7 @@ import { QueryErrorFallback } from '@/components/error-boundary/query-error-fall
 import { Icon } from '@/components/icons/icon';
 import { AdminDeleteUser } from '@/features/admin/ui/admin-delete-user.component';
 import { AdminUserStatus } from '@/features/admin/ui/admin-user-status.component';
+import { AdminUserWarnings } from '@/features/admin/ui/admin-user-warnings.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import {
   useProfileStats,
@@ -59,8 +60,9 @@ type AdminUserDetailProps = { userId: string; onDeleted: () => unknown };
 
 function AdminUserDetail({ userId, onDeleted }: AdminUserDetailProps) {
   const { t } = useTranslation();
-  // Sin esto, la actividad no se pediría hasta que llegara el usuario.
+  // Sin esto, la actividad y los avisos no se pedirían hasta que llegara el usuario.
   usePrefetchQuery(allQueriesOptions.profile.stats(userId));
+  usePrefetchQuery(allQueriesOptions.admin.moderation(userId));
   const { data: user } = useProfileUser(userId);
   const { data: stats } = useProfileStats(userId);
 
@@ -138,6 +140,9 @@ function AdminUserDetail({ userId, onDeleted }: AdminUserDetailProps) {
           value={String(stats.totalComments ?? 0)}
         />
       </AdminUserSection>
+
+      {/* Al admin no se le avisa. */}
+      {user.role === 'admin' ? null : <AdminUserWarnings userId={userId} />}
 
       {user.role === 'admin' ? null : (
         <DangerZone description={t('admin.users.delete_description')}>

@@ -12,7 +12,7 @@
       "search_placeholder": "名前、ユーザー名、メールアドレス",
       "search_submit": "検索",
       "active": "有効",
-      "inactive": "無効",
+      "suspended": "停止中",
       "joined": "登録日：{{date}}",
       "empty": "該当するユーザーはいません。",
       "back": "ユーザー一覧に戻る",
@@ -70,6 +70,12 @@
       "discard_description": "送信せずに削除されます。この操作は取り消せません。",
       "discard_success": "通知を破棄しました",
       "discard_error": "通知を破棄できませんでした。"
+    },
+    "warnings": {
+      "title": "警告",
+      "empty": "警告はありません。",
+      "count_other": "警告{{count}}件",
+      "retired": "{{date}}に取り消し：{{reason}}"
     }
   },
   "auth": {

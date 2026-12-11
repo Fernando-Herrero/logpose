@@ -1,8 +1,9 @@
-import { Badge, Text } from '@radix-ui/themes';
+import { Badge, Flex, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 
 type AdminUserStatusProps = {
-  user: { isActive: boolean; createdAt?: string };
+  /** `warningsCount`, los avisos sin retirar: solo lo trae la lista. */
+  user: { isActive: boolean; createdAt?: string; warningsCount?: number };
 };
 
 export function AdminUserStatus({ user }: AdminUserStatusProps) {
@@ -10,9 +11,16 @@ export function AdminUserStatus({ user }: AdminUserStatusProps) {
 
   return (
     <>
-      <Badge color={user.isActive ? 'green' : 'red'}>
-        {t(user.isActive ? 'admin.users.active' : 'admin.users.inactive')}
-      </Badge>
+      <Flex align="center" gap="2">
+        {user.warningsCount ? (
+          <Badge color="orange">
+            {t('admin.warnings.count', { count: user.warningsCount })}
+          </Badge>
+        ) : null}
+        <Badge color={user.isActive ? 'green' : 'red'}>
+          {t(user.isActive ? 'admin.users.active' : 'admin.users.suspended')}
+        </Badge>
+      </Flex>
       {user.createdAt ? (
         <Text as="span" size="1" color="gray">
           {t('admin.users.joined', {

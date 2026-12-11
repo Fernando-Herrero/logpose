@@ -12,7 +12,7 @@
       "search_placeholder": "Name, username or email",
       "search_submit": "Search",
       "active": "Active",
-      "inactive": "Inactive",
+      "suspended": "Suspended",
       "joined": "Joined: {{date}}",
       "empty": "No users match the search.",
       "back": "Back to users",
@@ -72,6 +72,13 @@
       "discard_description": "It will be deleted without being sent. This can't be undone.",
       "discard_success": "Notification discarded",
       "discard_error": "Couldn't discard the notification."
+    },
+    "warnings": {
+      "title": "Warnings",
+      "empty": "No warnings.",
+      "count_one": "{{count}} warning",
+      "count_other": "{{count}} warnings",
+      "retired": "Retired on {{date}}: {{reason}}"
     }
   },
   "auth": {

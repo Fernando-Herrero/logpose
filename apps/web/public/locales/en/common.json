@@ -197,6 +197,20 @@
       "error_title": "Could not load the session",
       "error_body": "Try again later or sign in again."
     },
+    "notices": {
+      "title": "Account updates",
+      "description": "What has changed in your account since last time.",
+      "warning_title": "You have received a warning",
+      "reason": "Reason: {{reason}}",
+      "warning_next": "Your account is suspended at the third warning.",
+      "warning_suspends": "This warning suspends your account.",
+      "retired_title": "A warning has been removed",
+      "retired_warning": "Warning: {{reason}}",
+      "reactivated_title": "Your account is active again",
+      "reactivated_keep": "You keep your warnings: the next one suspends it again.",
+      "acknowledge": "Got it",
+      "acknowledge_error": "Could not save. Please try again."
+    },
     "nav": {
       "home": "Home",
       "profile": "Profile",

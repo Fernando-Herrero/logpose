@@ -197,6 +197,20 @@
       "error_title": "No se pudo cargar la sesión",
       "error_body": "Inténtalo de nuevo más tarde o vuelve a iniciar sesión."
     },
+    "notices": {
+      "title": "Novedades de tu cuenta",
+      "description": "Lo que ha cambiado en tu cuenta desde la última vez.",
+      "warning_title": "Has recibido un aviso",
+      "reason": "Motivo: {{reason}}",
+      "warning_next": "Al tercer aviso tu cuenta se suspende.",
+      "warning_suspends": "Este aviso suspende tu cuenta.",
+      "retired_title": "Se ha retirado un aviso",
+      "retired_warning": "Aviso: {{reason}}",
+      "reactivated_title": "Tu cuenta vuelve a estar activa",
+      "reactivated_keep": "Conservas tus avisos: el siguiente la vuelve a suspender.",
+      "acknowledge": "Entendido",
+      "acknowledge_error": "No se pudo guardar. Inténtalo de nuevo."
+    },
     "nav": {
       "home": "Inicio",
       "profile": "Perfil",

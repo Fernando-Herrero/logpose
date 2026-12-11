@@ -194,6 +194,20 @@
       "error_title": "セッションを読み込めませんでした",
       "error_body": "時間をおいて再度お試しいただくか、ログインし直してください。"
     },
+    "notices": {
+      "title": "アカウントのお知らせ",
+      "description": "前回からアカウントに起きた変更です。",
+      "warning_title": "警告を受けました",
+      "reason": "理由：{{reason}}",
+      "warning_next": "警告が3回になるとアカウントは停止されます。",
+      "warning_suspends": "この警告によりアカウントは停止されます。",
+      "retired_title": "警告が取り消されました",
+      "retired_warning": "警告：{{reason}}",
+      "reactivated_title": "アカウントが再び有効になりました",
+      "reactivated_keep": "警告は残っています：次の警告で再び停止されます。",
+      "acknowledge": "了解",
+      "acknowledge_error": "保存できませんでした。もう一度お試しください。"
+    },
     "nav": {
       "home": "ホーム",
       "profile": "プロフィール",

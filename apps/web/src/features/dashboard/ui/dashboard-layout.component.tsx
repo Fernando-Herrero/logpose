@@ -5,6 +5,7 @@ import { useTranslation } from 'next-i18next/pages';
 import type { PropsWithChildren } from 'react';
 
 import { SkipLink } from '@/components/skip-link/skip-link.component';
+import { AccountNoticesDialog } from '@/features/auth/ui/account-notices-dialog.component';
 import {
   getDashboardActiveTab,
   getDashboardSectionLabelKey,
@@ -45,6 +46,7 @@ export function DashboardLayout({ children }: PropsWithChildren) {
           <DashboardNavBar activeTab={activeTab} />
         </Flex>
       </Flex>
+      <AccountNoticesDialog />
     </DashboardAuthGate>
   );
 }

@@ -11,4 +11,9 @@ export const getAuthQueriesOptions = (client: OrpcClient) => ({
       retry: false,
       staleTime: 60_000, // 1 min, no espamear el servidor con peticiones
     }),
+  notices: () =>
+    queryOptions({
+      queryKey: authKeys.notices(),
+      queryFn: () => client.moderation.notices(),
+    }),
 });

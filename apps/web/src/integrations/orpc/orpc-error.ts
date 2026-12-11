@@ -9,14 +9,15 @@ import type { client } from '@/integrations/orpc/orpc.client';
 
 type OrpcClientError = InferClientErrorUnion<typeof client>;
 
-/** Devuelve el `code` del error oRPC si es un defined error; si no, `undefined`. */
-export function getOrpcErrorCode(error: unknown) {
+/** El error oRPC tipado si es uno de los del contrato (con su `code` y su `data`); si no, `undefined`. */
+export function getDefinedOrpcError(error: unknown) {
   // `isDefinedError` estrecha por `Extract<T, …>`: con `unknown` daría `never` y se perdería el `code`.
   const typedError = error as OrpcClientError;
 
-  if (!isDefinedError(typedError)) {
-    return undefined;
-  }
+  return isDefinedError(typedError) ? typedError : undefined;
+}
 
-  return typedError.code;
+/** Devuelve el `code` del error oRPC si es un defined error; si no, `undefined`. */
+export function getOrpcErrorCode(error: unknown) {
+  return getDefinedOrpcError(error)?.code;
 }

@@ -125,6 +125,10 @@
       "INVALID_CURRENT_PASSWORD": "現在のパスワードが正しくありません",
       "DUPLICATE_ACCOUNT": "メールまたはユーザー名は既に登録されています",
       "ALREADY_AUTHENTICATED": "既にログインしています。登録する前にログアウトしてください"
+    },
+    "suspended": {
+      "reason": "理由：{{reason}}",
+      "contact": "誤りだと思われる場合はお問い合わせください"
     }
   },
   "avatar": {

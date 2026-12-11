@@ -128,6 +128,10 @@
       "INVALID_CURRENT_PASSWORD": "Current password is incorrect",
       "DUPLICATE_ACCOUNT": "Email or username is already registered",
       "ALREADY_AUTHENTICATED": "You are already signed in. Log out before registering"
+    },
+    "suspended": {
+      "reason": "Reason: {{reason}}",
+      "contact": "If you think this is a mistake, contact us"
     }
   },
   "avatar": {

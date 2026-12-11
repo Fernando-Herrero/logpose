@@ -1,4 +1,6 @@
 import { loginSchema } from '@logpose/contracts/features/auth/schemas';
+import { Link as RadixLink } from '@radix-ui/themes';
+import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import { useState } from 'react';
 
@@ -11,11 +13,16 @@ import {
   AuthFormShell,
   AuthSubmitButton,
 } from '@/features/auth/ui/auth-form-shell.component';
+import { getDefinedOrpcError } from '@/integrations/orpc/orpc-error';
+
+type SubmitError =
+  | { kind: 'message'; text: string }
+  | { kind: 'suspended'; reason: string | null };
 
 export function LoginFormComponent() {
   const { t } = useTranslation();
   const loginMutation = useLoginMutation();
-  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [submitError, setSubmitError] = useState<SubmitError | null>(null);
   const isBusy = loginMutation.isPending || loginMutation.isRedirecting;
 
   const form = useAppForm({
@@ -32,18 +39,30 @@ export function LoginFormComponent() {
       try {
         await loginMutation.mutateAsync(value);
       } catch (error) {
-        setSubmitError(getAuthErrorMessage(error, t));
+        const defined = getDefinedOrpcError(error);
+
+        setSubmitError(
+          defined?.code === 'ACCOUNT_SUSPENDED'
+            ? { kind: 'suspended', reason: defined.data.reason }
+            : { kind: 'message', text: getAuthErrorMessage(error, t) },
+        );
       }
     },
     onSubmitInvalid: () => {
-      setSubmitError(t('auth.form_invalid'));
+      setSubmitError({ kind: 'message', text: t('auth.form_invalid') });
     },
   });
 
   return (
     <AuthFormShell
       title={t('auth.login_title')}
-      errorMessage={submitError}
+      errorMessage={
+        submitError?.kind === 'suspended' ? (
+          <SuspendedMessage reason={submitError.reason} />
+        ) : (
+          submitError?.text
+        )
+      }
       onSubmit={() => void form.handleSubmit()}
       footerText={t('auth.not_registered')}
       footerLinkText={t('auth.register_link')}
@@ -89,5 +108,29 @@ export function LoginFormComponent() {
         )}
       </form.Subscribe>
     </AuthFormShell>
+  );
+}
+
+/** Le dice por qué y dónde reclamar: sin esto, solo sabría que no puede entrar. */
+function SuspendedMessage({ reason }: { reason: string | null }) {
+  const { t } = useTranslation();
+
+  return (
+    <>
+      <p>{t('auth.errors.ACCOUNT_SUSPENDED')}</p>
+      {reason !== null ? (
+        <p className="mt-1 wrap-anywhere">
+          {t('auth.suspended.reason', { reason })}
+        </p>
+      ) : null}
+      <p className="mt-1">
+        <RadixLink
+          asChild
+          className="text-highlight hover:text-foreground underline"
+        >
+          <Link href="/contact">{t('auth.suspended.contact')}</Link>
+        </RadixLink>
+      </p>
+    </>
   );
 }

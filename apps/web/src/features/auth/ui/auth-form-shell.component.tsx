@@ -12,7 +12,7 @@ type AuthFormShellProps = {
   footerText: string;
   footerLinkText: string;
   footerLinkHref: string;
-  errorMessage?: string | null;
+  errorMessage?: ReactNode;
   children: ReactNode;
 };
 
@@ -47,7 +47,13 @@ export function AuthFormShell({
       {children}
 
       {errorMessage ? (
-        <Text role="alert" size="2" align="center" className="text-red-400">
+        <Text
+          as="div"
+          role="alert"
+          size="2"
+          align="center"
+          className="text-red-400"
+        >
           {errorMessage}
         </Text>
       ) : null}

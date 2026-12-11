@@ -128,6 +128,10 @@
       "INVALID_CURRENT_PASSWORD": "La contraseña actual no es correcta",
       "DUPLICATE_ACCOUNT": "El correo o el username ya están registrados",
       "ALREADY_AUTHENTICATED": "Ya tienes una sesión activa. Cierra sesión antes de registrarte"
+    },
+    "suspended": {
+      "reason": "Motivo: {{reason}}",
+      "contact": "Si crees que es un error, escríbenos"
     }
   },
   "avatar": {

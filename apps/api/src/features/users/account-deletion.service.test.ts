@@ -23,9 +23,11 @@ import { NotificationsService } from '../notifications/notifications.service.js'
 import type { PostDocument } from '../posts/posts.mappers.js';
 import { PostsModule } from '../posts/posts.module.js';
 import { PostsService } from '../posts/posts.service.js';
+import { AccountDeletionService } from './account-deletion.service.js';
+import { FollowsService } from './follows.service.js';
 import type { UserDocument } from './user.mappers.js';
+import { UserPostsService } from './user-posts.service.js';
 import { UsersModule } from './users.module.js';
-import { UsersService } from './users.service.js';
 
 type SessionDocument = {
   _id: string;
@@ -193,7 +195,9 @@ let replSet: MongoMemoryReplSet;
 let moduleRef: TestingModule;
 let client: MongoClient;
 let db: Db;
-let usersService: UsersService;
+let accountDeletionService: AccountDeletionService;
+let userPostsService: UserPostsService;
+let followsService: FollowsService;
 let postsService: PostsService;
 
 const viewerOf = (id: ObjectId): UserViewer => ({
@@ -203,7 +207,7 @@ const viewerOf = (id: ObjectId): UserViewer => ({
 });
 
 const deleteBuggy = () =>
-  usersService.delete(ids.buggy.toString(), viewerOf(ids.buggy));
+  accountDeletionService.delete(ids.buggy.toString(), viewerOf(ids.buggy));
 
 async function seed() {
   await db.collection<UserDocument>('users').insertMany([
@@ -386,7 +390,9 @@ beforeAll(async () => {
   }).compile();
   await moduleRef.init();
 
-  usersService = moduleRef.get(UsersService);
+  accountDeletionService = moduleRef.get(AccountDeletionService);
+  userPostsService = moduleRef.get(UserPostsService);
+  followsService = moduleRef.get(FollowsService);
   postsService = moduleRef.get(PostsService);
 
   // Cliente aparte para sembrar y leer la base sin pasar por el código bajo prueba.
@@ -408,7 +414,7 @@ beforeEach(async () => {
   await seed();
 });
 
-describe('UsersService.delete: borrado físico', () => {
+describe('AccountDeletionService.delete: borrado físico', () => {
   it('el usuario desaparece de la colección users', async () => {
     await deleteBuggy();
 
@@ -477,7 +483,7 @@ describe('UsersService.delete: borrado físico', () => {
   });
 });
 
-describe('UsersService.delete: mensajes de contacto', () => {
+describe('AccountDeletionService.delete: mensajes de contacto', () => {
   it('los de la cuenta desaparecen; los ajenos y los escritos sin cuenta siguen', async () => {
     const message = {
       name: 'Buggy',
@@ -506,7 +512,7 @@ describe('UsersService.delete: mensajes de contacto', () => {
   });
 });
 
-describe('UsersService.delete: eventos de notificación pendientes', () => {
+describe('AccountDeletionService.delete: eventos de notificación pendientes', () => {
   it('los eventos donde la cuenta es destinataria o remitente desaparecen', async () => {
     const notificationsService = moduleRef.get(NotificationsService);
     // Sin procesar: los dos eventos quedan pendientes.
@@ -542,7 +548,7 @@ describe('UsersService.delete: eventos de notificación pendientes', () => {
   });
 });
 
-describe('UsersService.delete: referencias en documentos ajenos', () => {
+describe('AccountDeletionService.delete: referencias en documentos ajenos', () => {
   it('su id sale de followers y following de los demás', async () => {
     await deleteBuggy();
 
@@ -627,7 +633,7 @@ describe('UsersService.delete: referencias en documentos ajenos', () => {
   });
 });
 
-describe('UsersService.delete: transacción', () => {
+describe('AccountDeletionService.delete: transacción', () => {
   afterEach(async () => {
     await db
       .admin()
@@ -665,7 +671,7 @@ describe('UsersService.delete: transacción', () => {
   });
 });
 
-describe('UsersService.delete: escrituras que llegan durante el borrado', () => {
+describe('AccountDeletionService.delete: escrituras que llegan durante el borrado', () => {
   afterEach(async () => {
     await db
       .admin()
@@ -714,7 +720,7 @@ describe('UsersService.delete: escrituras que llegan durante el borrado', () => 
   it('un follow a la cuenta no deja su id en quien la sigue', async () => {
     // El follow ya ha comprobado que la cuenta existe y espera antes de escribir.
     await holdNext('update', 'users');
-    const follow = usersService.follow(
+    const follow = followsService.follow(
       ids.kaido.toString(),
       ids.buggy.toString(),
     );
@@ -740,20 +746,20 @@ describe('un solo admin', () => {
 
   it('el admin no puede borrar su cuenta', async () => {
     await expect(
-      usersService.delete(ids.kaido.toString(), admin),
+      accountDeletionService.delete(ids.kaido.toString(), admin),
     ).rejects.toMatchObject({ code: 'FORBIDDEN' });
     expect(await userById(ids.kaido)).not.toBeNull();
   });
 
   it('el admin puede borrar la cuenta de otro', async () => {
-    await usersService.delete(ids.buggy.toString(), admin);
+    await accountDeletionService.delete(ids.buggy.toString(), admin);
 
     expect(await userById(ids.buggy)).toBeNull();
   });
 
   it('un usuario normal no puede borrar la cuenta de otro', async () => {
     await expect(
-      usersService.delete(ids.buggy.toString(), viewerOf(ids.luffy)),
+      accountDeletionService.delete(ids.buggy.toString(), viewerOf(ids.luffy)),
     ).rejects.toMatchObject({ code: 'FORBIDDEN' });
   });
 });
@@ -803,13 +809,13 @@ describe('lecturas de quien interactuó con la cuenta borrada', () => {
       await deleteBuggy();
 
       await expect(
-        usersService[tab](id.toString(), viewerOf(id), {}),
+        userPostsService[tab](id.toString(), viewerOf(id), {}),
       ).resolves.toBeDefined();
     },
   );
 });
 
-describe('UsersService.delete: avisos y novedades', () => {
+describe('AccountDeletionService.delete: avisos y novedades', () => {
   it('los de la cuenta desaparecen y los de otras siguen', async () => {
     const forUser = (userId: ObjectId) => ({
       userId,

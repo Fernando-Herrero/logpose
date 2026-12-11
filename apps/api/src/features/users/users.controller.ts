@@ -4,11 +4,19 @@ import { Implement, implement } from '@orpc/nest';
 import { contract } from '../../integrations/orpc/orpc.contract.js';
 import { requireViewer } from '../../integrations/orpc/orpc-context.js';
 import { Public } from '../auth/public.decorator.js';
+import { AccountDeletionService } from './account-deletion.service.js';
+import { FollowsService } from './follows.service.js';
+import { UserPostsService } from './user-posts.service.js';
 import { UsersService } from './users.service.js';
 
 @Controller()
 export class UsersController {
-  constructor(private readonly usersService: UsersService) {}
+  constructor(
+    private readonly usersService: UsersService,
+    private readonly userPostsService: UserPostsService,
+    private readonly followsService: FollowsService,
+    private readonly accountDeletionService: AccountDeletionService,
+  ) {}
 
   @Implement(contract.users.list)
   list() {
@@ -29,7 +37,7 @@ export class UsersController {
   @Implement(contract.users.getStats)
   getStats() {
     return implement(contract.users.getStats).handler(({ input, context }) =>
-      this.usersService.getStats(input.params.id, context.request.viewer),
+      this.userPostsService.getStats(input.params.id, context.request.viewer),
     );
   }
 
@@ -37,7 +45,7 @@ export class UsersController {
   @Implement(contract.users.getFollowers)
   getFollowers() {
     return implement(contract.users.getFollowers).handler(({ input }) =>
-      this.usersService.getFollowers(input.params.id),
+      this.followsService.getFollowers(input.params.id),
     );
   }
 
@@ -45,7 +53,7 @@ export class UsersController {
   @Implement(contract.users.getFollowing)
   getFollowing() {
     return implement(contract.users.getFollowing).handler(({ input }) =>
-      this.usersService.getFollowing(input.params.id),
+      this.followsService.getFollowing(input.params.id),
     );
   }
 
@@ -53,7 +61,7 @@ export class UsersController {
   @Implement(contract.users.getPosts)
   getPosts() {
     return implement(contract.users.getPosts).handler(({ input, context }) =>
-      this.usersService.getPosts(
+      this.userPostsService.getPosts(
         input.params.id,
         context.request.viewer,
         input.query,
@@ -66,7 +74,7 @@ export class UsersController {
   getLikedPosts() {
     return implement(contract.users.getLikedPosts).handler(
       ({ input, context }) =>
-        this.usersService.getLikedPosts(
+        this.userPostsService.getLikedPosts(
           input.params.id,
           context.request.viewer,
           input.query,
@@ -79,7 +87,7 @@ export class UsersController {
   getBookmarkedPosts() {
     return implement(contract.users.getBookmarkedPosts).handler(
       ({ input, context }) =>
-        this.usersService.getBookmarkedPosts(
+        this.userPostsService.getBookmarkedPosts(
           input.params.id,
           context.request.viewer,
           input.query,
@@ -92,7 +100,7 @@ export class UsersController {
   getCommentedPosts() {
     return implement(contract.users.getCommentedPosts).handler(
       ({ input, context }) =>
-        this.usersService.getCommentedPosts(
+        this.userPostsService.getCommentedPosts(
           input.params.id,
           context.request.viewer,
           input.query,
@@ -111,7 +119,7 @@ export class UsersController {
   @Implement(contract.users.follow)
   follow() {
     return implement(contract.users.follow).handler(({ input, context }) =>
-      this.usersService.follow(
+      this.followsService.follow(
         requireViewer(context.request).id,
         input.params.id,
       ),
@@ -121,7 +129,7 @@ export class UsersController {
   @Implement(contract.users.unfollow)
   unfollow() {
     return implement(contract.users.unfollow).handler(({ input, context }) =>
-      this.usersService.unfollow(
+      this.followsService.unfollow(
         requireViewer(context.request).id,
         input.params.id,
       ),
@@ -142,7 +150,10 @@ export class UsersController {
   @Implement(contract.users.delete)
   deleteUser() {
     return implement(contract.users.delete).handler(({ input, context }) =>
-      this.usersService.delete(input.params.id, requireViewer(context.request)),
+      this.accountDeletionService.delete(
+        input.params.id,
+        requireViewer(context.request),
+      ),
     );
   }
 

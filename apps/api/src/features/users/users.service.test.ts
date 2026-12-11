@@ -8,13 +8,10 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 
 import { mongoClientOptions } from '../../integrations/mongodb/mongodb.config.js';
 import type { UserViewer, Viewer } from '../auth/access.js';
-import { SessionsPersistence } from '../auth/sessions.persistence.js';
 import {
   type CommentDocument,
   CommentsPersistence,
 } from '../comments/comments.persistence.js';
-import { ContactMessagesPersistence } from '../contact/contact-messages.persistence.js';
-import { AccountNoticesPersistence } from '../moderation/account-notices.persistence.js';
 import { WarningsPersistence } from '../moderation/warnings.persistence.js';
 import { NotificationEventsPersistence } from '../notifications/notification-events.persistence.js';
 import { NotificationsPersistence } from '../notifications/notifications.persistence.js';
@@ -22,7 +19,9 @@ import { NotificationsService } from '../notifications/notifications.service.js'
 import { NotificationsWorker } from '../notifications/notifications.worker.js';
 import type { PostDocument } from '../posts/posts.mappers.js';
 import { PostsPersistence } from '../posts/posts.persistence.js';
+import { FollowsService } from './follows.service.js';
 import type { UserDocument } from './user.mappers.js';
+import { UserPostsService } from './user-posts.service.js';
 import { UsersPersistence } from './users.persistence.js';
 import { UsersService } from './users.service.js';
 
@@ -64,6 +63,8 @@ let db: Db;
 let session: ClientSession;
 let usersPersistence: UsersPersistence;
 let service: UsersService;
+let userPosts: UserPostsService;
+let follows: FollowsService;
 let worker: NotificationsWorker;
 
 beforeAll(async () => {
@@ -92,16 +93,24 @@ beforeAll(async () => {
     notificationEventsPersistence,
     notificationsService,
   );
+  const postsPersistence = new PostsPersistence(db.collection('posts'));
+  const commentsPersistence = new CommentsPersistence(
+    db.collection('comments'),
+  );
+  const transactions = new MongoTransactionService(client);
+  userPosts = new UserPostsService(
+    usersPersistence,
+    postsPersistence,
+    commentsPersistence,
+  );
+  follows = new FollowsService(
+    usersPersistence,
+    notificationsService,
+    transactions,
+  );
   service = new UsersService(
     usersPersistence,
-    new PostsPersistence(db.collection('posts')),
-    new CommentsPersistence(db.collection('comments')),
-    notificationsService,
-    new SessionsPersistence(db.collection('sessions')),
-    new ContactMessagesPersistence(db.collection('contact_messages')),
     new WarningsPersistence(db.collection('warnings')),
-    new AccountNoticesPersistence(db.collection('account_notices')),
-    new MongoTransactionService(client),
   );
 }, 120_000);
 
@@ -213,7 +222,7 @@ describe('UsersService.updatePreferences', () => {
   });
 });
 
-describe('UsersService, pestaña privada del perfil', () => {
+describe('UserPostsService, pestaña privada del perfil', () => {
   let robinId: string;
 
   beforeAll(async () => {
@@ -231,13 +240,13 @@ describe('UsersService, pestaña privada del perfil', () => {
 
   it('un anónimo recibe PRIVACY_DENIED', async () => {
     await expect(
-      service.getLikedPosts(robinId, { kind: 'anonymous' }, {}),
+      userPosts.getLikedPosts(robinId, { kind: 'anonymous' }, {}),
     ).rejects.toMatchObject({ code: 'PRIVACY_DENIED' });
   });
 
   it('el dueño ve la lista, vacía sin posts', async () => {
     await expect(
-      service.getLikedPosts(
+      userPosts.getLikedPosts(
         robinId,
         {
           kind: 'user',
@@ -257,7 +266,7 @@ describe('UsersService, pestaña privada del perfil', () => {
       role: 'admin',
     };
 
-    await expect(service.getLikedPosts(robinId, admin, {})).resolves.toEqual({
+    await expect(userPosts.getLikedPosts(robinId, admin, {})).resolves.toEqual({
       posts: [],
       nextCursor: null,
     });
@@ -424,7 +433,7 @@ describe('UsersService.getById', () => {
   });
 });
 
-describe('UsersService.getPosts', () => {
+describe('UserPostsService.getPosts', () => {
   let frankyId: string;
   let publicId: string;
   let privateId: string;
@@ -454,7 +463,9 @@ describe('UsersService.getPosts', () => {
   });
 
   const tabIds = async (viewer: Viewer) =>
-    (await service.getPosts(frankyId, viewer, {})).posts.map(post => post._id);
+    (await userPosts.getPosts(frankyId, viewer, {})).posts.map(
+      post => post._id,
+    );
 
   it('un anónimo ve los públicos pero no los privados', async () => {
     const ids = await tabIds({ kind: 'anonymous' });
@@ -482,7 +493,7 @@ describe('UsersService.getPosts', () => {
   });
 
   it('ningún post de la pestaña lleva likes ni bookmarks', async () => {
-    const { posts } = await service.getPosts(
+    const { posts } = await userPosts.getPosts(
       frankyId,
       { kind: 'anonymous' },
       {},
@@ -496,7 +507,7 @@ describe('UsersService.getPosts', () => {
   });
 });
 
-describe('UsersService.getStats', () => {
+describe('UserPostsService.getStats', () => {
   let brookId: string;
 
   beforeAll(async () => {
@@ -535,20 +546,20 @@ describe('UsersService.getStats', () => {
   });
 
   it('con showLikes en false, un anónimo no recibe la clave likedPosts', async () => {
-    const stats = await service.getStats(brookId, { kind: 'anonymous' });
+    const stats = await userPosts.getStats(brookId, { kind: 'anonymous' });
 
     expect(stats).not.toHaveProperty('likedPosts');
   });
 
   it('con showLikes en false, el dueño recibe likedPosts', async () => {
-    await expect(service.getStats(brookId, owner())).resolves.toHaveProperty(
+    await expect(userPosts.getStats(brookId, owner())).resolves.toHaveProperty(
       'likedPosts',
       0,
     );
   });
 
   it('con showLikes en false, un admin recibe likedPosts', async () => {
-    await expect(service.getStats(brookId, admin())).resolves.toHaveProperty(
+    await expect(userPosts.getStats(brookId, admin())).resolves.toHaveProperty(
       'likedPosts',
       0,
     );
@@ -556,12 +567,12 @@ describe('UsersService.getStats', () => {
 
   it('un anónimo cuenta en myPosts solo el post público', async () => {
     await expect(
-      service.getStats(brookId, { kind: 'anonymous' }),
+      userPosts.getStats(brookId, { kind: 'anonymous' }),
     ).resolves.toMatchObject({ myPosts: 1 });
   });
 
   it('el dueño cuenta en myPosts también su post privado', async () => {
-    await expect(service.getStats(brookId, owner())).resolves.toMatchObject({
+    await expect(userPosts.getStats(brookId, owner())).resolves.toMatchObject({
       myPosts: 2,
     });
   });
@@ -654,7 +665,7 @@ const adminViewer = (): Viewer => ({
   role: 'admin',
 });
 
-describe('UsersService, pestañas con posts ajenos privados y para seguidores', () => {
+describe('UserPostsService, pestañas con posts ajenos privados y para seguidores', () => {
   let seed: Awaited<ReturnType<typeof seedProfileActivity>>;
 
   beforeAll(async () => {
@@ -674,7 +685,7 @@ describe('UsersService, pestañas con posts ajenos privados y para seguidores', 
 
   describe.each(tabs)('pestaña de %s', (_name, method) => {
     const ids = async (viewer: Viewer) =>
-      (await service[method](seed.profileId, viewer, {})).posts.map(
+      (await userPosts[method](seed.profileId, viewer, {})).posts.map(
         post => post._id,
       );
 
@@ -710,7 +721,7 @@ describe('UsersService, pestañas con posts ajenos privados y para seguidores', 
   });
 });
 
-describe('UsersService.getStats con showComments en false', () => {
+describe('UserPostsService.getStats con showComments en false', () => {
   let seed: Awaited<ReturnType<typeof seedProfileActivity>>;
 
   beforeAll(async () => {
@@ -724,7 +735,9 @@ describe('UsersService.getStats con showComments en false', () => {
   });
 
   it('un anónimo no recibe commentedPosts ni totalComments', async () => {
-    const stats = await service.getStats(seed.profileId, { kind: 'anonymous' });
+    const stats = await userPosts.getStats(seed.profileId, {
+      kind: 'anonymous',
+    });
 
     expect(stats).not.toHaveProperty('commentedPosts');
     expect(stats).not.toHaveProperty('totalComments');
@@ -732,12 +745,12 @@ describe('UsersService.getStats con showComments en false', () => {
 
   it('el dueño del perfil sí los recibe', async () => {
     await expect(
-      service.getStats(seed.profileId, userViewer(seed.profileId)),
+      userPosts.getStats(seed.profileId, userViewer(seed.profileId)),
     ).resolves.toMatchObject({ commentedPosts: 1, totalComments: 1 });
   });
 });
 
-describe('UsersService.getStats, totalComments y lo que no ves', () => {
+describe('UserPostsService.getStats, totalComments y lo que no ves', () => {
   let seed: Awaited<ReturnType<typeof seedProfileActivity>>;
 
   beforeAll(async () => {
@@ -749,18 +762,18 @@ describe('UsersService.getStats, totalComments y lo que no ves', () => {
 
   it('un anónimo recibe totalComments 1 y commentedPosts 1', async () => {
     await expect(
-      service.getStats(seed.profileId, { kind: 'anonymous' }),
+      userPosts.getStats(seed.profileId, { kind: 'anonymous' }),
     ).resolves.toMatchObject({ totalComments: 1, commentedPosts: 1 });
   });
 
   it('un admin recibe totalComments 3 y commentedPosts 2', async () => {
     await expect(
-      service.getStats(seed.profileId, adminViewer()),
+      userPosts.getStats(seed.profileId, adminViewer()),
     ).resolves.toMatchObject({ totalComments: 3, commentedPosts: 2 });
   });
 });
 
-describe('UsersService.getPosts, retweets', () => {
+describe('UserPostsService.getPosts, retweets', () => {
   let authorId: string;
   let retweeterId: string;
   let originalId: string;
@@ -796,7 +809,7 @@ describe('UsersService.getPosts, retweets', () => {
   });
 
   it('el envoltorio sale con el autor original y los contadores del original', async () => {
-    const { posts } = await service.getPosts(
+    const { posts } = await userPosts.getPosts(
       retweeterId,
       userViewer(retweeterId),
       {},
@@ -812,7 +825,7 @@ describe('UsersService.getPosts, retweets', () => {
   });
 
   it('para otro viewer, userRetweeted es false', async () => {
-    const { posts } = await service.getPosts(
+    const { posts } = await userPosts.getPosts(
       retweeterId,
       userViewer(authorId),
       {},
@@ -824,7 +837,7 @@ describe('UsersService.getPosts, retweets', () => {
   });
 });
 
-describe('UsersService.follow y unfollow', () => {
+describe('FollowsService.follow y unfollow', () => {
   const create = async (username: string) =>
     (await usersPersistence.insert(newUser(username)))._id;
   const notificationsOf = async (to: ObjectId, from: ObjectId) => {
@@ -839,7 +852,7 @@ describe('UsersService.follow y unfollow', () => {
     const a = await create('fol_a1');
     const b = await create('fol_b1');
 
-    await expect(service.follow(a.toString(), b.toString())).resolves.toEqual({
+    await expect(follows.follow(a.toString(), b.toString())).resolves.toEqual({
       following: true,
       followersCount: 1,
       followingCount: 1,
@@ -850,7 +863,7 @@ describe('UsersService.follow y unfollow', () => {
     const a = await create('fol_a2');
     const b = await create('fol_b2');
 
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
     const storedA = await usersPersistence.findById(a.toString());
     const storedB = await usersPersistence.findById(b.toString());
@@ -862,7 +875,7 @@ describe('UsersService.follow y unfollow', () => {
     const a = await create('fol_a3');
     const b = await create('fol_b3');
 
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
     await expect(notificationsOf(b, a)).resolves.toHaveLength(1);
   });
@@ -871,9 +884,9 @@ describe('UsersService.follow y unfollow', () => {
     const a = await create('fol_dedupe_a1');
     const b = await create('fol_dedupe_b1');
 
-    await service.follow(a.toString(), b.toString());
-    await service.unfollow(a.toString(), b.toString());
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
+    await follows.unfollow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
     await expect(notificationsOf(b, a)).resolves.toHaveLength(1);
   });
@@ -881,15 +894,15 @@ describe('UsersService.follow y unfollow', () => {
   it('repetir el follow no cambia la notificación leída: mismo _id, createdAt y read', async () => {
     const a = await create('fol_dedupe_a2');
     const b = await create('fol_dedupe_b2');
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
     await worker.processPending();
     await db
       .collection('notifications')
       .updateMany({ type: 'follow', to: b, from: a }, { $set: { read: true } });
     const [before] = await notificationsOf(b, a);
 
-    await service.unfollow(a.toString(), b.toString());
-    await service.follow(a.toString(), b.toString());
+    await follows.unfollow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
     const after = await notificationsOf(b, a);
     expect(after).toHaveLength(1);
@@ -908,7 +921,7 @@ describe('UsersService.follow y unfollow', () => {
         { $set: { 'preferences.notifications.follows': false } },
       );
 
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
     await expect(notificationsOf(b, a)).resolves.toHaveLength(0);
     const storedB = await usersPersistence.findById(b.toString());
@@ -922,7 +935,7 @@ describe('UsersService.follow y unfollow', () => {
       .collection('users')
       .updateOne({ _id: b }, { $unset: { preferences: '' } });
 
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
     await expect(notificationsOf(b, a)).resolves.toHaveLength(1);
   });
@@ -937,7 +950,7 @@ describe('UsersService.follow y unfollow', () => {
         { $set: { 'preferences.notifications.likes': false } },
       );
 
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
     await expect(notificationsOf(b, a)).resolves.toHaveLength(1);
   });
@@ -953,7 +966,7 @@ describe('UsersService.follow y unfollow', () => {
 
     try {
       await expect(
-        service.follow(a.toString(), b.toString()),
+        follows.follow(a.toString(), b.toString()),
       ).rejects.toThrow();
     } finally {
       await db.command({ collMod: 'notification_events', validator: {} });
@@ -968,19 +981,19 @@ describe('UsersService.follow y unfollow', () => {
   it('follow: seguir a quien ya sigues lanza ALREADY_FOLLOWING', async () => {
     const a = await create('fol_a4');
     const b = await create('fol_b4');
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
     await expect(
-      service.follow(a.toString(), b.toString()),
+      follows.follow(a.toString(), b.toString()),
     ).rejects.toMatchObject({ code: 'ALREADY_FOLLOWING' });
   });
 
   it('unfollow: A deja de seguir a B y devuelve contadores a 0', async () => {
     const a = await create('fol_a5');
     const b = await create('fol_b5');
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
-    await expect(service.unfollow(a.toString(), b.toString())).resolves.toEqual(
+    await expect(follows.unfollow(a.toString(), b.toString())).resolves.toEqual(
       {
         following: false,
         followersCount: 0,
@@ -996,9 +1009,9 @@ describe('UsersService.follow y unfollow', () => {
   it('unfollow: no crea una notificación nueva', async () => {
     const a = await create('fol_a6');
     const b = await create('fol_b6');
-    await service.follow(a.toString(), b.toString());
+    await follows.follow(a.toString(), b.toString());
 
-    await service.unfollow(a.toString(), b.toString());
+    await follows.unfollow(a.toString(), b.toString());
 
     await expect(notificationsOf(b, a)).resolves.toHaveLength(1);
   });
@@ -1008,7 +1021,7 @@ describe('UsersService.follow y unfollow', () => {
     const b = await create('fol_b7');
 
     await expect(
-      service.unfollow(a.toString(), b.toString()),
+      follows.unfollow(a.toString(), b.toString()),
     ).rejects.toMatchObject({ code: 'NOT_FOLLOWING' });
   });
 
@@ -1017,7 +1030,7 @@ describe('UsersService.follow y unfollow', () => {
     async method => {
       const a = (await create(`fol_self_${method}`)).toString();
 
-      await expect(service[method](a, a)).rejects.toMatchObject({
+      await expect(follows[method](a, a)).rejects.toMatchObject({
         code: 'CANNOT_FOLLOW_SELF',
       });
     },
@@ -1029,13 +1042,13 @@ describe('UsersService.follow y unfollow', () => {
       const a = (await create(`fol_ghost_${method}`)).toString();
 
       await expect(
-        service[method](a, new ObjectId().toString()),
+        follows[method](a, new ObjectId().toString()),
       ).rejects.toMatchObject({ code: 'USER_NOT_FOUND' });
     },
   );
 });
 
-describe('UsersService, paginación por cursor de las pestañas del perfil', () => {
+describe('UserPostsService, paginación por cursor de las pestañas del perfil', () => {
   const tabs = [
     ['posts', 'getPosts'],
     ['likes', 'getLikedPosts'],
@@ -1116,7 +1129,7 @@ describe('UsersService, paginación por cursor de las pestañas del perfil', () 
 
   describe.each(tabs)('pestaña de %s', (_name, method) => {
     it('la primera página trae los 2 más nuevos y un nextCursor', async () => {
-      const page = await service[method](profileId, userViewer(viewerId), {
+      const page = await userPosts[method](profileId, userViewer(viewerId), {
         limit: 2,
       });
 
@@ -1128,10 +1141,10 @@ describe('UsersService, paginación por cursor de las pestañas del perfil', () 
     });
 
     it('con el cursor llega el que falta, sin repetidos y sin nextCursor', async () => {
-      const first = await service[method](profileId, userViewer(viewerId), {
+      const first = await userPosts[method](profileId, userViewer(viewerId), {
         limit: 2,
       });
-      const second = await service[method](profileId, userViewer(viewerId), {
+      const second = await userPosts[method](profileId, userViewer(viewerId), {
         limit: 2,
         cursor: first.nextCursor ?? undefined,
       });
@@ -1141,7 +1154,7 @@ describe('UsersService, paginación por cursor de las pestañas del perfil', () 
     });
 
     it('sin límite que parta la lista, devuelve los visibles sin el privado y nextCursor null', async () => {
-      const page = await service[method](profileId, userViewer(viewerId), {
+      const page = await userPosts[method](profileId, userViewer(viewerId), {
         limit: 10,
       });
 

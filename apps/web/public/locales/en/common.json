@@ -78,7 +78,15 @@
       "empty": "No warnings.",
       "count_one": "{{count}} warning",
       "count_other": "{{count}} warnings",
-      "retired": "Retired on {{date}}: {{reason}}"
+      "retired": "Retired on {{date}}: {{reason}}",
+      "warn": "Warn",
+      "warn_title": "Warn @{{username}}",
+      "warn_description": "They will see the reason when they sign in. With three active warnings, their account is suspended.",
+      "reason_label": "Reason",
+      "warn_success": "Warning sent",
+      "warn_suspended": "Warning sent: the account is now suspended",
+      "already_suspended": "The account is already suspended",
+      "warn_error": "Could not send the warning"
     }
   },
   "auth": {

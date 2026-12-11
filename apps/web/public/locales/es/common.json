@@ -78,7 +78,15 @@
       "empty": "Sin avisos.",
       "count_one": "{{count}} aviso",
       "count_other": "{{count}} avisos",
-      "retired": "Retirado el {{date}}: {{reason}}"
+      "retired": "Retirado el {{date}}: {{reason}}",
+      "warn": "Avisar",
+      "warn_title": "Avisar a @{{username}}",
+      "warn_description": "Verá el motivo al entrar. Con tres avisos sin retirar, su cuenta queda suspendida.",
+      "reason_label": "Motivo",
+      "warn_success": "Aviso enviado",
+      "warn_suspended": "Aviso enviado: la cuenta queda suspendida",
+      "already_suspended": "La cuenta ya está suspendida",
+      "warn_error": "No se pudo enviar el aviso"
     }
   },
   "auth": {

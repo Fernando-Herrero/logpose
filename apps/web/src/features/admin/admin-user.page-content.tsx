@@ -142,7 +142,9 @@ function AdminUserDetail({ userId, onDeleted }: AdminUserDetailProps) {
       </AdminUserSection>
 
       {/* Al admin no se le avisa. */}
-      {user.role === 'admin' ? null : <AdminUserWarnings userId={userId} />}
+      {user.role === 'admin' ? null : (
+        <AdminUserWarnings userId={userId} username={user.username} />
+      )}
 
       {user.role === 'admin' ? null : (
         <DangerZone description={t('admin.users.delete_description')}>

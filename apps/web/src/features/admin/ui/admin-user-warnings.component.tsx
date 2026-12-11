@@ -1,12 +1,19 @@
 import { Card, Flex, Heading, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import { useId } from 'react';
+import { useId, useRef } from 'react';
 
 import { useAdminModeration } from '@/features/admin/api/use-admin-moderation';
+import { AdminWarnUser } from '@/features/admin/ui/admin-warn-user.component';
 
-export function AdminUserWarnings({ userId }: { userId: string }) {
+type AdminUserWarningsProps = { userId: string; username: string };
+
+export function AdminUserWarnings({
+  userId,
+  username,
+}: AdminUserWarningsProps) {
   const { t, i18n } = useTranslation();
   const titleId = useId();
+  const titleRef = useRef<HTMLHeadingElement>(null);
   const { data } = useAdminModeration(userId);
   const formatDate = (iso: string) =>
     new Date(iso).toLocaleDateString(i18n.language);
@@ -14,15 +21,25 @@ export function AdminUserWarnings({ userId }: { userId: string }) {
   return (
     <Card asChild className="card p-4">
       <section aria-labelledby={titleId}>
-        <Heading
-          as="h2"
-          id={titleId}
-          size="3"
-          mb="3"
-          className="text-highlight"
-        >
-          {t('admin.warnings.title')}
-        </Heading>
+        <Flex align="center" justify="between" gap="3" mb="3">
+          <Heading
+            ref={titleRef}
+            as="h2"
+            tabIndex={-1}
+            id={titleId}
+            size="3"
+            className="text-highlight"
+          >
+            {t('admin.warnings.title')}
+          </Heading>
+          {/* A una cuenta suspendida no se le avisa. */}
+          <AdminWarnUser
+            userId={userId}
+            username={username}
+            isActive={data.isActive}
+            focusTitle={() => titleRef.current?.focus({ preventScroll: true })}
+          />
+        </Flex>
         {data.warnings.length === 0 ? (
           <Text as="p" size="2" color="gray">
             {t('admin.warnings.empty')}

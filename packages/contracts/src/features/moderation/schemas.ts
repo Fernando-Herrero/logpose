@@ -5,7 +5,8 @@ import { mongoIdParamsSchema, mongoIdSchema } from '../../common/id.schemas.js';
 /** Con tres avisos sin retirar, la cuenta queda suspendida. */
 export const WARNINGS_TO_SUSPEND = 3;
 
-const reasonSchema = z.string().trim().min(1).max(500);
+/** Motivo de un aviso o de su retirada: el usuario lo lee tal cual. */
+export const warningReasonSchema = z.string().trim().min(1).max(500);
 
 export const warningSchema = z.object({
   _id: z.string(),
@@ -26,18 +27,18 @@ export const userModerationParamsSchema = mongoIdParamsSchema();
 
 /** Se avisa a una cuenta o por un post (en un retweet, al autor del original). */
 export const warnInputSchema = z.union([
-  z.object({ userId: mongoIdSchema, reason: reasonSchema }).strict(),
+  z.object({ userId: mongoIdSchema, reason: warningReasonSchema }).strict(),
   z
     .object({
       postId: mongoIdSchema,
-      reason: reasonSchema,
+      reason: warningReasonSchema,
       deletePost: z.boolean(),
     })
     .strict(),
 ]);
 
 export const retireWarningInputSchema = mongoIdParamsSchema().extend({
-  body: z.object({ reason: reasonSchema }).strict(),
+  body: z.object({ reason: warningReasonSchema }).strict(),
 });
 
 const noticeFields = { _id: z.string(), createdAt: z.string() };

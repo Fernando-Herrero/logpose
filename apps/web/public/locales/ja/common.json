@@ -75,7 +75,15 @@
       "title": "警告",
       "empty": "警告はありません。",
       "count_other": "警告{{count}}件",
-      "retired": "{{date}}に取り消し：{{reason}}"
+      "retired": "{{date}}に取り消し：{{reason}}",
+      "warn": "警告する",
+      "warn_title": "@{{username}} に警告",
+      "warn_description": "ログイン時に理由が表示されます。有効な警告が3件になるとアカウントは停止されます。",
+      "reason_label": "理由",
+      "warn_success": "警告を送信しました",
+      "warn_suspended": "警告を送信しました：アカウントは停止されました",
+      "already_suspended": "このアカウントはすでに停止されています",
+      "warn_error": "警告を送信できませんでした"
     }
   },
   "auth": {

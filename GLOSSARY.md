@@ -93,6 +93,15 @@ Login abierto en un navegador: un token aleatorio en la cookie y su hash en Mong
 **Rol** (`role`):
 `user` o `admin`, leído de la base de datos. El admin ve todo de todos, y solo hay uno ([ADR 0024](docs/adr/0024-un-solo-admin.md)).
 
+**Aviso** (`warnings`):
+Lo que el admin pone a una cuenta, con motivo y, si vino de un post, copia de su texto. No caduca; se puede retirar con motivo y entonces deja de contar ([ADR 0025](docs/adr/0025-avisos-y-suspension.md)).
+
+**Suspensión** (`isActive: false`):
+Estado de una cuenta con tres avisos sin retirar: no puede entrar y, al intentarlo, ve el motivo del último. Se levanta al retirar avisos o al reactivarla el admin, que conserva los avisos.
+
+**Novedad de cuenta** (`account_notices`):
+Lo que el afectado ve al entrar tras un aviso, una retirada o una reactivación, hasta que pulsa «Entendido», que la marca como vista sin borrarla.
+
 **Mensaje de contacto** (`contact_messages`):
 Lo que alguien escribe desde Ayuda, con cuenta o sin ella. El admin lo marca como resuelto o lo borra; si se escribió con sesión, se borra con la cuenta.
 

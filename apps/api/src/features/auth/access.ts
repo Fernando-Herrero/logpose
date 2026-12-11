@@ -42,23 +42,30 @@ export function canSeeTab(
 /**
  * Posts que ve el viewer, como filtro de Mongo para que el feed pagine sobre
  * lo visible: público para todos; `followers` para quien sigue al dueño;
- * todo lo suyo para el dueño, y todo para el admin.
+ * todo lo suyo para el dueño, y todo para el admin. Lo de las cuentas
+ * suspendidas solo lo ve el admin.
  */
 export async function visiblePostsFilter(
   viewer: Viewer,
   usersPersistence: UsersPersistence,
 ): Promise<Filter<PostDocument>> {
-  if (viewer.kind === 'anonymous') {
-    return { visibility: 'public' };
+  if (viewer.kind === 'user' && viewer.role === 'admin') {
+    return {};
   }
 
-  if (viewer.role === 'admin') {
-    return {};
+  // simplificación: `$nin` con todas las suspendidas, vale mientras sean cientos.
+  const notSuspended = {
+    userId: { $nin: await usersPersistence.findSuspendedIds() },
+  };
+
+  if (viewer.kind === 'anonymous') {
+    return { visibility: 'public', ...notSuspended };
   }
 
   const following = await usersPersistence.findFollowingIds(viewer.id);
 
   return {
+    ...notSuspended,
     $or: [
       { visibility: 'public' },
       { userId: new ObjectId(viewer.id) },

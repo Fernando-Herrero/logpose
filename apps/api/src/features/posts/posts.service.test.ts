@@ -271,6 +271,60 @@ describe('PostsService.list', () => {
   });
 });
 
+describe('PostsService, cuentas suspendidas', () => {
+  // Una suspendida publica; un activo lo retuitea y el lector sigue al activo.
+  let postId: string;
+  let wrapperId: string;
+  let readerId: string;
+
+  beforeAll(async () => {
+    const suspended = await usersPersistence.insert(newUser('susp_author'));
+    const retweeter = await usersPersistence.insert(newUser('susp_rt'));
+    readerId = (
+      await usersPersistence.insert(newUser('susp_reader'))
+    )._id.toString();
+    await usersPersistence.addFollow(
+      readerId,
+      retweeter._id.toString(),
+      session,
+    );
+    const post = await postsPersistence.insert({
+      text: 'susp public',
+      userId: suspended._id,
+      visibility: 'public',
+      language: 'es',
+    });
+    const wrapper = await postsPersistence.insert({
+      text: post.text,
+      userId: retweeter._id,
+      visibility: 'public',
+      language: 'es',
+      retweetOf: post._id,
+    });
+    postId = post._id.toString();
+    wrapperId = wrapper._id.toString();
+    await usersPersistence.setActive(suspended._id.toString(), false, session);
+  });
+
+  it('sus posts solo los ve el admin', async () => {
+    await expect(feedIds({ kind: 'anonymous' })).resolves.not.toContain(postId);
+    await expect(feedIds(userViewer(readerId))).resolves.not.toContain(postId);
+    await expect(feedIds(adminViewer())).resolves.toContain(postId);
+  });
+
+  it('el retweet que otro hizo de ellos no sale en «Siguiendo»', async () => {
+    await expect(
+      feedIds(userViewer(readerId), 'following'),
+    ).resolves.not.toContain(wrapperId);
+  });
+
+  it('like sobre uno de sus posts lanza POST_NOT_FOUND', async () => {
+    await expect(
+      service.toggleLike(postId, userViewer(readerId)),
+    ).rejects.toMatchObject({ code: 'POST_NOT_FOUND' });
+  });
+});
+
 describe('PostsService.list, «Todos» y «Siguiendo»', () => {
   // Yo sigo a Luffy y a Zoro, no al ajeno. Del más nuevo al más viejo:
   // retuiteo un post del ajeno, Zoro retuitea el de Luffy, publico el mío,

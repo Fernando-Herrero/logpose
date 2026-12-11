@@ -633,6 +633,7 @@ async function seedProfileActivity(
 
   return {
     profileId: profile._id.toString(),
+    ownerId: owner._id.toString(),
     followerId: follower._id.toString(),
     otherId: other._id.toString(),
     publicId: await post('public'),
@@ -718,6 +719,21 @@ describe('UserPostsService, pestañas con posts ajenos privados y para seguidore
       );
       await expect(ids(adminViewer())).resolves.toHaveLength(3);
     });
+  });
+});
+
+describe('UserPostsService, likes a una cuenta suspendida', () => {
+  it('la pestaña de likes solo enseña al admin el post de la suspendida', async () => {
+    const seed = await seedProfileActivity('suspliked');
+    await seed.like(seed.publicId);
+    await usersPersistence.setActive(seed.ownerId, false, session);
+    const ids = async (viewer: Viewer) =>
+      (await userPosts.getLikedPosts(seed.profileId, viewer, {})).posts.map(
+        post => post._id,
+      );
+
+    await expect(ids(userViewer(seed.otherId))).resolves.toEqual([]);
+    await expect(ids(adminViewer())).resolves.toEqual([seed.publicId]);
   });
 });
 

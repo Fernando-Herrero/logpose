@@ -28,6 +28,11 @@ export class UsersPersistence implements OnModuleInit {
       { role: 1 },
       { unique: true, partialFilterExpression: { role: 'admin' } },
     );
+    // Solo indexa las suspendidas: `findSuspendedIds` lo lee en cada feed.
+    await this.users.createIndex(
+      { isActive: 1 },
+      { partialFilterExpression: { isActive: false } },
+    );
   }
 
   async findById(id: string): Promise<WithId<UserDocument> | null> {
@@ -58,6 +63,14 @@ export class UsersPersistence implements OnModuleInit {
     );
 
     return doc?.following ?? [];
+  }
+
+  async findSuspendedIds(): Promise<ObjectId[]> {
+    const docs = await this.users
+      .find({ isActive: false }, { projection: { _id: 1 } })
+      .toArray();
+
+    return docs.map(doc => doc._id);
   }
 
   async findByIds(ids: ObjectId[]): Promise<WithId<UserDocument>[]> {

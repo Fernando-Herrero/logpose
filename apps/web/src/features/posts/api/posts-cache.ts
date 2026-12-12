@@ -158,6 +158,7 @@ export function createOptimisticPost(
       avatar: user.avatar,
       displayName: user.displayName,
       verified: user.verified,
+      isActive: user.isActive,
     },
     visibility: 'public',
     isDeleted: false,

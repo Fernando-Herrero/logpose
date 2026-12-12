@@ -2,6 +2,7 @@ import { Badge, Card, Flex, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import { useState } from 'react';
 
+import { SuspendedBadge } from '@/components/suspended-badge/suspended-badge.component';
 import { VerifiedBadge } from '@/components/verified-badge/verified-badge.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import { useSaveProfileField } from '@/features/profile/api/use-profile';
@@ -102,6 +103,7 @@ export function ProfileIdentityCard({
               @{user.username}
             </Text>
             <VerifiedBadge verified={user.verified} />
+            <SuspendedBadge isActive={user.isActive} />
           </Flex>
         </Flex>
 

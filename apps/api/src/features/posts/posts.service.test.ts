@@ -318,6 +318,22 @@ describe('PostsService, cuentas suspendidas', () => {
     ).resolves.not.toContain(wrapperId);
   });
 
+  it('el admin recibe a cada autor marcado como activo o suspendido', async () => {
+    const activeId = (
+      await postsPersistence.insert({
+        text: 'susp active',
+        userId: new ObjectId(readerId),
+        visibility: 'public',
+        language: 'es',
+      })
+    )._id.toString();
+    const authorOf = async (id: string) =>
+      (await feed(adminViewer())).posts.find(post => post._id === id)?.userId;
+
+    await expect(authorOf(postId)).resolves.toMatchObject({ isActive: false });
+    await expect(authorOf(activeId)).resolves.toMatchObject({ isActive: true });
+  });
+
   it('like sobre uno de sus posts lanza POST_NOT_FOUND', async () => {
     await expect(
       service.toggleLike(postId, userViewer(readerId)),

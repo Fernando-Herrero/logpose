@@ -1,7 +1,6 @@
 import type { userSummarySchema } from '@logpose/contracts/common/user.schemas';
 import {
   Avatar,
-  Badge,
   Box,
   Button,
   Card,
@@ -15,6 +14,7 @@ import { useTranslation } from 'next-i18next/pages';
 import { Suspense, useState } from 'react';
 import type * as z from 'zod/v4';
 
+import { SuspendedBadge } from '@/components/suspended-badge/suspended-badge.component';
 import { VerifiedBadge } from '@/components/verified-badge/verified-badge.component';
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import {
@@ -34,7 +34,6 @@ type ProfileFollowCountsCardProps = {
 type FollowListKind = 'followers' | 'following';
 
 function ProfileFollowUserRow({ user }: { user: UserSummary }) {
-  const { t } = useTranslation();
   const name = getUserDisplayName(user);
   const avatarSrc = resolveAvatarSrc(user.avatar);
 
@@ -67,12 +66,7 @@ function ProfileFollowUserRow({ user }: { user: UserSummary }) {
           @{user.username}
         </Text>
       </Flex>
-      {/* Las suspendidas solo le llegan al admin. */}
-      {user.isActive ? null : (
-        <Badge color="red" className="shrink-0">
-          {t('admin.users.suspended')}
-        </Badge>
-      )}
+      <SuspendedBadge isActive={user.isActive} />
     </Link>
   );
 }

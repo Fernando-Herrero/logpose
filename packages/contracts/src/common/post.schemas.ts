@@ -12,6 +12,8 @@ export const postAuthorSchema = z.object({
   avatar: z.string().optional(),
   displayName: z.string().optional(),
   verified: z.boolean(),
+  /** Solo puede llegar en `false` al admin: a los demás no les llegan sus posts. */
+  isActive: z.boolean(),
 });
 
 export const POST_TEXT_MAX_LENGTH = 280;

@@ -23,6 +23,7 @@ function makePost(id: string, overrides: Partial<PostPublic> = {}): PostPublic {
       firstName: 'Monkey',
       lastName: 'D. Luffy',
       verified: false,
+      isActive: true,
     },
     visibility: 'public',
     isDeleted: false,

@@ -165,5 +165,6 @@ export function serializeAuthorEmbed(author: WithId<UserDocument>) {
     avatar: author.avatar,
     displayName: author.displayName,
     verified: author.verified,
+    isActive: author.isActive,
   };
 }

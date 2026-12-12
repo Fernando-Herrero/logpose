@@ -493,8 +493,6 @@
     "verified": "認証済み",
     "not_verified": "未認証",
     "experience": "{{value}} XP",
-    "status_online": "アクティブ",
-    "status_offline": "非アクティブ",
     "role": {
       "user": "ユーザー",
       "admin": "管理者"

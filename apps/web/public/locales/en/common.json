@@ -497,8 +497,6 @@
     "verified": "Verified",
     "not_verified": "Not verified",
     "experience": "{{value}} XP",
-    "status_online": "Active",
-    "status_offline": "Inactive",
     "role": {
       "user": "User",
       "admin": "Admin"

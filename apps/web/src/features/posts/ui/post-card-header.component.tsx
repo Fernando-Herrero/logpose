@@ -2,6 +2,7 @@ import { Flex, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 
+import { SuspendedBadge } from '@/components/suspended-badge/suspended-badge.component';
 import { VerifiedBadge } from '@/components/verified-badge/verified-badge.component';
 import type { PostPublic } from '@/features/posts/posts.types';
 import { PostCardMenu } from '@/features/posts/ui/post-card-menu.component';
@@ -57,6 +58,7 @@ export function PostCardHeader({
         <Text as="span" size="1" color="gray" className="truncate">
           @{author.username}
         </Text>
+        <SuspendedBadge isActive={author.isActive} />
         {relativeTimeLabel ? (
           <>
             <Text as="span" size="1" color="gray">

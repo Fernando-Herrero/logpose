@@ -62,7 +62,7 @@ export function AdminWarningItem({
             warning.retired ? null : (
               <Button
                 size="1"
-                variant="soft"
+                variant="outline"
                 color="gray"
                 className="w-fit"
                 aria-label={t('admin.warnings.retire_label', {

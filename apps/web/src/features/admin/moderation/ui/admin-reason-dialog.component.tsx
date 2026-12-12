@@ -15,6 +15,7 @@ type AdminReasonDialogProps = {
   title: string;
   description: string;
   submitLabel: string;
+  submitColor?: 'red';
   isPending: boolean;
   onSubmit: (reason: string, close: () => void) => void;
   /** Adónde va el foco al cerrar cuando no hay botón al que volver. */
@@ -59,11 +60,12 @@ export function AdminReasonDialog({
 
 type ReasonFormProps = Pick<
   AdminReasonDialogProps,
-  'submitLabel' | 'isPending' | 'onSubmit'
+  'submitLabel' | 'submitColor' | 'isPending' | 'onSubmit'
 > & { close: () => void };
 
 function ReasonForm({
   submitLabel,
+  submitColor,
   isPending,
   onSubmit,
   close,
@@ -113,7 +115,7 @@ function ReasonForm({
             {t('admin.cancel')}
           </Button>
         </Dialog.Close>
-        <Button type="submit" disabled={isPending}>
+        <Button type="submit" color={submitColor} disabled={isPending}>
           {submitLabel}
         </Button>
       </Flex>

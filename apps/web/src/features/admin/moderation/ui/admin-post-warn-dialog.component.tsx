@@ -43,6 +43,7 @@ export function AdminPostWarnDialog({
       submitLabel={t(
         deletePost ? 'admin.warnings.post_delete_warn' : 'admin.warnings.warn',
       )}
+      submitColor={deletePost ? 'red' : undefined}
       isPending={warn.isPending}
       onSubmit={(reason, close) =>
         warn.mutate(

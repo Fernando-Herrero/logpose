@@ -9,6 +9,7 @@ import { ContactMessagesPersistence } from '../contact/contact-messages.persiste
 import { AccountNoticesPersistence } from '../moderation/account-notices.persistence.js';
 import { WarningsPersistence } from '../moderation/warnings.persistence.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
+import { PostInteractionsPersistence } from '../posts/post-interactions.persistence.js';
 import { PostsPersistence } from '../posts/posts.persistence.js';
 import { requireUser } from './require-user.js';
 import { serializeSessionUser } from './user.mappers.js';
@@ -20,6 +21,7 @@ export class AccountDeletionService {
   constructor(
     private readonly usersPersistence: UsersPersistence,
     private readonly postsPersistence: PostsPersistence,
+    private readonly interactionsPersistence: PostInteractionsPersistence,
     private readonly commentsPersistence: CommentsPersistence,
     private readonly notificationsService: NotificationsService,
     private readonly sessionsPersistence: SessionsPersistence,
@@ -54,7 +56,7 @@ export class AccountDeletionService {
       );
 
       if (locked?.isActive) {
-        await this.postsPersistence.shiftInteractionCounts(
+        await this.interactionsPersistence.shiftInteractionCounts(
           targetUserId,
           -1,
           session,

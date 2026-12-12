@@ -21,6 +21,7 @@ import {
 import { NotificationsService } from '../notifications/notifications.service.js';
 import { withPreferenceDefaults } from '../users/user.mappers.js';
 import { UsersPersistence } from '../users/users.persistence.js';
+import { PostInteractionsPersistence } from './post-interactions.persistence.js';
 import {
   type PostDocument,
   serializePost,
@@ -34,6 +35,7 @@ type CreatePostBody = z.infer<typeof createPostSchema>;
 export class PostsService {
   constructor(
     private readonly postsPersistence: PostsPersistence,
+    private readonly interactionsPersistence: PostInteractionsPersistence,
     private readonly usersPersistence: UsersPersistence,
     private readonly notificationsService: NotificationsService,
     private readonly transactions: MongoTransactionService,
@@ -54,6 +56,7 @@ export class PostsService {
       ...page,
       posts: await serializePostsForViewer(page.posts, viewer, visible, {
         posts: this.postsPersistence,
+        interactions: this.interactionsPersistence,
         users: this.usersPersistence,
       }),
     };
@@ -162,7 +165,7 @@ export class PostsService {
     // La acción y su evento de notificación se guardan juntos o no se guarda nada.
     return this.transactions.withTransaction(async session => {
       await this.lockViewer(viewer, session);
-      const result = await this.postsPersistence.toggleUserField(
+      const result = await this.interactionsPersistence.toggleUserField(
         targetId,
         viewer.id,
         field,
@@ -211,7 +214,7 @@ export class PostsService {
     const { original: updated, retweeted } =
       await this.transactions.withTransaction(async session => {
         await this.lockViewer(viewer, session);
-        const toggled = await this.postsPersistence.toggleRetweet(
+        const toggled = await this.interactionsPersistence.toggleRetweet(
           postId,
           viewer.id,
           session,
@@ -267,7 +270,11 @@ export class PostsService {
       [deleted],
       viewer,
       visible,
-      { posts: this.postsPersistence, users: this.usersPersistence },
+      {
+        posts: this.postsPersistence,
+        interactions: this.interactionsPersistence,
+        users: this.usersPersistence,
+      },
     );
 
     // Un retweet solo envuelve un original público y vivo (`toggleRetweet` y la

@@ -11,6 +11,7 @@ import {
   visiblePostsFilter,
 } from '../auth/access.js';
 import { CommentsPersistence } from '../comments/comments.persistence.js';
+import { PostInteractionsPersistence } from '../posts/post-interactions.persistence.js';
 import {
   type PostDocument,
   serializePostsForViewer,
@@ -32,6 +33,7 @@ export class UserPostsService {
   constructor(
     private readonly usersPersistence: UsersPersistence,
     private readonly postsPersistence: PostsPersistence,
+    private readonly interactionsPersistence: PostInteractionsPersistence,
     private readonly commentsPersistence: CommentsPersistence,
   ) {}
 
@@ -63,6 +65,7 @@ export class UserPostsService {
       ...page,
       posts: await serializePostsForViewer(page.posts, viewer, visible, {
         posts: this.postsPersistence,
+        interactions: this.interactionsPersistence,
         users: this.usersPersistence,
       }),
     };

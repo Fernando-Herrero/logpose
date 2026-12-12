@@ -12,6 +12,7 @@ import {
   type UserDocument,
 } from '../users/user.mappers.js';
 import type { UsersPersistence } from '../users/users.persistence.js';
+import type { PostInteractionsPersistence } from './post-interactions.persistence.js';
 import type { PostsPersistence } from './posts.persistence.js';
 
 /**
@@ -136,7 +137,11 @@ export async function serializePostsForViewer(
   posts: WithId<PostDocument>[],
   viewer: Viewer,
   visible: Filter<PostDocument>,
-  persistence: { posts: PostsPersistence; users: UsersPersistence },
+  persistence: {
+    posts: PostsPersistence;
+    interactions: PostInteractionsPersistence;
+    users: UsersPersistence;
+  },
 ) {
   const originals = await persistence.posts.findByIds(
     posts.map(originalIdOf).filter(id => id !== undefined),
@@ -144,7 +149,7 @@ export async function serializePostsForViewer(
   );
   const retweetedOriginalIds =
     viewer.kind === 'user'
-      ? await persistence.posts.findRetweetedOriginalIds(
+      ? await persistence.interactions.findRetweetedOriginalIds(
           viewer.id,
           posts.map(post => (originalIdOf(post) ?? post._id).toString()),
         )

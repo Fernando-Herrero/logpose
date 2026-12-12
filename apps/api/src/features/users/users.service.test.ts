@@ -17,6 +17,7 @@ import { NotificationEventsPersistence } from '../notifications/notification-eve
 import { NotificationsPersistence } from '../notifications/notifications.persistence.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
 import { NotificationsWorker } from '../notifications/notifications.worker.js';
+import { PostInteractionsPersistence } from '../posts/post-interactions.persistence.js';
 import type { PostDocument } from '../posts/posts.mappers.js';
 import { PostsPersistence } from '../posts/posts.persistence.js';
 import { FollowsService } from './follows.service.js';
@@ -64,6 +65,7 @@ let session: ClientSession;
 let usersPersistence: UsersPersistence;
 let service: UsersService;
 let userPosts: UserPostsService;
+let interactionsPersistence: PostInteractionsPersistence;
 let follows: FollowsService;
 let worker: NotificationsWorker;
 
@@ -98,9 +100,14 @@ beforeAll(async () => {
     db.collection('comments'),
   );
   const transactions = new MongoTransactionService(client);
+  interactionsPersistence = new PostInteractionsPersistence(
+    db.collection('posts'),
+    postsPersistence,
+  );
   userPosts = new UserPostsService(
     usersPersistence,
     postsPersistence,
+    interactionsPersistence,
     commentsPersistence,
   );
   follows = new FollowsService(
@@ -641,7 +648,7 @@ async function seedProfileActivity(
     followersId: await post('followers'),
     comment,
     like: (postId: string) =>
-      postsPersistence.toggleUserField(
+      interactionsPersistence.toggleUserField(
         postId,
         profile._id.toString(),
         'likes',
@@ -649,7 +656,7 @@ async function seedProfileActivity(
         session,
       ),
     bookmark: (postId: string) =>
-      postsPersistence.toggleUserField(
+      interactionsPersistence.toggleUserField(
         postId,
         profile._id.toString(),
         'bookmarks',
@@ -919,7 +926,7 @@ describe('UserPostsService.getPosts, retweets', () => {
       })
     )._id.toString();
     for (const liker of [liker1, liker2]) {
-      await postsPersistence.toggleUserField(
+      await interactionsPersistence.toggleUserField(
         originalId,
         liker._id.toString(),
         'likes',
@@ -927,7 +934,11 @@ describe('UserPostsService.getPosts, retweets', () => {
         session,
       );
     }
-    await postsPersistence.toggleRetweet(originalId, retweeterId, session);
+    await interactionsPersistence.toggleRetweet(
+      originalId,
+      retweeterId,
+      session,
+    );
   });
 
   it('el envoltorio sale con el autor original y los contadores del original', async () => {
@@ -1196,14 +1207,14 @@ describe('UserPostsService, paginación por cursor de las pestañas del perfil',
         { $set: { createdAt: new Date(createdAt) } },
       );
       // Likes, guardados y comentarios en el mismo orden de inserción (no cronológico).
-      await postsPersistence.toggleUserField(
+      await interactionsPersistence.toggleUserField(
         post._id.toString(),
         profileId,
         'likes',
         {},
         session,
       );
-      await postsPersistence.toggleUserField(
+      await interactionsPersistence.toggleUserField(
         post._id.toString(),
         profileId,
         'bookmarks',

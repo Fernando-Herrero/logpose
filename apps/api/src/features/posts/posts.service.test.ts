@@ -15,6 +15,7 @@ import { NotificationsService } from '../notifications/notifications.service.js'
 import { NotificationsWorker } from '../notifications/notifications.worker.js';
 import type { UserDocument } from '../users/user.mappers.js';
 import { UsersPersistence } from '../users/users.persistence.js';
+import { PostInteractionsPersistence } from './post-interactions.persistence.js';
 import type { PostDocument } from './posts.mappers.js';
 import { PostsPersistence } from './posts.persistence.js';
 import { PostsService } from './posts.service.js';
@@ -70,6 +71,7 @@ let db: Db;
 let session: ClientSession;
 let usersPersistence: UsersPersistence;
 let postsPersistence: PostsPersistence;
+let interactionsPersistence: PostInteractionsPersistence;
 let service: PostsService;
 let worker: NotificationsWorker;
 
@@ -100,8 +102,13 @@ beforeAll(async () => {
     notificationsService,
   );
   postsPersistence = new PostsPersistence(db.collection('posts'));
+  interactionsPersistence = new PostInteractionsPersistence(
+    db.collection('posts'),
+    postsPersistence,
+  );
   service = new PostsService(
     postsPersistence,
+    interactionsPersistence,
     usersPersistence,
     notificationsService,
     new MongoTransactionService(client),
@@ -178,7 +185,11 @@ describe('PostsService.list', () => {
     seed = await seedOwnerWithPosts('feed');
 
     // Retweet público de un post público: debe salir y serializarse sin arrays.
-    await postsPersistence.toggleRetweet(seed.publicId, seed.otherId, session);
+    await interactionsPersistence.toggleRetweet(
+      seed.publicId,
+      seed.otherId,
+      session,
+    );
 
     // Retweet antiguo de un post que hoy es privado: el wrapper es público.
     const now = new Date();
@@ -378,7 +389,7 @@ describe('PostsService.list, «Todos» y «Siguiendo»', () => {
     };
     const retweet = async (userId: string, originalId: string, at: number) => {
       await service.toggleRetweet(originalId, userViewer(userId));
-      const wrapper = await postsPersistence.findUserRetweet(
+      const wrapper = await interactionsPersistence.findUserRetweet(
         userId,
         originalId,
       );
@@ -1077,7 +1088,7 @@ describe('PostsService, like y guardado de un retweet van al original', () => {
   async function seedRetweet(prefix: string) {
     const seed = await seedOwnerWithPosts(prefix);
     await service.toggleRetweet(seed.publicId, userViewer(seed.otherId));
-    const wrapper = await postsPersistence.findUserRetweet(
+    const wrapper = await interactionsPersistence.findUserRetweet(
       seed.otherId,
       seed.publicId,
     );

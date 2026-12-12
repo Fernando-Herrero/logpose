@@ -11,6 +11,7 @@ import { type ClientSession, ObjectId } from 'mongodb';
 import type * as z from 'zod/v4';
 
 import { requireAdmin, type UserViewer } from '../auth/access.js';
+import { PostInteractionsPersistence } from '../posts/post-interactions.persistence.js';
 import { PostsPersistence } from '../posts/posts.persistence.js';
 import { UsersPersistence } from '../users/users.persistence.js';
 import { AccountNoticesPersistence } from './account-notices.persistence.js';
@@ -27,6 +28,7 @@ export class ModerationService {
     private readonly transactions: MongoTransactionService,
     private readonly usersPersistence: UsersPersistence,
     private readonly postsPersistence: PostsPersistence,
+    private readonly interactionsPersistence: PostInteractionsPersistence,
     private readonly warningsPersistence: WarningsPersistence,
     private readonly noticesPersistence: AccountNoticesPersistence,
   ) {}
@@ -49,7 +51,11 @@ export class ModerationService {
 
   private async reactivateIn(userId: string, session: ClientSession) {
     await this.usersPersistence.setActive(userId, true, session);
-    await this.postsPersistence.shiftInteractionCounts(userId, 1, session);
+    await this.interactionsPersistence.shiftInteractionCounts(
+      userId,
+      1,
+      session,
+    );
     const activeCount = await this.warningsPersistence.countActive(
       userId,
       session,
@@ -141,7 +147,11 @@ export class ModerationService {
 
       if (activeCount >= WARNINGS_TO_SUSPEND) {
         await this.usersPersistence.setActive(userId, false, session);
-        await this.postsPersistence.shiftInteractionCounts(userId, -1, session);
+        await this.interactionsPersistence.shiftInteractionCounts(
+          userId,
+          -1,
+          session,
+        );
       }
 
       return this.moderationOf(userId, session);

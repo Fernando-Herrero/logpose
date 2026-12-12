@@ -1,7 +1,7 @@
 import { createContactMessageSchema } from '@logpose/contracts/features/contact/schemas';
 import { Button, Card, Heading, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import { type FormEvent, useState } from 'react';
+import { type FormEvent, useRef, useState } from 'react';
 import type * as z from 'zod/v4';
 
 import {
@@ -37,6 +37,8 @@ export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
   });
   const [issues, setIssues] = useState<z.core.$ZodIssue[]>([]);
   const sendMessage = useSendContactMessageMutation();
+  // Al enviar, y al volver, desaparece el botón pulsado: el foco pasa a la tarjeta, que se queda.
+  const cardRef = useRef<HTMLDivElement>(null);
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -45,14 +47,22 @@ export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
 
     if (result.success) {
       sendMessage.mutate(result.data, {
-        onSuccess: () => setForm({ ...EMPTY_FORM, ...initialValues }),
+        onSuccess: () => {
+          setForm({ ...EMPTY_FORM, ...initialValues });
+          cardRef.current?.focus();
+        },
       });
     }
   };
 
   if (sendMessage.isSuccess) {
     return (
-      <Card size="3" className="border-highlight/25 w-full max-w-md border">
+      <Card
+        ref={cardRef}
+        tabIndex={-1}
+        size="3"
+        className="border-highlight/25 w-full max-w-md border"
+      >
         <Text as="p" size="3" className="leading-relaxed">
           {t('contact.success_message')}
         </Text>
@@ -60,7 +70,10 @@ export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
           mt="4"
           variant="outline"
           color="gray"
-          onClick={() => sendMessage.reset()}
+          onClick={() => {
+            sendMessage.reset();
+            cardRef.current?.focus();
+          }}
         >
           {t('contact.send_another')}
         </Button>
@@ -77,6 +90,8 @@ export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
 
   return (
     <Card
+      ref={cardRef}
+      tabIndex={-1}
       size="3"
       className="border-foreground/10 to-page/65 from-raised/55 w-full max-w-md border bg-linear-to-br"
     >

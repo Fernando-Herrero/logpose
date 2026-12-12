@@ -155,8 +155,6 @@ export const userProfileSchema = z.object({
   lastWatchedEpisode: z.number().int().nonnegative(),
   unlockedCards: unlockedCardsSchema,
   privacy: privacySchema,
-  followers: z.array(z.string()),
-  following: z.array(z.string()),
   createdAt: z.string().optional(),
   updatedAt: z.string().optional(),
   fullName: z.string().optional(),
@@ -167,5 +165,6 @@ export const sessionUserSchema = userProfileSchema.extend({
   email: z.string(),
   phoneNumber: z.string().optional(),
   address: z.string().optional(),
+  following: z.array(z.string()),
   preferences: userPreferencesSchema,
 });

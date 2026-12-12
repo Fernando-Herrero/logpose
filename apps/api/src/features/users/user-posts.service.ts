@@ -5,6 +5,7 @@ import { type Filter, ObjectId } from 'mongodb';
 
 import {
   canSeeTab,
+  isAdmin,
   type PrivacyKey,
   type Viewer,
   visiblePostsFilter,
@@ -121,9 +122,10 @@ export class UserPostsService {
   }
 
   /**
-   * Contadores de actividad del perfil: posts, likes, bookmarks y comentarios.
-   * Cada uno cuenta lo mismo que lista su pestaña, y si `privacy` la oculta al
-   * viewer, su clave no viene (`showComments` cubre los dos de comentarios).
+   * Contadores del perfil: posts, likes, bookmarks, comentarios, seguidores y
+   * seguidos. Cada uno cuenta lo mismo que enseña su pestaña o su lista, y si
+   * `privacy` oculta la pestaña al viewer, su clave no viene (`showComments`
+   * cubre los dos de comentarios).
    */
   async getStats(userId: string, viewer: Viewer) {
     const user = await requireVisibleUser(
@@ -134,8 +136,18 @@ export class UserPostsService {
     const visible = await visiblePostsFilter(viewer, this.usersPersistence);
     const shows = (privacyKey: PrivacyKey) =>
       canSeeTab(viewer, user, privacyKey);
+    // Como `FollowsService.listUsers`: las suspendidas solo las ve el admin.
+    const countFollows = (ids: ObjectId[]) =>
+      isAdmin(viewer) ? ids.length : this.usersPersistence.countActive(ids);
 
-    const [myPosts, likedPosts, bookmarkedPosts, comments] = await Promise.all([
+    const [
+      myPosts,
+      likedPosts,
+      bookmarkedPosts,
+      comments,
+      followersCount,
+      followingCount,
+    ] = await Promise.all([
       shows('showPosts')
         ? this.postsPersistence.count(tabFilters.posts(userId), visible)
         : null,
@@ -158,9 +170,13 @@ export class UserPostsService {
               ),
             }))
         : null,
+      countFollows(user.followers),
+      countFollows(user.following),
     ]);
 
     return {
+      followersCount,
+      followingCount,
       ...(myPosts !== null && { myPosts }),
       ...(likedPosts !== null && { likedPosts }),
       ...(bookmarkedPosts !== null && { bookmarkedPosts }),

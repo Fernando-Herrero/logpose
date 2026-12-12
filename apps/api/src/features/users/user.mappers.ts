@@ -98,8 +98,6 @@ export function serializeUserProfile(user: WithId<UserDocument>) {
     lastWatchedEpisode: user.lastWatchedEpisode,
     unlockedCards: user.unlockedCards,
     privacy: user.privacy,
-    followers: user.followers.map(String),
-    following: user.following.map(String),
     createdAt: user.createdAt?.toISOString(),
     updatedAt: user.updatedAt?.toISOString(),
     fullName: fullName(user),
@@ -112,6 +110,7 @@ export function serializeSessionUser(user: WithId<UserDocument>) {
     email: user.email,
     phoneNumber: user.phoneNumber,
     address: user.address,
+    following: user.following.map(String),
     preferences: withPreferenceDefaults(user.preferences),
   };
 }

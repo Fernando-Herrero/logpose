@@ -9,11 +9,11 @@ export type ProfilePostsTab = 'posts' | 'liked' | 'bookmarked' | 'comments';
 
 export type ProfilePrivacy = z.infer<typeof privacySchema>;
 
-/** Lo que devuelve `users.getById`. */
-export type ProfileResult = z.infer<typeof userByIdOutputSchema>;
-
 /** El perfil que se pinta entero: todos menos el de una suspendida vista por otros. */
-export type ProfileUser = Exclude<ProfileResult, { access: 'suspended' }>;
+export type ProfileUser = Exclude<
+  z.infer<typeof userByIdOutputSchema>,
+  { access: 'suspended' }
+>;
 
 export type UpdateProfileBody = Pick<
   z.infer<typeof updateUserSchema>,

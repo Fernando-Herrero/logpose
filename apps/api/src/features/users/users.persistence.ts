@@ -81,6 +81,11 @@ export class UsersPersistence implements OnModuleInit {
     return this.users.find({ _id: { $in: ids } }).toArray();
   }
 
+  /** Cuántas de estas cuentas no están suspendidas. */
+  countActive(ids: ObjectId[]) {
+    return this.users.countDocuments({ _id: { $in: ids }, isActive: true });
+  }
+
   async insert(doc: Omit<UserDocument, '_id'>): Promise<WithId<UserDocument>> {
     const now = new Date();
     const document: UserDocument = {

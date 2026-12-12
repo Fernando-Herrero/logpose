@@ -803,6 +803,27 @@ describe('Una cuenta suspendida, vista por los demás', () => {
     );
   });
 
+  it('los números de seguidores y seguidos son los de las listas: sin ella salvo para el admin', async () => {
+    const fanId = (
+      await usersPersistence.insert(newUser('susp_counted'))
+    )._id.toString();
+    for (const id of [readerId, suspendedId]) {
+      await usersPersistence.addFollow(id, fanId, session);
+      await usersPersistence.addFollow(fanId, id, session);
+    }
+    const stats = (viewer: Viewer) => userPosts.getStats(fanId, viewer);
+    const onlyActive = { followersCount: 1, followingCount: 1 };
+
+    await expect(stats(userViewer(readerId))).resolves.toMatchObject(
+      onlyActive,
+    );
+    await expect(stats(userViewer(fanId))).resolves.toMatchObject(onlyActive);
+    await expect(stats(adminViewer())).resolves.toMatchObject({
+      followersCount: 2,
+      followingCount: 2,
+    });
+  });
+
   it('no sale en el ranking aunque tenga la XP más alta', async () => {
     const top = await usersPersistence.insert({
       ...newUser('susp_top'),

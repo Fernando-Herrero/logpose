@@ -21,6 +21,9 @@ export const userStatsSchema = z.object({
   bookmarkedPosts: z.number().optional(),
   commentedPosts: z.number().optional(),
   totalComments: z.number().optional(),
+  /** Los mismos que lista `getFollowers`/`getFollowing` a ese viewer. */
+  followersCount: z.number(),
+  followingCount: z.number(),
 });
 
 export const userRankingEntrySchema = z.object({

@@ -20,6 +20,7 @@ import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import {
   useProfileFollowers,
   useProfileFollowing,
+  useProfileStats,
 } from '@/features/profile/api/use-profile';
 import { getUserDisplayName } from '@/features/profile/profile.constants';
 
@@ -27,8 +28,6 @@ type UserSummary = z.infer<typeof userSummarySchema>;
 
 type ProfileFollowCountsCardProps = {
   userId: string;
-  followersCount: number;
-  followingCount: number;
 };
 
 type FollowListKind = 'followers' | 'following';
@@ -139,15 +138,22 @@ function ProfileFollowListSkeleton() {
 
 export function ProfileFollowCountsCard({
   userId,
-  followersCount,
-  followingCount,
 }: ProfileFollowCountsCardProps) {
   const { t } = useTranslation();
+  const { data: stats } = useProfileStats(userId);
   const [expandedList, setExpandedList] = useState<FollowListKind | null>(null);
 
   const items: { kind: FollowListKind; label: string; value: number }[] = [
-    { kind: 'followers', label: t('profile.followers'), value: followersCount },
-    { kind: 'following', label: t('profile.following'), value: followingCount },
+    {
+      kind: 'followers',
+      label: t('profile.followers'),
+      value: stats.followersCount,
+    },
+    {
+      kind: 'following',
+      label: t('profile.following'),
+      value: stats.followingCount,
+    },
   ];
 
   return (
@@ -213,6 +219,22 @@ export function ProfileFollowCountsCard({
           </Box>
         ) : null}
       </section>
+    </Card>
+  );
+}
+
+export function ProfileFollowCountsCardSkeleton() {
+  const { t } = useTranslation();
+
+  return (
+    <Card className="card p-4">
+      <Heading as="h2" size="3" mb="4" className="text-highlight">
+        {t('profile.follow_title')}
+      </Heading>
+      <Flex gap="3">
+        <Skeleton height="76px" className="flex-1" />
+        <Skeleton height="76px" className="flex-1" />
+      </Flex>
     </Card>
   );
 }

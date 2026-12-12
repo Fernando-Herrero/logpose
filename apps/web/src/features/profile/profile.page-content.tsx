@@ -16,7 +16,10 @@ import { useAuthSession } from '@/features/auth/api/use-auth';
 import { useProfileUser } from '@/features/profile/api/use-profile';
 import type { ProfileUser } from '@/features/profile/profile.types';
 import { ProfileCollectionTeaser } from '@/features/profile/ui/profile-collection-teaser.component';
-import { ProfileFollowCountsCard } from '@/features/profile/ui/profile-follow-counts-card.component';
+import {
+  ProfileFollowCountsCard,
+  ProfileFollowCountsCardSkeleton,
+} from '@/features/profile/ui/profile-follow-counts-card.component';
 import { ProfileIdentityCard } from '@/features/profile/ui/profile-identity-card.component';
 import { ProfilePostsTabs } from '@/features/profile/ui/profile-posts-tabs.component';
 import { ProfileProgressCard } from '@/features/profile/ui/profile-progress-card.component';
@@ -121,11 +124,11 @@ function ProfilePageBody({ user, isOwner, isFollowing }: ProfilePageBodyProps) {
               gap="6"
               className="items-start"
             >
-              <ProfileFollowCountsCard
-                userId={user._id}
-                followersCount={user.followers.length}
-                followingCount={user.following.length}
-              />
+              <ErrorBoundary FallbackComponent={QueryErrorFallback}>
+                <Suspense fallback={<ProfileFollowCountsCardSkeleton />}>
+                  <ProfileFollowCountsCard userId={user._id} />
+                </Suspense>
+              </ErrorBoundary>
               <ProfileCollectionTeaser
                 unlockedCards={user.unlockedCards}
                 isOwner={isOwner}

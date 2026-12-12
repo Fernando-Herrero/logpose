@@ -16,7 +16,6 @@ import { postsKeys } from '@/features/posts/api/posts.keys';
 import { profileKeys } from '@/features/profile/api/profile.keys';
 import type {
   ProfilePostsTab,
-  ProfileResult,
   UpdateProfileBody,
 } from '@/features/profile/profile.types';
 import { client } from '@/integrations/orpc/orpc.client';
@@ -112,23 +111,19 @@ export function useSetFollowingMutation() {
         ...sessionUser,
         following: withId(sessionUser.following, targetUserId, following),
       });
-      queryClient.setQueryData(
-        profileKeys.byId(targetUserId),
-        (old: ProfileResult | undefined) =>
-          old && old.access !== 'suspended'
-            ? {
-                ...old,
-                followers: withId(old.followers, sessionUser._id, following),
-              }
-            : old,
-      );
       void queryClient.invalidateQueries({
         queryKey: profileKeys.following(sessionUser._id),
+      });
+      void queryClient.invalidateQueries({
+        queryKey: profileKeys.stats(sessionUser._id),
       });
     }
 
     void queryClient.invalidateQueries({
       queryKey: profileKeys.followers(targetUserId),
+    });
+    void queryClient.invalidateQueries({
+      queryKey: profileKeys.stats(targetUserId),
     });
     void queryClient.invalidateQueries({
       queryKey: postsKeys.feed('following'),

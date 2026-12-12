@@ -104,6 +104,20 @@
       "post_delete_warn": "削除して警告",
       "post_delete_warn_description": "投稿とそのリツイートが削除され、@{{username}}に理由と投稿の本文付きの警告が届きます。取り消されていない警告が3回になると、アカウントは停止されます。",
       "post_warn_description": "ログイン時に理由と投稿の本文が表示されます。取り消されていない警告が3回になると、アカウントは停止されます。"
+    },
+    "catalog": {
+      "title": "カタログ",
+      "summary": "{{sagas}} サガ · {{arcs}} アーク · {{episodes}} 話 · {{xp}} XP",
+      "arc": "アーク",
+      "saga": "サガ",
+      "type": "種類",
+      "first_episode": "開始話",
+      "episodes": "話数",
+      "back": "カタログに戻る",
+      "number": "話",
+      "episode": "エピソード",
+      "chapters": "原作",
+      "events": "名場面"
     }
   },
   "auth": {

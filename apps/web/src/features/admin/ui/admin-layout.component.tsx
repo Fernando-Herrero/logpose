@@ -29,6 +29,7 @@ const ADMIN_TABS = [
     labelKey: 'admin.notifications.tab',
     badge: FailedCountBadge,
   },
+  { href: '/dashboard/admin/catalog', labelKey: 'admin.catalog.title' },
 ] as const;
 
 export function AdminLayout({ children }: PropsWithChildren) {
@@ -46,7 +47,11 @@ export function AdminLayout({ children }: PropsWithChildren) {
         {t('dashboard.pages.admin.title')}
       </Heading>
 
-      <TabNav.Root aria-label={t('dashboard.pages.admin.title')} mb="4">
+      <TabNav.Root
+        size={{ initial: '1', xs: '2' }}
+        aria-label={t('dashboard.pages.admin.title')}
+        mb="4"
+      >
         {ADMIN_TABS.map(tab => (
           <TabNav.Link key={tab.href} asChild active={pathname === tab.href}>
             <Link href={tab.href}>

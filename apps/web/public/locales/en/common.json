@@ -107,6 +107,20 @@
       "post_delete_warn": "Delete and warn",
       "post_delete_warn_description": "The post and its retweets are deleted, and @{{username}} gets a warning with the reason and the post's text. With three active warnings, their account is suspended.",
       "post_warn_description": "They will see the reason and the post's text on sign-in. With three active warnings, their account is suspended."
+    },
+    "catalog": {
+      "title": "Catalogue",
+      "summary": "{{sagas}} sagas · {{arcs}} arcs · {{episodes}} episodes · {{xp}} XP",
+      "arc": "Arc",
+      "saga": "Saga",
+      "type": "Type",
+      "first_episode": "From",
+      "episodes": "Episodes",
+      "back": "Back to the catalogue",
+      "number": "No.",
+      "episode": "Episode",
+      "chapters": "Chapters",
+      "events": "Key moments"
     }
   },
   "auth": {

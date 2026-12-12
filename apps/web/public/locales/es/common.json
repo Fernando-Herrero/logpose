@@ -107,6 +107,20 @@
       "post_delete_warn": "Borrar y avisar",
       "post_delete_warn_description": "Se borra el post y sus retweets, y @{{username}} recibe un aviso con el motivo y el texto del post. Con tres avisos sin retirar, su cuenta queda suspendida.",
       "post_warn_description": "Verá el motivo y el texto del post al entrar. Con tres avisos sin retirar, su cuenta queda suspendida."
+    },
+    "catalog": {
+      "title": "Catálogo",
+      "summary": "{{sagas}} sagas · {{arcs}} arcos · {{episodes}} episodios · {{xp}} XP",
+      "arc": "Arco",
+      "saga": "Saga",
+      "type": "Tipo",
+      "first_episode": "Desde el",
+      "episodes": "Episodios",
+      "back": "Volver al catálogo",
+      "number": "N.º",
+      "episode": "Episodio",
+      "chapters": "Capítulos",
+      "events": "Momentos clave"
     }
   },
   "auth": {

@@ -117,6 +117,7 @@ export async function getGuestAuthPageProps(
 /** GSSP para rutas admin: exige sesión y rol `admin`; si no, redirige a perfil. */
 export async function getAdminDashboardPageProps(
   context: GetServerSidePropsContext,
+  namespaces: FlatNamespace[] = [],
 ): Promise<GetServerSidePropsResult<Record<string, unknown>>> {
   const result = await requireSessionUser(context);
 
@@ -134,6 +135,6 @@ export async function getAdminDashboardPageProps(
   }
 
   return {
-    props: await buildAuthenticatedPageProps(context, result),
+    props: await buildAuthenticatedPageProps(context, result, namespaces),
   };
 }

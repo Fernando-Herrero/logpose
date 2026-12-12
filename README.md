@@ -12,9 +12,9 @@ Aplicación web para fans de **One Piece**: seguir la serie episodio a episodio,
 - Perfiles con seguimiento y ajustes de privacidad, accesibilidad y premium (pago simulado).
 - Progreso en la serie con XP, niveles y avatares que se desbloquean.
 - Formulario de contacto, también sin cuenta.
-- Panel de admin: usuarios, mensajes de contacto y notificaciones fallidas.
+- Panel de admin: usuarios, avisos y suspensión de cuentas, mensajes de contacto, notificaciones fallidas y catálogo de la serie.
 
-Pendiente: cartas, comentarios, página de notificaciones, búsqueda, y avisos y catálogo en el panel de admin.
+Pendiente: cartas, comentarios, página de notificaciones y búsqueda.
 
 ## Estructura
 

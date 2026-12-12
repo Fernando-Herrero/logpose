@@ -37,6 +37,7 @@
       "reopen": "Volver a abrir",
       "view_user": "Ver su ficha",
       "update_error": "No se ha podido actualizar el mensaje.",
+      "already_deleted": "Ese mensaje ya se había borrado.",
       "delete": "Eliminar",
       "delete_title": "¿Eliminar el mensaje «{{subject}}»?",
       "delete_description": "Desaparecerá de la bandeja. No se puede deshacer.",

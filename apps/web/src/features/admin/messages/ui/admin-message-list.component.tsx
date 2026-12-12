@@ -28,7 +28,7 @@ type AdminMessageProps = {
 
 function AdminMessage({ message, focusTitle }: AdminMessageProps) {
   const { t, i18n } = useTranslation();
-  const setResolved = useSetMessageResolvedMutation();
+  const setResolved = useSetMessageResolvedMutation(focusTitle);
   const deleteMessage = useDeleteMessageMutation();
   const subjectId = useId();
   const { _id, resolved, userId } = message;

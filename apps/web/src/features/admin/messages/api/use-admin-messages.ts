@@ -6,19 +6,20 @@ import {
 import { useTranslation } from 'next-i18next/pages';
 import { toast } from 'sonner';
 
-import { adminKeys } from '@/features/admin/api/admin.keys';
 import {
   removeMessageFromCache,
   replaceMessageInCache,
 } from '@/features/admin/api/admin-cache';
 import { client } from '@/integrations/orpc/orpc.client';
+import { getOrpcErrorCode } from '@/integrations/orpc/orpc-error';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
 
 export function useAdminMessages() {
   return useSuspenseInfiniteQuery(allQueriesOptions.admin.messages());
 }
 
-export function useSetMessageResolvedMutation() {
+/** `focusTitle`: si el mensaje ya se borró en otra pestaña, su fila desaparece con el botón pulsado. */
+export function useSetMessageResolvedMutation(focusTitle: () => void) {
   const queryClient = useQueryClient();
   const { t } = useTranslation();
 
@@ -26,10 +27,15 @@ export function useSetMessageResolvedMutation() {
     mutationFn: ({ id, resolved }: { id: string; resolved: boolean }) =>
       client.contact.update({ params: { id }, body: { resolved } }),
     onSuccess: message => replaceMessageInCache(queryClient, message),
-    onError: () => {
-      toast.error(t('admin.messages.update_error'));
-      // Puede haberse borrado en otra pestaña.
-      void queryClient.invalidateQueries({ queryKey: adminKeys.messages() });
+    onError: (error, { id }) => {
+      if (getOrpcErrorCode(error) !== 'CONTACT_MESSAGE_NOT_FOUND') {
+        toast.error(t('admin.messages.update_error'));
+        return;
+      }
+
+      toast.message(t('admin.messages.already_deleted'));
+      removeMessageFromCache(queryClient, id);
+      focusTitle();
     },
   });
 }
@@ -44,9 +50,14 @@ export function useDeleteMessageMutation() {
       toast.success(t('admin.messages.delete_success'));
       removeMessageFromCache(queryClient, id);
     },
-    onError: () => {
-      toast.error(t('admin.messages.delete_error'));
-      void queryClient.invalidateQueries({ queryKey: adminKeys.messages() });
+    onError: (error, id) => {
+      if (getOrpcErrorCode(error) !== 'CONTACT_MESSAGE_NOT_FOUND') {
+        toast.error(t('admin.messages.delete_error'));
+        return;
+      }
+
+      toast.message(t('admin.messages.already_deleted'));
+      removeMessageFromCache(queryClient, id);
     },
   });
 }

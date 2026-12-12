@@ -37,6 +37,7 @@
       "reopen": "Reopen",
       "view_user": "View their account",
       "update_error": "The message could not be updated.",
+      "already_deleted": "That message had already been deleted.",
       "delete": "Delete",
       "delete_title": "Delete the message “{{subject}}”?",
       "delete_description": "It will disappear from the inbox. This cannot be undone.",

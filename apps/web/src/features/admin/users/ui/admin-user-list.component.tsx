@@ -25,7 +25,7 @@ function AdminUserRow({ user, search }: AdminUserRowProps) {
         pathname: '/dashboard/admin/users/[id]',
         query: { id: user._id, ...(search && { q: search }) },
       }}
-      className="tile clickable flex items-center gap-3"
+      className="tile clickable flex flex-wrap items-center gap-3 sm:flex-nowrap"
     >
       <Avatar
         src={resolveAvatarSrc(user.avatar)}
@@ -43,7 +43,15 @@ function AdminUserRow({ user, search }: AdminUserRowProps) {
           @{user.username} · {user.email}
         </Text>
       </Flex>
-      <Flex direction="column" align="end" gap="1" className="shrink-0">
+      {/* En móvil baja a su línea: al lado no dejaba leer el nombre ni el email. */}
+      <Flex
+        direction={{ initial: 'row', sm: 'column' }}
+        align={{ initial: 'center', sm: 'end' }}
+        wrap="wrap"
+        gapX="2"
+        gapY="1"
+        className="shrink-0 basis-full sm:basis-auto"
+      >
         <AdminUserStatus user={user} />
       </Flex>
     </Link>

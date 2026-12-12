@@ -87,8 +87,6 @@ export const updateUserInputSchema = userIdParamsSchema.extend({
 
 export const followOutputSchema = z.object({
   following: z.boolean(),
-  followersCount: z.number(),
-  followingCount: z.number(),
 });
 
 /** Una fila de la lista del admin: lleva el email, que es privado (ADR 0006). */

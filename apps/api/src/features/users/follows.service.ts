@@ -58,7 +58,7 @@ export class FollowsService {
     return this.setFollowing(viewerId, targetUserId, false);
   }
 
-  /** Lleva el follow al estado pedido y devuelve los contadores actualizados. */
+  /** Lleva el follow al estado pedido. */
   private async setFollowing(
     viewerId: string,
     targetUserId: string,
@@ -114,13 +114,6 @@ export class FollowsService {
       );
     });
 
-    const updatedViewer = await this.usersPersistence.findById(viewerId);
-    const updatedTarget = await this.usersPersistence.findById(targetUserId);
-
-    return {
-      following,
-      followersCount: updatedTarget?.followers.length ?? 0,
-      followingCount: updatedViewer?.following.length ?? 0,
-    };
+    return { following };
   }
 }

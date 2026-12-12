@@ -970,22 +970,13 @@ describe('FollowsService.follow y unfollow', () => {
       .toArray();
   };
 
-  it('follow: A sigue a B y devuelve contadores', async () => {
-    const a = await create('fol_a1');
-    const b = await create('fol_b1');
-
-    await expect(follows.follow(a.toString(), b.toString())).resolves.toEqual({
-      following: true,
-      followersCount: 1,
-      followingCount: 1,
-    });
-  });
-
   it('follow: B queda en following de A y A en followers de B', async () => {
     const a = await create('fol_a2');
     const b = await create('fol_b2');
 
-    await follows.follow(a.toString(), b.toString());
+    await expect(follows.follow(a.toString(), b.toString())).resolves.toEqual({
+      following: true,
+    });
 
     const storedA = await usersPersistence.findById(a.toString());
     const storedB = await usersPersistence.findById(b.toString());
@@ -1110,17 +1101,13 @@ describe('FollowsService.follow y unfollow', () => {
     ).rejects.toMatchObject({ code: 'ALREADY_FOLLOWING' });
   });
 
-  it('unfollow: A deja de seguir a B y devuelve contadores a 0', async () => {
+  it('unfollow: A deja de seguir a B y ninguno guarda al otro', async () => {
     const a = await create('fol_a5');
     const b = await create('fol_b5');
     await follows.follow(a.toString(), b.toString());
 
     await expect(follows.unfollow(a.toString(), b.toString())).resolves.toEqual(
-      {
-        following: false,
-        followersCount: 0,
-        followingCount: 0,
-      },
+      { following: false },
     );
     const storedA = await usersPersistence.findById(a.toString());
     const storedB = await usersPersistence.findById(b.toString());

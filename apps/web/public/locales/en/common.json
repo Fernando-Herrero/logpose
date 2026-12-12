@@ -110,7 +110,7 @@
     },
     "catalog": {
       "title": "Catalogue",
-      "summary": "{{sagas}} sagas · {{arcs}} arcs · {{episodes}} episodes · {{xp}} XP",
+      "summary": "{{sagas}} sagas · {{arcs}} arcs · {{episodes, number}} episodes · {{xp, number}} XP",
       "arc": "Arc",
       "saga": "Saga",
       "type": "Type",
@@ -510,7 +510,7 @@
     "cover_empty_hint": "You can change your cover image",
     "verified": "Verified",
     "not_verified": "Not verified",
-    "experience": "{{value}} XP",
+    "experience": "{{value, number}} XP",
     "role": {
       "user": "User",
       "admin": "Admin"
@@ -539,7 +539,7 @@
       "pirate_king": "Pirate King"
     },
     "progress_xp_label": "Experience",
-    "progress_xp_of_total": "{{current}} / {{total}} XP from catalog",
+    "progress_xp_of_total": "{{current, number}} / {{total, number}} XP from catalog",
     "progress_compare_behind_one": "{{count}} episode ahead of you",
     "progress_compare_behind_other": "{{count}} episodes ahead of you",
     "progress_compare_ahead_one": "You're {{count}} episode ahead",
@@ -618,7 +618,7 @@
   "serie": {
     "meta_title": "Timeline — LogPose",
     "title": "Anime timeline",
-    "subtitle": "Expand sagas and arcs like your original LogPose. Data is served from the Nest API.",
+    "subtitle": "Tell us which episode you are on and expand each saga to see its arcs and episodes.",
     "hero_eyebrow": "Grand Line · Your voyage",
     "progress_label": "Experience earned",
     "loading": "Loading…",
@@ -638,7 +638,7 @@
     "episodes_placeholder": "Episodes",
     "select_arc": "Select an arc",
     "episode_number": "Ep. {{number}}",
-    "episode_xp": "+{{xp}} XP",
+    "episode_xp": "+{{xp, number}} XP",
     "xp_change": "{{xp}} XP",
     "adapts_chapters_one": "Chapter {{chapters}}",
     "adapts_chapters_other": "Chapters {{chapters}}",

@@ -107,7 +107,7 @@
     },
     "catalog": {
       "title": "カタログ",
-      "summary": "{{sagas}} サガ · {{arcs}} アーク · {{episodes}} 話 · {{xp}} XP",
+      "summary": "{{sagas}} サガ · {{arcs}} アーク · {{episodes, number}} 話 · {{xp, number}} XP",
       "arc": "アーク",
       "saga": "サガ",
       "type": "種類",
@@ -506,7 +506,7 @@
     "cover_empty_hint": "カバー画像を変更できます",
     "verified": "認証済み",
     "not_verified": "未認証",
-    "experience": "{{value}} XP",
+    "experience": "{{value, number}} XP",
     "role": {
       "user": "ユーザー",
       "admin": "管理者"
@@ -535,7 +535,7 @@
       "pirate_king": "海賊王"
     },
     "progress_xp_label": "経験値",
-    "progress_xp_of_total": "カタログ {{total}} XP 中 {{current}} XP",
+    "progress_xp_of_total": "カタログ {{total, number}} XP 中 {{current, number}} XP",
     "progress_compare_behind_other": "あなたより{{count}}話先にいます",
     "progress_compare_ahead_other": "あなたが{{count}}話先にいます",
     "progress_compare_same": "同じ話数まで見ています",
@@ -612,7 +612,7 @@
   "serie": {
     "meta_title": "年表 — LogPose",
     "title": "アニメ年表",
-    "subtitle": "旧LogPoseのようにサガとアークを展開。データはNest APIから取得します。",
+    "subtitle": "視聴済みの話数を入力し、サガを開いてアークとエピソードを確認しましょう。",
     "hero_eyebrow": "グランドライン · あなたの航海",
     "progress_label": "獲得経験値",
     "loading": "読み込み中…",
@@ -632,7 +632,7 @@
     "episodes_placeholder": "エピソード",
     "select_arc": "アークを選択",
     "episode_number": "第{{number}}話",
-    "episode_xp": "+{{xp}} XP",
+    "episode_xp": "+{{xp, number}} XP",
     "xp_change": "{{xp}} XP",
     "adapts_chapters_other": "原作 第{{chapters}}話",
     "no_episodes": "このアークのエピソードはまだインポートされていません",

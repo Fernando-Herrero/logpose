@@ -40,6 +40,11 @@
   }
 }
 
+/* Focused by the skip link and closing dialogs, not a control: a ring around the whole page says nothing */
+#main:focus {
+  outline: none;
+}
+
 /* Radix ghost controls: avoid flex/grid collapse (skip full-width list rows) */
 .rt-Button.rt-variant-ghost:not(.w-full),
 .rt-IconButton.rt-variant-ghost {

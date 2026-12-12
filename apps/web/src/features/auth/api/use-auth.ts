@@ -145,7 +145,8 @@ export function useLogoutMutation() {
     onSettled: async () => {
       await queryClient.cancelQueries({ queryKey: authKeys.all });
       await router.push('/login');
-      queryClient.removeQueries({ queryKey: authKeys.all });
+      // Todo, no solo la sesión: quien entre después en esta pestaña no debe ver datos del anterior.
+      queryClient.removeQueries();
       applyAccessibilityPreferences(null);
     },
   });

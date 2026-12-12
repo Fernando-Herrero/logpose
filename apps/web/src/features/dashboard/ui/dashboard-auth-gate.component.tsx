@@ -4,7 +4,6 @@ import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next/pages';
 import { type PropsWithChildren, useEffect } from 'react';
 
-import { authKeys } from '@/features/auth/api/auth.keys';
 import { useAuthSession } from '@/features/auth/api/use-auth';
 
 export function DashboardAuthGate({ children }: PropsWithChildren) {
@@ -16,7 +15,7 @@ export function DashboardAuthGate({ children }: PropsWithChildren) {
   useEffect(() => {
     if (!isSessionInvalid) return;
 
-    queryClient.removeQueries({ queryKey: authKeys.all });
+    queryClient.removeQueries();
     void router.replace('/login');
   }, [isSessionInvalid, queryClient, router]);
 

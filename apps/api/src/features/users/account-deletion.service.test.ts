@@ -587,6 +587,32 @@ describe('AccountDeletionService.delete: referencias en documentos ajenos', () =
     });
   });
 
+  it('si ya estaba suspendida, los contadores que suspenderla bajó no bajan otra vez', async () => {
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
+    await db
+      .collection('posts')
+      .updateOne(
+        { _id: post.luffy },
+        { $set: { likesCount: 2, bookmarksCount: 1, retweetsCount: 1 } },
+      );
+
+    await accountDeletionService.delete(ids.buggy.toString(), {
+      ...viewerOf(ids.kaido),
+      role: 'admin',
+    });
+
+    expect(await postById(post.luffy)).toMatchObject({
+      likes: [ids.zoro, ids.luffy],
+      likesCount: 2,
+      bookmarks: [ids.zoro],
+      bookmarksCount: 1,
+      retweets: [post.zoroRetweetOfLuffy],
+      retweetsCount: 1,
+    });
+  });
+
   it('commentsCount de cada post ajeno queda en sus comentarios activos: 6→2 y 2→1', async () => {
     await deleteBuggy();
 

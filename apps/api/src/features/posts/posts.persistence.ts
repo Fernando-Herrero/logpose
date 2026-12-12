@@ -81,7 +81,8 @@ export class PostsPersistence implements OnModuleInit {
   /**
    * Borra sus posts (originales y retweets) y los retweets ajenos de sus
    * originales, y quita su rastro de los posts ajenos: likes, bookmarks y
-   * retweets, con sus contadores. Devuelve los ids de sus posts.
+   * retweets. Los contadores van aparte (`shiftInteractionCounts`), antes: los
+   * de una suspendida ya bajaron. Devuelve los ids de sus posts.
    */
   async deleteByUser(userId: string, session: ClientSession) {
     const user = new ObjectId(userId);
@@ -90,7 +91,6 @@ export class PostsPersistence implements OnModuleInit {
       .toArray();
     const ownIds = own.map(post => post._id);
 
-    // Solo los originales que aún listan su retweet: los deshechos ya salieron.
     await this.posts.updateMany(
       {
         _id: { $in: own.flatMap(post => post.retweetOf ?? []) },
@@ -98,19 +98,13 @@ export class PostsPersistence implements OnModuleInit {
       },
       {
         $pullAll: { retweets: ownIds },
-        $inc: { retweetsCount: -1 },
         $set: { updatedAt: new Date() },
       },
       { session },
     );
     await this.posts.updateMany(
-      { likes: user },
-      { $pull: { likes: user }, $inc: { likesCount: -1 } },
-      { session },
-    );
-    await this.posts.updateMany(
-      { bookmarks: user },
-      { $pull: { bookmarks: user }, $inc: { bookmarksCount: -1 } },
+      { $or: [{ likes: user }, { bookmarks: user }] },
+      { $pull: { likes: user, bookmarks: user } },
       { session },
     );
     await this.posts.deleteMany(
@@ -119,6 +113,45 @@ export class PostsPersistence implements OnModuleInit {
     );
 
     return ownIds;
+  }
+
+  /**
+   * Suma `by` a los contadores de los posts a los que la cuenta dio like,
+   * guardó o retuiteó. No toca los arrays: una suspendida deja de contar, pero
+   * lo suyo sigue ahí para cuando se reactive.
+   */
+  async shiftInteractionCounts(
+    userId: string,
+    by: 1 | -1,
+    session: ClientSession,
+  ) {
+    const user = new ObjectId(userId);
+    const retweets = await this.posts
+      .find(
+        { userId: user, isRetweet: true },
+        { projection: { retweetOf: 1 }, session },
+      )
+      .toArray();
+
+    // Solo los originales que aún listan su retweet: los deshechos ya salieron.
+    await this.posts.updateMany(
+      {
+        _id: { $in: retweets.flatMap(post => post.retweetOf ?? []) },
+        retweets: { $in: retweets.map(post => post._id) },
+      },
+      { $inc: { retweetsCount: by } },
+      { session },
+    );
+    await this.posts.updateMany(
+      { likes: user },
+      { $inc: { likesCount: by } },
+      { session },
+    );
+    await this.posts.updateMany(
+      { bookmarks: user },
+      { $inc: { bookmarksCount: by } },
+      { session },
+    );
   }
 
   /** Fija `commentsCount` de cada post al recuento que le llega. */

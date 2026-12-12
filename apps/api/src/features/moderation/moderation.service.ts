@@ -49,6 +49,7 @@ export class ModerationService {
 
   private async reactivateIn(userId: string, session: ClientSession) {
     await this.usersPersistence.setActive(userId, true, session);
+    await this.postsPersistence.shiftInteractionCounts(userId, 1, session);
     const activeCount = await this.warningsPersistence.countActive(
       userId,
       session,
@@ -140,6 +141,7 @@ export class ModerationService {
 
       if (activeCount >= WARNINGS_TO_SUSPEND) {
         await this.usersPersistence.setActive(userId, false, session);
+        await this.postsPersistence.shiftInteractionCounts(userId, -1, session);
       }
 
       return this.moderationOf(userId, session);

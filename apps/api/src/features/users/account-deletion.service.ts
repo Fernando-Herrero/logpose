@@ -47,6 +47,20 @@ export class AccountDeletionService {
     }
 
     await this.transactions.withTransaction(async session => {
+      // Leída dentro: si un aviso la suspende a la vez, aquí ya se sabe.
+      const locked = await this.usersPersistence.lockActive(
+        targetUserId,
+        session,
+      );
+
+      if (locked?.isActive) {
+        await this.postsPersistence.shiftInteractionCounts(
+          targetUserId,
+          -1,
+          session,
+        );
+      }
+
       const postIds = await this.postsPersistence.deleteByUser(
         targetUserId,
         session,

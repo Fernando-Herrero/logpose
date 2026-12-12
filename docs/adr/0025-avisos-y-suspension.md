@@ -6,8 +6,12 @@ Cada cambio deja una novedad para el afectado en `account_notices` (aviso, retir
 
 Avisar, retirar y reactivar van en una transacción que empieza bloqueando la cuenta (`UsersPersistence.lockActive`): dos avisos a la vez no pueden contar los dos «dos» y dejar sin suspender una cuenta con tres, y el aviso, su novedad y la suspensión se guardan juntos o no se guarda nada. Borrar la cuenta borra sus avisos y sus novedades ([ADR 0017](0017-borrar-una-cuenta-es-fisico-y-transaccional.md)). El coste: contar los avisos activos es una consulta más en cada aviso y en la lista de usuarios del panel.
 
+Los likes, guardados y retweets de una cuenta suspendida dejan de contar en los posts de otros y vuelven al reactivarla (`PostsPersistence.shiftInteractionCounts`), en la misma transacción que la suspende o la reactiva. Solo cambia el contador: los arrays conservan a la cuenta, que es lo que permite volver. Por eso borrar una cuenta ya suspendida quita su rastro sin volver a restar. El contador es uno para todos, también para el admin.
+
 ## Alternativas rechazadas
 
 **Un contador de avisos en el usuario**: no guarda el motivo ni el post de cada uno, ni permite retirar uno concreto.
 
 **Borrar las novedades al verlas**: se pierde el historial, y de las reactivaciones no queda rastro en ningún otro sitio.
+
+**Restar las suspendidas al leer cada post**: no habría nada que ajustar al suspender, pero cada página del feed pagaría otra consulta para saber de quién es cada retweet, y suspender es raro.

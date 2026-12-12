@@ -392,6 +392,50 @@ describe('ModerationService.reactivate', () => {
     await expect(warnBuggy()).resolves.toMatchObject({ isActive: false });
   });
 
+  it('sus likes, guardados y retweets dejan de contar al suspenderla y vuelven al reactivarla', async () => {
+    const postId = new ObjectId();
+    const retweetId = new ObjectId();
+    const otherId = new ObjectId();
+    await db.collection<PostDocument>('posts').insertMany([
+      newPost(postId, {
+        userId: otherId,
+        likes: [ids.buggy, otherId],
+        likesCount: 2,
+        bookmarks: [ids.buggy, otherId],
+        bookmarksCount: 2,
+        retweets: [retweetId, new ObjectId()],
+        retweetsCount: 2,
+      }),
+      newPost(retweetId, { isRetweet: true, retweetOf: postId }),
+    ]);
+    const counts = () =>
+      db.collection<PostDocument>('posts').findOne(
+        { _id: postId },
+        {
+          projection: {
+            _id: 0,
+            likesCount: 1,
+            bookmarksCount: 1,
+            retweetsCount: 1,
+          },
+        },
+      );
+
+    await suspendBuggy();
+    await expect(counts()).resolves.toEqual({
+      likesCount: 1,
+      bookmarksCount: 1,
+      retweetsCount: 1,
+    });
+
+    await service.reactivate(admin, buggyId);
+    await expect(counts()).resolves.toEqual({
+      likesCount: 2,
+      bookmarksCount: 2,
+      retweetsCount: 2,
+    });
+  });
+
   it('una cuenta activa da USER_NOT_SUSPENDED', async () => {
     await expect(service.reactivate(admin, buggyId)).rejects.toMatchObject({
       code: 'USER_NOT_SUSPENDED',

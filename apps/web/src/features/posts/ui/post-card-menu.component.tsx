@@ -35,10 +35,9 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
     return null;
   }
 
-  const contentAuthorId =
-    post.isRetweet && post.originalAuthor
-      ? post.originalAuthor._id
-      : post.userId._id;
+  // A una suspendida no se la sigue ni se la avisa: la API lo rechaza.
+  const { _id: contentAuthorId, isActive: isAuthorActive } =
+    post.isRetweet && post.originalAuthor ? post.originalAuthor : post.userId;
   const isContentAuthor = user._id === contentAuthorId;
   const isFollowing = user.following.includes(contentAuthorId);
   // En un retweet se borra el original, que se lleva sus retweets (como Twitter).
@@ -87,19 +86,21 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
                   {t('posts.menu_view_profile')}
                 </Link>
               </DropdownMenu.Item>
-              <DropdownMenu.Item
-                disabled={isBusy}
-                onSelect={() =>
-                  setFollowing.mutate({
-                    targetUserId: contentAuthorId,
-                    following: !isFollowing,
-                  })
-                }
-              >
-                {isFollowing
-                  ? t('posts.menu_unfollow')
-                  : t('posts.menu_follow')}
-              </DropdownMenu.Item>
+              {isAuthorActive ? (
+                <DropdownMenu.Item
+                  disabled={isBusy}
+                  onSelect={() =>
+                    setFollowing.mutate({
+                      targetUserId: contentAuthorId,
+                      following: !isFollowing,
+                    })
+                  }
+                >
+                  {isFollowing
+                    ? t('posts.menu_unfollow')
+                    : t('posts.menu_follow')}
+                </DropdownMenu.Item>
+              ) : null}
             </>
           ) : null}
           {canDelete && onDeletePost ? (
@@ -111,7 +112,7 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
               {t('posts.menu_delete')}
             </DropdownMenu.Item>
           ) : null}
-          {canWarn ? (
+          {canWarn && isAuthorActive ? (
             <>
               <DropdownMenu.Separator />
               <DropdownMenu.Item

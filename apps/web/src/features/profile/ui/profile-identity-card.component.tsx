@@ -132,7 +132,7 @@ export function ProfileIdentityCard({
           </Text>
         )}
 
-        {!isOwner ? (
+        {!isOwner && user.isActive ? (
           <ProfileFollowButton userId={user._id} isFollowing={isFollowing} />
         ) : null}
 

@@ -20,7 +20,7 @@ export function ProfileFollowButton({
       type="button"
       size="2"
       color={isFollowing ? 'gray' : 'orange'}
-      variant={isFollowing ? 'soft' : 'solid'}
+      variant={isFollowing ? 'outline' : 'solid'}
       disabled={setFollowing.isPending}
       onClick={() =>
         setFollowing.mutate({ targetUserId: userId, following: !isFollowing })

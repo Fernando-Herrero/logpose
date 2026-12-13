@@ -20,7 +20,7 @@ Pendiente: cartas, comentarios, página de notificaciones y búsqueda.
 
 ```
 apps/web/            → Next.js 16 (Pages Router), Tailwind 4, Radix Themes y TanStack Query. Puerto 3000
-apps/api/            → NestJS 11 con @orpc/nest y MongoDB. Puerto 4000
+apps/api/            → NestJS 12 con @orpc/nest y MongoDB. Puerto 4000
 packages/contracts/  → contratos oRPC y schemas Zod que comparten las dos apps
 ```
 

@@ -14,11 +14,12 @@
     "type-check": "turbo run type-check"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.0.2",
-    "@commitlint/config-conventional": "^21.0.2",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@logpose/eslint-config": "workspace:*",
     "@logpose/typescript-config": "workspace:*",
     "@types/node": "catalog:",
+    "@typescript/native": "catalog:",
     "husky": "^9.1.7",
     "prettier": "catalog:",
     "prettier-plugin-packagejson": "catalog:",
@@ -27,8 +28,8 @@
     "turbo": "catalog:",
     "typescript": "catalog:"
   },
-  "packageManager": "pnpm@11.6.0+sha512.9a36518224080c6fe5165afdcfe79bfa118c29be703f3f462b1e32efe1e98e47e8750b148e08286250aad4113cc7993ca413c4e2cd447752708c2ee5751bc95f",
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
   "engines": {
-    "node": "24.16.0"
+    "node": "24.24.0"
   }
 }

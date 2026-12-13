@@ -152,50 +152,44 @@ export function normalizeResearch(input: unknown) {
     );
 
   return {
-    sagas: sagas.map(
-      (saga): Saga => ({
-        slug: saga.slug,
-        totalArcs: saga.arcs.length,
-        totalEpisodes: saga.arcs.reduce(
-          (sum, arc) => sum + arc.episodes.length,
-          0,
-        ),
-      }),
-    ),
-    arcs: arcs.map(
-      (arc): Arc => ({
-        slug: arc.slug,
-        sagaSlug: arc.sagaSlug,
-        type: arc.type,
-        totalEpisodes: arc.episodes.length,
-        firstEpisode: Math.min(...arc.episodes.map(episode => episode.number)),
-        skippableEpisodes: arc.episodes
-          .filter(
-            episode => episode.canon === 'filler' || episode.canon === 'recap',
-          )
-          .map(episode => episode.number)
-          .sort((a, b) => a - b),
-      }),
-    ),
-    episodes: episodes.map(
-      (episode): Episode => ({
-        number: episode.number,
-        arcSlug: episode.arcSlug,
-        type: episode.canon,
-        adaptsChapters: episode.adaptsChapters,
-        events: episode.events,
-        closesArc: episode.closesArc,
-        closesSaga: episode.closesSaga,
-        experience: episode.experience,
-        rewards: {
-          characters: [],
-          items: [],
-          fruits: [],
-          swords: [],
-          boats: [],
-        },
-      }),
-    ),
+    sagas: sagas.map((saga): Saga => ({
+      slug: saga.slug,
+      totalArcs: saga.arcs.length,
+      totalEpisodes: saga.arcs.reduce(
+        (sum, arc) => sum + arc.episodes.length,
+        0,
+      ),
+    })),
+    arcs: arcs.map((arc): Arc => ({
+      slug: arc.slug,
+      sagaSlug: arc.sagaSlug,
+      type: arc.type,
+      totalEpisodes: arc.episodes.length,
+      firstEpisode: Math.min(...arc.episodes.map(episode => episode.number)),
+      skippableEpisodes: arc.episodes
+        .filter(
+          episode => episode.canon === 'filler' || episode.canon === 'recap',
+        )
+        .map(episode => episode.number)
+        .sort((a, b) => a - b),
+    })),
+    episodes: episodes.map((episode): Episode => ({
+      number: episode.number,
+      arcSlug: episode.arcSlug,
+      type: episode.canon,
+      adaptsChapters: episode.adaptsChapters,
+      events: episode.events,
+      closesArc: episode.closesArc,
+      closesSaga: episode.closesSaga,
+      experience: episode.experience,
+      rewards: {
+        characters: [],
+        items: [],
+        fruits: [],
+        swords: [],
+        boats: [],
+      },
+    })),
     locales: {
       es: localeTexts('es'),
       en: localeTexts('en'),

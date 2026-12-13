@@ -4,55 +4,53 @@ packages:
 
 allowBuilds:
     bcrypt: true
-    esbuild: true
     sharp: true
     unrs-resolver: true
     "@nestjs/core": true
     mongodb-memory-server: false
 
 catalog:
-    "@orpc/client": 1.15.5
-    "@orpc/contract": 1.15.5
-    "@orpc/openapi-client": 1.15.5
-    "@orpc/openapi": 1.15.5
-    "@orpc/server": 1.15.5
-    "@orpc/zod": 1.15.5
-    turbo: ^2.9.18
-    typescript: ^5.9.3
-    vitest: ^4.1.11
-    zod: ^4.4.3
-    "@tanstack/react-query": ^5.100.1
-    "@types/node": ^22.10.0
-    "@types/react": ^19.2.14
-    "@types/react-dom": ^19.2.3
-    prettier: ^3.8.3
-    prettier-plugin-packagejson: ^3.0.2
-    prettier-plugin-sort-json: ^4.2.0
-    prettier-plugin-tailwindcss: ^0.8.0
-    eslint: ^9.28.0
-    "@eslint/js": ^9.28.0
+    "@orpc/client": 1.17.3
+    "@orpc/contract": 1.17.3
+    "@orpc/openapi-client": 1.17.3
+    "@orpc/openapi": 1.17.3
+    "@orpc/server": 1.17.3
+    "@orpc/zod": 1.17.3
+    turbo: ^2.11.14
+    # `tsc` es TypeScript 7; ESLint, Next y Nest aún piden la API de la 6 al importar `typescript`.
+    typescript: npm:@typescript/typescript6@^6.0.2
+    "@typescript/native": npm:typescript@^7.0.2
+    vitest: ^5.1.2
+    zod: ^4.6.7
+    "@tanstack/react-query": ^5.108.7
+    "@types/node": ^24.0.0
+    "@types/react": ^19.3.3
+    "@types/react-dom": ^19.3.0
+    prettier: ^3.10.2
+    prettier-plugin-packagejson: ^3.1.0
+    prettier-plugin-sort-json: ^4.3.0
+    prettier-plugin-tailwindcss: ^0.8.1
+    eslint: ^9.39.5
+    "@eslint/js": ^9.39.5
     "@eslint/eslintrc": ^3.3.5
-    eslint-config-prettier: ^10.1.5
-    eslint-plugin-better-tailwindcss: ^4.11.0
-    eslint-plugin-import: ^2.31.0
+    eslint-config-prettier: ^10.2.0
+    eslint-plugin-better-tailwindcss: ^4.12.0
+    eslint-plugin-import: ^2.32.0
     eslint-plugin-jsx-a11y: ^6.10.2
-    eslint-plugin-react-hooks: ^5.2.0
-    eslint-plugin-simple-import-sort: ^13.0.0
+    eslint-plugin-react-hooks: ^7.1.1
+    eslint-plugin-simple-import-sort: ^14.0.0
     eslint-plugin-unused-imports: ^4.4.1
-    eslint-plugin-turbo: ^2.9.12
-    "@typescript-eslint/parser": ^8.59.0
-    typescript-eslint: ^8.59.2
-    globals: ^16.2.0
-    "@tanstack/eslint-plugin-query": ^5.81.2
+    eslint-plugin-turbo: ^2.11.14
+    "@typescript-eslint/parser": ^8.75.0
+    typescript-eslint: ^8.75.0
+    globals: ^17.15.0
+    "@tanstack/eslint-plugin-query": ^5.108.7
     "@next/eslint-plugin-next": ^16.2.4
-    "@orpc/nest": 1.15.5
-    "@nestjs/common": ^11.0.0
-    "@nestjs/core": ^11.0.0
-    "@nestjs/platform-express": ^11.0.0
-    "@nestjs/config": ^4.0.0
-    "@nestjs/terminus": ^11.1.1
-    "@nestjs/testing": ^11.0.0
+    "@orpc/nest": 1.17.3
+    "@nestjs/common": ^12.6.3
+    "@nestjs/core": ^12.6.3
+    "@nestjs/platform-express": ^12.6.3
+    "@nestjs/config": ^12.1.1
+    "@nestjs/terminus": ^12.2.1
+    "@nestjs/testing": ^12.6.3
     "@phosphor-icons/react": ^2.1.10
-
-minimumReleaseAgeExclude:
-    - "@jperezmart/nest-mongodb@0.1.0"

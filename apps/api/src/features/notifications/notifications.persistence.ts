@@ -5,11 +5,7 @@ import { type ClientSession, type Collection, ObjectId } from 'mongodb';
 import { isDuplicateKeyError } from '../../integrations/mongodb/duplicate-key-error.js';
 
 export type NotificationType =
-  | 'like'
-  | 'bookmark'
-  | 'comment'
-  | 'follow'
-  | 'retweet';
+  'like' | 'bookmark' | 'comment' | 'follow' | 'retweet';
 
 type NotificationDocument = {
   _id: ObjectId;

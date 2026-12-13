@@ -7,8 +7,7 @@ import type { UsersPersistence } from '../users/users.persistence.js';
 
 /** Quién hace la petición. Lo resuelve `SessionGuard` una vez por request. */
 export type Viewer =
-  | { kind: 'anonymous' }
-  | { kind: 'user'; id: string; role: UserRole };
+  { kind: 'anonymous' } | { kind: 'user'; id: string; role: UserRole };
 
 export type UserViewer = Extract<Viewer, { kind: 'user' }>;
 

@@ -9,8 +9,7 @@ import { useLocale } from '@/integrations/next-i18next/use-locale';
 
 type ExperienceFloatProps = {
   progress:
-    | { before: SerieProgressState; after: SerieProgressState }
-    | undefined;
+    { before: SerieProgressState; after: SerieProgressState } | undefined;
   children: ReactNode;
 };
 

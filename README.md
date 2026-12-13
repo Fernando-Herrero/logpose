@@ -28,7 +28,7 @@ La web llama a la API con un cliente oRPC tipado desde `packages/contracts`, as�
 
 ## Arrancar en local
 
-Requisitos: Node 24.16.0 (`.node-version`), pnpm 11.6 y un MongoDB en replica set, porque borrar una cuenta usa una transacción. Atlas ya lo es; en local, `docker compose up -d` levanta uno en el puerto 27017 que vale con el `MONGODB_URI` de `.env.example`.
+Requisitos: Node 24.24.0 (`.node-version`), pnpm 12.29 y un MongoDB en replica set, porque borrar una cuenta usa una transacción. Atlas ya lo es; en local, `docker compose up -d` levanta uno en el puerto 27017 que vale con el `MONGODB_URI` de `.env.example`.
 
 ```bash
 docker compose up -d

@@ -32,6 +32,7 @@
   "devDependencies": {
     "@logpose/eslint-config": "workspace:*",
     "@logpose/typescript-config": "workspace:*",
+    "@typescript/native": "catalog:",
     "eslint": "catalog:",
     "prettier": "catalog:",
     "typescript": "catalog:"

@@ -2,14 +2,14 @@ name: logpose-prod
 
 services:
   api:
-    image: logpose-api
+    image: ghcr.io/fernando-herrero/logpose-api
     env_file: .env.docker
     restart: unless-stopped
     ports:
       - '4010:4000'
 
   worker:
-    image: logpose-api
+    image: ghcr.io/fernando-herrero/logpose-api
     command: ['node', 'dist/worker.js']
     env_file: .env.docker
     restart: unless-stopped

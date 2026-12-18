@@ -300,7 +300,8 @@
     "title": "問題が発生しました",
     "retry": "再試行",
     "back_home": "ホームに戻る",
-    "message": "このセクションを読み込めませんでした。"
+    "message": "このセクションを読み込めませんでした。",
+    "crew_alt": "麦わらの一味"
   },
   "faq": {
     "meta_title": "FAQ — LogPose",
@@ -435,9 +436,7 @@
   "not_found": {
     "meta_title": "ページが見つかりません — LogPose",
     "title": "404 — ページが見つかりません",
-    "message": "おっと！このページが見つかりませんでした。",
-    "back_home": "ホームに戻る",
-    "crew_alt": "麦わらの一味"
+    "message": "おっと！このページが見つかりませんでした。"
   },
   "posts": {
     "like_action": "いいね",
@@ -663,6 +662,11 @@
     "next_arc_progress": "{{watched}} / {{total}} 話",
     "next_arc_heading": "次の目的地：{{arc}}",
     "next_arc_remaining_other": "あと{{count}}話"
+  },
+  "server_error": {
+    "meta_title": "サーバーエラー — LogPose",
+    "title": "500 — 問題が発生しました",
+    "message": "ページを読み込めませんでした。しばらくしてからもう一度お試しください。"
   },
   "settings": {
     "subtitle": "アカウント、プライバシー、設定を管理",

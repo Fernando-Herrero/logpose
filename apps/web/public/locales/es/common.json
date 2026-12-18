@@ -304,7 +304,8 @@
     "title": "Algo salió mal",
     "retry": "Reintentar",
     "back_home": "Volver al inicio",
-    "message": "No se ha podido cargar esta sección."
+    "message": "No se ha podido cargar esta sección.",
+    "crew_alt": "Tripulación del Sombrero de Paja"
   },
   "faq": {
     "meta_title": "FAQ — LogPose",
@@ -439,9 +440,7 @@
   "not_found": {
     "meta_title": "Página no encontrada — LogPose",
     "title": "404 — Página no encontrada",
-    "message": "¡Oops! No pudimos encontrar esta página.",
-    "back_home": "Volver al inicio",
-    "crew_alt": "Tripulación del Sombrero de Paja"
+    "message": "¡Oops! No pudimos encontrar esta página."
   },
   "posts": {
     "like_action": "Me gusta",
@@ -672,6 +671,11 @@
     "next_arc_heading": "Rumbo a {{arc}}",
     "next_arc_remaining_one": "Falta {{count}} episodio",
     "next_arc_remaining_other": "Faltan {{count}} episodios"
+  },
+  "server_error": {
+    "meta_title": "Error del servidor — LogPose",
+    "title": "500 — Algo ha fallado",
+    "message": "No hemos podido cargar esta página. Inténtalo de nuevo en unos segundos."
   },
   "settings": {
     "subtitle": "Gestiona tu cuenta, privacidad y preferencias",

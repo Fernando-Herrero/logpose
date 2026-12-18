@@ -304,7 +304,8 @@
     "title": "Something went wrong",
     "retry": "Retry",
     "back_home": "Back to home",
-    "message": "This section could not be loaded."
+    "message": "This section could not be loaded.",
+    "crew_alt": "Straw Hat crew"
   },
   "faq": {
     "meta_title": "FAQ — LogPose",
@@ -439,9 +440,7 @@
   "not_found": {
     "meta_title": "Page not found — LogPose",
     "title": "404 — Page not found",
-    "message": "Oops! We couldn't find this page.",
-    "back_home": "Back to home",
-    "crew_alt": "Straw Hat crew"
+    "message": "Oops! We couldn't find this page."
   },
   "posts": {
     "like_action": "Like",
@@ -672,6 +671,11 @@
     "next_arc_heading": "Heading for {{arc}}",
     "next_arc_remaining_one": "{{count}} episode to go",
     "next_arc_remaining_other": "{{count}} episodes to go"
+  },
+  "server_error": {
+    "meta_title": "Server error — LogPose",
+    "title": "500 — Something went wrong",
+    "message": "We couldn't load this page. Please try again in a few seconds."
   },
   "settings": {
     "subtitle": "Manage your account, privacy and preferences",

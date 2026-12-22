@@ -329,27 +329,21 @@
   "faq": {
     "meta_title": "FAQ — LogPose",
     "title_what_is": "What is this One Piece app?",
-    "text_what_is": "It is a social network inspired by Twitter, but set in the world of One Piece. You can follow chapters, unlock characters, ships, and items, and manage everything from your own Dashboard.",
+    "text_what_is": "It is a social network inspired by Twitter, but set in the world of One Piece. You mark the episodes you have watched, level up, unlock avatars and share your thoughts with other fans.",
     "title_how_create_profile": "How do I create my profile?",
-    "text_how_create_profile": "From the Dashboard, go to the 'Profile' section. There you can customize your avatar, username, and pirate biography.",
-    "title_how_unlock_characters": "How do I unlock characters?",
-    "text_how_unlock_characters": "Characters are unlocked by following chapters of the series or completing challenges within the app. Each story progress gives you access to new nakamas.",
-    "title_what_are_items": "What are items?",
-    "text_what_are_items": "Items are collectible objects inspired by the world of One Piece, such as Devil Fruits or treasures. They allow you to personalize your experience and improve your profile.",
+    "text_how_create_profile": "From the Dashboard, go to the 'Profile' section. There you can customize your avatar, display name, and pirate biography.",
+    "title_how_unlock_avatars": "How do I unlock avatars?",
+    "text_how_unlock_avatars": "By progressing through the series: when a character joins the crew, you can use them as your avatar.",
     "title_can_interact_users": "Can I interact with other users?",
     "text_can_interact_users": "Yes! You can follow other pirates, like their posts, and share theories about One Piece.",
     "title_what_is_dashboard": "What is the Dashboard?",
-    "text_what_is_dashboard": "The Dashboard is your personal base. From there you manage your profile, see your unlocked characters, ships, items, series cards, and track your progress.",
-    "title_what_are_series_cards": "What are series cards?",
-    "text_what_are_series_cards": "They are collectible representations of chapters, scenes, and characters. As you progress in the story, you unlock new cards for your collection.",
+    "text_what_is_dashboard": "The Dashboard is your personal base. From there you manage your profile and see your next episode, how far you are from the next level, and what the people you follow are posting.",
     "title_need_to_pay": "Do I need to pay to use the app?",
-    "text_need_to_pay": "The app is free. Some additional features or premium collectibles may be available as optional purchases.",
+    "text_need_to_pay": "No, the app is free. The Premium option is a simulation: nothing is charged.",
     "title_how_report_bug": "How do I report a problem or bug?",
     "text_how_report_bug": "In the Dashboard, you'll find the 'Help' section. From there you can report errors or suggest improvements.",
     "title_use_without_seen": "Can I use the app without having seen One Piece?",
-    "text_use_without_seen": "Of course! Although it is designed for fans, it can also serve as a fun guide to follow the series and discover its characters gradually.",
-    "title_special_events": "Will there be special events?",
-    "text_special_events": "Yes. Periodically we launch themed events (like the One Piece anniversary or highlighted sagas) that allow you to unlock unique content."
+    "text_use_without_seen": "Of course! Although it is designed for fans, it can also serve as a fun guide to follow the series and discover its characters gradually."
   },
   "history": {
     "meta_title": "History — LogPose",
@@ -386,15 +380,15 @@
   },
   "landing": {
     "meta_title": "LogPose — Track your One Piece journey",
-    "meta_description": "Track your progress, collect cards and connect with fellow One Piece fans in a single crew log.",
-    "tagline": "Track · Collect · Sail",
+    "meta_description": "Track your progress, level up and connect with fellow One Piece fans in a single crew log.",
+    "tagline": "Track · Share · Sail",
     "scroll": "Scroll",
     "features_title": "Your voyage starts here",
     "features_sub": "Follow your favourite series, unlock rewards and connect with fans in a single crew log.",
     "cards": {
       "dashboard": {
         "title": "Personal dashboard",
-        "text": "Real-time notifications, last episode watched and your series progress, all in one control center."
+        "text": "Your next episode, your level and your series progress, all in one control center."
       },
       "social": {
         "title": "Built-in social",
@@ -402,11 +396,11 @@
       },
       "content": {
         "title": "Organized content",
-        "text": "Chapters and arcs structured chronologically, unlocked gradually as you advance."
+        "text": "Episodes and arcs in chronological order, with the manga chapters each one adapts."
       },
       "gamification": {
         "title": "Levels & rankings",
-        "text": "Every episode earns XP. Climb the ranks, unlock collectibles and compete on global leaderboards."
+        "text": "Every episode earns XP. Level up, unlock avatars and compete on the global leaderboard."
       },
       "progress": {
         "title": "Series progress",
@@ -627,8 +621,8 @@
     "collection_title": "Collection",
     "collection_view_all": "View cards",
     "collection_total": "{{count}} cards unlocked",
-    "collection_empty": "No cards unlocked yet — progress through the series.",
-    "collection_empty_other": "This nakama hasn't unlocked any cards yet.",
+    "collection_empty": "Cards are not available yet.",
+    "collection_empty_other": "Cards are not available yet.",
     "collection_characters": "Characters",
     "collection_items": "Items",
     "collection_fruits": "Devil fruits",

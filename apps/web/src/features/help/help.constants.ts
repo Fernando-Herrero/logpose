@@ -7,15 +7,12 @@
 export const FAQ_ITEMS = [
   ['title_what_is', 'text_what_is'],
   ['title_how_create_profile', 'text_how_create_profile'],
-  ['title_how_unlock_characters', 'text_how_unlock_characters'],
-  ['title_what_are_items', 'text_what_are_items'],
+  ['title_how_unlock_avatars', 'text_how_unlock_avatars'],
   ['title_can_interact_users', 'text_can_interact_users'],
   ['title_what_is_dashboard', 'text_what_is_dashboard'],
-  ['title_what_are_series_cards', 'text_what_are_series_cards'],
   ['title_need_to_pay', 'text_need_to_pay'],
   ['title_how_report_bug', 'text_how_report_bug'],
   ['title_use_without_seen', 'text_use_without_seen'],
-  ['title_special_events', 'text_special_events'],
 ] as const;
 
 const AVATAR = '/landing/characters/avatars';

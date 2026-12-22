@@ -7,10 +7,10 @@ import { useSettingsPreferences } from '@/features/settings/use-settings-prefere
 /**
  * Cada clave corresponde a un `NotificationType` del módulo Nest de
  * notificaciones, para que apagar una aquí signifique algo en el servidor.
+ * Falta `comments`: todavía no se puede comentar.
  */
 const NOTIFICATION_TOGGLES = [
   { key: 'likes', labelKey: 'settings.notifications.likes' },
-  { key: 'comments', labelKey: 'settings.notifications.comments' },
   { key: 'follows', labelKey: 'settings.notifications.follows' },
   { key: 'bookmarks', labelKey: 'settings.notifications.bookmarks' },
   { key: 'retweets', labelKey: 'settings.notifications.retweets' },

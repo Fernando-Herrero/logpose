@@ -329,27 +329,21 @@
   "faq": {
     "meta_title": "FAQ — LogPose",
     "title_what_is": "¿Qué es esta app de One Piece?",
-    "text_what_is": "Es una red social inspirada en Twitter, pero ambientada en el mundo de One Piece. Puedes seguir los capítulos, desbloquear personajes, barcos e ítems, y gestionar todo desde tu propio Dashboard.",
+    "text_what_is": "Es una red social inspirada en Twitter, pero ambientada en el mundo de One Piece. Marcas los episodios que has visto, subes de nivel, desbloqueas avatares y compartes lo que piensas con otros fans.",
     "title_how_create_profile": "¿Cómo creo mi perfil?",
-    "text_how_create_profile": "Desde el Dashboard, ve a la sección 'Perfil'. Allí puedes personalizar tu avatar, nombre de usuario y biografía pirata.",
-    "title_how_unlock_characters": "¿Cómo desbloqueo personajes?",
-    "text_how_unlock_characters": "Los personajes se desbloquean siguiendo capítulos de la serie o completando retos dentro de la app. Cada avance en la historia te dará acceso a nuevos nakamas.",
-    "title_what_are_items": "¿Qué son los ítems?",
-    "text_what_are_items": "Los ítems son objetos coleccionables inspirados en el mundo de One Piece, como Frutas del Diablo o tesoros. Te permiten personalizar tu experiencia y mejorar tu perfil.",
+    "text_how_create_profile": "Desde el Dashboard, ve a la sección 'Perfil'. Allí puedes personalizar tu avatar, tu nombre visible y tu biografía pirata.",
+    "title_how_unlock_avatars": "¿Cómo desbloqueo avatares?",
+    "text_how_unlock_avatars": "Avanzando en la serie: cuando un personaje se une a la tripulación, puedes ponértelo de avatar.",
     "title_can_interact_users": "¿Puedo interactuar con otros usuarios?",
     "text_can_interact_users": "¡Sí! Puedes seguir a otros piratas, dar 'me gusta' a sus publicaciones y compartir teorías sobre One Piece.",
     "title_what_is_dashboard": "¿Qué es el Dashboard?",
-    "text_what_is_dashboard": "El Dashboard es tu base personal. Desde allí manejas tu perfil, ves tus personajes desbloqueados, barcos, ítems, cartas de la serie y controlas tu progreso.",
-    "title_what_are_series_cards": "¿Qué son las cartas de la serie?",
-    "text_what_are_series_cards": "Son representaciones coleccionables de capítulos, escenas y personajes. Al avanzar en la historia, desbloqueas nuevas cartas para tu colección.",
+    "text_what_is_dashboard": "El Dashboard es tu base personal. Desde allí manejas tu perfil, ves tu siguiente episodio, cuánto te falta para subir de nivel y lo que publica la gente a la que sigues.",
     "title_need_to_pay": "¿Necesito pagar para usar la app?",
-    "text_need_to_pay": "La app es gratuita. Algunas funciones adicionales o coleccionables premium pueden estar disponibles como compras opcionales.",
+    "text_need_to_pay": "No, la app es gratuita. La opción Premium es una simulación: no se cobra nada.",
     "title_how_report_bug": "¿Cómo reporto un problema o bug?",
     "text_how_report_bug": "En el Dashboard encontrarás la sección 'Ayuda'. Desde ahí puedes reportar errores o sugerir mejoras.",
     "title_use_without_seen": "¿Puedo usar la app sin haber visto One Piece?",
-    "text_use_without_seen": "¡Claro! Aunque está diseñada para fans, también puede servirte como una guía divertida para seguir la serie y descubrir sus personajes poco a poco.",
-    "title_special_events": "¿Habrá eventos especiales?",
-    "text_special_events": "Sí. Periódicamente lanzamos eventos temáticos (como el aniversario de One Piece o sagas destacadas) que permiten desbloquear contenido único."
+    "text_use_without_seen": "¡Claro! Aunque está diseñada para fans, también puede servirte como una guía divertida para seguir la serie y descubrir sus personajes poco a poco."
   },
   "history": {
     "meta_title": "Historia — LogPose",
@@ -386,15 +380,15 @@
   },
   "landing": {
     "meta_title": "LogPose — Sigue tu viaje por One Piece",
-    "meta_description": "Sigue tu progreso, colecciona cartas y conecta con otros fans de One Piece en un único diario de tripulación.",
-    "tagline": "Sigue · Colecciona · Navega",
+    "meta_description": "Sigue tu progreso, sube de nivel y conecta con otros fans de One Piece en un único diario de tripulación.",
+    "tagline": "Sigue · Comparte · Navega",
     "scroll": "Scroll",
     "features_title": "Tu viaje empieza aquí",
     "features_sub": "Sigue tu serie favorita, desbloquea recompensas y conecta con otros fans en un único diario de tripulación.",
     "cards": {
       "dashboard": {
         "title": "Dashboard personal",
-        "text": "Notificaciones en tiempo real, último capítulo visto y el progreso de tu serie, todo en un mismo centro de control."
+        "text": "Tu siguiente episodio, tu nivel y el progreso de tu serie, todo en un mismo centro de control."
       },
       "social": {
         "title": "Red social integrada",
@@ -402,11 +396,11 @@
       },
       "content": {
         "title": "Contenido organizado",
-        "text": "Capítulos y arcos estructurados cronológicamente, desbloqueados poco a poco según avanzas."
+        "text": "Episodios y arcos en orden cronológico, con los capítulos del manga que adapta cada uno."
       },
       "gamification": {
         "title": "Niveles y rankings",
-        "text": "Cada capítulo suma experiencia. Sube de nivel, desbloquea coleccionables y compite en rankings globales."
+        "text": "Cada episodio suma experiencia. Sube de nivel, desbloquea avatares y compite en el ranking global."
       },
       "progress": {
         "title": "Progreso de serie",
@@ -627,8 +621,8 @@
     "collection_title": "Colección",
     "collection_view_all": "Ver cartas",
     "collection_total": "{{count}} cartas desbloqueadas",
-    "collection_empty": "Aún no has desbloqueado cartas — avanza en la serie.",
-    "collection_empty_other": "Este nakama aún no ha desbloqueado cartas.",
+    "collection_empty": "Las cartas todavía no están disponibles.",
+    "collection_empty_other": "Las cartas todavía no están disponibles.",
     "collection_characters": "Personajes",
     "collection_items": "Objetos",
     "collection_fruits": "Frutas",

@@ -60,7 +60,7 @@ export function CardPaymentForm({
     }
   }
 
-  async function handleSubmit(event: React.FormEvent) {
+  async function handleSubmit(event: React.SubmitEvent) {
     event.preventDefault();
     setSubmitted(true);
 

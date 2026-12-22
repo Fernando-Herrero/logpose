@@ -22,10 +22,12 @@ export class ContactMessagesPersistence implements OnModuleInit {
 
   async onModuleInit() {
     // Parcial: los mensajes sin cuenta no se buscan por usuario.
-    await this.messages.createIndex(
-      { userId: 1 },
-      { partialFilterExpression: { userId: { $exists: true } } },
-    );
+    await this.messages.createIndexes([
+      {
+        key: { userId: 1 },
+        partialFilterExpression: { userId: { $exists: true } },
+      },
+    ]);
   }
 
   async insert(message: Omit<ContactMessageDocument, '_id'>) {

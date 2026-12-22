@@ -1,7 +1,7 @@
 import { createContactMessageSchema } from '@logpose/contracts/features/contact/schemas';
 import { Button, Card, Heading, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import { type FormEvent, useRef, useState } from 'react';
+import { type SubmitEvent, useRef, useState } from 'react';
 import type * as z from 'zod/v4';
 
 import {
@@ -40,7 +40,7 @@ export function ContactForm({ initialValues, titleAs }: ContactFormProps) {
   // Al enviar, y al volver, desaparece el botón pulsado: el foco pasa a la tarjeta, que se queda.
   const cardRef = useRef<HTMLDivElement>(null);
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
     const result = createContactMessageSchema.safeParse(form);
     setIssues(result.error?.issues ?? []);

@@ -1,7 +1,7 @@
 import { warningReasonSchema } from '@logpose/contracts/features/moderation/schemas';
 import { Button, Dialog, Flex, Text, TextArea } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import { type FormEvent, type ReactElement, useId, useState } from 'react';
+import { type ReactElement, type SubmitEvent, useId, useState } from 'react';
 import type * as z from 'zod/v4';
 
 import { getFieldErrorMessage } from '@/components/form/field-error-message';
@@ -76,7 +76,7 @@ function ReasonForm({
   const [issue, setIssue] = useState<z.core.$ZodIssue>();
   const error = getFieldErrorMessage(issue, t);
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
     const result = warningReasonSchema.safeParse(reason);
     setIssue(result.error?.issues[0]);

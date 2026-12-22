@@ -8,7 +8,7 @@ import {
   TextField,
 } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import { type FormEvent, type ReactElement, Suspense, useState } from 'react';
+import { type ReactElement, type SubmitEvent, Suspense, useState } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
@@ -54,7 +54,7 @@ function GuestEntryForm() {
   const guestMutation = useGuestMutation();
   const [start, setStart] = useState('');
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
     const episode = Number(new FormData(event.currentTarget).get('episode'));
     guestMutation.mutate(start === 'all' ? lastArcStart - 1 : episode);

@@ -3,12 +3,27 @@ import 'reflect-metadata';
 import { Logger } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { NestFactory } from '@nestjs/core';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import helmet from 'helmet';
 
 import { AppModule } from './app.module.js';
 import type { ServerEnv } from './integrations/env/server.js';
 import { requestLogMiddleware } from './integrations/http/request-log.middleware.js';
+
+const MINUTE = 60 * 1000;
+
+function limitByIp(windowMs: number, limit: number) {
+  return rateLimit({
+    windowMs,
+    limit,
+    standardHeaders: true,
+    legacyHeaders: false,
+    message: {
+      statusCode: 429,
+      message: 'Too many requests, try again later',
+    },
+  });
+}
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule, {
@@ -43,34 +58,15 @@ async function bootstrap() {
     }),
   );
 
-  const authLimiter = rateLimit({
-    windowMs: 15 * 60 * 1000,
-    max: 30,
-    standardHeaders: true,
-    legacyHeaders: false,
-    message: {
-      statusCode: 429,
-      message: 'Too many requests, try again later',
-    },
-  });
+  // Tope general por IP; el SSR de la web manda la del visitante.
+  expressApp.use('/api', limitByIp(MINUTE, 600));
 
+  const authLimiter = limitByIp(15 * MINUTE, 30);
   expressApp.use('/api/auth/login', authLimiter);
   expressApp.use('/api/auth/register', authLimiter);
 
   // Solo el POST: leer la bandeja no gasta el cupo.
-  expressApp.post(
-    '/api/contact',
-    rateLimit({
-      windowMs: 60 * 60 * 1000,
-      max: 5,
-      standardHeaders: true,
-      legacyHeaders: false,
-      message: {
-        statusCode: 429,
-        message: 'Too many requests, try again later',
-      },
-    }),
-  );
+  expressApp.post('/api/contact', limitByIp(60 * MINUTE, 5));
 
   expressApp.use(requestLogMiddleware);
   await app.listen(port);

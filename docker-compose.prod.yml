@@ -17,6 +17,8 @@ services:
   caddy:
     image: caddy:2
     restart: unless-stopped
+    environment:
+      ORIGIN_SECRET: ${ORIGIN_SECRET:?}
     ports:
       - '80:80'
       - '443:443'

@@ -1,3 +1,8 @@
 logpose-api.duckdns.org {
+	@vercel header X-Origin-Secret {$ORIGIN_SECRET}
+
+	reverse_proxy @vercel api:4000 {
+		header_up X-Forwarded-For {header.X-Real-Ip}
+	}
 	reverse_proxy api:4000
 }

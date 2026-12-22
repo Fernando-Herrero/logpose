@@ -59,7 +59,13 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - run: docker build -t ghcr.io/fernando-herrero/logpose-api .
-      - run: docker push ghcr.io/fernando-herrero/logpose-api
+      # El registro a veces corta la subida («unknown blob»); al repetir, solo sube lo que falta.
+      - run: |
+          for wait in 5 15 0; do
+            docker push ghcr.io/fernando-herrero/logpose-api && exit 0
+            sleep "$wait"
+          done
+          exit 1
 
   deploy:
     needs: image

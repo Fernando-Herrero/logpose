@@ -2,6 +2,7 @@ import { Button, DropdownMenu, Flex, Separator } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 
+import { GuestEntryDialog } from '@/features/auth/ui/guest-entry-dialog.component';
 import { LandingLocaleToggleComponent } from '@/features/landing/ui/landing-locale-toggle.component';
 
 // Links, menu triggers and the language select share one hover: highlight text and underline.
@@ -89,6 +90,19 @@ export function LandingDesktopNav() {
       >
         <Link href="/register">{t('landing.nav.sign_up')}</Link>
       </Button>
+      <GuestEntryDialog
+        trigger={
+          <Button
+            variant="outline"
+            color="gray"
+            size="2"
+            radius="full"
+            className="shrink-0"
+          >
+            {t('auth.guest.open')}
+          </Button>
+        }
+      />
     </Flex>
   );
 }

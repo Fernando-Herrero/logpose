@@ -94,6 +94,35 @@ export function useLoginMutation() {
   return { ...mutation, isRedirecting };
 }
 
+/** Cuenta recién creada con su progreso inicial: el registro y el invitado lo guardan igual. */
+async function withInitialProgress(
+  session: { user: SessionUser },
+  episode: number,
+  t: TFunction,
+) {
+  if (!episode) {
+    return session;
+  }
+
+  // La cuenta ya existe: si el progreso falla se entra con 0 y se corrige desde la serie.
+  const progress = await client.progress
+    .set({ lastWatchedEpisode: episode })
+    .catch(() => null);
+
+  if (!progress) {
+    toast.error(t('serie.progress_error'));
+    return session;
+  }
+
+  return {
+    user: {
+      ...session.user,
+      lastWatchedEpisode: progress.after.lastWatchedEpisode,
+      experience: progress.after.experience,
+    },
+  };
+}
+
 export function useRegisterMutation() {
   const { onSuccess, isRedirecting } = useAuthSubmitFlow();
   const { t } = useTranslation();
@@ -106,30 +135,22 @@ export function useRegisterMutation() {
         ...payload
       } = input;
       const session = await client.auth.register(payload);
-      const episode = Number(lastWatchedEpisode);
 
-      if (!episode) {
-        return session;
-      }
-
-      // La cuenta ya existe: si el progreso falla se entra con 0 y se corrige desde la serie.
-      const progress = await client.progress
-        .set({ lastWatchedEpisode: episode })
-        .catch(() => null);
-
-      if (!progress) {
-        toast.error(t('serie.progress_error'));
-        return session;
-      }
-
-      return {
-        user: {
-          ...session.user,
-          lastWatchedEpisode: progress.after.lastWatchedEpisode,
-          experience: progress.after.experience,
-        },
-      };
+      return withInitialProgress(session, Number(lastWatchedEpisode), t);
     },
+    onSuccess,
+  });
+
+  return { ...mutation, isRedirecting };
+}
+
+export function useGuestMutation() {
+  const { onSuccess, isRedirecting } = useAuthSubmitFlow();
+  const { t } = useTranslation();
+
+  const mutation = useMutation({
+    mutationFn: async (episode: number) =>
+      withInitialProgress(await client.auth.guest(), episode, t),
     onSuccess,
   });
 

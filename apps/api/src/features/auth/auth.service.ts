@@ -1,3 +1,5 @@
+import { randomInt } from 'node:crypto';
+
 import {
   type createUserSchema,
   DEFAULT_PRIVACY,
@@ -36,21 +38,40 @@ export class AuthService {
     res: Response,
   ) {
     assertAnonymous(viewer);
-    const hashedPassword = await bcrypt.hash(input.password, 10);
 
+    return this.createAccount(
+      { ...input, password: await bcrypt.hash(input.password, 10) },
+      res,
+    );
+  }
+
+  /** Cuenta de usar y tirar, una por visitante: así nadie pisa lo que hace otro. */
+  async enterAsGuest(viewer: Viewer, res: Response) {
+    assertAnonymous(viewer);
+    const number = randomInt(100_000, 1_000_000).toString();
+    const username = `invitado-${number}`;
+
+    return this.createAccount(
+      {
+        username,
+        firstName: 'Invitado',
+        lastName: number,
+        email: `${username}@guest.invalid`,
+        // No es un hash de bcrypt: ninguna contraseña coincide.
+        password: '',
+        avatar: '/avatars/luffy/luffy-happy-400.webp',
+      },
+      res,
+    );
+  }
+
+  private async createAccount(
+    input: z.infer<typeof createUserSchema>,
+    res: Response,
+  ) {
     const newUser = await this.usersPersistence
       .insert({
-        username: input.username,
-        firstName: input.firstName,
-        lastName: input.lastName,
-        email: input.email,
-        password: hashedPassword,
-        avatar: input.avatar,
-        displayName: input.displayName,
-        bio: input.bio,
-        coverImage: input.coverImage,
-        phoneNumber: input.phoneNumber,
-        address: input.address,
+        ...input,
         privacy: input.privacy ?? DEFAULT_PRIVACY,
         preferences: DEFAULT_USER_PREFERENCES,
         role: 'user',

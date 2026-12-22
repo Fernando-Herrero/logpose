@@ -204,6 +204,28 @@ describe('Sesiones opacas en Mongo por HTTP', () => {
     ).resolves.toMatchObject({ user: { username: 'nami' } });
   });
 
+  it('cada invitado recibe una cuenta propia y queda dentro', async () => {
+    const { user: first } = await clientWith().auth.guest();
+    const { token } = requireSessionCookie();
+    const { user: second } = await clientWith().auth.guest();
+
+    expect(first.username).toMatch(/^invitado-\d{6}$/);
+    expect(second._id).not.toBe(first._id);
+    await expect(clientWith(token).auth.me()).resolves.toMatchObject({
+      _id: first._id,
+      role: 'user',
+      lastWatchedEpisode: 0,
+    });
+  });
+
+  it('con la sesión abierta no se entra como invitado', async () => {
+    const { token } = await register('invitador');
+
+    await expect(clientWith(token).auth.guest()).rejects.toMatchObject({
+      code: 'ALREADY_AUTHENTICATED',
+    });
+  });
+
   it('el registro abre una sesión: token opaco, _id con su SHA-256 y 30 días de caducidad', async () => {
     const { userId, token } = await register('luffy');
     const cookie = requireSessionCookie();

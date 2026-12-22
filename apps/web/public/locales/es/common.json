@@ -155,6 +155,23 @@
     "network_error": "No se puede conectar con el servidor. Revisa tu conexión",
     "show_password": "Mostrar contraseña",
     "hide_password": "Ocultar contraseña",
+    "guest": {
+      "open": "Entrar como invitado",
+      "title": "Entra sin registrarte",
+      "description": "Te creamos una cuenta solo para ti. Puedes marcar episodios, subir de nivel, desbloquear avatares, publicar y comentar. No podrás subir imágenes, y a las 24 horas se borra con todo lo que hayas hecho.",
+      "start_label": "¿Desde dónde quieres empezar?",
+      "start": {
+        "zero": "Empiezo de cero",
+        "zero_hint": "No he visto One Piece o quiero marcar los episodios desde el primero.",
+        "episode": "Voy por un episodio concreto",
+        "episode_hint": "Marcamos como vistos ese y los anteriores.",
+        "all": "Enséñamelo todo",
+        "all_hint": "Quiero ver la app completa y no me importan los spoilers."
+      },
+      "episode_label": "¿Por qué episodio vas?",
+      "submit": "Entrar",
+      "cancel": "Cancelar"
+    },
     "errors": {
       "INVALID_CREDENTIALS": "Correo o contraseña incorrectos",
       "UNAUTHORIZED": "No autorizado",

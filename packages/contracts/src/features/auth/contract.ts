@@ -55,6 +55,15 @@ export const authContract = oc
       .errors(authErrors)
       .output(authSessionSchema),
 
+    guest: oc
+      .route({
+        method: 'POST',
+        path: '/guest',
+        description: 'Create a temporary guest account and sign in',
+      })
+      .errors(authErrors)
+      .output(authSessionSchema),
+
     login: oc
       .route({
         method: 'POST',

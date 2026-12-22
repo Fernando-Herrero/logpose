@@ -31,6 +31,17 @@ export class AuthController {
   }
 
   @Public()
+  @Implement(contract.auth.guest)
+  guest() {
+    return implement(contract.auth.guest).handler(({ context }) =>
+      this.authService.enterAsGuest(
+        context.request.viewer,
+        this.response(context.request.res),
+      ),
+    );
+  }
+
+  @Public()
   @Implement(contract.auth.login)
   login() {
     return implement(contract.auth.login).handler(({ input, context }) =>

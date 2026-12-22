@@ -155,6 +155,23 @@
     "network_error": "Can't reach the server. Check your connection",
     "show_password": "Show password",
     "hide_password": "Hide password",
+    "guest": {
+      "open": "Continue as guest",
+      "title": "Try it without signing up",
+      "description": "We create an account just for you. You can mark episodes, level up, unlock avatars, post and comment. You can't upload images, and after 24 hours it is deleted along with everything you did.",
+      "start_label": "Where do you want to start?",
+      "start": {
+        "zero": "From the beginning",
+        "zero_hint": "I haven't watched One Piece, or I want to mark episodes from the first one.",
+        "episode": "I'm on a specific episode",
+        "episode_hint": "We mark that one and all the earlier ones as watched.",
+        "all": "Show me everything",
+        "all_hint": "I want to see the full app and I don't mind spoilers."
+      },
+      "episode_label": "Which episode are you on?",
+      "submit": "Enter",
+      "cancel": "Cancel"
+    },
     "errors": {
       "INVALID_CREDENTIALS": "Invalid email or password",
       "UNAUTHORIZED": "Not authorized",

@@ -64,6 +64,7 @@ async function bootstrap() {
   const authLimiter = limitByIp(15 * MINUTE, 30);
   expressApp.use('/api/auth/login', authLimiter);
   expressApp.use('/api/auth/register', authLimiter);
+  expressApp.use('/api/auth/guest', authLimiter);
 
   // Solo el POST: leer la bandeja no gasta el cupo.
   expressApp.post('/api/contact', limitByIp(60 * MINUTE, 5));

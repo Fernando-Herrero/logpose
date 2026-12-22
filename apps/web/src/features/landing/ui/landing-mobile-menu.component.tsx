@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import { useEffect } from 'react';
 
+import { GuestEntryDialog } from '@/features/auth/ui/guest-entry-dialog.component';
+
 const MOBILE_HEADER_OFFSET =
   'calc(2.25rem + 3rem + env(safe-area-inset-top, 0px))';
 
@@ -55,7 +57,8 @@ export function LandingMobileMenuPanel({
     if (!open) return;
 
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
+      // `defaultPrevented`: ese Escape ya ha cerrado la ventana de invitado.
+      if (event.key === 'Escape' && !event.defaultPrevented) onClose();
     };
 
     window.addEventListener('keydown', onKeyDown);
@@ -112,6 +115,7 @@ export function LandingMobileMenuPanel({
         <Flex
           gap="3"
           py="6"
+          wrap="wrap"
           className="mt-auto w-full border-t border-white/15"
         >
           <Button color="gray" className="flex-1" asChild>
@@ -124,6 +128,13 @@ export function LandingMobileMenuPanel({
               {t('landing.nav.sign_up')}
             </Link>
           </Button>
+          <GuestEntryDialog
+            trigger={
+              <Button variant="outline" color="gray" className="w-full">
+                {t('auth.guest.open')}
+              </Button>
+            }
+          />
         </Flex>
       </Flex>
     </Flex>

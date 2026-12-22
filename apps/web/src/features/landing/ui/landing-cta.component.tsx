@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import { type MouseEvent as ReactMouseEvent, useRef } from 'react';
 
+import { GuestEntryDialog } from '@/features/auth/ui/guest-entry-dialog.component';
 import { isMotionDisabled, useGsapMotion } from '@/integrations/gsap/motion';
 
 export function LandingCtaComponent() {
@@ -116,6 +117,13 @@ export function LandingCtaComponent() {
         <Button size="3" color="gray" asChild>
           <Link href="/login">{t('landing.nav.sign_in')}</Link>
         </Button>
+        <GuestEntryDialog
+          trigger={
+            <Button size="3" variant="outline" color="gray">
+              {t('auth.guest.open')}
+            </Button>
+          }
+        />
       </Flex>
     </section>
   );

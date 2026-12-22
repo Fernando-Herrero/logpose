@@ -35,7 +35,7 @@ export function applyAccessibilityPreferences(
 }
 
 /**
- * Se monta una vez, en `NoSSRProviders`. Solo escribe con usuario: fuera del
+ * Se monta una vez, en `Providers`. Solo escribe con usuario: fuera del
  * dashboard `me` no se pide y la copia local manda; el logout la borra.
  */
 export function useApplyAccessibilityPreferences() {

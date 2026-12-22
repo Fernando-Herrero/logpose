@@ -659,6 +659,11 @@ html[data-reduce-motion='true'] *::after {
   scroll-behavior: auto !important;
 }
 
+/* El HTML del servidor llega antes que GSAP: sin esto se vería, desaparecería y entraría animado. */
+html[data-motion-pending] #__next {
+  opacity: 0;
+}
+
 /* Sin GSAP, el texto del hero se queda en su opacidad inicial. */
 html[data-reduce-motion='true'] :is(.landing-title, .landing-tagline) {
   opacity: 1;

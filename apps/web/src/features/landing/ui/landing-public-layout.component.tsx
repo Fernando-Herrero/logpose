@@ -1,7 +1,7 @@
 import { Flex } from '@radix-ui/themes';
-import Head from 'next/head';
 import type { ReactNode } from 'react';
 
+import { SeoHead } from '@/components/seo-head/seo-head.component';
 import { SkipLink } from '@/components/skip-link/skip-link.component';
 import { useSmoothScroll } from '@/features/landing/motion/use-smooth-scroll';
 import { LandingFooterComponent } from '@/features/landing/ui/landing-footer.component';
@@ -10,7 +10,6 @@ import { LandingHeaderComponent } from '@/features/landing/ui/landing-header.com
 type LandingPublicLayoutProps = {
   children: ReactNode;
   title: string;
-  description?: string;
   wide?: boolean;
   centered?: boolean;
 };
@@ -18,7 +17,6 @@ type LandingPublicLayoutProps = {
 export function LandingPublicLayout({
   children,
   title,
-  description,
   wide = false,
   centered = false,
 }: LandingPublicLayoutProps) {
@@ -26,10 +24,7 @@ export function LandingPublicLayout({
 
   return (
     <Flex direction="column" className="bg-deep text-foreground min-h-screen">
-      <Head>
-        <title>{title}</title>
-        {description ? <meta name="description" content={description} /> : null}
-      </Head>
+      <SeoHead title={title} />
       <SkipLink />
       <LandingHeaderComponent />
       <main

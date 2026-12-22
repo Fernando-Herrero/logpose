@@ -1,7 +1,7 @@
 import { Box } from '@radix-ui/themes';
-import Head from 'next/head';
 import { useTranslation } from 'next-i18next/pages';
 
+import { SeoHead } from '@/components/seo-head/seo-head.component';
 import { SkipLink } from '@/components/skip-link/skip-link.component';
 import { useSmoothScroll } from '@/features/landing/motion/use-smooth-scroll';
 import { CinematicShowcaseComponent } from '@/features/landing/ui/cinematic-showcase.component';
@@ -17,10 +17,7 @@ export default function LandingPageContent() {
 
   return (
     <Box className="landing bg-deep text-foreground scroll-smooth">
-      <Head>
-        <title>{t('landing.meta_title')}</title>
-        <meta name="description" content={t('landing.meta_description')} />
-      </Head>
+      <SeoHead title={t('landing.meta_title')} />
       <SkipLink />
       <LandingHeaderComponent />
       <main id="main" tabIndex={-1}>

@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /en/dashboard
+Disallow: /ja/dashboard
+
+Sitemap: https://onepiece-final-project-web.vercel.app/sitemap.xml

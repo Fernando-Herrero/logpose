@@ -8,5 +8,7 @@ export const env = z
       process.env.NODE_ENV === 'production'
         ? z.url()
         : z.url().default('http://localhost:4000'),
+    // La misma que comprueba Caddy; en desarrollo no hay Caddy y no hace falta.
+    ORIGIN_SECRET: z.string().optional(),
   })
   .parse(process.env);

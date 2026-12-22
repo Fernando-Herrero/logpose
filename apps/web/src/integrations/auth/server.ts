@@ -27,7 +27,12 @@ async function fetchSessionUser(
   }
 
   const response = await fetch(`${env.API_INTERNAL_URL}/api/auth/me`, {
-    headers: { cookie },
+    headers: {
+      cookie,
+      // Aquí llama el servidor de Next: sin esto, la API vería su IP y no la del visitante.
+      'x-origin-secret': env.ORIGIN_SECRET ?? '',
+      'x-real-ip': String(context.req.headers['x-real-ip'] ?? ''),
+    },
   });
 
   if (response.status === 401) {

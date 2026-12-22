@@ -2,10 +2,8 @@ import 'reflect-metadata';
 
 import { NestFactory } from '@nestjs/core';
 
-import { NotificationsWorkerModule } from './features/notifications/notifications-worker.module.js';
+import { WorkerModule } from './worker.module.js';
 
-// Contexto Nest sin servidor HTTP: solo el worker y lo que inyecta.
-const app = await NestFactory.createApplicationContext(
-  NotificationsWorkerModule,
-);
+// Contexto Nest sin servidor HTTP: solo los workers y lo que inyectan.
+const app = await NestFactory.createApplicationContext(WorkerModule);
 app.enableShutdownHooks();

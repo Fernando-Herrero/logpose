@@ -145,7 +145,7 @@ features/<name>/
 
 Cada colección se registra una sola vez, en el `*-persistence.module.ts` de su feature. Otra feature que la necesite importa ese módulo (`PostsModule` importa `UsersPersistenceModule`), no vuelve a declararla. Por eso van separados: un `*-persistence.module.ts` no importa otras features, así que `PostsModule` usa `users` y `UsersModule` usa `posts` sin importarse entre sí, que sería un ciclo y pediría `forwardRef`.
 
-Un proceso sin HTTP tiene su módulo raíz junto a la feature que lo usa (`notifications-worker.module.ts`, arrancado por `src/worker.ts`) e importa `CoreModule` (entorno y Mongo), no `AppModule`.
+Lo que se repite sin que nadie lo pida corre en el proceso worker, sin HTTP (`src/worker.ts`). Cada tarea extiende `PollingWorker` y tiene su módulo junto a su feature (`notifications-worker.module.ts`, `guest-cleanup-worker.module.ts`), que importa `CoreModule` (entorno y Mongo), no `AppModule`; `src/worker.module.ts` los reúne.
 
 ### Reglas
 

@@ -90,6 +90,9 @@ Quién hace la petición: anónimo, o usuario con su rol. Lo resuelve `SessionGu
 **Sesión** (`sessions`):
 Login abierto en un navegador: un token aleatorio en la cookie y su hash en Mongo. Dura 30 días desde el último uso y se revoca al cerrar sesión o cambiar la contraseña ([ADR 0016](docs/adr/0016-sesiones-opacas-en-mongo.md)).
 
+**Invitado** (`guestExpiresAt`):
+Cuenta que se crea al pulsar «Entrar como invitado», una por visitante y sin contraseña. El worker la borra con todo lo suyo a las 24 horas.
+
 **Rol** (`role`):
 `user` o `admin`, leído de la base de datos. El admin ve todo de todos, y solo hay uno ([ADR 0024](docs/adr/0024-un-solo-admin.md)).
 

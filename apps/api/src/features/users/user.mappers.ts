@@ -34,6 +34,8 @@ export type UserDocument = {
   privacy: z.infer<typeof privacySchema>;
   /** Opcional en Mongo: los usuarios creados antes de settings no lo tienen. */
   preferences?: UserPreferences;
+  /** Solo los invitados: cuándo borra el worker la cuenta. */
+  guestExpiresAt?: Date;
   followers: ObjectId[];
   following: ObjectId[];
   createdAt?: Date;

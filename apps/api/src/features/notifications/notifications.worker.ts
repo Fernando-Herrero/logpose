@@ -1,41 +1,21 @@
 import { hostname } from 'node:os';
 
-import {
-  type BeforeApplicationShutdown,
-  Injectable,
-  Logger,
-  type OnApplicationBootstrap,
-} from '@nestjs/common';
+import { Injectable } from '@nestjs/common';
 
+import { PollingWorker } from '../../integrations/worker/polling-worker.js';
 import { NotificationEventsPersistence } from './notification-events.persistence.js';
 import { NotificationsService } from './notifications.service.js';
 
-/** Pausa entre el final de una pasada y el principio de la siguiente. */
-const POLL_MS = 2_000;
-
 @Injectable()
-export class NotificationsWorker
-  implements OnApplicationBootstrap, BeforeApplicationShutdown
-{
-  private readonly logger = new Logger(NotificationsWorker.name);
+export class NotificationsWorker extends PollingWorker {
+  protected readonly pollMs = 2_000;
   private readonly lockedBy = `${hostname()}:${process.pid}`;
-  private timer?: NodeJS.Timeout;
-  private pass = Promise.resolve();
-  private stopped = false;
 
   constructor(
     private readonly events: NotificationEventsPersistence,
     private readonly notifications: NotificationsService,
-  ) {}
-
-  onApplicationBootstrap() {
-    this.schedule();
-  }
-  /** Deja de recoger y espera a que acabe la pasada en curso. */
-  async beforeApplicationShutdown() {
-    this.stopped = true;
-    clearTimeout(this.timer);
-    await this.pass;
+  ) {
+    super();
   }
 
   /**
@@ -56,16 +36,5 @@ export class NotificationsWorker
         await this.events.fail(event, this.lockedBy, message, clock());
       }
     }
-  }
-
-  /** La pasada siguiente se programa al acabar la anterior: nunca hay dos a la vez. */
-  private schedule() {
-    this.timer = setTimeout(() => {
-      this.pass = this.processPending()
-        .catch((error: unknown) => this.logger.error(error))
-        .then(() => {
-          if (!this.stopped) this.schedule();
-        });
-    }, POLL_MS);
   }
 }

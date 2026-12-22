@@ -21,18 +21,19 @@ export class UsersPersistence implements OnModuleInit {
   ) {}
 
   async onModuleInit() {
-    await this.users.createIndex({ username: 1 }, { unique: true });
-    await this.users.createIndex({ email: 1 }, { unique: true });
-    // Un solo admin: Mongo rechaza el segundo.
-    await this.users.createIndex(
-      { role: 1 },
-      { unique: true, partialFilterExpression: { role: 'admin' } },
-    );
-    // Solo indexa las suspendidas: `findSuspendedIds` lo lee en cada feed.
-    await this.users.createIndex(
-      { isActive: 1 },
-      { partialFilterExpression: { isActive: false } },
-    );
+    await this.users.createIndexes([
+      { key: { username: 1 }, unique: true },
+      { key: { email: 1 }, unique: true },
+      // Un solo admin: Mongo rechaza el segundo.
+      {
+        key: { role: 1 },
+        unique: true,
+        partialFilterExpression: { role: 'admin' },
+      },
+      // Solo indexa las suspendidas: `findSuspendedIds` lo lee en cada feed.
+      { key: { isActive: 1 }, partialFilterExpression: { isActive: false } },
+      { key: { guestExpiresAt: 1 }, sparse: true },
+    ]);
   }
 
   async findById(id: string): Promise<WithId<UserDocument> | null> {
@@ -71,6 +72,14 @@ export class UsersPersistence implements OnModuleInit {
       .toArray();
 
     return docs.map(doc => doc._id);
+  }
+
+  async findExpiredGuestIds(now: Date): Promise<string[]> {
+    const docs = await this.users
+      .find({ guestExpiresAt: { $lte: now } }, { projection: { _id: 1 } })
+      .toArray();
+
+    return docs.map(doc => doc._id.toString());
   }
 
   async findByIds(ids: ObjectId[]): Promise<WithId<UserDocument>[]> {

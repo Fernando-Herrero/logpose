@@ -13,10 +13,16 @@ import type * as z from 'zod/v4';
 
 import { isDuplicateKeyError } from '../../integrations/mongodb/duplicate-key-error.js';
 import { WarningsPersistence } from '../moderation/warnings.persistence.js';
-import { serializeSessionUser } from '../users/user.mappers.js';
+import {
+  serializeSessionUser,
+  type UserDocument,
+} from '../users/user.mappers.js';
 import { UsersPersistence } from '../users/users.persistence.js';
 import type { Viewer } from './access.js';
 import { AuthSessionService } from './auth-session.service.js';
+
+/** La ventana de entrada promete estas 24 horas. */
+const GUEST_LIFETIME_MS = 24 * 60 * 60 * 1000;
 
 function assertAnonymous(viewer: Viewer) {
   if (viewer.kind === 'user') {
@@ -60,13 +66,15 @@ export class AuthService {
         // No es un hash de bcrypt: ninguna contraseña coincide.
         password: '',
         avatar: '/avatars/luffy/luffy-happy-400.webp',
+        guestExpiresAt: new Date(Date.now() + GUEST_LIFETIME_MS),
       },
       res,
     );
   }
 
   private async createAccount(
-    input: z.infer<typeof createUserSchema>,
+    input: z.infer<typeof createUserSchema> &
+      Pick<UserDocument, 'guestExpiresAt'>,
     res: Response,
   ) {
     const newUser = await this.usersPersistence

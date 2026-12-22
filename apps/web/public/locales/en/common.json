@@ -337,7 +337,7 @@
     "title_what_are_items": "What are items?",
     "text_what_are_items": "Items are collectible objects inspired by the world of One Piece, such as Devil Fruits or treasures. They allow you to personalize your experience and improve your profile.",
     "title_can_interact_users": "Can I interact with other users?",
-    "text_can_interact_users": "Yes! You can follow other pirates, like their posts, comment, and share theories about One Piece.",
+    "text_can_interact_users": "Yes! You can follow other pirates, like their posts, and share theories about One Piece.",
     "title_what_is_dashboard": "What is the Dashboard?",
     "text_what_is_dashboard": "The Dashboard is your personal base. From there you manage your profile, see your unlocked characters, ships, items, series cards, and track your progress.",
     "title_what_are_series_cards": "What are series cards?",
@@ -398,7 +398,7 @@
       },
       "social": {
         "title": "Built-in social",
-        "text": "Post your takes, like, comment and repost. Follow other fans and discover the best of the crew."
+        "text": "Post your takes, like and repost. Follow other fans and discover the best of the crew."
       },
       "content": {
         "title": "Organized content",

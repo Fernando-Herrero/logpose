@@ -157,7 +157,7 @@ export function useGuestMutation() {
   return { ...mutation, isRedirecting };
 }
 
-export function useLogoutMutation() {
+export function useLogoutMutation(redirectTo = '/login') {
   const queryClient = useQueryClient();
   const router = useRouter();
 
@@ -165,7 +165,7 @@ export function useLogoutMutation() {
     mutationFn: () => client.auth.logout(),
     onSettled: async () => {
       await queryClient.cancelQueries({ queryKey: authKeys.all });
-      await router.push('/login');
+      await router.push(redirectTo);
       // Todo, no solo la sesión: quien entre después en esta pestaña no debe ver datos del anterior.
       queryClient.removeQueries();
       applyAccessibilityPreferences(null);

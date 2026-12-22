@@ -17,6 +17,7 @@ import { QueryErrorFallback } from '@/components/error-boundary/query-error-fall
 import { MapHeader } from '@/components/map-header/map-header.component';
 import { useAuthSession } from '@/features/auth/api/use-auth';
 import { DashboardFollowingPosts } from '@/features/dashboard/ui/dashboard-following-posts.component';
+import { DashboardGuestNotice } from '@/features/dashboard/ui/dashboard-guest-notice.component';
 import { DashboardLevelProgress } from '@/features/dashboard/ui/dashboard-level-progress.component';
 import { DashboardNextAvatar } from '@/features/dashboard/ui/dashboard-next-avatar.component';
 import {
@@ -178,6 +179,9 @@ export default function HomePageContent() {
 
   return (
     <Box className="mx-auto max-w-3xl lg:max-w-4xl">
+      {user?.guestExpiresAt ? (
+        <DashboardGuestNotice expiresAt={user.guestExpiresAt} />
+      ) : null}
       <MapHeader title={t('dashboard.pages.home.title')}>
         {user ? (
           <>

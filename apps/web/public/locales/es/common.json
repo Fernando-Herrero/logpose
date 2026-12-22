@@ -313,7 +313,9 @@
         "next_avatar_one": "Nuevo avatar en {{count}} episodio",
         "next_avatar_other": "Nuevo avatar en {{count}} episodios",
         "following_title": "Siguiendo",
-        "following_more": "Ver más en Comunidad"
+        "following_more": "Ver más en Comunidad",
+        "guest_notice": "Estás en una cuenta de invitado: se borra el {{day}} a las {{time}} con todo lo que hayas hecho. Si te registras, empiezas con una cuenta nueva.",
+        "guest_register": "Crear una cuenta de verdad"
       }
     }
   },

@@ -313,7 +313,9 @@
         "next_avatar_one": "New avatar in {{count}} episode",
         "next_avatar_other": "New avatar in {{count}} episodes",
         "following_title": "Following",
-        "following_more": "See more in Community"
+        "following_more": "See more in Community",
+        "guest_notice": "You're using a guest account: it is deleted on {{day}} at {{time}} along with everything you did. If you sign up, you start with a new account.",
+        "guest_register": "Create a real account"
       }
     }
   },

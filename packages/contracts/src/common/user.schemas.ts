@@ -167,4 +167,6 @@ export const sessionUserSchema = userProfileSchema.extend({
   address: z.string().optional(),
   following: z.array(z.string()),
   preferences: userPreferencesSchema,
+  /** Solo en una cuenta de invitado: cuándo se borra. */
+  guestExpiresAt: z.string().optional(),
 });

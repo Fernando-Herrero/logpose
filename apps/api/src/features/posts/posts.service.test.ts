@@ -1160,3 +1160,23 @@ describe('PostsService, like y guardado de un retweet van al original', () => {
     ).resolves.toHaveLength(0);
   });
 });
+
+describe('PostsService.create', () => {
+  it('un invitado publica texto, pero no imágenes', async () => {
+    const guest = await usersPersistence.insert({
+      ...newUser('create_guest'),
+      guestExpiresAt: new Date(),
+    });
+    const viewer = userViewer(guest._id.toString());
+
+    await expect(
+      service.create(viewer, { text: 'hola' }),
+    ).resolves.toMatchObject({ text: 'hola' });
+    await expect(
+      service.create(viewer, {
+        text: 'hola',
+        images: ['https://example.com/luffy.webp'],
+      }),
+    ).rejects.toMatchObject({ code: 'FORBIDDEN' });
+  });
+});

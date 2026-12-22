@@ -158,7 +158,7 @@
     "guest": {
       "open": "Continue as guest",
       "title": "Try it without signing up",
-      "description": "We create an account just for you. You can mark episodes, level up, unlock avatars, post and comment. You can't upload images, and after 24 hours it is deleted along with everything you did.",
+      "description": "We create an account just for you. You can mark episodes, level up, unlock avatars, post and follow others. You can't upload images, and after 24 hours it is deleted along with everything you did.",
       "start_label": "Where do you want to start?",
       "start": {
         "zero": "From the beginning",
@@ -500,6 +500,7 @@
     "create_images_type_error": "Only image files are allowed",
     "create_images_size_error": "Each image must be under 10 MB",
     "create_images_truncated": "Only {{added}} of {{selected}} selected were added (maximum {{max}} per post)",
+    "create_images_guest": "Guests can't upload images. Sign up to add them",
     "create_images_pick_pending": "Opening picker…",
     "create_char_limit_reached": "You reached the maximum of {{max}} characters",
     "image_alt": "Image {{index}} of {{total}}",

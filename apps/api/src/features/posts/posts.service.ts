@@ -111,6 +111,10 @@ export class PostsService {
         throw new ORPCError('FORBIDDEN');
       }
 
+      if (user.guestExpiresAt && body.images?.length) {
+        throw new ORPCError('FORBIDDEN');
+      }
+
       const post = await this.postsPersistence.insert(
         {
           text: body.text.trim(),

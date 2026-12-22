@@ -158,7 +158,7 @@
     "guest": {
       "open": "Entrar como invitado",
       "title": "Entra sin registrarte",
-      "description": "Te creamos una cuenta solo para ti. Puedes marcar episodios, subir de nivel, desbloquear avatares, publicar y comentar. No podrás subir imágenes, y a las 24 horas se borra con todo lo que hayas hecho.",
+      "description": "Te creamos una cuenta solo para ti. Puedes marcar episodios, subir de nivel, desbloquear avatares, publicar y seguir a otros. No podrás subir imágenes, y a las 24 horas se borra con todo lo que hayas hecho.",
       "start_label": "¿Desde dónde quieres empezar?",
       "start": {
         "zero": "Empiezo de cero",
@@ -500,6 +500,7 @@
     "create_images_type_error": "Solo se permiten archivos de imagen",
     "create_images_size_error": "Cada imagen debe pesar menos de 10 MB",
     "create_images_truncated": "Solo se añadieron {{added}} de {{selected}} seleccionadas (máximo {{max}} por publicación)",
+    "create_images_guest": "Los invitados no pueden subir imágenes. Regístrate para añadirlas",
     "create_images_pick_pending": "Abriendo selector…",
     "create_char_limit_reached": "Has alcanzado el máximo de {{max}} caracteres",
     "image_alt": "Imagen {{index}} de {{total}}",

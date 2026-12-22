@@ -155,7 +155,7 @@
     "guest": {
       "open": "ゲストとして入る",
       "title": "登録せずに試す",
-      "description": "あなた専用のアカウントを作成します。エピソードの記録、レベルアップ、アバターの解放、投稿やコメントができます。画像のアップロードはできません。24時間後に、アカウントと活動内容はすべて削除されます。",
+      "description": "あなた専用のアカウントを作成します。エピソードの記録、レベルアップ、アバターの解放、投稿やフォローができます。画像のアップロードはできません。24時間後に、アカウントと活動内容はすべて削除されます。",
       "start_label": "どこから始めますか？",
       "start": {
         "zero": "最初から",
@@ -496,6 +496,7 @@
     "create_images_type_error": "画像ファイルのみアップロードできます",
     "create_images_size_error": "各画像は10MB未満である必要があります",
     "create_images_truncated": "選択した {{selected}} 枚のうち {{added}} 枚のみ追加しました（1投稿あたり最大 {{max}} 枚）",
+    "create_images_guest": "ゲストは画像をアップロードできません。追加するには登録してください",
     "create_images_pick_pending": "選択中…",
     "create_char_limit_reached": "最大 {{max}} 文字に達しました",
     "image_alt": "画像 {{index}} / {{total}}",

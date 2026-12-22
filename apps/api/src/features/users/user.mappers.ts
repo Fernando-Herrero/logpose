@@ -114,6 +114,7 @@ export function serializeSessionUser(user: WithId<UserDocument>) {
     address: user.address,
     following: user.following.map(String),
     preferences: withPreferenceDefaults(user.preferences),
+    guestExpiresAt: user.guestExpiresAt?.toISOString(),
   };
 }
 

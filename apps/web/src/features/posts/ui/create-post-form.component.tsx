@@ -109,6 +109,10 @@ export function CreatePostForm({
           fileInputRef={fileInputRef}
           pickerOpen={pickerOpen}
           onOpenPicker={() => {
+            if (user.guestExpiresAt) {
+              setFormError(t('posts.create_images_guest'));
+              return;
+            }
             setFormError(null);
             openPicker();
           }}

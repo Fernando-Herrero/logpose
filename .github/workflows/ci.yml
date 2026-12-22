@@ -60,3 +60,19 @@ jobs:
 
       - run: docker build -t ghcr.io/fernando-herrero/logpose-api .
       - run: docker push ghcr.io/fernando-herrero/logpose-api
+
+  deploy:
+    needs: image
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Update the machine
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          install -m 600 /dev/stdin key <<< "$SSH_KEY"
+          echo 'logpose-api.duckdns.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAAggKe76x1yGT3vEv/Pam5WAwplWKzcglNUj198Yk0Q' > known_hosts
+          ssh -T -i key -o UserKnownHostsFile=known_hosts ubuntu@logpose-api.duckdns.org
+
+      - name: Check the API
+        run: curl -fsS --retry 10 --retry-delay 3 --retry-all-errors https://logpose-api.duckdns.org/api/health/ready

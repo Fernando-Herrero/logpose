@@ -219,6 +219,9 @@ describe('ModerationService.warn', () => {
   });
 
   it('«borrar y avisar» sobre un post lo borra y guarda la copia', async () => {
+    await db
+      .collection('notifications')
+      .insertOne({ type: 'like', to: ids.buggy, postId: posts.buggy });
     const { warnings } = await service.warn(admin, {
       postId: posts.buggy.toString(),
       reason: 'Spam',
@@ -229,6 +232,9 @@ describe('ModerationService.warn', () => {
     await expect(
       db.collection('posts').findOne({ _id: posts.buggy }),
     ).resolves.toMatchObject({ isDeleted: true });
+    await expect(db.collection('notifications').countDocuments()).resolves.toBe(
+      0,
+    );
   });
 
   it('«borrar y avisar» sobre un retweet borra el original y sus retweets', async () => {

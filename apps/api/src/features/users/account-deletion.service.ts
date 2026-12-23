@@ -75,6 +75,7 @@ export class AccountDeletionService {
         session,
       );
       await this.commentCounts.sync(touchedPostIds, session);
+      await this.notificationsService.deleteByPosts(postIds, session);
       await this.notificationsService.deleteByUser(targetUserId, session);
       await this.sessionsPersistence.deleteByUser(targetUserId, session);
       await this.contactMessagesPersistence.deleteByUser(targetUserId, session);

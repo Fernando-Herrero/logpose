@@ -22,6 +22,7 @@ const COLLECTIONS = [
   'posts',
   'comments',
   'notification_events',
+  'notifications',
 ] as const;
 
 const ids = {
@@ -548,6 +549,31 @@ describe('CommentsService.delete', () => {
     await expect(service.list(postId, zoro)).resolves.toMatchObject({
       comments: [{ text: 'Vamos' }],
     });
+  });
+
+  it('retira sus avisos, en la cola y entregados, y deja los de los demás', async () => {
+    await comment(zoro, 'Me he perdido');
+    const id = await lastId();
+    await comment(zoro, 'Otra vez');
+    const kept = await lastId();
+    await db.collection('notifications').insertMany(
+      [id, kept].map(_id => ({
+        type: 'comment',
+        to: ids.luffy,
+        from: ids.zoro,
+        postId: posts.public,
+        commentId: new ObjectId(_id),
+      })),
+    );
+
+    await service.delete(id, zoro);
+
+    await expect(
+      db.collection('notifications').find().toArray(),
+    ).resolves.toMatchObject([{ commentId: new ObjectId(kept) }]);
+    await expect(
+      db.collection('notification_events').find().toArray(),
+    ).resolves.toMatchObject([{ notification: { commentId: kept } }]);
   });
 
   it('el de otro lanza FORBIDDEN, aunque el post sea suyo', async () => {

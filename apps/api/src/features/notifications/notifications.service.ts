@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import type { ClientSession } from 'mongodb';
+import type { ClientSession, ObjectId } from 'mongodb';
 
 import {
   type UserPreferences,
@@ -55,6 +55,20 @@ export class NotificationsService {
     if (notifications[PREFERENCE_BY_TYPE[notification.type]]) {
       await this.notificationsPersistence.create(notification);
     }
+  }
+
+  /** Lo borrado ya no avisa: ni lo entregado ni lo que siga en la cola. */
+  async deleteByPosts(
+    postIds: ObjectId[],
+    session: ClientSession,
+    commentId?: ObjectId,
+  ) {
+    await this.notificationsPersistence.deleteByPosts(
+      postIds,
+      session,
+      commentId,
+    );
+    await this.eventsPersistence.deleteByPosts(postIds, session, commentId);
   }
 
   /** Notificaciones y eventos pendientes de la cuenta, dentro de la transacción de su borrado. */

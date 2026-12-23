@@ -271,6 +271,7 @@ export class PostsService {
     }
 
     const deleted = await this.transactions.withTransaction(async session => {
+      await this.notificationsService.deleteByPosts([post._id], session);
       return this.postsPersistence.softDeleteById(postId, session);
     });
 

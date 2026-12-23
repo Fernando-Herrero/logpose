@@ -1025,6 +1025,25 @@ describe('PostsService, notificaciones de like y bookmark', () => {
   });
 });
 
+describe('PostsService.delete, notificaciones', () => {
+  it('borrar el post retira las suyas, en la cola y entregadas', async () => {
+    const seed = await seedOwnerWithPosts('notifdelete');
+    const viewer = userViewer(seed.otherId);
+    await service.toggleLike(seed.publicId, viewer);
+    await worker.processPending();
+    await service.toggleBookmark(seed.publicId, viewer);
+
+    await service.delete(seed.publicId, userViewer(seed.ownerId));
+    await worker.processPending();
+
+    await expect(
+      db
+        .collection('notifications')
+        .countDocuments({ postId: new ObjectId(seed.publicId) }),
+    ).resolves.toBe(0);
+  });
+});
+
 describe('PostsService, notificaciones de retweet', () => {
   // Por destinatario y no por post: así también se ve una notificación que apunte al retweet.
   const notificationsFor = async (userId: string) => {

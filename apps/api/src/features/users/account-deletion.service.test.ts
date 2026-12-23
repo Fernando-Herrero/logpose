@@ -783,10 +783,8 @@ describe('notifications: índices', () => {
       JSON.stringify(index.key),
     );
 
-  it('tiene un índice { to: 1, createdAt: -1 }', async () => {
-    expect(await indexKeys()).toContain(
-      JSON.stringify({ to: 1, createdAt: -1 }),
-    );
+  it('tiene un índice { to: 1, _id: -1 }', async () => {
+    expect(await indexKeys()).toContain(JSON.stringify({ to: 1, _id: -1 }));
   });
 
   it('tiene un índice { from: 1 }', async () => {

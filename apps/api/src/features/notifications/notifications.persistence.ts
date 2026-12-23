@@ -51,6 +51,7 @@ export class NotificationsPersistence implements OnModuleInit {
     await this.notifications.createIndexes([
       { key: { to: 1, _id: -1 } },
       { key: { from: 1 } },
+      { key: { postId: 1 } },
       // Una por remitente, tipo y post; cada comentario trae su commentId y no choca.
       {
         key: { type: 1, to: 1, from: 1, postId: 1, commentId: 1 },
@@ -122,6 +123,18 @@ export class NotificationsPersistence implements OnModuleInit {
     await this.notifications.updateMany(
       { to: new ObjectId(to), read: false, _id: { $lte: new ObjectId(upTo) } },
       { $set: { read: true, updatedAt: new Date() } },
+    );
+  }
+
+  /** Las de esos posts; con `commentId`, solo las de ese comentario. */
+  async deleteByPosts(
+    postIds: ObjectId[],
+    session: ClientSession,
+    commentId?: ObjectId,
+  ) {
+    await this.notifications.deleteMany(
+      { postId: { $in: postIds }, ...(commentId && { commentId }) },
+      { session },
     );
   }
 

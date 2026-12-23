@@ -142,6 +142,20 @@ export class NotificationEventsPersistence implements OnModuleInit {
     return deletedCount === 1;
   }
 
+  async deleteByPosts(
+    postIds: ObjectId[],
+    session: ClientSession,
+    commentId?: ObjectId,
+  ) {
+    await this.events.deleteMany(
+      {
+        'notification.postId': { $in: postIds.map(String) },
+        ...(commentId && { 'notification.commentId': commentId.toString() }),
+      },
+      { session },
+    );
+  }
+
   async deleteByUser(userId: string, session: ClientSession) {
     await this.events.deleteMany(
       {

@@ -261,6 +261,11 @@ export class CommentsService {
         throw new ORPCError('COMMENT_NOT_FOUND');
       }
 
+      await this.notificationsService.deleteByPosts(
+        [comment.postId],
+        session,
+        comment._id,
+      );
       const [synced] = await this.commentCounts.sync([comment.postId], session);
 
       return { commentsCount: synced!.count };

@@ -12,6 +12,7 @@ import type * as z from 'zod/v4';
 
 import { requireAdmin, type UserViewer } from '../auth/access.js';
 import { CommentCountsService } from '../comments/comment-counts.service.js';
+import { NotificationsService } from '../notifications/notifications.service.js';
 import { PostInteractionsPersistence } from '../posts/post-interactions.persistence.js';
 import { PostsPersistence } from '../posts/posts.persistence.js';
 import { UsersPersistence } from '../users/users.persistence.js';
@@ -33,6 +34,7 @@ export class ModerationService {
     private readonly commentCounts: CommentCountsService,
     private readonly warningsPersistence: WarningsPersistence,
     private readonly noticesPersistence: AccountNoticesPersistence,
+    private readonly notificationsService: NotificationsService,
   ) {}
 
   /** Lo que ve el admin en la ficha; tras un cambio, leído dentro de su transacción. */
@@ -131,6 +133,7 @@ export class ModerationService {
           post._id.toString(),
           session,
         );
+        await this.notificationsService.deleteByPosts([post._id], session);
       }
 
       await this.warningsPersistence.insert(

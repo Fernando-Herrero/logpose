@@ -510,6 +510,8 @@
     "comment_delete_description": "この操作は取り消せません。",
     "comment_delete_success": "コメントを削除しました",
     "comment_delete_error": "コメントを削除できませんでした",
+    "comment_deleted": "削除されたコメント",
+    "comment_suspended": "停止中のアカウントのコメント",
     "reply_action": "返信",
     "reply_label": "あなたの返信",
     "reply_placeholder": "返信を書く",

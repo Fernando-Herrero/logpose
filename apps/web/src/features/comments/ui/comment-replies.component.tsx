@@ -1,4 +1,4 @@
-import type { commentPublicSchema } from '@logpose/contracts/features/comments/schemas';
+import type { commentPageSchema } from '@logpose/contracts/features/comments/schemas';
 import { Button, Flex, Spinner } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import { Suspense, useRef, useState } from 'react';
@@ -11,7 +11,7 @@ import { CommentList } from '@/features/comments/ui/comment-list.component';
 import { CreateCommentForm } from '@/features/comments/ui/create-comment-form.component';
 
 type CommentRepliesProps = {
-  comment: z.infer<typeof commentPublicSchema>;
+  comment: z.infer<typeof commentPageSchema>['comments'][number];
   postId: string;
 };
 
@@ -21,7 +21,7 @@ export function CommentReplies({ comment, postId }: CommentRepliesProps) {
   const [isReplying, setIsReplying] = useState(false);
   const [isExpanded, setIsExpanded] = useState(false);
   const replyButtonRef = useRef<HTMLButtonElement>(null);
-  const { _id, repliesCount } = comment;
+  const { _id, status, repliesCount } = comment;
 
   function handleCreated() {
     setIsReplying(false);
@@ -33,7 +33,7 @@ export function CommentReplies({ comment, postId }: CommentRepliesProps) {
   return (
     <>
       <Flex gap="4">
-        {user ? (
+        {user && status === 'visible' ? (
           <Button
             ref={replyButtonRef}
             type="button"

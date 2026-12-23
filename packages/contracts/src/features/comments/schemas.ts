@@ -9,6 +9,7 @@ import {
 export const COMMENT_PAGE_SIZE = 20;
 
 export const commentPublicSchema = z.object({
+  status: z.literal('visible'),
   _id: z.string(),
   author: postAuthorSchema,
   text: z.string(),
@@ -17,6 +18,12 @@ export const commentPublicSchema = z.object({
   /** 0 en una respuesta: solo hay un nivel. */
   repliesCount: z.number(),
   createdAt: z.string().optional(),
+});
+
+/** El hueco de un comentario que ya no se ve pero conserva respuestas. */
+export const commentHiddenSchema = z.object({
+  status: z.enum(['deleted', 'suspended']),
+  ...commentPublicSchema.pick({ _id: true, repliesCount: true }).shape,
 });
 
 export const listCommentsInputSchema = mongoIdParamsSchema().extend({
@@ -29,7 +36,9 @@ export const listCommentsInputSchema = mongoIdParamsSchema().extend({
 });
 
 export const commentPageSchema = z.object({
-  comments: z.array(commentPublicSchema),
+  comments: z.array(
+    z.discriminatedUnion('status', [commentPublicSchema, commentHiddenSchema]),
+  ),
   nextCursor: mongoIdSchema.nullable(),
 });
 

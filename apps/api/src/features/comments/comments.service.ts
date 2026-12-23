@@ -1,7 +1,9 @@
 import { MongoTransactionService } from '@jperezmart/nest-mongodb';
+import type { commentPageSchema } from '@logpose/contracts/features/comments/schemas';
 import { Injectable } from '@nestjs/common';
 import { ORPCError } from '@orpc/server';
 import type { ClientSession, ObjectId } from 'mongodb';
+import type * as z from 'zod/v4';
 
 import {
   accessTo,
@@ -21,6 +23,8 @@ import {
   type CommentPageQuery,
   CommentsPersistence,
 } from './comments.persistence.js';
+
+type CommentRow = z.infer<typeof commentPageSchema>['comments'][number];
 
 /** Se cuentan al leer, y no en un campo: así una suspendida deja de contar sola. */
 const likesFor = (
@@ -81,7 +85,7 @@ export class CommentsService {
     return comment;
   }
 
-  /** Los de cuentas suspendidas solo los ve el admin. */
+  /** Los de cuentas suspendidas solo los ve el admin; el resto, su hueco si tienen respuestas. */
   async list(postId: string, viewer: Viewer, query: CommentPageQuery = {}) {
     const post = await this.requireVisiblePost(postId, viewer);
     const suspended = await this.usersPersistence.findSuspendedIds();
@@ -100,20 +104,32 @@ export class CommentsService {
     ]);
 
     return {
-      comments: comments.flatMap(
-        ({ _id, author: authorId, text, likes, createdAt }) => {
+      comments: comments.flatMap<CommentRow>(
+        ({ _id, author: authorId, text, likes, isDeleted, createdAt }) => {
+          const base = {
+            _id: _id.toString(),
+            repliesCount: replies.find(row => row._id.equals(_id))?.count ?? 0,
+          };
+
+          if (isDeleted) {
+            return [{ ...base, status: 'deleted' }];
+          }
+
+          if (hidden.some(id => id.equals(authorId))) {
+            return [{ ...base, status: 'suspended' }];
+          }
+
           const author = authors.find(user => user._id.equals(authorId));
 
           // Sin autor: su cuenta se ha borrado entre las dos lecturas.
           return author
             ? [
                 {
-                  _id: _id.toString(),
+                  ...base,
+                  status: 'visible',
                   author: serializeAuthorEmbed(author),
                   text,
                   ...likesFor(likes, viewer, suspended),
-                  repliesCount:
-                    replies.find(row => row._id.equals(_id))?.count ?? 0,
                   createdAt: createdAt?.toISOString(),
                 },
               ]

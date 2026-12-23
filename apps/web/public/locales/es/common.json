@@ -514,6 +514,8 @@
     "comment_delete_description": "No se puede deshacer.",
     "comment_delete_success": "Comentario eliminado",
     "comment_delete_error": "No se pudo eliminar el comentario",
+    "comment_deleted": "Comentario eliminado",
+    "comment_suspended": "Comentario de una cuenta suspendida",
     "reply_action": "Responder",
     "reply_label": "Tu respuesta",
     "reply_placeholder": "Escribe una respuesta",

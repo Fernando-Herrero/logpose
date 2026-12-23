@@ -42,17 +42,28 @@ export class CommentsPersistence implements OnModuleInit {
     ]);
   }
 
-  /** Una página de comentarios del post, del más nuevo al más viejo, o de respuestas a `parentId`, al revés. */
+  /**
+   * Una página de comentarios del post, del más nuevo al más viejo, o de
+   * respuestas a `parentId`, al revés. Un comentario borrado o de
+   * `hiddenAuthorIds` sigue saliendo mientras tenga respuestas que se vean.
+   */
   async findPage(
     postId: ObjectId,
     hiddenAuthorIds: ObjectId[],
     { cursor, parentId }: CommentPageQuery,
   ) {
+    const visible: Filter<CommentDocument> = {
+      author: { $nin: hiddenAuthorIds },
+      isDeleted: false,
+    };
+    // simplificación: lee todas las respuestas del post, vale hasta unos miles.
+    const answeredIds = parentId
+      ? []
+      : await this.comments.distinct('parentComment', { ...visible, postId });
     const rows = await this.comments
       .find({
         postId,
-        author: { $nin: hiddenAuthorIds },
-        isDeleted: false,
+        $or: [visible, { _id: { $in: answeredIds.flatMap(id => id ?? []) } }],
         parentComment: parentId ? new ObjectId(parentId) : { $exists: false },
         ...(cursor && {
           _id: { [parentId ? '$gt' : '$lt']: new ObjectId(cursor) },

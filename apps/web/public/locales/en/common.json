@@ -514,6 +514,8 @@
     "comment_delete_description": "This cannot be undone.",
     "comment_delete_success": "Comment deleted",
     "comment_delete_error": "The comment could not be deleted",
+    "comment_deleted": "Comment deleted",
+    "comment_suspended": "Comment from a suspended account",
     "reply_action": "Reply",
     "reply_label": "Your reply",
     "reply_placeholder": "Write a reply",

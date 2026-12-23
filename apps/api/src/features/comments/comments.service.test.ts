@@ -235,7 +235,9 @@ describe('CommentsService.create', () => {
 
 describe('CommentsService.list', () => {
   const textsFor = async (viewer: UserViewer) =>
-    (await service.list(postId, viewer)).comments.map(({ text }) => text);
+    (await service.list(postId, viewer)).comments.map(row =>
+      row.status === 'visible' ? row.text : row.status,
+    );
 
   it('sin sesión llegan los más nuevos primero, con su autor', async () => {
     await comment(zoro, 'Y yo el mejor espadachín');
@@ -342,6 +344,45 @@ describe('CommentsService: respuestas', () => {
       comments: [{ repliesCount: 0 }],
     });
     await expect(replies(id)).resolves.toMatchObject({ comments: [] });
+  });
+
+  it('un comentario borrado con respuestas deja su hueco, sin texto ni autor, hasta que no le queda ninguna', async () => {
+    await comment(zoro, 'Me he perdido');
+    const id = await lastId();
+    await reply(id, luffy, 'Otra vez');
+
+    await expect(service.delete(id, zoro)).resolves.toEqual({
+      commentsCount: 1,
+    });
+    await expect(service.list(postId, luffy)).resolves.toEqual({
+      comments: [{ _id: id, status: 'deleted', repliesCount: 1 }],
+      nextCursor: null,
+    });
+    const { comments } = await replies(id);
+    expect(comments).toMatchObject([{ text: 'Otra vez' }]);
+
+    await service.delete(comments[0]!._id, luffy);
+    await expect(service.list(postId, luffy)).resolves.toMatchObject({
+      comments: [],
+    });
+  });
+
+  it('el de una cuenta suspendida con respuestas deja su hueco, salvo para el admin', async () => {
+    await comment(viewerOf(ids.buggy), 'Soy el gran capitán Buggy');
+    const id = await lastId();
+    await reply(id, luffy, 'Quién');
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
+
+    await expect(service.list(postId, zoro)).resolves.toMatchObject({
+      comments: [{ _id: id, status: 'suspended', repliesCount: 1 }],
+    });
+    await expect(
+      service.list(postId, { ...luffy, role: 'admin' }),
+    ).resolves.toMatchObject({
+      comments: [{ status: 'visible', text: 'Soy el gran capitán Buggy' }],
+    });
   });
 
   it('a una respuesta no se responde: COMMENT_NOT_FOUND', async () => {

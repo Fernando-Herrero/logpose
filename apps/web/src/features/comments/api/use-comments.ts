@@ -63,7 +63,7 @@ function patchCommentLike(
         pages: data.pages.map(page => ({
           ...page,
           comments: page.comments.map(comment =>
-            comment._id === commentId
+            comment.status === 'visible' && comment._id === commentId
               ? { ...comment, ...patch(comment) }
               : comment,
           ),

@@ -33,6 +33,15 @@ export const getProfileQueriesOptions = (client: OrpcClient) => ({
       queryFn: () => client.users.ranking(),
     }),
 
+  searchInfinite: (search: string) =>
+    infiniteQueryOptions({
+      queryKey: profileKeys.search(search),
+      queryFn: ({ pageParam }) =>
+        client.users.search({ search, cursor: pageParam }),
+      initialPageParam: undefined as string | undefined,
+      getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
+    }),
+
   followers: (userId: string) =>
     queryOptions({
       queryKey: profileKeys.followers(userId),

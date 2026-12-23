@@ -289,10 +289,6 @@
       "notifications_unread_other": "通知、未読{{count}}件"
     },
     "pages": {
-      "search": {
-        "title": "検索",
-        "body": "近日公開：ユーザーと投稿の検索。"
-      },
       "settings": {
         "title": "設定"
       },
@@ -660,6 +656,14 @@
     "collection_fruits": "悪魔の実",
     "collection_swords": "刀",
     "collection_boats": "船"
+  },
+  "search": {
+    "title": "検索",
+    "label": "LogPoseを検索",
+    "placeholder": "名前、ユーザー名、投稿",
+    "submit": "検索",
+    "empty": "「{{search}}」の検索結果はありません",
+    "load_more": "さらに結果を読み込む"
   },
   "serie": {
     "meta_title": "年表 — LogPose",

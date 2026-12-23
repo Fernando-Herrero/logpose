@@ -2,6 +2,7 @@ import { isAvatarPathSelectable } from '@logpose/contracts/common/avatar';
 import { updateUserSchema } from '@logpose/contracts/common/user.schemas';
 import type {
   listUsersInputSchema,
+  searchUsersInputSchema,
   updatePreferencesSchema,
 } from '@logpose/contracts/features/users/schemas';
 import { Injectable } from '@nestjs/common';
@@ -11,6 +12,7 @@ import * as z from 'zod/v4';
 import { isDuplicateKeyError } from '../../integrations/mongodb/duplicate-key-error.js';
 import {
   accessTo,
+  isAdmin,
   requireAdmin,
   type UserViewer,
   type Viewer,
@@ -22,11 +24,20 @@ import {
   serializeUserListEntry,
   serializeUserProfile,
   serializeUserRankingEntry,
+  serializeUserSummary,
 } from './user.mappers.js';
 import { UsersPersistence } from './users.persistence.js';
 
 type UpdateUserBody = z.infer<typeof updateUserSchema>;
 type UpdatePreferencesBody = z.infer<typeof updatePreferencesSchema>;
+
+/** Por lo que busca cualquiera; el email es privado (ADR 0006) y solo lo añade el panel. */
+const NAME_FIELDS = [
+  'username',
+  'firstName',
+  'lastName',
+  'displayName',
+] as const;
 
 /** El perfil, la lista del panel y el ranking, y la cuenta: editar, verificar y preferencias. */
 @Injectable()
@@ -55,7 +66,10 @@ export class UsersService {
   /** Lista de usuarios del panel; solo el admin. */
   async list(viewer: UserViewer, input: z.infer<typeof listUsersInputSchema>) {
     requireAdmin(viewer);
-    const page = await this.usersPersistence.findPage(input);
+    const page = await this.usersPersistence.findPage(input, [
+      ...NAME_FIELDS,
+      'email',
+    ]);
     const warnings = await this.warningsPersistence.countActiveByUsers(
       page.users.map(user => user._id),
     );
@@ -66,6 +80,20 @@ export class UsersService {
         serializeUserListEntry(user, warnings.get(user._id.toString()) ?? 0),
       ),
     };
+  }
+
+  /** Las cuentas suspendidas solo las encuentra el admin. */
+  async search(
+    viewer: UserViewer,
+    input: z.infer<typeof searchUsersInputSchema>,
+  ) {
+    const page = await this.usersPersistence.findPage(
+      input,
+      NAME_FIELDS,
+      isAdmin(viewer) ? {} : { isActive: true },
+    );
+
+    return { ...page, users: page.users.map(serializeUserSummary) };
   }
 
   /** Top 20 usuarios por experiencia (sidebar ranking del perfil). */

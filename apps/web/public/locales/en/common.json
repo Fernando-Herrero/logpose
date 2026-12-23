@@ -293,10 +293,6 @@
       "notifications_unread_other": "Notifications, {{count}} unread"
     },
     "pages": {
-      "search": {
-        "title": "Search",
-        "body": "Coming soon: search users and posts."
-      },
       "settings": {
         "title": "Settings"
       },
@@ -668,6 +664,14 @@
     "collection_fruits": "Devil fruits",
     "collection_swords": "Swords",
     "collection_boats": "Ships"
+  },
+  "search": {
+    "title": "Search",
+    "label": "Search LogPose",
+    "placeholder": "Name, username or post",
+    "submit": "Search",
+    "empty": "No results for “{{search}}”",
+    "load_more": "Load more results"
   },
   "serie": {
     "meta_title": "Timeline — LogPose",

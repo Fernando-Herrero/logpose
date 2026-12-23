@@ -11,12 +11,14 @@ import {
   deleteUserOutputSchema,
   followOutputSchema,
   listUsersInputSchema,
+  searchUsersInputSchema,
   updatePreferencesInputSchema,
   updateUserInputSchema,
   userByIdOutputSchema,
   userPageSchema,
   userPostPageInputSchema,
   userRankingEntrySchema,
+  userSearchPageSchema,
   userStatsSchema,
   verifyUserOutputSchema,
 } from './schemas.js';
@@ -71,6 +73,17 @@ export const usersContract = oc
       })
       .errors(usersErrors)
       .output(z.array(userRankingEntrySchema)),
+
+    search: oc
+      .route({
+        method: 'GET',
+        path: '/search',
+        description:
+          'Search users by name or username, newest first (cursor pagination)',
+      })
+      .input(searchUsersInputSchema)
+      .errors(usersErrors)
+      .output(userSearchPageSchema),
 
     getStats: oc
       .route({

@@ -33,6 +33,13 @@ export class UsersController {
     );
   }
 
+  @Implement(contract.users.search)
+  search() {
+    return implement(contract.users.search).handler(({ input, context }) =>
+      this.usersService.search(requireViewer(context.request), input),
+    );
+  }
+
   @Public()
   @Implement(contract.users.getStats)
   getStats() {

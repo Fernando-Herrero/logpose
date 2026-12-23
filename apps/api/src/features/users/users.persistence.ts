@@ -4,6 +4,7 @@ import { Injectable, type OnModuleInit } from '@nestjs/common';
 import {
   type ClientSession,
   type Collection,
+  type Filter,
   ObjectId,
   type WithId,
 } from 'mongodb';
@@ -162,24 +163,29 @@ export class UsersPersistence implements OnModuleInit {
 
   /**
    * Una página de usuarios, del más nuevo al más viejo: el `_id` lleva la fecha.
+   * Cada palabra tiene que estar en alguno de `fields`.
    * simplificación: buscar recorre la colección; vale hasta miles de usuarios.
    */
-  async findPage({ cursor, search }: z.infer<typeof listUsersInputSchema>) {
-    // Lo que escribe el admin se busca tal cual: «.» es un punto, no un comodín.
-    const pattern =
-      search && new RegExp(search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+  async findPage(
+    { cursor, search }: z.infer<typeof listUsersInputSchema>,
+    fields: readonly (keyof UserDocument)[],
+    filter: Filter<UserDocument> = {},
+  ) {
+    // Se busca tal cual: «.» es un punto, no un comodín.
+    const patterns = search
+      ?.split(/\s+/)
+      .map(
+        word => new RegExp(word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'),
+      );
 
     const rows = await this.users
       .find({
+        ...filter,
         ...(cursor && { _id: { $lt: new ObjectId(cursor) } }),
-        ...(pattern && {
-          $or: [
-            { username: pattern },
-            { firstName: pattern },
-            { lastName: pattern },
-            { displayName: pattern },
-            { email: pattern },
-          ],
+        ...(patterns && {
+          $and: patterns.map(pattern => ({
+            $or: fields.map(field => ({ [field]: pattern })),
+          })),
         }),
       })
       .sort({ _id: -1 })

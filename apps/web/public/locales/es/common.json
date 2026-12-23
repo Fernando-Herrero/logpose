@@ -293,10 +293,6 @@
       "notifications_unread_other": "Notificaciones, {{count}} sin leer"
     },
     "pages": {
-      "search": {
-        "title": "Buscar",
-        "body": "Próximamente: búsqueda de usuarios y publicaciones."
-      },
       "settings": {
         "title": "Ajustes"
       },
@@ -668,6 +664,14 @@
     "collection_fruits": "Frutas",
     "collection_swords": "Espadas",
     "collection_boats": "Barcos"
+  },
+  "search": {
+    "title": "Buscar",
+    "label": "Buscar en LogPose",
+    "placeholder": "Nombre, usuario o publicación",
+    "submit": "Buscar",
+    "empty": "No hay resultados para «{{search}}»",
+    "load_more": "Cargar más resultados"
   },
   "serie": {
     "meta_title": "Cronología — LogPose",

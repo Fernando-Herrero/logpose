@@ -380,6 +380,49 @@ describe('UsersService.list', () => {
   });
 });
 
+describe('UsersService.search', () => {
+  const admin: UserViewer = {
+    kind: 'user',
+    id: new ObjectId().toString(),
+    role: 'admin',
+  };
+  const user: UserViewer = { ...admin, role: 'user' };
+  const found = async (viewer: UserViewer, search: string) =>
+    (await service.search(viewer, { search })).users.map(
+      ({ username }) => username,
+    );
+
+  beforeAll(async () => {
+    await usersPersistence.insert({
+      ...newUser('sogeking'),
+      firstName: 'Usopp',
+      lastName: 'Syrup',
+      email: 'francotirador@merry.test',
+    });
+    await usersPersistence.insert({
+      ...newUser('foxy_suspendido'),
+      lastName: 'Davy',
+      isActive: false,
+    });
+  });
+
+  it('el nombre completo encuentra aunque vaya en dos campos', async () => {
+    await expect(found(user, 'uso syrup')).resolves.toEqual(['sogeking']);
+    await expect(found(user, 'uso davy')).resolves.toEqual([]);
+  });
+
+  it('por el email no sale nadie, y el email no llega', async () => {
+    await expect(found(user, 'francotirador')).resolves.toEqual([]);
+    const page = await service.search(user, { search: 'sogeking' });
+    expect(page.users[0]).not.toHaveProperty('email');
+  });
+
+  it('una cuenta suspendida solo la encuentra el admin', async () => {
+    await expect(found(user, 'davy')).resolves.toEqual([]);
+    await expect(found(admin, 'davy')).resolves.toEqual(['foxy_suspendido']);
+  });
+});
+
 describe('UsersService.getById', () => {
   let namiId: string;
   let otherId: string;

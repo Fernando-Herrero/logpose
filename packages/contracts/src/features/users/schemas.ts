@@ -97,9 +97,20 @@ export const userListEntrySchema = userSummarySchema.extend({
   warningsCount: z.number().int(),
 });
 
+export const SEARCH_MAX_LENGTH = 50;
+
 export const listUsersInputSchema = z.object({
   cursor: mongoIdSchema.optional(),
-  search: z.string().trim().min(1).max(50).optional(),
+  search: z.string().trim().min(1).max(SEARCH_MAX_LENGTH).optional(),
+});
+
+export const searchUsersInputSchema = listUsersInputSchema.required({
+  search: true,
+});
+
+export const userSearchPageSchema = z.object({
+  users: z.array(userSummarySchema),
+  nextCursor: mongoIdSchema.nullable(),
 });
 
 export const userPageSchema = z.object({

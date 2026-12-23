@@ -1,15 +1,14 @@
 import { randomUUID } from 'node:crypto';
 
 import { MongoTransactionService } from '@jperezmart/nest-mongodb';
-import {
-  type createPostSchema,
-  getPostTextMaxLength,
-  type PostPageQuery,
+import type {
+  createPostSchema,
+  PostPageQuery,
 } from '@logpose/contracts/common/post.schemas';
 import type { ListPostsInput } from '@logpose/contracts/features/posts/schemas';
 import { Injectable } from '@nestjs/common';
 import { ORPCError } from '@orpc/server';
-import { type ClientSession, type Filter, ObjectId } from 'mongodb';
+import { type Filter, ObjectId } from 'mongodb';
 import type * as z from 'zod/v4';
 
 import {
@@ -19,9 +18,11 @@ import {
   visiblePostsFilter,
 } from '../auth/access.js';
 import { NotificationsService } from '../notifications/notifications.service.js';
+import { lockViewer } from '../users/require-user.js';
 import { withPreferenceDefaults } from '../users/user.mappers.js';
 import { UsersPersistence } from '../users/users.persistence.js';
 import { PostInteractionsPersistence } from './post-interactions.persistence.js';
+import { assertWithinPostLimits } from './post-limits.js';
 import {
   type PostDocument,
   serializePost,
@@ -116,31 +117,11 @@ export class PostsService {
     );
   }
 
-  /**
-   * Bloquea al viewer en `session` frente al borrado de su cuenta: si se
-   * cruzan, una de las dos transacciones choca y se repite.
-   */
-  private async lockViewer(viewer: UserViewer, session: ClientSession) {
-    const user = await this.usersPersistence.lockActive(viewer.id, session);
-
-    if (!user) {
-      throw new ORPCError('UNAUTHORIZED');
-    }
-
-    return user;
-  }
-
   create(viewer: UserViewer, body: CreatePostBody) {
     return this.transactions.withTransaction(async session => {
-      const user = await this.lockViewer(viewer, session);
+      const user = await lockViewer(this.usersPersistence, viewer, session);
 
-      if (body.text.length > getPostTextMaxLength(user.verified)) {
-        throw new ORPCError('FORBIDDEN');
-      }
-
-      if (user.guestExpiresAt && body.images?.length) {
-        throw new ORPCError('FORBIDDEN');
-      }
+      assertWithinPostLimits(user, body);
 
       const post = await this.postsPersistence.insert(
         {
@@ -195,7 +176,7 @@ export class PostsService {
 
     // La acción y su evento de notificación se guardan juntos o no se guarda nada.
     return this.transactions.withTransaction(async session => {
-      await this.lockViewer(viewer, session);
+      await lockViewer(this.usersPersistence, viewer, session);
       const result = await this.interactionsPersistence.toggleUserField(
         targetId,
         viewer.id,
@@ -244,7 +225,7 @@ export class PostsService {
 
     const { original: updated, retweeted } =
       await this.transactions.withTransaction(async session => {
-        await this.lockViewer(viewer, session);
+        await lockViewer(this.usersPersistence, viewer, session);
         const toggled = await this.interactionsPersistence.toggleRetweet(
           postId,
           viewer.id,

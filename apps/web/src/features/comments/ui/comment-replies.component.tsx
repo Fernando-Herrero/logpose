@@ -7,6 +7,7 @@ import type * as z from 'zod/v4';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
 import { useAuthSession } from '@/features/auth/api/use-auth';
+import { CommentLikeButton } from '@/features/comments/ui/comment-like-button.component';
 import { CommentList } from '@/features/comments/ui/comment-list.component';
 import { CreateCommentForm } from '@/features/comments/ui/create-comment-form.component';
 
@@ -32,7 +33,10 @@ export function CommentReplies({ comment, postId }: CommentRepliesProps) {
 
   return (
     <>
-      <Flex gap="4">
+      <Flex align="center" gap="3">
+        {comment.status === 'visible' ? (
+          <CommentLikeButton comment={comment} postId={postId} />
+        ) : null}
         {user && status === 'visible' ? (
           <Button
             ref={replyButtonRef}

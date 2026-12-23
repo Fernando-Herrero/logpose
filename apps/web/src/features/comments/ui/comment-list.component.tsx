@@ -43,7 +43,15 @@ export function CommentList({ postId, parentId }: CommentListProps) {
               {replies}
             </CommentItem>
           ) : (
-            <Flex key={comment._id} asChild direction="column" gap="2" py="4">
+            // El margen es el hueco del avatar: sin él, sus respuestas parecen comentarios.
+            <Flex
+              key={comment._id}
+              asChild
+              direction="column"
+              gap="2"
+              py="4"
+              className="pl-11 sm:pl-15"
+            >
               <li>
                 <Text as="p" size="2" color="gray">
                   {t(HIDDEN_LABEL_KEYS[comment.status])}

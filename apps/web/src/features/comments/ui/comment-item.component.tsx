@@ -13,7 +13,7 @@ import { PostMediaGrid } from '@/features/posts/ui/post-media-grid.component';
 type CommentItemProps = {
   comment: z.infer<typeof commentPublicSchema>;
   postId: string;
-  /** Sus respuestas; una respuesta no lleva. */
+  /** Sus acciones y sus respuestas; una respuesta solo lleva el me gusta. */
   children?: ReactNode;
 };
 
@@ -40,8 +40,11 @@ export function CommentItem({ comment, postId, children }: CommentItemProps) {
               blurred={user?.preferences.timeline.blurMedia}
             />
           ) : null}
-          <CommentLikeButton comment={comment} postId={postId} />
-          {children}
+          {children ?? (
+            <Flex>
+              <CommentLikeButton comment={comment} postId={postId} />
+            </Flex>
+          )}
         </Flex>
         {isAdmin || user?._id === author._id ? (
           <CommentDeleteButton commentId={_id} postId={postId} />

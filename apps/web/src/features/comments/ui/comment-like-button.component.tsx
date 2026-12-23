@@ -28,7 +28,7 @@ export function CommentLikeButton({ comment, postId }: CommentLikeButtonProps) {
           ? toggleLike.mutate(comment._id)
           : toast.message(t('posts.login_to_interact'))
       }
-      className="text-foreground/70 hover:text-highlight flex items-center gap-1 self-start transition disabled:opacity-50"
+      className="text-foreground/70 hover:text-highlight flex items-center gap-1 transition disabled:opacity-50"
     >
       {comment.userLiked ? (
         <Icon.HeartFill className="text-red-400" />

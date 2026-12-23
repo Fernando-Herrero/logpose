@@ -103,6 +103,7 @@ export function getDashboardActiveTab(pathname: string) {
   if (pathname === '/dashboard') return 'home';
 
   if (pathname.startsWith('/dashboard/admin')) return 'admin';
+  if (pathname.startsWith('/dashboard/posts/')) return 'community';
 
   const match = DASHBOARD_NAV_ITEMS.find(item =>
     pathname.startsWith(item.href),
@@ -115,6 +116,8 @@ export function getDashboardSectionLabelKey(
 ): DashboardNavLabelKey {
   if (pathname === '/dashboard') return 'dashboard.nav.home';
   if (pathname.startsWith('/dashboard/admin')) return 'dashboard.nav.admin';
+  if (pathname.startsWith('/dashboard/posts/'))
+    return 'dashboard.nav.community';
 
   if (pathname.startsWith('/dashboard/users/'))
     return 'dashboard.nav.user_profile';

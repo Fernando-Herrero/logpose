@@ -9,6 +9,7 @@ import { QueryErrorFallback } from '@/components/error-boundary/query-error-fall
 import { PostFeedSkeleton } from '@/features/posts/ui/post-card-skeleton.component';
 import { SearchForm } from '@/features/search/ui/search-form.component';
 import { SearchPostList } from '@/features/search/ui/search-post-list.component';
+import { SearchSuggestions } from '@/features/search/ui/search-suggestions.component';
 import { SearchUserList } from '@/features/search/ui/search-user-list.component';
 
 export default function SearchPageContent() {
@@ -78,7 +79,13 @@ export default function SearchPageContent() {
             </Suspense>
           </ErrorBoundary>
         </>
-      ) : null}
+      ) : (
+        <ErrorBoundary FallbackComponent={QueryErrorFallback}>
+          <Suspense fallback={<PostFeedSkeleton />}>
+            <SearchSuggestions />
+          </Suspense>
+        </ErrorBoundary>
+      )}
     </Box>
   );
 }

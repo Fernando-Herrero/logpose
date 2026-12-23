@@ -1,4 +1,5 @@
 import type { userSummarySchema } from '@logpose/contracts/common/user.schemas';
+import type { userRankingEntrySchema } from '@logpose/contracts/features/users/schemas';
 import { Avatar, Flex, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import type * as z from 'zod/v4';
@@ -8,7 +9,11 @@ import { VerifiedBadge } from '@/components/verified-badge/verified-badge.compon
 import { resolveAvatarSrc } from '@/features/avatar/avatar.constants';
 import { getUserDisplayName } from '@/features/profile/profile.constants';
 
-type SearchUserItemProps = { user: z.infer<typeof userSummarySchema> };
+type SearchUserItemProps = {
+  /** Las sugerencias salen del ranking, que no trae bio ni cuentas suspendidas. */
+  user: Omit<z.infer<typeof userRankingEntrySchema>, 'experience'> &
+    Partial<Pick<z.infer<typeof userSummarySchema>, 'bio' | 'isActive'>>;
+};
 
 export function SearchUserItem({ user }: SearchUserItemProps) {
   const name = getUserDisplayName(user);
@@ -39,7 +44,7 @@ export function SearchUserItem({ user }: SearchUserItemProps) {
               {name}
             </Text>
             <VerifiedBadge verified={user.verified} />
-            <SuspendedBadge isActive={user.isActive} />
+            <SuspendedBadge isActive={user.isActive ?? true} />
           </Flex>
           <Text as="span" size="1" color="gray" truncate>
             @{user.username}

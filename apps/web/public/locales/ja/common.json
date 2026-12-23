@@ -666,7 +666,8 @@
     "load_more": "さらに結果を読み込む",
     "tabs_label": "検索対象",
     "people": "ユーザー",
-    "posts": "投稿"
+    "posts": "投稿",
+    "suggestions": "おすすめユーザー"
   },
   "serie": {
     "meta_title": "年表 — LogPose",

@@ -17,11 +17,12 @@ A web app for One Piece fans: mark the episodes you have watched, level up and p
 - **Series:** 11 sagas, 54 arcs and 1,180 episodes, with the manga chapters each episode adapts. You can skip filler and see the date you will reach an arc.
 - **Progress:** XP, levels, pirate ranks and avatars that unlock as characters join the crew.
 - **Community:** posts with images, comments, likes, bookmarks and retweets, visible to everyone, to followers or only to you.
+- **Search:** people by name or username, and posts by their words, only among what you can see.
 - **Notifications:** follows, likes, bookmarks, retweets, comments and replies, with an unread count and a setting for each kind.
 - **Admin panel:** users, warnings and suspensions, contact messages and failed notifications.
 - **Three languages** (Spanish, English and Japanese) and accessibility settings for text size, contrast and motion.
 
-Not built yet: collectible cards and search.
+Not built yet: collectible cards.
 
 Lighthouse on the landing page, December 2026: 99 in performance on desktop and 85 on mobile; 100 in accessibility, best practices and SEO on both.
 

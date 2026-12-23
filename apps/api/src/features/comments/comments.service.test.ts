@@ -278,12 +278,101 @@ describe('CommentsService.list', () => {
     }
 
     const first = await service.list(postId, zoro);
-    const second = await service.list(postId, zoro, first.nextCursor!);
+    const second = await service.list(postId, zoro, {
+      cursor: first.nextCursor!,
+    });
 
     expect(first.comments).toHaveLength(COMMENT_PAGE_SIZE);
     expect(second).toMatchObject({
       comments: [{ text: '0' }],
       nextCursor: null,
+    });
+  });
+});
+
+describe('CommentsService: respuestas', () => {
+  const reply = (parentId: string, viewer: UserViewer, text: string) =>
+    service.create(postId, viewer, text, parentId);
+  const replies = (parentId: string, viewer: UserViewer = luffy) =>
+    service.list(postId, viewer, { parentId });
+
+  it('salen bajo su comentario, de la más vieja a la más nueva, y no en la lista', async () => {
+    await comment(zoro, 'Me he perdido');
+    const id = await lastId();
+    await reply(id, luffy, 'Otra vez');
+
+    await expect(reply(id, zoro, 'Es el mapa')).resolves.toEqual({
+      commentsCount: 3,
+    });
+    await expect(service.list(postId, luffy)).resolves.toMatchObject({
+      comments: [{ _id: id, repliesCount: 2 }],
+    });
+    await expect(replies(id)).resolves.toMatchObject({
+      comments: [{ text: 'Otra vez' }, { text: 'Es el mapa' }],
+      nextCursor: null,
+    });
+  });
+
+  it('la segunda página sigue donde acaba la primera', async () => {
+    await comment(zoro, 'Me he perdido');
+    const id = await lastId();
+    for (let index = 0; index <= COMMENT_PAGE_SIZE; index++) {
+      await reply(id, luffy, String(index));
+    }
+
+    const { nextCursor } = await replies(id);
+
+    await expect(
+      service.list(postId, luffy, { parentId: id, cursor: nextCursor! }),
+    ).resolves.toMatchObject({
+      comments: [{ text: String(COMMENT_PAGE_SIZE) }],
+      nextCursor: null,
+    });
+  });
+
+  it('las de una cuenta suspendida ni salen ni cuentan', async () => {
+    await comment(zoro, 'Me he perdido');
+    const id = await lastId();
+    await reply(id, viewerOf(ids.buggy), 'Ja, ja');
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
+
+    await expect(service.list(postId, luffy)).resolves.toMatchObject({
+      comments: [{ repliesCount: 0 }],
+    });
+    await expect(replies(id)).resolves.toMatchObject({ comments: [] });
+  });
+
+  it('a una respuesta no se responde: COMMENT_NOT_FOUND', async () => {
+    await comment(zoro, 'Me he perdido');
+    const id = await lastId();
+    await reply(id, luffy, 'Otra vez');
+    const { comments } = await replies(id);
+
+    await expect(
+      reply(comments[0]!._id, zoro, 'Es el mapa'),
+    ).rejects.toMatchObject({ code: 'COMMENT_NOT_FOUND' });
+  });
+
+  it('a un comentario de otro post no se responde desde este: COMMENT_NOT_FOUND', async () => {
+    await service.create(posts.private.toString(), luffy, 'Solo para mí');
+    const { comments } = await service.list(posts.private.toString(), luffy);
+
+    await expect(reply(comments[0]!._id, luffy, 'Hola')).rejects.toMatchObject({
+      code: 'COMMENT_NOT_FOUND',
+    });
+  });
+
+  it('a un comentario de una cuenta suspendida no se responde: COMMENT_NOT_FOUND', async () => {
+    await comment(viewerOf(ids.buggy), 'Soy el gran capitán Buggy');
+    const id = await lastId();
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
+
+    await expect(reply(id, zoro, 'Quién')).rejects.toMatchObject({
+      code: 'COMMENT_NOT_FOUND',
     });
   });
 });

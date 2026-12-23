@@ -1,5 +1,8 @@
 import { InjectCollection } from '@jperezmart/nest-mongodb';
-import { COMMENT_PAGE_SIZE } from '@logpose/contracts/features/comments/schemas';
+import {
+  COMMENT_PAGE_SIZE,
+  type listCommentsInputSchema,
+} from '@logpose/contracts/features/comments/schemas';
 import { Injectable, type OnModuleInit } from '@nestjs/common';
 import {
   type ClientSession,
@@ -7,6 +10,7 @@ import {
   type Filter,
   ObjectId,
 } from 'mongodb';
+import type * as z from 'zod/v4';
 
 export type CommentDocument = {
   _id: ObjectId;
@@ -15,12 +19,13 @@ export type CommentDocument = {
   text: string;
   images: string[];
   likes: ObjectId[];
-  repliesCount: number;
   isDeleted: boolean;
   parentComment?: ObjectId;
   createdAt?: Date;
   updatedAt?: Date;
 };
+
+export type CommentPageQuery = z.infer<typeof listCommentsInputSchema>['query'];
 
 @Injectable()
 export class CommentsPersistence implements OnModuleInit {
@@ -33,23 +38,27 @@ export class CommentsPersistence implements OnModuleInit {
     await this.comments.createIndexes([
       { key: { author: 1, postId: 1 } },
       { key: { postId: 1, _id: -1 } },
+      { key: { parentComment: 1, _id: 1 }, sparse: true },
     ]);
   }
 
-  /** Una página de comentarios del post, del más nuevo al más viejo. */
+  /** Una página de comentarios del post, del más nuevo al más viejo, o de respuestas a `parentId`, al revés. */
   async findPage(
     postId: ObjectId,
     hiddenAuthorIds: ObjectId[],
-    cursor?: string,
+    { cursor, parentId }: CommentPageQuery,
   ) {
     const rows = await this.comments
       .find({
         postId,
         author: { $nin: hiddenAuthorIds },
         isDeleted: false,
-        ...(cursor && { _id: { $lt: new ObjectId(cursor) } }),
+        parentComment: parentId ? new ObjectId(parentId) : { $exists: false },
+        ...(cursor && {
+          _id: { [parentId ? '$gt' : '$lt']: new ObjectId(cursor) },
+        }),
       })
-      .sort({ _id: -1 })
+      .sort({ _id: parentId ? 1 : -1 })
       // Uno de más: dice si hay otra página.
       .limit(COMMENT_PAGE_SIZE + 1)
       .toArray();
@@ -65,7 +74,7 @@ export class CommentsPersistence implements OnModuleInit {
   }
 
   async insert(
-    data: Pick<CommentDocument, 'postId' | 'author' | 'text'>,
+    data: Pick<CommentDocument, 'postId' | 'author' | 'text' | 'parentComment'>,
     session: ClientSession,
   ) {
     const now = new Date();
@@ -75,7 +84,6 @@ export class CommentsPersistence implements OnModuleInit {
         _id: new ObjectId(),
         images: [],
         likes: [],
-        repliesCount: 0,
         isDeleted: false,
         createdAt: now,
         updatedAt: now,
@@ -86,8 +94,11 @@ export class CommentsPersistence implements OnModuleInit {
     return insertedId;
   }
 
-  findActiveById(id: string) {
-    return this.comments.findOne({ _id: new ObjectId(id), isDeleted: false });
+  findActiveById(id: string, session?: ClientSession) {
+    return this.comments.findOne(
+      { _id: new ObjectId(id), isDeleted: false },
+      { session },
+    );
   }
 
   /** Quita el like de la cuenta si está en `likes` y lo añade si no; `null` si el comentario ya no existe. */
@@ -140,8 +151,8 @@ export class CommentsPersistence implements OnModuleInit {
 
   /**
    * Borra sus comentarios, los ajenos en sus posts y las respuestas ajenas a
-   * los suyos; baja `repliesCount` en los padres que quedan y quita su like
-   * del resto. Devuelve los posts que han perdido comentarios.
+   * los suyos; quita su like del resto. Devuelve los posts que han perdido
+   * comentarios.
    */
   async deleteByUser(
     userId: string,
@@ -161,25 +172,7 @@ export class CommentsPersistence implements OnModuleInit {
     const touchedPostIds = await this.comments.distinct('postId', removed, {
       session,
     });
-    const repliesByParent = await this.countActive(
-      { $and: [removed, { parentComment: { $exists: true } }] },
-      'parentComment',
-      session,
-    );
-
     await this.comments.deleteMany(removed, { session });
-    // Después del borrado: un padre que también se ha ido ya no casa.
-    if (repliesByParent.length > 0) {
-      await this.comments.bulkWrite(
-        repliesByParent.map(({ _id, count }) => ({
-          updateOne: {
-            filter: { _id },
-            update: { $inc: { repliesCount: -count } },
-          },
-        })),
-        { session },
-      );
-    }
     // simplificación: sin índice en `likes`, recorre comments; vale hasta decenas de miles.
     await this.comments.updateMany(
       { likes: author },
@@ -208,10 +201,21 @@ export class CommentsPersistence implements OnModuleInit {
     }));
   }
 
+  /** Respuestas de cada comentario sin las de `hiddenAuthorIds`; el que no tiene no sale. */
+  countReplies(commentIds: ObjectId[], hiddenAuthorIds: ObjectId[]) {
+    return this.countActive(
+      {
+        parentComment: { $in: commentIds },
+        author: { $nin: hiddenAuthorIds },
+      },
+      'parentComment',
+    );
+  }
+
   private countActive(
     filter: Filter<CommentDocument>,
     field: 'postId' | 'parentComment',
-    session: ClientSession,
+    session?: ClientSession,
   ) {
     return this.comments
       .aggregate<{

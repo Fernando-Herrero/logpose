@@ -17,7 +17,7 @@ export class CommentsController {
       this.commentsService.list(
         input.params.id,
         context.request.viewer,
-        input.query.cursor,
+        input.query,
       ),
     );
   }
@@ -29,6 +29,7 @@ export class CommentsController {
         input.params.id,
         requireViewer(context.request),
         input.body.text,
+        input.body.parentId,
       ),
     );
   }

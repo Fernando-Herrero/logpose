@@ -514,6 +514,13 @@
     "comment_delete_description": "This cannot be undone.",
     "comment_delete_success": "Comment deleted",
     "comment_delete_error": "The comment could not be deleted",
+    "reply_action": "Reply",
+    "reply_label": "Your reply",
+    "reply_placeholder": "Write a reply",
+    "replies_show_one": "Show {{count}} reply",
+    "replies_show_other": "Show {{count}} replies",
+    "replies_hide": "Hide replies",
+    "replies_load_more": "Load more replies",
     "detail_title": "Post",
     "detail_back": "Community",
     "not_found": "This post does not exist or you cannot see it"

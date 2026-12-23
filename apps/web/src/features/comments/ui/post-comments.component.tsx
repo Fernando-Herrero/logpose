@@ -24,7 +24,9 @@ export function PostComments({ postId }: { postId: string }) {
         >
           {t('posts.comments_label')}
         </Heading>
-        <CreateCommentForm postId={postId} />
+        <Box mb="6">
+          <CreateCommentForm postId={postId} />
+        </Box>
         <ErrorBoundary FallbackComponent={QueryErrorFallback}>
           <Suspense fallback={<PostCardSkeleton />}>
             <CommentList postId={postId} />

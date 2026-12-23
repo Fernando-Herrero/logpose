@@ -514,6 +514,13 @@
     "comment_delete_description": "No se puede deshacer.",
     "comment_delete_success": "Comentario eliminado",
     "comment_delete_error": "No se pudo eliminar el comentario",
+    "reply_action": "Responder",
+    "reply_label": "Tu respuesta",
+    "reply_placeholder": "Escribe una respuesta",
+    "replies_show_one": "Ver {{count}} respuesta",
+    "replies_show_other": "Ver {{count}} respuestas",
+    "replies_hide": "Ocultar respuestas",
+    "replies_load_more": "Cargar más respuestas",
     "detail_title": "Publicación",
     "detail_back": "Comunidad",
     "not_found": "Esta publicación no existe o no puedes verla"

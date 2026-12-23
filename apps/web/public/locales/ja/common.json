@@ -510,6 +510,12 @@
     "comment_delete_description": "この操作は取り消せません。",
     "comment_delete_success": "コメントを削除しました",
     "comment_delete_error": "コメントを削除できませんでした",
+    "reply_action": "返信",
+    "reply_label": "あなたの返信",
+    "reply_placeholder": "返信を書く",
+    "replies_show_other": "返信{{count}}件を表示",
+    "replies_hide": "返信を隠す",
+    "replies_load_more": "返信をさらに読み込む",
     "detail_title": "投稿",
     "detail_back": "コミュニティ",
     "not_found": "この投稿は存在しないか、閲覧できません"

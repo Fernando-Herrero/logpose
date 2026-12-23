@@ -20,7 +20,8 @@ export const commentsContract = oc.tag('Comments').router({
       method: 'GET',
       path: '/posts/{id}/comments',
       inputStructure: 'detailed',
-      description: 'List the comments of an original post, newest first',
+      description:
+        'List the comments of an original post, newest first, or the replies to one of them, oldest first',
     })
     .input(listCommentsInputSchema)
     .errors(postsErrors)
@@ -31,10 +32,11 @@ export const commentsContract = oc.tag('Comments').router({
       method: 'POST',
       path: '/posts/{id}/comments',
       inputStructure: 'detailed',
-      description: 'Comment on an original post; a retweet id is not found',
+      description:
+        'Comment on an original post, or reply to one of its comments; a retweet id is not found',
     })
     .input(createCommentInputSchema)
-    .errors(postsErrors)
+    .errors({ ...postsErrors, ...commentNotFound })
     .output(commentsCountOutputSchema),
 
   delete: oc

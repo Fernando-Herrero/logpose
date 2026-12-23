@@ -127,7 +127,6 @@ const newComment = (
   text: 'comentario',
   images: [],
   likes: [],
-  repliesCount: 0,
   isDeleted: false,
   createdAt: new Date('2026-01-01T01:00:00Z'),
   updatedAt: new Date('2026-01-01T01:00:00Z'),
@@ -255,16 +254,13 @@ async function seed() {
   ]);
 
   await db.collection<CommentDocument>('comments').insertMany([
-    newComment(comment.buggyOnLuffy1, post.luffy, ids.buggy, {
-      repliesCount: 1,
-    }),
+    newComment(comment.buggyOnLuffy1, post.luffy, ids.buggy),
     newComment(comment.buggyOnLuffy2, post.luffy, ids.buggy),
     newComment(comment.zoroReplyToBuggy, post.luffy, ids.zoro, {
       parentComment: comment.buggyOnLuffy1,
     }),
     newComment(comment.zoroOnLuffy, post.luffy, ids.zoro, {
       likes: [ids.buggy, ids.luffy],
-      repliesCount: 2,
     }),
     newComment(comment.buggyReplyToZoro, post.luffy, ids.buggy, {
       parentComment: comment.zoroOnLuffy,
@@ -619,14 +615,6 @@ describe('AccountDeletionService.delete: referencias en documentos ajenos', () =
 
     // Del de luffy solo cuenta su respuesta: el comentario de zoro, no.
     expect((await postById(post.luffy))?.commentsCount).toBe(1);
-  });
-
-  it('el comentario ajeno al que había respondido baja repliesCount: 2→1', async () => {
-    await deleteBuggy();
-
-    expect(await findById('comments', comment.zoroOnLuffy)).toMatchObject({
-      repliesCount: 1,
-    });
   });
 
   it('en el comentario ajeno que había likeado: likes 2→1 sin su id', async () => {

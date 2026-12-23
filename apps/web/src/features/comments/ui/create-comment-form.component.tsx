@@ -10,17 +10,31 @@ import { useCreateCommentMutation } from '@/features/comments/api/use-comments';
 import { usePostForm } from '@/features/posts/form/post-form';
 import { PostCharCount } from '@/features/posts/ui/post-char-count.component';
 
-export function CreateCommentForm({ postId }: { postId: string }) {
+type CreateCommentFormProps = {
+  postId: string;
+  /** El comentario al que se responde. */
+  parentId?: string;
+  onCreated?: () => void;
+};
+
+export function CreateCommentForm({
+  postId,
+  parentId,
+  onCreated,
+}: CreateCommentFormProps) {
   const { t } = useTranslation();
   const { user } = useAuthSession();
-  const createComment = useCreateCommentMutation(postId);
+  const createComment = useCreateCommentMutation(postId, parentId);
   const form = usePostForm({
     defaultValues: { text: '' },
     validators: { onSubmit: createPostSchema.pick({ text: true }) },
     // El texto se queda escrito hasta que se guarda: si falla, no se pierde.
     onSubmit: ({ value }) =>
       createComment.mutate(value.text.trim(), {
-        onSuccess: () => form.reset(),
+        onSuccess: () => {
+          form.reset();
+          onCreated?.();
+        },
       }),
   });
 
@@ -32,7 +46,6 @@ export function CreateCommentForm({ postId }: { postId: string }) {
 
   return (
     <form
-      className="mb-6"
       onSubmit={event => {
         event.preventDefault();
         void form.handleSubmit();
@@ -42,8 +55,14 @@ export function CreateCommentForm({ postId }: { postId: string }) {
         <form.AppField name="text">
           {field => (
             <field.TextAreaField
-              label={t('posts.comment_label')}
-              placeholder={t('posts.comment_placeholder')}
+              label={t(parentId ? 'posts.reply_label' : 'posts.comment_label')}
+              placeholder={t(
+                parentId
+                  ? 'posts.reply_placeholder'
+                  : 'posts.comment_placeholder',
+              )}
+              // eslint-disable-next-line jsx-a11y/no-autofocus -- se abre al pulsar «Responder»
+              autoFocus={Boolean(parentId)}
               maxLength={maxLength}
               rows={3}
             />
@@ -58,7 +77,7 @@ export function CreateCommentForm({ postId }: { postId: string }) {
                 disabled={!text.trim()}
                 loading={createComment.isPending}
               >
-                {t('posts.comment_submit')}
+                {t(parentId ? 'posts.reply_action' : 'posts.comment_submit')}
               </Button>
             </Flex>
           )}

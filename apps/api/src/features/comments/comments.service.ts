@@ -1,7 +1,7 @@
 import { MongoTransactionService } from '@jperezmart/nest-mongodb';
 import { Injectable } from '@nestjs/common';
 import { ORPCError } from '@orpc/server';
-import type { ObjectId } from 'mongodb';
+import type { ClientSession, ObjectId } from 'mongodb';
 
 import {
   accessTo,
@@ -17,7 +17,10 @@ import { lockViewer } from '../users/require-user.js';
 import { serializeAuthorEmbed } from '../users/user.mappers.js';
 import { UsersPersistence } from '../users/users.persistence.js';
 import { CommentCountsService } from './comment-counts.service.js';
-import { CommentsPersistence } from './comments.persistence.js';
+import {
+  type CommentPageQuery,
+  CommentsPersistence,
+} from './comments.persistence.js';
 
 /** Se cuentan al leer, y no en un campo: así una suspendida deja de contar sola. */
 const likesFor = (
@@ -56,18 +59,45 @@ export class CommentsService {
     return post;
   }
 
+  /** El de una cuenta suspendida solo existe para el admin. */
+  private async requireVisibleComment(
+    commentId: string,
+    viewer: Viewer,
+    suspended: ObjectId[],
+    session?: ClientSession,
+  ) {
+    const comment = await this.commentsPersistence.findActiveById(
+      commentId,
+      session,
+    );
+
+    if (
+      !comment ||
+      (!isAdmin(viewer) && suspended.some(id => id.equals(comment.author)))
+    ) {
+      throw new ORPCError('COMMENT_NOT_FOUND');
+    }
+
+    return comment;
+  }
+
   /** Los de cuentas suspendidas solo los ve el admin. */
-  async list(postId: string, viewer: Viewer, cursor?: string) {
+  async list(postId: string, viewer: Viewer, query: CommentPageQuery = {}) {
     const post = await this.requireVisiblePost(postId, viewer);
     const suspended = await this.usersPersistence.findSuspendedIds();
+    const hidden = isAdmin(viewer) ? [] : suspended;
     const { comments, nextCursor } = await this.commentsPersistence.findPage(
       post._id,
-      isAdmin(viewer) ? [] : suspended,
-      cursor,
+      hidden,
+      query,
     );
-    const authors = await this.usersPersistence.findByIds(
-      comments.map(comment => comment.author),
-    );
+    const [authors, replies] = await Promise.all([
+      this.usersPersistence.findByIds(comments.map(comment => comment.author)),
+      this.commentsPersistence.countReplies(
+        comments.map(comment => comment._id),
+        hidden,
+      ),
+    ]);
 
     return {
       comments: comments.flatMap(
@@ -82,6 +112,8 @@ export class CommentsService {
                   author: serializeAuthorEmbed(author),
                   text,
                   ...likesFor(likes, viewer, suspended),
+                  repliesCount:
+                    replies.find(row => row._id.equals(_id))?.count ?? 0,
                   createdAt: createdAt?.toISOString(),
                 },
               ]
@@ -92,7 +124,13 @@ export class CommentsService {
     };
   }
 
-  async create(postId: string, viewer: UserViewer, text: string) {
+  /** Con `parentId`, responde a ese comentario, que no puede ser otra respuesta: hay un solo nivel. */
+  async create(
+    postId: string,
+    viewer: UserViewer,
+    text: string,
+    parentId?: string,
+  ) {
     const post = await this.requireVisiblePost(postId, viewer);
 
     return this.transactions.withTransaction(async session => {
@@ -104,8 +142,26 @@ export class CommentsService {
         throw new ORPCError('POST_NOT_FOUND');
       }
 
+      const parent =
+        parentId &&
+        (await this.requireVisibleComment(
+          parentId,
+          viewer,
+          await this.usersPersistence.findSuspendedIds(session),
+          session,
+        ));
+
+      if (parent && (parent.parentComment || !parent.postId.equals(post._id))) {
+        throw new ORPCError('COMMENT_NOT_FOUND');
+      }
+
       const commentId = await this.commentsPersistence.insert(
-        { postId: post._id, author: author._id, text },
+        {
+          postId: post._id,
+          author: author._id,
+          text,
+          ...(parent && { parentComment: parent._id }),
+        },
         session,
       );
       await this.notificationsService.notify(
@@ -126,16 +182,12 @@ export class CommentsService {
   }
 
   async toggleLike(commentId: string, viewer: UserViewer) {
-    const comment = await this.commentsPersistence.findActiveById(commentId);
     const suspended = await this.usersPersistence.findSuspendedIds();
-
-    if (
-      !comment ||
-      (!isAdmin(viewer) && suspended.some(id => id.equals(comment.author)))
-    ) {
-      throw new ORPCError('COMMENT_NOT_FOUND');
-    }
-
+    const comment = await this.requireVisibleComment(
+      commentId,
+      viewer,
+      suspended,
+    );
     await this.requireVisiblePost(comment.postId.toString(), viewer);
 
     return this.transactions.withTransaction(async session => {

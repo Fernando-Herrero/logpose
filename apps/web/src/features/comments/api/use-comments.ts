@@ -18,19 +18,22 @@ import { patchPostInCaches } from '@/features/posts/api/posts-cache';
 import { client } from '@/integrations/orpc/orpc.client';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
 
-export function useCommentsInfinite(postId: string) {
+export function useCommentsInfinite(postId: string, parentId?: string) {
   return useSuspenseInfiniteQuery(
-    allQueriesOptions.comments.listInfinite(postId),
+    allQueriesOptions.comments.listInfinite(postId, parentId),
   );
 }
 
-export function useCreateCommentMutation(postId: string) {
+export function useCreateCommentMutation(postId: string, parentId?: string) {
   const queryClient = useQueryClient();
   const { t } = useTranslation();
 
   return useMutation({
     mutationFn: (text: string) =>
-      client.comments.create({ params: { id: postId }, body: { text } }),
+      client.comments.create({
+        params: { id: postId },
+        body: { text, parentId },
+      }),
     onError: () => {
       toast.error(t('posts.comment_error'));
     },
@@ -52,8 +55,8 @@ function patchCommentLike(
   commentId: string,
   patch: (like: CommentLike) => CommentLike,
 ) {
-  queryClient.setQueryData<InfiniteData<z.infer<typeof commentPageSchema>>>(
-    commentsKeys.list(postId),
+  queryClient.setQueriesData<InfiniteData<z.infer<typeof commentPageSchema>>>(
+    { queryKey: commentsKeys.list(postId) },
     data =>
       data && {
         ...data,

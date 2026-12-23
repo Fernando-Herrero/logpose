@@ -161,7 +161,7 @@ beforeEach(async () => {
 });
 
 const comment = (viewer: UserViewer, text: string) =>
-  service.create(postId, viewer, text);
+  service.create(postId, viewer, { text });
 
 /** Id del comentario más nuevo del post. */
 const lastId = async () => (await service.list(postId, luffy)).comments[0]!._id;
@@ -222,7 +222,7 @@ describe('CommentsService.create', () => {
     ['un retweet', posts.retweet],
   ])('en %s lanza POST_NOT_FOUND', async (_name, id) => {
     await expect(
-      service.create(id.toString(), zoro, 'Hola'),
+      service.create(id.toString(), zoro, { text: 'Hola' }),
     ).rejects.toMatchObject({ code: 'POST_NOT_FOUND' });
   });
 
@@ -230,6 +230,29 @@ describe('CommentsService.create', () => {
     await expect(
       comment(zoro, 'a'.repeat(POST_TEXT_MAX_LENGTH + 1)),
     ).rejects.toMatchObject({ code: 'FORBIDDEN' });
+  });
+});
+
+describe('CommentsService: imágenes', () => {
+  const images = ['https://example.com/mapa.webp'];
+
+  it('salen con su comentario', async () => {
+    await service.create(postId, zoro, { text: 'Me he perdido', images });
+
+    await expect(service.list(postId, luffy)).resolves.toMatchObject({
+      comments: [{ text: 'Me he perdido', images }],
+    });
+  });
+
+  it('un invitado comenta, pero con imágenes lanza FORBIDDEN', async () => {
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.zoro }, { $set: { guestExpiresAt: new Date() } });
+
+    await expect(
+      service.create(postId, zoro, { text: 'Hola', images }),
+    ).rejects.toMatchObject({ code: 'FORBIDDEN' });
+    await expect(comment(zoro, 'Hola')).resolves.toEqual({ commentsCount: 1 });
   });
 });
 
@@ -294,7 +317,7 @@ describe('CommentsService.list', () => {
 
 describe('CommentsService: respuestas', () => {
   const reply = (parentId: string, viewer: UserViewer, text: string) =>
-    service.create(postId, viewer, text, parentId);
+    service.create(postId, viewer, { text, parentId });
   /** Avisos que deja en la cola la respuesta de buggy a un comentario de `author`. */
   const noticesOfReplyTo = async (author: UserViewer) => {
     await comment(author, 'Me he perdido');
@@ -423,7 +446,9 @@ describe('CommentsService: respuestas', () => {
   });
 
   it('a un comentario de otro post no se responde desde este: COMMENT_NOT_FOUND', async () => {
-    await service.create(posts.private.toString(), luffy, 'Solo para mí');
+    await service.create(posts.private.toString(), luffy, {
+      text: 'Solo para mí',
+    });
     const { comments } = await service.list(posts.private.toString(), luffy);
 
     await expect(reply(comments[0]!._id, luffy, 'Hola')).rejects.toMatchObject({
@@ -495,7 +520,9 @@ describe('CommentsService.toggleLike', () => {
   });
 
   it('en un post que no ve lanza POST_NOT_FOUND', async () => {
-    await service.create(posts.private.toString(), luffy, 'Solo para mí');
+    await service.create(posts.private.toString(), luffy, {
+      text: 'Solo para mí',
+    });
     const { comments } = await service.list(posts.private.toString(), luffy);
 
     await expect(

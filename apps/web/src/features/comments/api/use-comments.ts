@@ -15,6 +15,8 @@ import type * as z from 'zod/v4';
 
 import { commentsKeys } from '@/features/comments/api/comments.keys';
 import { patchPostInCaches } from '@/features/posts/api/posts-cache';
+import { uploadPostImages } from '@/features/posts/api/upload-post-images';
+import type { CreatePostVariables } from '@/features/posts/api/use-posts';
 import { client } from '@/integrations/orpc/orpc.client';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
 
@@ -29,11 +31,13 @@ export function useCreateCommentMutation(postId: string, parentId?: string) {
   const { t } = useTranslation();
 
   return useMutation({
-    mutationFn: (text: string) =>
-      client.comments.create({
+    mutationFn: async ({ text, files }: CreatePostVariables) => {
+      const images = files?.length ? await uploadPostImages(files) : undefined;
+      return client.comments.create({
         params: { id: postId },
-        body: { text, parentId },
-      }),
+        body: { text, images, parentId },
+      });
+    },
     onError: () => {
       toast.error(t('posts.comment_error'));
     },

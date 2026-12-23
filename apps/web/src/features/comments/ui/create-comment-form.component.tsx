@@ -9,6 +9,8 @@ import { useAuthSession } from '@/features/auth/api/use-auth';
 import { useCreateCommentMutation } from '@/features/comments/api/use-comments';
 import { usePostForm } from '@/features/posts/form/post-form';
 import { PostCharCount } from '@/features/posts/ui/post-char-count.component';
+import { PostImagePicker } from '@/features/posts/ui/post-image-picker.component';
+import { usePendingPostImages } from '@/features/posts/use-pending-post-images';
 
 type CreateCommentFormProps = {
   postId: string;
@@ -25,17 +27,25 @@ export function CreateCommentForm({
   const { t } = useTranslation();
   const { user } = useAuthSession();
   const createComment = useCreateCommentMutation(postId, parentId);
+  const { clear, ...imagePicker } = usePendingPostImages();
   const form = usePostForm({
     defaultValues: { text: '' },
     validators: { onSubmit: createPostSchema.pick({ text: true }) },
-    // El texto se queda escrito hasta que se guarda: si falla, no se pierde.
+    // El texto y las imágenes se quedan hasta que se guarda: si falla, no se pierden.
     onSubmit: ({ value }) =>
-      createComment.mutate(value.text.trim(), {
-        onSuccess: () => {
-          form.reset();
-          onCreated?.();
+      createComment.mutate(
+        {
+          text: value.text.trim(),
+          files: imagePicker.pendingImages.map(item => item.file),
         },
-      }),
+        {
+          onSuccess: () => {
+            form.reset();
+            clear();
+            onCreated?.();
+          },
+        },
+      ),
   });
 
   if (!user) {
@@ -68,6 +78,7 @@ export function CreateCommentForm({
             />
           )}
         </form.AppField>
+        <PostImagePicker {...imagePicker} />
         <form.Subscribe selector={state => state.values.text}>
           {text => (
             <Flex align="center" justify="between" gap="3">

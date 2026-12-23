@@ -8,6 +8,7 @@ import { CommentDeleteButton } from '@/features/comments/ui/comment-delete-butto
 import { CommentLikeButton } from '@/features/comments/ui/comment-like-button.component';
 import { PostAuthorAvatar } from '@/features/posts/ui/post-author-avatar.component';
 import { PostAuthorLine } from '@/features/posts/ui/post-author-line.component';
+import { PostMediaGrid } from '@/features/posts/ui/post-media-grid.component';
 
 type CommentItemProps = {
   comment: z.infer<typeof commentPublicSchema>;
@@ -18,7 +19,7 @@ type CommentItemProps = {
 
 export function CommentItem({ comment, postId, children }: CommentItemProps) {
   const { user, isAdmin } = useAuthSession();
-  const { _id, author, text, createdAt } = comment;
+  const { _id, author, text, images, createdAt } = comment;
 
   return (
     <Flex asChild gap="3" align="start" py="4">
@@ -33,6 +34,12 @@ export function CommentItem({ comment, postId, children }: CommentItemProps) {
           >
             {text}
           </Text>
+          {images.length > 0 ? (
+            <PostMediaGrid
+              images={images}
+              blurred={user?.preferences.timeline.blurMedia}
+            />
+          ) : null}
           <CommentLikeButton comment={comment} postId={postId} />
           {children}
         </Flex>

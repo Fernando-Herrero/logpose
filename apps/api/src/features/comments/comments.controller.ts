@@ -28,8 +28,7 @@ export class CommentsController {
       this.commentsService.create(
         input.params.id,
         requireViewer(context.request),
-        input.body.text,
-        input.body.parentId,
+        input.body,
       ),
     );
   }

@@ -13,6 +13,7 @@ export const commentPublicSchema = z.object({
   _id: z.string(),
   author: postAuthorSchema,
   text: z.string(),
+  images: z.array(z.string()),
   likesCount: z.number(),
   userLiked: z.boolean(),
   /** 0 en una respuesta: solo hay un nivel. */
@@ -44,7 +45,7 @@ export const commentPageSchema = z.object({
 
 export const createCommentInputSchema = mongoIdParamsSchema().extend({
   body: createPostSchema
-    .pick({ text: true })
+    .pick({ text: true, images: true })
     .extend({ parentId: mongoIdSchema.optional() }),
 });
 

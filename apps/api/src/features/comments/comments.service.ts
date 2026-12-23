@@ -1,5 +1,8 @@
 import { MongoTransactionService } from '@jperezmart/nest-mongodb';
-import type { commentPageSchema } from '@logpose/contracts/features/comments/schemas';
+import type {
+  commentPageSchema,
+  createCommentInputSchema,
+} from '@logpose/contracts/features/comments/schemas';
 import { Injectable } from '@nestjs/common';
 import { ORPCError } from '@orpc/server';
 import type { ClientSession, ObjectId } from 'mongodb';
@@ -24,6 +27,7 @@ import {
   CommentsPersistence,
 } from './comments.persistence.js';
 
+type NewComment = z.infer<typeof createCommentInputSchema>['body'];
 type CommentRow = z.infer<typeof commentPageSchema>['comments'][number];
 
 /** Se cuentan al leer, y no en un campo: así una suspendida deja de contar sola. */
@@ -105,7 +109,15 @@ export class CommentsService {
 
     return {
       comments: comments.flatMap<CommentRow>(
-        ({ _id, author: authorId, text, likes, isDeleted, createdAt }) => {
+        ({
+          _id,
+          author: authorId,
+          text,
+          images,
+          likes,
+          isDeleted,
+          createdAt,
+        }) => {
           const base = {
             _id: _id.toString(),
             repliesCount: replies.find(row => row._id.equals(_id))?.count ?? 0,
@@ -129,6 +141,7 @@ export class CommentsService {
                   status: 'visible',
                   author: serializeAuthorEmbed(author),
                   text,
+                  images,
                   ...likesFor(likes, viewer, suspended),
                   createdAt: createdAt?.toISOString(),
                 },
@@ -144,14 +157,13 @@ export class CommentsService {
   async create(
     postId: string,
     viewer: UserViewer,
-    text: string,
-    parentId?: string,
+    { text, images = [], parentId }: NewComment,
   ) {
     const post = await this.requireVisiblePost(postId, viewer);
 
     return this.transactions.withTransaction(async session => {
       const author = await lockViewer(this.usersPersistence, viewer, session);
-      assertWithinPostLimits(author, { text });
+      assertWithinPostLimits(author, { text, images });
 
       // Leído dentro: si lo borran a la vez, las dos escrituras del post chocan y esto se repite.
       if (!(await this.postsPersistence.findActiveById(postId, session))) {
@@ -176,6 +188,7 @@ export class CommentsService {
           postId: post._id,
           author: author._id,
           text,
+          images,
           ...(parent && { parentComment: parent._id }),
         },
         session,

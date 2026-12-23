@@ -85,7 +85,10 @@ export class CommentsPersistence implements OnModuleInit {
   }
 
   async insert(
-    data: Pick<CommentDocument, 'postId' | 'author' | 'text' | 'parentComment'>,
+    data: Pick<
+      CommentDocument,
+      'postId' | 'author' | 'text' | 'images' | 'parentComment'
+    >,
     session: ClientSession,
   ) {
     const now = new Date();
@@ -93,7 +96,6 @@ export class CommentsPersistence implements OnModuleInit {
       {
         ...data,
         _id: new ObjectId(),
-        images: [],
         likes: [],
         isDeleted: false,
         createdAt: now,

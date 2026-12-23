@@ -3,14 +3,18 @@ import { useTranslation } from 'next-i18next/pages';
 import { type RefObject, useRef } from 'react';
 
 type PostDeleteDialogProps = {
+  title: string;
+  description: string;
   open: boolean;
   onOpenChange: (open: boolean) => void;
   onConfirm: () => void;
-  /** El «…» que lo abrió: el foco vuelve ahí si no se borra. */
+  /** El botón que lo abrió: el foco vuelve ahí si no se borra. */
   triggerRef: RefObject<HTMLButtonElement | null>;
 };
 
 export function PostDeleteDialog({
+  title,
+  description,
   open,
   onOpenChange,
   onConfirm,
@@ -25,16 +29,16 @@ export function PostDeleteDialog({
         maxWidth="450px"
         onCloseAutoFocus={event => {
           event.preventDefault();
-          // Al borrar, el botón «…» desaparece con el post: el foco pasa al contenido.
+          // Al borrar, ese botón desaparece con lo borrado: el foco pasa al contenido.
           const target = isConfirmedRef.current
             ? document.getElementById('main')
             : triggerRef.current;
           target?.focus({ preventScroll: true });
         }}
       >
-        <AlertDialog.Title>{t('posts.delete_confirm_title')}</AlertDialog.Title>
+        <AlertDialog.Title>{title}</AlertDialog.Title>
         <AlertDialog.Description size="2">
-          {t('posts.delete_confirm_description')}
+          {description}
         </AlertDialog.Description>
         <Flex gap="3" mt="4" justify="end">
           <AlertDialog.Cancel>

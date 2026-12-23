@@ -508,6 +508,11 @@
     "comment_submit": "Comentar",
     "comment_success": "Comentario publicado",
     "comment_error": "No se pudo publicar el comentario",
+    "comment_delete": "Eliminar comentario",
+    "comment_delete_title": "¿Eliminar comentario?",
+    "comment_delete_description": "No se puede deshacer.",
+    "comment_delete_success": "Comentario eliminado",
+    "comment_delete_error": "No se pudo eliminar el comentario",
     "detail_title": "Publicación",
     "detail_back": "Comunidad",
     "not_found": "Esta publicación no existe o no puedes verla"

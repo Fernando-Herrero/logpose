@@ -1,12 +1,15 @@
 import { Button, Flex, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 
+import { useAuthSession } from '@/features/auth/api/use-auth';
 import { useCommentsInfinite } from '@/features/comments/api/use-comments';
+import { CommentDeleteButton } from '@/features/comments/ui/comment-delete-button.component';
 import { PostAuthorAvatar } from '@/features/posts/ui/post-author-avatar.component';
 import { PostAuthorLine } from '@/features/posts/ui/post-author-line.component';
 
 export function CommentList({ postId }: { postId: string }) {
   const { t } = useTranslation();
+  const { user, isAdmin } = useAuthSession();
   const { data, fetchNextPage, hasNextPage, isFetchingNextPage } =
     useCommentsInfinite(postId);
   const comments = data.pages.flatMap(page => page.comments);
@@ -36,6 +39,9 @@ export function CommentList({ postId }: { postId: string }) {
                   {text}
                 </Text>
               </Flex>
+              {isAdmin || user?._id === author._id ? (
+                <CommentDeleteButton commentId={_id} postId={postId} />
+              ) : null}
             </li>
           </Flex>
         ))}

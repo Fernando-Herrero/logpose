@@ -97,6 +97,21 @@ export class CommentsPersistence implements OnModuleInit {
     );
   }
 
+  findActiveById(id: string) {
+    return this.comments.findOne({ _id: new ObjectId(id), isDeleted: false });
+  }
+
+  /** `false` si ya estaba borrado. */
+  async softDelete(id: ObjectId, session: ClientSession) {
+    const { matchedCount } = await this.comments.updateOne(
+      { _id: id, isDeleted: false },
+      { $set: { isDeleted: true, updatedAt: new Date() } },
+      { session },
+    );
+
+    return matchedCount === 1;
+  }
+
   distinctPostIdsByAuthor(authorId: string) {
     return this.comments.distinct('postId', {
       author: new ObjectId(authorId),

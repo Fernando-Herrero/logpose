@@ -136,6 +136,8 @@ export function PostCardMenu({ post, onDeletePost }: PostCardMenuProps) {
       </DropdownMenu.Root>
 
       <PostDeleteDialog
+        title={t('posts.delete_confirm_title')}
+        description={t('posts.delete_confirm_description')}
         open={dialog.open && dialog.kind === 'delete'}
         onOpenChange={setDialogOpen}
         onConfirm={handleDelete}

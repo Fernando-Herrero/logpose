@@ -2,9 +2,10 @@ import { oc } from '@orpc/contract';
 
 import { postsErrors } from '../posts/contract.js';
 import {
+  commentIdParamsSchema,
   commentPageSchema,
+  commentsCountOutputSchema,
   createCommentInputSchema,
-  createCommentOutputSchema,
   listCommentsInputSchema,
 } from './schemas.js';
 
@@ -29,5 +30,18 @@ export const commentsContract = oc.tag('Comments').router({
     })
     .input(createCommentInputSchema)
     .errors(postsErrors)
-    .output(createCommentOutputSchema),
+    .output(commentsCountOutputSchema),
+
+  delete: oc
+    .route({
+      method: 'DELETE',
+      path: '/comments/{id}',
+      inputStructure: 'detailed',
+      description: 'Soft-delete own comment; the admin can delete any',
+    })
+    .input(commentIdParamsSchema)
+    .errors({
+      COMMENT_NOT_FOUND: { status: 404, message: 'Comment not found' },
+    })
+    .output(commentsCountOutputSchema),
 });

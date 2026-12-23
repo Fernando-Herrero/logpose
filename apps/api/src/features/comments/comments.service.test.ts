@@ -251,3 +251,45 @@ describe('CommentsService.list', () => {
     });
   });
 });
+
+describe('CommentsService.delete', () => {
+  /** Id del comentario más nuevo del post. */
+  const lastId = async () =>
+    (await service.list(postId, luffy)).comments[0]!._id;
+
+  it.each([
+    ['su autor', zoro],
+    ['el admin', { ...viewerOf(ids.buggy), role: 'admin' } as const],
+  ])('%s lo borra: baja el contador y deja de salir', async (_name, viewer) => {
+    await comment(luffy, 'Vamos');
+    await comment(zoro, 'Me he perdido');
+
+    await expect(service.delete(await lastId(), viewer)).resolves.toEqual({
+      commentsCount: 1,
+    });
+    await expect(
+      db.collection('posts').findOne({ _id: posts.public }),
+    ).resolves.toMatchObject({ commentsCount: 1 });
+    await expect(service.list(postId, zoro)).resolves.toMatchObject({
+      comments: [{ text: 'Vamos' }],
+    });
+  });
+
+  it('el de otro lanza FORBIDDEN, aunque el post sea suyo', async () => {
+    await comment(zoro, 'Me he perdido');
+
+    await expect(service.delete(await lastId(), luffy)).rejects.toMatchObject({
+      code: 'FORBIDDEN',
+    });
+  });
+
+  it('uno ya borrado lanza COMMENT_NOT_FOUND', async () => {
+    await comment(zoro, 'Me he perdido');
+    const id = await lastId();
+    await service.delete(id, zoro);
+
+    await expect(service.delete(id, zoro)).rejects.toMatchObject({
+      code: 'COMMENT_NOT_FOUND',
+    });
+  });
+});

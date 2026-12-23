@@ -29,7 +29,9 @@ export const createCommentInputSchema = mongoIdParamsSchema().extend({
   body: createPostSchema.pick({ text: true }),
 });
 
-export const createCommentOutputSchema = z.object({
-  /** Los que tiene ya el post, para el contador de su tarjeta. */
+export const commentIdParamsSchema = mongoIdParamsSchema();
+
+export const commentsCountOutputSchema = z.object({
+  /** Los que le quedan al post tras el cambio, para el contador de su tarjeta. */
   commentsCount: z.number(),
 });

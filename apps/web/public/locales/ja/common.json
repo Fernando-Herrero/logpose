@@ -504,6 +504,11 @@
     "comment_submit": "コメントする",
     "comment_success": "コメントを投稿しました",
     "comment_error": "コメントを投稿できませんでした",
+    "comment_delete": "コメントを削除",
+    "comment_delete_title": "コメントを削除しますか？",
+    "comment_delete_description": "この操作は取り消せません。",
+    "comment_delete_success": "コメントを削除しました",
+    "comment_delete_error": "コメントを削除できませんでした",
     "detail_title": "投稿",
     "detail_back": "コミュニティ",
     "not_found": "この投稿は存在しないか、閲覧できません"

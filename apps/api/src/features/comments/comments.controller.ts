@@ -32,4 +32,14 @@ export class CommentsController {
       ),
     );
   }
+
+  @Implement(contract.comments.delete)
+  delete() {
+    return implement(contract.comments.delete).handler(({ input, context }) =>
+      this.commentsService.delete(
+        input.params.id,
+        requireViewer(context.request),
+      ),
+    );
+  }
 }

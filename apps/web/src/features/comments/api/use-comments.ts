@@ -36,3 +36,24 @@ export function useCreateCommentMutation(postId: string) {
     },
   });
 }
+
+export function useDeleteCommentMutation(postId: string) {
+  const queryClient = useQueryClient();
+  const { t } = useTranslation();
+
+  return useMutation({
+    mutationFn: (commentId: string) =>
+      client.comments.delete({ params: { id: commentId } }),
+    onError: () => {
+      toast.error(t('posts.comment_delete_error'));
+    },
+    onSuccess: ({ commentsCount }) => {
+      patchPostInCaches(queryClient, postId, { commentsCount });
+      toast.success(t('posts.comment_delete_success'));
+      // Devuelta: sigue pendiente, con el botón apagado, hasta que sale de la lista.
+      return queryClient.invalidateQueries({
+        queryKey: commentsKeys.list(postId),
+      });
+    },
+  });
+}

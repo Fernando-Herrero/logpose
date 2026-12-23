@@ -20,6 +20,7 @@
     "@orpc/openapi-client": "catalog:",
     "@phosphor-icons/react": "catalog:",
     "@radix-ui/themes": "^3.3.0",
+    "@sentry/nextjs": "^11.29.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@tanstack/react-form": "^1.33.6",
     "@tanstack/react-query": "catalog:",

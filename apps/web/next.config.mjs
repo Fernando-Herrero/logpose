@@ -1,6 +1,8 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { withSentryConfig } from '@sentry/nextjs/config';
+
 import nextI18nConfig from './next-i18next.config.js';
 import { env } from './src/integrations/env/server.mjs';
 
@@ -21,6 +23,8 @@ const nextConfig = {
   },
   transpilePackages: ['@logpose/contracts'],
   i18n: nextI18nConfig.i18n,
+  // La mete en el código del navegador, aunque no empiece por `NEXT_PUBLIC_`. No es secreta.
+  env: { NEXT_SENTRY_DSN: process.env.NEXT_SENTRY_DSN ?? '' },
 
   async headers() {
     return [
@@ -51,4 +55,12 @@ const nextConfig = {
   },
 };
 
-export default nextConfig;
+// Sube a Sentry los mapas del código, para que cada error diga su línea real, y los borra de la web publicada.
+export default withSentryConfig(nextConfig, {
+  org: 'logpose-app',
+  project: 'logpose-web',
+  authToken: process.env.SENTRY_AUTH_TOKEN,
+  telemetry: false,
+  // Ese aviso es del App Router, que aquí no se usa.
+  suppressOnRouterTransitionStartWarning: true,
+});

@@ -5,7 +5,8 @@
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$", ".env*"],
       "outputs": [".next/**", "dist/**"],
-      "env": ["API_INTERNAL_URL"]
+      "env": ["API_INTERNAL_URL", "NEXT_SENTRY_DSN"],
+      "passThroughEnv": ["SENTRY_AUTH_TOKEN"]
     },
     "dev": {
       "cache": false,

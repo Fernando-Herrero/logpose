@@ -181,6 +181,7 @@ Todos los `@orpc/*` van en el catálogo con la **misma versión exacta**: `@orpc
 - `OpenAPILink` + `credentials: 'include'` (cookies sesión)
 - Errores de mutación: `getOrpcErrorCode(error)` en `integrations/orpc/orpc-error.ts`
 - Idioma: los `message` del contrato, de Zod y de las excepciones son para desarrolladores y van en inglés. Lo que ve el usuario sale de i18n por `code`: `getFieldErrorMessage` para los errores de campo y `auth.errors.*` para los del contrato. Nunca se pinta un `message`.
+- Errores inesperados: `reportToSentry(error)` en `integrations/sentry/report-to-sentry.ts`. Lo llaman `instrumentation-client.ts` (errores sueltos) y `QueryErrorFallback` (los que recoge un `ErrorBoundary`); los del servidor de Next, `instrumentation.page.ts`. El SDK no se importa en ningún otro sitio del navegador: pesa ~64 kB y se baja solo al fallar algo
 - Query: `queryOptions` manual + `profile.keys` (válido); valorar `.queryOptions()` del cliente oRPC en fases futuras
 
 ---

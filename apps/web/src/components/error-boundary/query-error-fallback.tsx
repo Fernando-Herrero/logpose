@@ -1,12 +1,20 @@
 import { useQueryErrorResetBoundary } from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next/pages';
+import { useEffect } from 'react';
 import type { FallbackProps } from 'react-error-boundary';
 
 import { PageError } from '@/components/error-boundary/page-error';
+import { reportToSentry } from '@/integrations/sentry/report-to-sentry';
 
-export function QueryErrorFallback({ resetErrorBoundary }: FallbackProps) {
+export function QueryErrorFallback({
+  error,
+  resetErrorBoundary,
+}: FallbackProps) {
   const { t } = useTranslation();
   const { reset } = useQueryErrorResetBoundary();
+
+  // React no saca a `window` los errores que recoge un ErrorBoundary.
+  useEffect(() => reportToSentry(error), [error]);
 
   return (
     <PageError

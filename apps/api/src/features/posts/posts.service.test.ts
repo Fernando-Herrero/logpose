@@ -478,6 +478,26 @@ describe('PostsService.list, «Todos» y «Siguiendo»', () => {
   });
 });
 
+describe('PostsService.get', () => {
+  let seed: Awaited<ReturnType<typeof seedOwnerWithPosts>>;
+
+  beforeAll(async () => {
+    seed = await seedOwnerWithPosts('get');
+  });
+
+  it('un post público lo ve hasta un anónimo', async () => {
+    await expect(
+      service.get(seed.publicId, { kind: 'anonymous' }),
+    ).resolves.toMatchObject({ _id: seed.publicId, text: 'get public' });
+  });
+
+  it('un post privado ajeno lanza POST_NOT_FOUND', async () => {
+    await expect(
+      service.get(seed.privateId, userViewer(seed.followerId)),
+    ).rejects.toMatchObject({ code: 'POST_NOT_FOUND' });
+  });
+});
+
 describe('PostsService.toggleLike y toggleBookmark', () => {
   let seed: Awaited<ReturnType<typeof seedOwnerWithPosts>>;
 

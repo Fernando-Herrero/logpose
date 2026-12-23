@@ -500,7 +500,10 @@
     "create_images_pick_pending": "Opening picker…",
     "create_char_limit_reached": "You reached the maximum of {{max}} characters",
     "image_alt": "Image {{index}} of {{total}}",
-    "comments_label": "Comments"
+    "comments_label": "Comments",
+    "detail_title": "Post",
+    "detail_back": "Community",
+    "not_found": "This post does not exist or you cannot see it"
   },
   "profile": {
     "title": "Your profile",

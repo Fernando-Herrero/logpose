@@ -3,6 +3,7 @@ import {
   useMutation,
   useQueryClient,
   useSuspenseInfiniteQuery,
+  useSuspenseQuery,
 } from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next/pages';
 import { toast } from 'sonner';
@@ -10,7 +11,7 @@ import { toast } from 'sonner';
 import { getSessionUser } from '@/features/auth/api/session-user';
 import { postsKeys } from '@/features/posts/api/posts.keys';
 import {
-  cancelPostPages,
+  cancelPostQueries,
   createOptimisticPost,
   invalidateProfilePostQueries,
   patchPostInCaches,
@@ -36,6 +37,10 @@ export type { CreatePostVariables };
 
 export function usePostsFeedInfinite(feed: PostFeed) {
   return useSuspenseInfiniteQuery(allQueriesOptions.posts.feedInfinite(feed));
+}
+
+export function usePost(postId: string) {
+  return useSuspenseQuery(allQueriesOptions.posts.detail(postId));
 }
 
 export function useCreatePostMutation() {
@@ -148,7 +153,7 @@ function useTogglePostFieldMutation<
   return useMutation({
     mutationFn,
     onMutate: async (postId: string) => {
-      await cancelPostPages(queryClient);
+      await cancelPostQueries(queryClient, postId);
       return {
         previous: togglePostInCaches(queryClient, postId, boolKey, countKey),
       };

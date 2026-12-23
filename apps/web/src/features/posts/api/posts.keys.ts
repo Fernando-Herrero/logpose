@@ -4,4 +4,5 @@ export const postsKeys = {
   all: ['posts'] as const,
   feeds: () => [...postsKeys.all, 'feed'] as const,
   feed: (feed: PostFeed) => [...postsKeys.feeds(), feed] as const,
+  detail: (postId: string) => [...postsKeys.all, 'detail', postId] as const,
 };

@@ -37,9 +37,11 @@ function mapPostPages(
 }
 
 /** Para un update optimista: que una lectura en vuelo no lo pise al llegar. */
-export function cancelPostPages(queryClient: QueryClient) {
+export function cancelPostQueries(queryClient: QueryClient, postId: string) {
   return Promise.all(
-    postPagesKeys.map(queryKey => queryClient.cancelQueries({ queryKey })),
+    [...postPagesKeys, postsKeys.detail(postId)].map(queryKey =>
+      queryClient.cancelQueries({ queryKey }),
+    ),
   );
 }
 
@@ -55,6 +57,10 @@ function mapInteractionPosts(
         ? mapper(post)
         : post,
     ),
+  );
+  queryClient.setQueryData<PostPublic | null>(
+    postsKeys.detail(postId),
+    old => old && mapper(old),
   );
 }
 

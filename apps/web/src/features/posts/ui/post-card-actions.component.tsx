@@ -1,4 +1,5 @@
 import { Flex, Text } from '@radix-ui/themes';
+import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import { toast } from 'sonner';
 
@@ -55,15 +56,27 @@ export function PostCardActions({
 
   return (
     <Flex align="center" gap="4" mt="1">
-      <Flex align="center" gap="1" className="text-foreground/50">
-        <Icon.Comment />
-        <Text as="span" className="sr-only">
-          {t('posts.comments_label')}
-        </Text>
-        <Text as="span" size="1">
-          {post.commentsCount}
-        </Text>
-      </Flex>
+      {isPending ? (
+        <Flex align="center" gap="1" className="text-foreground/50">
+          <Icon.Comment />
+          <Text as="span" size="1">
+            {post.commentsCount}
+          </Text>
+        </Flex>
+      ) : (
+        <Link
+          href={`/dashboard/posts/${interactionPostId}`}
+          className={actionButtonClassName}
+        >
+          <Icon.Comment />
+          <Text as="span" className="sr-only">
+            {t('posts.comments_label')}
+          </Text>
+          <Text as="span" size="1">
+            {post.commentsCount}
+          </Text>
+        </Link>
+      )}
 
       <button
         type="button"

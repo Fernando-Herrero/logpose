@@ -62,6 +62,33 @@ export class PostsService {
     };
   }
 
+  /** Solo originales: un retweet no tiene página propia, lleva a la de su original. */
+  async get(postId: string, viewer: Viewer) {
+    const visible = await visiblePostsFilter(viewer, this.usersPersistence);
+    const post = await this.postsPersistence.findVisibleById(postId, {
+      ...visible,
+      isRetweet: false,
+    });
+
+    if (!post) {
+      throw new ORPCError('POST_NOT_FOUND');
+    }
+
+    const [serialized] = await serializePostsForViewer(
+      [post],
+      viewer,
+      visible,
+      {
+        posts: this.postsPersistence,
+        interactions: this.interactionsPersistence,
+        users: this.usersPersistence,
+      },
+    );
+
+    // Solo se descarta un retweet sin original, y este no lo es.
+    return serialized!;
+  }
+
   /** Lo del viewer y lo de quien sigue; los retweets, según su ajuste. */
   private async findFollowingPage(
     viewer: Viewer,

@@ -496,7 +496,10 @@
     "create_images_pick_pending": "選択中…",
     "create_char_limit_reached": "最大 {{max}} 文字に達しました",
     "image_alt": "画像 {{index}} / {{total}}",
-    "comments_label": "コメント"
+    "comments_label": "コメント",
+    "detail_title": "投稿",
+    "detail_back": "コミュニティ",
+    "not_found": "この投稿は存在しないか、閲覧できません"
   },
   "profile": {
     "title": "プロフィール",

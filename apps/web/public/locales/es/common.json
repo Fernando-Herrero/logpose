@@ -500,7 +500,10 @@
     "create_images_pick_pending": "Abriendo selector…",
     "create_char_limit_reached": "Has alcanzado el máximo de {{max}} caracteres",
     "image_alt": "Imagen {{index}} de {{total}}",
-    "comments_label": "Comentarios"
+    "comments_label": "Comentarios",
+    "detail_title": "Publicación",
+    "detail_back": "Comunidad",
+    "not_found": "Esta publicación no existe o no puedes verla"
   },
   "profile": {
     "title": "Tu perfil",

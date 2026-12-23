@@ -35,6 +35,17 @@ export const postsContract = oc
       .errors(postsErrors)
       .output(postPageSchema),
 
+    get: oc
+      .route({
+        method: 'GET',
+        path: '/{id}',
+        inputStructure: 'detailed',
+        description: 'Get an original post; a retweet id is not found',
+      })
+      .input(postIdParamsSchema)
+      .errors(postsErrors)
+      .output(postPublicSchema),
+
     create: oc
       .route({
         method: 'POST',

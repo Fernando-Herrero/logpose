@@ -18,6 +18,14 @@ export class PostsController {
     );
   }
 
+  @Public()
+  @Implement(contract.posts.get)
+  get() {
+    return implement(contract.posts.get).handler(({ input, context }) =>
+      this.postsService.get(input.params.id, context.request.viewer),
+    );
+  }
+
   @Implement(contract.posts.toggleLike)
   toggleLike() {
     return implement(contract.posts.toggleLike).handler(({ input, context }) =>

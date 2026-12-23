@@ -1,0 +1,22 @@
+import { Controller } from '@nestjs/common';
+import { Implement, implement } from '@orpc/nest';
+
+import { contract } from '../../integrations/orpc/orpc.contract.js';
+import { requireViewer } from '../../integrations/orpc/orpc-context.js';
+import { CommentsService } from './comments.service.js';
+
+@Controller()
+export class CommentsController {
+  constructor(private readonly commentsService: CommentsService) {}
+
+  @Implement(contract.comments.create)
+  create() {
+    return implement(contract.comments.create).handler(({ input, context }) =>
+      this.commentsService.create(
+        input.params.id,
+        requireViewer(context.request),
+        input.body.text,
+      ),
+    );
+  }
+}

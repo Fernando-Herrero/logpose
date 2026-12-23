@@ -41,6 +41,33 @@ export class CommentsPersistence implements OnModuleInit {
     ]);
   }
 
+  async insert(
+    data: Pick<CommentDocument, 'postId' | 'author' | 'text'>,
+    session: ClientSession,
+  ) {
+    const now = new Date();
+
+    await this.comments.insertOne(
+      {
+        ...data,
+        _id: new ObjectId(),
+        images: [],
+        likes: [],
+        likesCount: 0,
+        repliesCount: 0,
+        isReply: false,
+        hashtags: [],
+        mentions: [],
+        isDeleted: false,
+        source: 'web',
+        language: 'es',
+        createdAt: now,
+        updatedAt: now,
+      },
+      { session },
+    );
+  }
+
   distinctPostIdsByAuthor(authorId: string) {
     return this.comments.distinct('postId', {
       author: new ObjectId(authorId),

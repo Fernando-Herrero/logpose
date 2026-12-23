@@ -501,6 +501,11 @@
     "create_char_limit_reached": "You reached the maximum of {{max}} characters",
     "image_alt": "Image {{index}} of {{total}}",
     "comments_label": "Comments",
+    "comment_label": "Your comment",
+    "comment_placeholder": "Write a comment",
+    "comment_submit": "Comment",
+    "comment_success": "Comment posted",
+    "comment_error": "The comment could not be posted",
     "detail_title": "Post",
     "detail_back": "Community",
     "not_found": "This post does not exist or you cannot see it"

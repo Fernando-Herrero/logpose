@@ -501,6 +501,11 @@
     "create_char_limit_reached": "Has alcanzado el máximo de {{max}} caracteres",
     "image_alt": "Imagen {{index}} de {{total}}",
     "comments_label": "Comentarios",
+    "comment_label": "Tu comentario",
+    "comment_placeholder": "Escribe un comentario",
+    "comment_submit": "Comentar",
+    "comment_success": "Comentario publicado",
+    "comment_error": "No se pudo publicar el comentario",
     "detail_title": "Publicación",
     "detail_back": "Comunidad",
     "not_found": "Esta publicación no existe o no puedes verla"

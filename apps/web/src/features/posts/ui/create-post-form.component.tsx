@@ -10,6 +10,7 @@ import * as z from 'zod/v4';
 import { useAuthSession } from '@/features/auth/api/use-auth';
 import type { CreatePostVariables } from '@/features/posts/api/use-posts';
 import { usePostForm } from '@/features/posts/form/post-form';
+import { PostCharCount } from '@/features/posts/ui/post-char-count.component';
 import { PostImagePicker } from '@/features/posts/ui/post-image-picker.component';
 import { usePendingPostImages } from '@/features/posts/use-pending-post-images';
 
@@ -100,6 +101,9 @@ export function CreatePostForm({
               placeholder={t('posts.create_placeholder')}
               maxLength={maxLength}
               rows={5}
+              // Va en un modal: sin esto el foco cae en la X.
+              // eslint-disable-next-line jsx-a11y/no-autofocus
+              autoFocus
             />
           )}
         </form.AppField>
@@ -125,25 +129,7 @@ export function CreatePostForm({
 
         <Flex align="center" justify="between" gap="3" wrap="wrap">
           <form.Subscribe selector={state => state.values.text}>
-            {text => (
-              <Flex direction="column" gap="1">
-                <Text
-                  as="p"
-                  size="1"
-                  color={text.length >= maxLength ? 'amber' : 'gray'}
-                >
-                  {t('posts.create_char_count', {
-                    count: text.length,
-                    max: maxLength,
-                  })}
-                </Text>
-                {text.length >= maxLength ? (
-                  <Text as="p" size="1" color="amber">
-                    {t('posts.create_char_limit_reached', { max: maxLength })}
-                  </Text>
-                ) : null}
-              </Flex>
-            )}
+            {text => <PostCharCount count={text.length} max={maxLength} />}
           </form.Subscribe>
 
           <Flex gap="2">

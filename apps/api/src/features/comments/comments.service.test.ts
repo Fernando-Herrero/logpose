@@ -1,0 +1,192 @@
+import 'reflect-metadata';
+
+import { MongoModule } from '@jperezmart/nest-mongodb';
+import { POST_TEXT_MAX_LENGTH } from '@logpose/contracts/common/post.schemas';
+import { DEFAULT_USER_PREFERENCES } from '@logpose/contracts/common/user.schemas';
+import { Test, type TestingModule } from '@nestjs/testing';
+import { type Db, MongoClient, ObjectId } from 'mongodb';
+import { MongoMemoryReplSet } from 'mongodb-memory-server';
+import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
+
+import { mongoClientOptions } from '../../integrations/mongodb/mongodb.config.js';
+import type { UserViewer } from '../auth/access.js';
+import type { PostDocument } from '../posts/posts.mappers.js';
+import type { UserDocument } from '../users/user.mappers.js';
+import { CommentsModule } from './comments.module.js';
+import { CommentsService } from './comments.service.js';
+
+const DB_NAME = 'test';
+const COLLECTIONS = ['users', 'posts', 'comments'] as const;
+
+const ids = {
+  luffy: new ObjectId(),
+  zoro: new ObjectId(),
+};
+const posts = {
+  public: new ObjectId(),
+  private: new ObjectId(),
+  retweet: new ObjectId(),
+};
+
+const newUser = (
+  _id: ObjectId,
+  username: string,
+  extra: Partial<UserDocument> = {},
+): UserDocument => ({
+  _id,
+  username,
+  firstName: 'Monkey',
+  lastName: 'D.',
+  email: `${username}@logpose.test`,
+  password: 'hash',
+  avatar: '/avatars/default.png',
+  privacy: {
+    showPosts: true,
+    showLikes: true,
+    showBookmarked: true,
+    showComments: true,
+  },
+  preferences: DEFAULT_USER_PREFERENCES,
+  role: 'user',
+  verified: false,
+  isActive: true,
+  experience: 0,
+  lastWatchedEpisode: 0,
+  unlockedCards: {
+    characters: [],
+    items: [],
+    fruits: [],
+    swords: [],
+    boats: [],
+  },
+  followers: [],
+  following: [],
+  ...extra,
+});
+
+/** Post de luffy. */
+const newPost = (
+  _id: ObjectId,
+  extra: Partial<PostDocument> = {},
+): PostDocument => ({
+  _id,
+  text: 'Seré el Rey de los Piratas',
+  userId: ids.luffy,
+  images: [],
+  visibility: 'public',
+  isDeleted: false,
+  isRetweet: false,
+  isReply: false,
+  language: 'es',
+  likes: [],
+  bookmarks: [],
+  likesCount: 0,
+  bookmarksCount: 0,
+  commentsCount: 0,
+  retweetsCount: 0,
+  hashtags: [],
+  mentions: [],
+  retweets: [],
+  createdAt: new Date(),
+  updatedAt: new Date(),
+  ...extra,
+});
+
+const viewerOf = (id: ObjectId): UserViewer => ({
+  kind: 'user',
+  id: id.toString(),
+  role: 'user',
+});
+const luffy = viewerOf(ids.luffy);
+const zoro = viewerOf(ids.zoro);
+const postId = posts.public.toString();
+
+let replSet: MongoMemoryReplSet;
+let moduleRef: TestingModule;
+let client: MongoClient;
+let db: Db;
+let service: CommentsService;
+
+beforeAll(async () => {
+  // Las transacciones exigen replica set.
+  replSet = await MongoMemoryReplSet.create({ replSet: { count: 1 } });
+  moduleRef = await Test.createTestingModule({
+    imports: [
+      MongoModule.forRoot(replSet.getUri(), {
+        dbName: DB_NAME,
+        ...mongoClientOptions,
+      }),
+      CommentsModule,
+    ],
+  }).compile();
+  await moduleRef.init();
+  service = moduleRef.get(CommentsService);
+
+  // Cliente aparte para sembrar sin pasar por el código bajo prueba.
+  client = await MongoClient.connect(replSet.getUri(), mongoClientOptions);
+  db = client.db(DB_NAME);
+}, 120_000);
+
+afterAll(async () => {
+  await client.close();
+  await moduleRef.close();
+  await replSet.stop();
+});
+
+beforeEach(async () => {
+  await Promise.all(
+    COLLECTIONS.map(name => db.collection(name).deleteMany({})),
+  );
+  await db
+    .collection<UserDocument>('users')
+    .insertMany([newUser(ids.luffy, 'luffy'), newUser(ids.zoro, 'zoro')]);
+  await db
+    .collection<PostDocument>('posts')
+    .insertMany([
+      newPost(posts.public),
+      newPost(posts.private, { visibility: 'private' }),
+      newPost(posts.retweet, { isRetweet: true, retweetOf: posts.public }),
+    ]);
+});
+
+const comment = (viewer: UserViewer, text: string) =>
+  service.create(postId, viewer, text);
+
+describe('CommentsService.create', () => {
+  it('guarda el comentario y sube el contador del post', async () => {
+    await comment(zoro, 'Y yo el mejor espadachín');
+
+    await expect(comment(luffy, 'Vamos')).resolves.toEqual({
+      commentsCount: 2,
+    });
+    await expect(
+      db.collection('posts').findOne({ _id: posts.public }),
+    ).resolves.toMatchObject({ commentsCount: 2 });
+    await expect(
+      db.collection('comments').findOne({ author: ids.luffy }),
+    ).resolves.toMatchObject({ postId: posts.public, text: 'Vamos' });
+  });
+
+  it('dos a la vez cuentan los dos', async () => {
+    await Promise.all([comment(zoro, 'Uno'), comment(luffy, 'Dos')]);
+
+    await expect(
+      db.collection('posts').findOne({ _id: posts.public }),
+    ).resolves.toMatchObject({ commentsCount: 2 });
+  });
+
+  it.each([
+    ['un post privado ajeno', posts.private],
+    ['un retweet', posts.retweet],
+  ])('en %s lanza POST_NOT_FOUND', async (_name, id) => {
+    await expect(
+      service.create(id.toString(), zoro, 'Hola'),
+    ).rejects.toMatchObject({ code: 'POST_NOT_FOUND' });
+  });
+
+  it('un texto más largo que el de un post lanza FORBIDDEN', async () => {
+    await expect(
+      comment(zoro, 'a'.repeat(POST_TEXT_MAX_LENGTH + 1)),
+    ).rejects.toMatchObject({ code: 'FORBIDDEN' });
+  });
+});

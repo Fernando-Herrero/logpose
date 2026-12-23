@@ -2,6 +2,7 @@ import { oc } from '@orpc/contract';
 
 import { commonErrors } from './common/errors.js';
 import { authContract } from './features/auth/contract.js';
+import { commentsContract } from './features/comments/contract.js';
 import { contactContract } from './features/contact/contract.js';
 import { healthContract } from './features/health/contract.js';
 import { moderationContract } from './features/moderation/contract.js';
@@ -16,6 +17,7 @@ export const contract = oc.errors(commonErrors).prefix('/api').router({
   auth: authContract,
   users: usersContract,
   posts: postsContract,
+  comments: commentsContract,
   serie: serieContract,
   progress: progressContract,
   contact: contactContract,

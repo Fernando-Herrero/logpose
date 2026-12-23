@@ -13,6 +13,7 @@ type TextAreaFieldProps = {
   placeholder?: string;
   maxLength?: number;
   rows?: number;
+  autoFocus?: boolean;
 };
 
 export function TextAreaField({
@@ -20,6 +21,7 @@ export function TextAreaField({
   placeholder,
   maxLength,
   rows = 4,
+  autoFocus,
 }: TextAreaFieldProps) {
   const { t } = useTranslation();
   const id = useId();
@@ -42,9 +44,8 @@ export function TextAreaField({
       </Text>
       <TextArea
         id={id}
-        // Solo se usa en el modal de publicar: sin esto el foco cae en la X.
         // eslint-disable-next-line jsx-a11y/no-autofocus
-        autoFocus
+        autoFocus={autoFocus}
         aria-invalid={errorMsg ? true : undefined}
         aria-describedby={errorMsg ? `${id}-error` : undefined}
         name={field.name}

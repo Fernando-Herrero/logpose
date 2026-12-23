@@ -1,6 +1,7 @@
 import { hostname } from 'node:os';
 
 import { Injectable } from '@nestjs/common';
+import { captureException } from '@sentry/node';
 
 import { PollingWorker } from '../../integrations/worker/polling-worker.js';
 import { NotificationEventsPersistence } from './notification-events.persistence.js';
@@ -34,8 +35,10 @@ export class NotificationsWorker extends PollingWorker {
         const message = error instanceof Error ? error.message : String(error);
         const log = `event ${event._id.toString()}: ${message}`;
         this.logger.warn(log);
-        if (await this.events.fail(event, this.lockedBy, message, clock()))
+        if (await this.events.fail(event, this.lockedBy, message, clock())) {
+          captureException(error);
           this.logger.error(`no retries left, ${log}`);
+        }
       }
     }
   }

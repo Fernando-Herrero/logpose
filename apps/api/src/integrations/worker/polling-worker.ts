@@ -3,6 +3,7 @@ import {
   Logger,
   type OnApplicationBootstrap,
 } from '@nestjs/common';
+import { captureException } from '@sentry/node';
 
 /** Tarea que se repite mientras el proceso vive: pasada, pausa y otra pasada. */
 export abstract class PollingWorker
@@ -34,7 +35,10 @@ export abstract class PollingWorker
   private schedule() {
     this.timer = setTimeout(() => {
       this.pass = this.processPending()
-        .catch((error: unknown) => this.logger.error(error))
+        .catch((error: unknown) => {
+          captureException(error);
+          this.logger.error(error);
+        })
         .then(() => {
           if (!this.stopped) this.schedule();
         });

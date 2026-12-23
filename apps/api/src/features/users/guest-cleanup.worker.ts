@@ -1,4 +1,5 @@
 import { Injectable } from '@nestjs/common';
+import { captureException } from '@sentry/node';
 
 import { PollingWorker } from '../../integrations/worker/polling-worker.js';
 import { AccountDeletionService } from './account-deletion.service.js';
@@ -29,6 +30,7 @@ export class GuestCleanupWorker extends PollingWorker {
         });
       } catch (error) {
         // Sigue caducado: la pasada siguiente lo reintenta.
+        captureException(error);
         this.logger.error(`guest ${id}: ${String(error)}`);
       }
     }

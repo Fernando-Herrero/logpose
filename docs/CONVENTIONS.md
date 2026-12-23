@@ -149,19 +149,19 @@ Lo que se repite sin que nadie lo pida corre en el proceso worker, sin HTTP (`sr
 
 ### Reglas
 
-| Tema                             | Patrón                                                                                         |
-| -------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Un procedure                     | Un método `@Implement` en controller                                                           |
-| Input                            | Zod en contrato — **no** `ValidationPipe` en el mismo handler                                  |
-| Output                           | `.output()` en contrato; lo valida oRPC (ADR 0005)                                             |
-| Errores negocio                  | `.errors()` en contrato + `new ORPCError('CODIGO')` en servicio (ADR 0005)                     |
-| Errores inesperados              | `AllExceptionsFilter` global (`APP_FILTER`) y `onError(logOrpcError)` en `ORPCModule`          |
-| Auth oRPC                        | `SessionGuard` global deja `request.viewer`; ver abajo — sin Guards ni middlewares por handler |
-| Rutas estáticas antes de `/{id}` | En controller: `ranking` **antes** de `getById` (evita que `/ranking` matchee como id)         |
-| Mongo                            | `@jperezmart/nest-mongodb` — **sin Mongoose**; consultas solo en `*Persistence`                |
-| Índices                          | `onModuleInit()` en `*Persistence`, no en el constructor                                       |
-| Serializers                      | Funciones puras en `*.mappers.ts` — no en persistence                                          |
-| Prefijo                          | Todas las rutas cuelgan de `/api`                                                              |
+| Tema                             | Patrón                                                                                                                                                                              |
+| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Un procedure                     | Un método `@Implement` en controller                                                                                                                                                |
+| Input                            | Zod en contrato — **no** `ValidationPipe` en el mismo handler                                                                                                                       |
+| Output                           | `.output()` en contrato; lo valida oRPC (ADR 0005)                                                                                                                                  |
+| Errores negocio                  | `.errors()` en contrato + `new ORPCError('CODIGO')` en servicio (ADR 0005)                                                                                                          |
+| Errores inesperados              | `AllExceptionsFilter` global (`APP_FILTER`) y `onError(logOrpcError)` en `ORPCModule`; en un worker, `captureException` en su `catch`. Los tres avisan a Sentry si hay `SENTRY_DSN` |
+| Auth oRPC                        | `SessionGuard` global deja `request.viewer`; ver abajo — sin Guards ni middlewares por handler                                                                                      |
+| Rutas estáticas antes de `/{id}` | En controller: `ranking` **antes** de `getById` (evita que `/ranking` matchee como id)                                                                                              |
+| Mongo                            | `@jperezmart/nest-mongodb` — **sin Mongoose**; consultas solo en `*Persistence`                                                                                                     |
+| Índices                          | `onModuleInit()` en `*Persistence`, no en el constructor                                                                                                                            |
+| Serializers                      | Funciones puras en `*.mappers.ts` — no en persistence                                                                                                                               |
+| Prefijo                          | Todas las rutas cuelgan de `/api`                                                                                                                                                   |
 
 **Auth en un handler** ([ADR 0004](adr/0004-auth-propia-rol-simple.md)): el guard resuelve el `Viewer` en cada petición. Un handler protegido lo lee con `requireViewer(context.request)`, que devuelve el viewer `user` ya estrechado. Uno abierto lleva `@Public()` y pasa `context.request.viewer` (que puede ser `anonymous`) al servicio, que decide qué ve con las reglas de `features/auth/access.ts`.
 

@@ -8,6 +8,7 @@ import {
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { ORPCError } from '@orpc/server';
+import { captureException } from '@sentry/node';
 import type { Request, Response } from 'express';
 
 import type { ServerEnv } from '../env/server.js';
@@ -51,6 +52,7 @@ export class AllExceptionsFilter implements ExceptionFilter {
       return;
     }
 
+    captureException(exception);
     this.logger.error(
       JSON.stringify({
         event: 'http.unhandled_error',

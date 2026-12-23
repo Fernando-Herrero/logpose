@@ -1,15 +1,11 @@
-import { Avatar, Card, Flex, Text } from '@radix-ui/themes';
+import { Card, Flex, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
-import { useState } from 'react';
 
 import { Icon } from '@/components/icons/icon';
 import { useAuthSession } from '@/features/auth/api/use-auth';
-import {
-  DEFAULT_AVATAR_SRC,
-  resolveAvatarSrc,
-} from '@/features/avatar/avatar.constants';
 import type { PostPublic } from '@/features/posts/posts.types';
+import { PostAuthorAvatar } from '@/features/posts/ui/post-author-avatar.component';
 import { PostCardActions } from '@/features/posts/ui/post-card-actions.component';
 import { PostCardHeader } from '@/features/posts/ui/post-card-header.component';
 import { PostMediaGrid } from '@/features/posts/ui/post-media-grid.component';
@@ -28,9 +24,8 @@ export function PostCard({
   onDeletePost,
   isDeleting = false,
 }: PostCardProps) {
-  const { i18n, t } = useTranslation();
+  const { t } = useTranslation();
   const { user } = useAuthSession();
-  const [avatarLoadError, setAvatarLoadError] = useState(false);
 
   // Ajustes › cronología. Sin sesión (o antes de que cargue) se usa el layout normal.
   const timeline = user?.preferences.timeline;
@@ -39,13 +34,8 @@ export function PostCard({
 
   const contentAuthor =
     post.isRetweet && post.originalAuthor ? post.originalAuthor : post.userId;
-  const authorName = getUserDisplayName(contentAuthor);
-  const avatarSrc = avatarLoadError
-    ? DEFAULT_AVATAR_SRC
-    : resolveAvatarSrc(contentAuthor.avatar);
   const isPublishing = post._id.startsWith('optimistic-');
   const isPending = isPublishing || isDeleting;
-  const profileHref = `/dashboard/users/${contentAuthor._id}`;
   const interactionPostId =
     post.isRetweet && post.retweetOf ? post.retweetOf : post._id;
   const retweeterHref = `/dashboard/users/${post.userId._id}`;
@@ -85,21 +75,7 @@ export function PostCard({
         ) : null}
 
         <Flex gap="3" align="start">
-          <Link href={profileHref} className="shrink-0">
-            <Avatar
-              src={avatarSrc}
-              alt={authorName}
-              fallback={authorName.slice(0, 1).toUpperCase()}
-              size={{ initial: '2', sm: '4' }}
-              radius="full"
-              className="border-highlight/20 border"
-              onLoadingStatusChange={status => {
-                if (status === 'error') {
-                  setAvatarLoadError(true);
-                }
-              }}
-            />
-          </Link>
+          <PostAuthorAvatar author={contentAuthor} />
 
           <Flex direction="column" gap="2" className="min-w-0 flex-1">
             <PostCardHeader
@@ -107,7 +83,6 @@ export function PostCard({
               author={contentAuthor}
               isPublishing={isPublishing}
               isDeleting={isDeleting}
-              locale={i18n.language}
               onDeletePost={onDeletePost}
             />
 

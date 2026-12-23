@@ -621,6 +621,17 @@ describe('AccountDeletionService.delete: referencias en documentos ajenos', () =
     expect((await postById(post.zoro))?.commentsCount).toBe(1);
   });
 
+  it('commentsCount sigue sin sumar los de otra cuenta suspendida', async () => {
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.zoro }, { $set: { isActive: false } });
+
+    await deleteBuggy();
+
+    // Del de luffy solo cuenta su respuesta: el comentario de zoro, no.
+    expect((await postById(post.luffy))?.commentsCount).toBe(1);
+  });
+
   it('el comentario ajeno al que había respondido baja repliesCount: 2→1', async () => {
     await deleteBuggy();
 

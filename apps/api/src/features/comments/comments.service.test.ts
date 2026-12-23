@@ -173,6 +173,15 @@ describe('CommentsService.create', () => {
     ).resolves.toMatchObject({ postId: posts.public, text: 'Vamos' });
   });
 
+  it('el contador no suma los de una cuenta suspendida', async () => {
+    await comment(viewerOf(ids.buggy), 'Soy el gran capitán Buggy');
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
+
+    await expect(comment(zoro, 'Hola')).resolves.toEqual({ commentsCount: 1 });
+  });
+
   it('dos a la vez cuentan los dos', async () => {
     await Promise.all([comment(zoro, 'Uno'), comment(luffy, 'Dos')]);
 

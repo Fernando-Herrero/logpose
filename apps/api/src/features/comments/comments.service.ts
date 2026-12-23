@@ -1,7 +1,6 @@
 import { MongoTransactionService } from '@jperezmart/nest-mongodb';
 import { Injectable } from '@nestjs/common';
 import { ORPCError } from '@orpc/server';
-import type { ClientSession, ObjectId } from 'mongodb';
 
 import {
   accessTo,
@@ -15,12 +14,14 @@ import { PostsPersistence } from '../posts/posts.persistence.js';
 import { lockViewer } from '../users/require-user.js';
 import { serializeAuthorEmbed } from '../users/user.mappers.js';
 import { UsersPersistence } from '../users/users.persistence.js';
+import { CommentCountsService } from './comment-counts.service.js';
 import { CommentsPersistence } from './comments.persistence.js';
 
 @Injectable()
 export class CommentsService {
   constructor(
     private readonly commentsPersistence: CommentsPersistence,
+    private readonly commentCounts: CommentCountsService,
     private readonly postsPersistence: PostsPersistence,
     private readonly usersPersistence: UsersPersistence,
     private readonly transactions: MongoTransactionService,
@@ -92,7 +93,9 @@ export class CommentsService {
         session,
       );
 
-      return this.syncCount(post._id, session);
+      const [synced] = await this.commentCounts.sync([post._id], session);
+
+      return { commentsCount: synced!.count };
     });
   }
 
@@ -112,18 +115,9 @@ export class CommentsService {
         throw new ORPCError('COMMENT_NOT_FOUND');
       }
 
-      return this.syncCount(comment.postId, session);
+      const [synced] = await this.commentCounts.sync([comment.postId], session);
+
+      return { commentsCount: synced!.count };
     });
-  }
-
-  /** Recuenta los comentarios del post y guarda el número en él. */
-  private async syncCount(postId: ObjectId, session: ClientSession) {
-    const counts = await this.commentsPersistence.countActiveByPost(
-      [postId],
-      session,
-    );
-    await this.postsPersistence.syncCommentsCount(counts, session);
-
-    return { commentsCount: counts[0]!.count };
   }
 }

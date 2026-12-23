@@ -66,9 +66,9 @@ export class UsersPersistence implements OnModuleInit {
     return doc?.following ?? [];
   }
 
-  async findSuspendedIds(): Promise<ObjectId[]> {
+  async findSuspendedIds(session?: ClientSession): Promise<ObjectId[]> {
     const docs = await this.users
-      .find({ isActive: false }, { projection: { _id: 1 } })
+      .find({ isActive: false }, { projection: { _id: 1 }, session })
       .toArray();
 
     return docs.map(doc => doc._id);

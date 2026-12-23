@@ -4,6 +4,7 @@ import { ORPCError } from '@orpc/server';
 
 import { accessTo, type UserViewer } from '../auth/access.js';
 import { SessionsPersistence } from '../auth/sessions.persistence.js';
+import { CommentCountsService } from '../comments/comment-counts.service.js';
 import { CommentsPersistence } from '../comments/comments.persistence.js';
 import { ContactMessagesPersistence } from '../contact/contact-messages.persistence.js';
 import { AccountNoticesPersistence } from '../moderation/account-notices.persistence.js';
@@ -23,6 +24,7 @@ export class AccountDeletionService {
     private readonly postsPersistence: PostsPersistence,
     private readonly interactionsPersistence: PostInteractionsPersistence,
     private readonly commentsPersistence: CommentsPersistence,
+    private readonly commentCounts: CommentCountsService,
     private readonly notificationsService: NotificationsService,
     private readonly sessionsPersistence: SessionsPersistence,
     private readonly contactMessagesPersistence: ContactMessagesPersistence,
@@ -72,11 +74,7 @@ export class AccountDeletionService {
         postIds,
         session,
       );
-      const commentCounts = await this.commentsPersistence.countActiveByPost(
-        touchedPostIds,
-        session,
-      );
-      await this.postsPersistence.syncCommentsCount(commentCounts, session);
+      await this.commentCounts.sync(touchedPostIds, session);
       await this.notificationsService.deleteByUser(targetUserId, session);
       await this.sessionsPersistence.deleteByUser(targetUserId, session);
       await this.contactMessagesPersistence.deleteByUser(targetUserId, session);

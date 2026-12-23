@@ -9,13 +9,20 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 
 import { mongoClientOptions } from '../../integrations/mongodb/mongodb.config.js';
 import type { UserViewer } from '../auth/access.js';
+import type { CommentDocument } from '../comments/comments.persistence.js';
 import type { PostDocument } from '../posts/posts.mappers.js';
 import type { UserDocument } from '../users/user.mappers.js';
 import { ModerationModule } from './moderation.module.js';
 import { ModerationService } from './moderation.service.js';
 
 const DB_NAME = 'test';
-const COLLECTIONS = ['users', 'posts', 'warnings', 'account_notices'] as const;
+const COLLECTIONS = [
+  'users',
+  'posts',
+  'comments',
+  'warnings',
+  'account_notices',
+] as const;
 
 const ids = { admin: new ObjectId(), buggy: new ObjectId() };
 const posts = { buggy: new ObjectId(), retweet: new ObjectId() };
@@ -434,6 +441,26 @@ describe('ModerationService.reactivate', () => {
       bookmarksCount: 2,
       retweetsCount: 2,
     });
+  });
+
+  it('sus comentarios dejan de contar al suspenderla y vuelven al reactivarla', async () => {
+    const postId = new ObjectId();
+    await db
+      .collection<PostDocument>('posts')
+      .insertOne(newPost(postId, { userId: ids.admin, commentsCount: 2 }));
+    await db.collection<Partial<CommentDocument>>('comments').insertMany([
+      { postId, author: ids.buggy, isDeleted: false },
+      { postId, author: ids.buggy, isDeleted: true },
+      { postId, author: ids.admin, isDeleted: false },
+    ]);
+    const commentsCount = async () =>
+      (await db.collection('posts').findOne({ _id: postId }))?.commentsCount;
+
+    await suspendBuggy();
+    await expect(commentsCount()).resolves.toBe(1);
+
+    await service.reactivate(admin, buggyId);
+    await expect(commentsCount()).resolves.toBe(2);
   });
 
   it('una cuenta activa da USER_NOT_SUSPENDED', async () => {

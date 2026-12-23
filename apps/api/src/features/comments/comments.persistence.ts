@@ -112,11 +112,12 @@ export class CommentsPersistence implements OnModuleInit {
     return matchedCount === 1;
   }
 
-  distinctPostIdsByAuthor(authorId: string) {
-    return this.comments.distinct('postId', {
-      author: new ObjectId(authorId),
-      isDeleted: false,
-    });
+  distinctPostIdsByAuthor(authorId: string, session?: ClientSession) {
+    return this.comments.distinct(
+      'postId',
+      { author: new ObjectId(authorId), isDeleted: false },
+      { session },
+    );
   }
 
   countByAuthor(authorId: string, postIds: ObjectId[]) {
@@ -179,10 +180,14 @@ export class CommentsPersistence implements OnModuleInit {
     return touchedPostIds;
   }
 
-  /** Comentarios activos de cada post, con 0 en los que ya no tienen ninguno. */
-  async countActiveByPost(postIds: ObjectId[], session: ClientSession) {
+  /** Comentarios de cada post sin los de `hiddenAuthorIds`, con 0 en los que no tienen ninguno. */
+  async countVisibleByPost(
+    postIds: ObjectId[],
+    hiddenAuthorIds: ObjectId[],
+    session: ClientSession,
+  ) {
     const counts = await this.countActive(
-      { postId: { $in: postIds } },
+      { postId: { $in: postIds }, author: { $nin: hiddenAuthorIds } },
       'postId',
       session,
     );

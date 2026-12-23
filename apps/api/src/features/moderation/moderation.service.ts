@@ -11,6 +11,7 @@ import { type ClientSession, ObjectId } from 'mongodb';
 import type * as z from 'zod/v4';
 
 import { requireAdmin, type UserViewer } from '../auth/access.js';
+import { CommentCountsService } from '../comments/comment-counts.service.js';
 import { PostInteractionsPersistence } from '../posts/post-interactions.persistence.js';
 import { PostsPersistence } from '../posts/posts.persistence.js';
 import { UsersPersistence } from '../users/users.persistence.js';
@@ -29,6 +30,7 @@ export class ModerationService {
     private readonly usersPersistence: UsersPersistence,
     private readonly postsPersistence: PostsPersistence,
     private readonly interactionsPersistence: PostInteractionsPersistence,
+    private readonly commentCounts: CommentCountsService,
     private readonly warningsPersistence: WarningsPersistence,
     private readonly noticesPersistence: AccountNoticesPersistence,
   ) {}
@@ -49,13 +51,23 @@ export class ModerationService {
     };
   }
 
-  private async reactivateIn(userId: string, session: ClientSession) {
-    await this.usersPersistence.setActive(userId, true, session);
+  /** Suspende o reactiva, y ajusta los contadores de los posts donde ha participado. */
+  private async setActiveIn(
+    userId: string,
+    isActive: boolean,
+    session: ClientSession,
+  ) {
+    await this.usersPersistence.setActive(userId, isActive, session);
     await this.interactionsPersistence.shiftInteractionCounts(
       userId,
-      1,
+      isActive ? 1 : -1,
       session,
     );
+    await this.commentCounts.syncByAuthor(userId, session);
+  }
+
+  private async reactivateIn(userId: string, session: ClientSession) {
+    await this.setActiveIn(userId, true, session);
     const activeCount = await this.warningsPersistence.countActive(
       userId,
       session,
@@ -146,12 +158,7 @@ export class ModerationService {
       );
 
       if (activeCount >= WARNINGS_TO_SUSPEND) {
-        await this.usersPersistence.setActive(userId, false, session);
-        await this.interactionsPersistence.shiftInteractionCounts(
-          userId,
-          -1,
-          session,
-        );
+        await this.setActiveIn(userId, false, session);
       }
 
       return this.moderationOf(userId, session);

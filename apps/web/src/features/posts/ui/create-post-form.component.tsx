@@ -2,9 +2,8 @@ import {
   createPostSchema,
   getPostTextMaxLength,
 } from '@logpose/contracts/common/post.schemas';
-import { Button, Flex, Text } from '@radix-ui/themes';
+import { Button, Flex } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import { useState } from 'react';
 import * as z from 'zod/v4';
 
 import { useAuthSession } from '@/features/auth/api/use-auth';
@@ -27,16 +26,7 @@ export function CreatePostForm({
 }: CreatePostFormProps) {
   const { t } = useTranslation();
   const { user } = useAuthSession();
-  const [formError, setFormError] = useState<string | null>(null);
-  const {
-    pendingImages,
-    fileInputRef,
-    pickerOpen,
-    openPicker,
-    pick,
-    remove,
-    clear,
-  } = usePendingPostImages(setFormError);
+  const { clear, ...imagePicker } = usePendingPostImages();
   const maxLength = user ? getPostTextMaxLength(user.verified) : 280;
 
   const createPostFormSchema = z.object({
@@ -52,8 +42,6 @@ export function CreatePostForm({
       onSubmit: createPostFormSchema,
     },
     onSubmit: ({ value }) => {
-      setFormError(null);
-
       const parsed = createPostSchema.safeParse({
         text: value.text.trim(),
       });
@@ -63,8 +51,8 @@ export function CreatePostForm({
 
       const payload = {
         text: parsed.data.text,
-        files: pendingImages.length
-          ? pendingImages.map(item => item.file)
+        files: imagePicker.pendingImages.length
+          ? imagePicker.pendingImages.map(item => item.file)
           : undefined,
       };
 
@@ -82,7 +70,6 @@ export function CreatePostForm({
   function handleCancel() {
     clear();
     form.reset();
-    setFormError(null);
     onCancel?.();
   }
 
@@ -108,24 +95,7 @@ export function CreatePostForm({
           )}
         </form.AppField>
 
-        <PostImagePicker
-          pendingImages={pendingImages}
-          fileInputRef={fileInputRef}
-          pickerOpen={pickerOpen}
-          onOpenPicker={() => {
-            if (user.guestExpiresAt) {
-              setFormError(t('posts.create_images_guest'));
-              return;
-            }
-            setFormError(null);
-            openPicker();
-          }}
-          onPick={event => {
-            setFormError(null);
-            pick(event);
-          }}
-          onRemove={remove}
-        />
+        <PostImagePicker {...imagePicker} />
 
         <Flex align="center" justify="between" gap="3" wrap="wrap">
           <form.Subscribe selector={state => state.values.text}>
@@ -153,12 +123,6 @@ export function CreatePostForm({
             </form.Subscribe>
           </Flex>
         </Flex>
-
-        {formError ? (
-          <Text as="p" role="alert" size="2" color="red">
-            {formError}
-          </Text>
-        ) : null}
       </Flex>
     </form>
   );

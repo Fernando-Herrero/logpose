@@ -2,32 +2,25 @@ import { POST_MAX_IMAGES } from '@logpose/contracts/common/post.schemas';
 import { ImageIcon, XIcon } from '@phosphor-icons/react';
 import { Button, Flex, IconButton, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import type { ChangeEvent, RefObject } from 'react';
 
-import type { PendingImage } from '@/features/posts/use-pending-post-images';
+import type { usePendingPostImages } from '@/features/posts/use-pending-post-images';
 
-type PostImagePickerProps = {
-  pendingImages: PendingImage[];
-  fileInputRef: RefObject<HTMLInputElement | null>;
-  pickerOpen?: boolean;
-  disabled?: boolean;
-  onOpenPicker: () => void;
-  onPick: (event: ChangeEvent<HTMLInputElement>) => void;
-  onRemove: (previewUrl: string) => void;
-};
+type PostImagePickerProps = Omit<
+  ReturnType<typeof usePendingPostImages>,
+  'clear'
+>;
 
 export function PostImagePicker({
   pendingImages,
+  error,
   fileInputRef,
-  pickerOpen = false,
-  disabled = false,
-  onOpenPicker,
-  onPick,
-  onRemove,
+  pickerOpen,
+  openPicker,
+  pick,
+  remove,
 }: PostImagePickerProps) {
   const { t } = useTranslation();
-  const pickDisabled =
-    pendingImages.length >= POST_MAX_IMAGES || disabled || pickerOpen;
+  const pickDisabled = pendingImages.length >= POST_MAX_IMAGES || pickerOpen;
 
   return (
     <Flex direction="column" gap="2">
@@ -49,7 +42,7 @@ export function PostImagePicker({
         accept="image/*"
         multiple
         className="hidden"
-        onChange={onPick}
+        onChange={pick}
       />
 
       <Flex align="center" gap="2" wrap="wrap">
@@ -58,7 +51,7 @@ export function PostImagePicker({
           variant="outline"
           color="gray"
           disabled={pickDisabled}
-          onClick={onOpenPicker}
+          onClick={openPicker}
         >
           <ImageIcon size={16} aria-hidden />
           {pickerOpen
@@ -92,7 +85,7 @@ export function PostImagePicker({
                   highContrast
                   aria-label={t('posts.create_images_remove')}
                   className="absolute top-1 right-1 opacity-90"
-                  onClick={() => onRemove(item.previewUrl)}
+                  onClick={() => remove(item.previewUrl)}
                 >
                   <XIcon size={12} aria-hidden />
                 </IconButton>
@@ -100,6 +93,12 @@ export function PostImagePicker({
             ))}
           </ul>
         </Flex>
+      ) : null}
+
+      {error ? (
+        <Text as="p" role="alert" size="2" color="red">
+          {error}
+        </Text>
       ) : null}
     </Flex>
   );

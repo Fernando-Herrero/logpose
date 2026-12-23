@@ -5,13 +5,18 @@ import {
 import { useTranslation } from 'next-i18next/pages';
 import { type ChangeEvent, useEffect, useRef, useState } from 'react';
 
-export type PendingImage = {
+import { useAuthSession } from '@/features/auth/api/use-auth';
+
+type PendingImage = {
   file: File;
   previewUrl: string;
 };
 
-export function usePendingPostImages(onError: (message: string) => void) {
+/** Las imágenes elegidas y aún sin subir de un formulario; las pinta `PostImagePicker`. */
+export function usePendingPostImages() {
   const { t } = useTranslation();
+  const { user } = useAuthSession();
+  const [error, setError] = useState<string | null>(null);
   const [pendingImages, setPendingImages] = useState<PendingImage[]>([]);
   const [pickerOpen, setPickerOpen] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -34,9 +39,17 @@ export function usePendingPostImages(onError: (message: string) => void) {
       URL.revokeObjectURL(item.previewUrl);
     }
     setPendingImages([]);
+    setError(null);
   }
 
   function openPicker() {
+    if (user?.guestExpiresAt) {
+      setError(t('posts.create_images_guest'));
+      return;
+    }
+
+    setError(null);
+
     if (
       pickerOpen ||
       pendingImages.length >= POST_MAX_IMAGES ||
@@ -51,6 +64,7 @@ export function usePendingPostImages(onError: (message: string) => void) {
 
   function pick(event: ChangeEvent<HTMLInputElement>) {
     setPickerOpen(false);
+    setError(null);
 
     const selected = [...(event.target.files ?? [])];
     event.target.value = '';
@@ -61,7 +75,7 @@ export function usePendingPostImages(onError: (message: string) => void) {
 
     const remainingSlots = POST_MAX_IMAGES - pendingImages.length;
     if (remainingSlots <= 0) {
-      onError(t('posts.create_images_max', { max: POST_MAX_IMAGES }));
+      setError(t('posts.create_images_max', { max: POST_MAX_IMAGES }));
       return;
     }
 
@@ -73,15 +87,15 @@ export function usePendingPostImages(onError: (message: string) => void) {
     const invalidSize = selected.some(file => file.size > POST_IMAGE_MAX_BYTES);
 
     if (invalidType) {
-      onError(t('posts.create_images_type_error'));
+      setError(t('posts.create_images_type_error'));
     } else if (invalidSize) {
-      onError(t('posts.create_images_size_error'));
+      setError(t('posts.create_images_size_error'));
     }
 
     const accepted = validFiles.slice(0, remainingSlots);
 
     if (selected.length > remainingSlots && accepted.length > 0) {
-      onError(
+      setError(
         t('posts.create_images_truncated', {
           added: accepted.length,
           selected: selected.length,
@@ -115,6 +129,7 @@ export function usePendingPostImages(onError: (message: string) => void) {
 
   return {
     pendingImages,
+    error,
     fileInputRef,
     pickerOpen,
     openPicker,

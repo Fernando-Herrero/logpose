@@ -13,8 +13,12 @@ import { useTranslation } from 'next-i18next/pages';
 import { toast } from 'sonner';
 import type * as z from 'zod/v4';
 
+import { getSessionUser } from '@/features/auth/api/session-user';
 import { commentsKeys } from '@/features/comments/api/comments.keys';
-import { patchPostInCaches } from '@/features/posts/api/posts-cache';
+import {
+  invalidateProfilePostQueries,
+  patchPostInCaches,
+} from '@/features/posts/api/posts-cache';
 import { uploadPostImages } from '@/features/posts/api/upload-post-images';
 import type { CreatePostVariables } from '@/features/posts/api/use-posts';
 import { client } from '@/integrations/orpc/orpc.client';
@@ -24,6 +28,20 @@ export function useCommentsInfinite(postId: string, parentId?: string) {
   return useSuspenseInfiniteQuery(
     allQueriesOptions.comments.listInfinite(postId, parentId),
   );
+}
+
+/** El post se queda con su nuevo contador y el perfil propio, con sus comentados al día. */
+function syncCommentsCount(
+  queryClient: QueryClient,
+  postId: string,
+  commentsCount: number,
+) {
+  patchPostInCaches(queryClient, postId, { commentsCount });
+
+  const userId = getSessionUser(queryClient)?._id;
+  if (userId) {
+    invalidateProfilePostQueries(queryClient, userId, ['comments']);
+  }
 }
 
 export function useCreateCommentMutation(postId: string, parentId?: string) {
@@ -42,7 +60,7 @@ export function useCreateCommentMutation(postId: string, parentId?: string) {
       toast.error(t('posts.comment_error'));
     },
     onSuccess: ({ commentsCount }) => {
-      patchPostInCaches(queryClient, postId, { commentsCount });
+      syncCommentsCount(queryClient, postId, commentsCount);
       void queryClient.invalidateQueries({
         queryKey: commentsKeys.list(postId),
       });
@@ -112,7 +130,7 @@ export function useDeleteCommentMutation(postId: string) {
       toast.error(t('posts.comment_delete_error'));
     },
     onSuccess: ({ commentsCount }) => {
-      patchPostInCaches(queryClient, postId, { commentsCount });
+      syncCommentsCount(queryClient, postId, commentsCount);
       toast.success(t('posts.comment_delete_success'));
       // Devuelta: sigue pendiente, con el botón apagado, hasta que sale de la lista.
       return queryClient.invalidateQueries({

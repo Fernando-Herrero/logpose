@@ -51,7 +51,6 @@ export const PROFILE_UNLOCKED_CARD_KEYS = [
   'boats',
 ] as const;
 
-// Sin `comments`: todavía no se puede comentar.
 export const PROFILE_POSTS_TAB_CONFIG: ProfilePostsTabConfig[] = [
   { key: 'posts', labelKey: 'profile.posts', privacyKey: 'showPosts' },
   { key: 'liked', labelKey: 'profile.likes', privacyKey: 'showLikes' },
@@ -59,6 +58,11 @@ export const PROFILE_POSTS_TAB_CONFIG: ProfilePostsTabConfig[] = [
     key: 'bookmarked',
     labelKey: 'profile.bookmarks',
     privacyKey: 'showBookmarked',
+  },
+  {
+    key: 'comments',
+    labelKey: 'profile.comments',
+    privacyKey: 'showComments',
   },
 ];
 

@@ -337,7 +337,7 @@
     "title_how_unlock_avatars": "How do I unlock avatars?",
     "text_how_unlock_avatars": "By progressing through the series: when a character joins the crew, you can use them as your avatar.",
     "title_can_interact_users": "Can I interact with other users?",
-    "text_can_interact_users": "Yes! You can follow other pirates, like their posts, and share theories about One Piece.",
+    "text_can_interact_users": "Yes! You can follow other pirates, like their posts, comment, and share theories about One Piece.",
     "title_what_is_dashboard": "What is the Dashboard?",
     "text_what_is_dashboard": "The Dashboard is your personal base. From there you manage your profile and see your next episode, how far you are from the next level, and what the people you follow are posting.",
     "title_need_to_pay": "Do I need to pay to use the app?",
@@ -394,7 +394,7 @@
       },
       "social": {
         "title": "Built-in social",
-        "text": "Post your takes, like and repost. Follow other fans and discover the best of the crew."
+        "text": "Post your takes, like, comment and repost. Follow other fans and discover the best of the crew."
       },
       "content": {
         "title": "Organized content",

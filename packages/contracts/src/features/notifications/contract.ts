@@ -6,6 +6,8 @@ import {
   failedNotificationOkSchema,
   failedNotificationPageSchema,
   listFailedNotificationsInputSchema,
+  listNotificationsInputSchema,
+  notificationPageSchema,
   retryAllFailedNotificationsOutputSchema,
 } from './schemas.js';
 
@@ -20,6 +22,15 @@ export const notificationsContract = oc
   .tag('Notifications')
   .prefix('/notifications')
   .router({
+    list: oc
+      .route({
+        method: 'GET',
+        path: '/',
+        description: 'List own notifications, newest first (cursor pagination)',
+      })
+      .input(listNotificationsInputSchema)
+      .output(notificationPageSchema),
+
     failed: oc.prefix('/failed').router({
       list: oc
         .route({

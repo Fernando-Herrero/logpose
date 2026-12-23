@@ -294,10 +294,6 @@
         "title": "Search",
         "body": "Coming soon: search users and posts."
       },
-      "notifications": {
-        "title": "Notifications",
-        "body": "Coming soon: activity alerts and mentions."
-      },
       "settings": {
         "title": "Settings"
       },
@@ -456,6 +452,19 @@
     "meta_title": "Page not found — LogPose",
     "title": "404 — Page not found",
     "message": "Oops! We couldn't find this page."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "You have no notifications yet",
+    "load_more": "Load more notifications",
+    "types": {
+      "follow": "{{name}} started following you",
+      "like": "{{name}} liked your post",
+      "bookmark": "{{name}} bookmarked your post",
+      "retweet": "{{name}} retweeted your post",
+      "comment": "{{name}} commented on your post",
+      "reply": "{{name}} replied to your comment"
+    }
   },
   "posts": {
     "like_action": "Like",

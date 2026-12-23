@@ -1,13 +1,18 @@
 import { InjectCollection } from '@jperezmart/nest-mongodb';
+import {
+  type listNotificationsInputSchema,
+  NOTIFICATION_PAGE_SIZE,
+  type notificationTypeSchema,
+} from '@logpose/contracts/features/notifications/schemas';
 import { Injectable, type OnModuleInit } from '@nestjs/common';
 import { type ClientSession, type Collection, ObjectId } from 'mongodb';
+import type * as z from 'zod/v4';
 
 import { isDuplicateKeyError } from '../../integrations/mongodb/duplicate-key-error.js';
 
-export type NotificationType =
-  'like' | 'bookmark' | 'comment' | 'reply' | 'follow' | 'retweet';
+export type NotificationType = z.infer<typeof notificationTypeSchema>;
 
-type NotificationDocument = {
+export type NotificationDocument = {
   _id: ObjectId;
   type: NotificationType;
   to: ObjectId;
@@ -44,7 +49,7 @@ export class NotificationsPersistence implements OnModuleInit {
 
   async onModuleInit() {
     await this.notifications.createIndexes([
-      { key: { to: 1, createdAt: -1 } },
+      { key: { to: 1, _id: -1 } },
       { key: { from: 1 } },
       // Una por remitente, tipo y post; cada comentario trae su commentId y no choca.
       {
@@ -76,6 +81,33 @@ export class NotificationsPersistence implements OnModuleInit {
       .catch((error: unknown) => {
         if (!isDuplicateKeyError(error)) throw error;
       });
+  }
+
+  /** Una página de las de `to`, de la más nueva a la más vieja, sin las de `hiddenSenderIds`. */
+  async findPage(
+    to: string,
+    hiddenSenderIds: ObjectId[],
+    { cursor }: z.infer<typeof listNotificationsInputSchema>,
+  ) {
+    const rows = await this.notifications
+      .find({
+        to: new ObjectId(to),
+        from: { $nin: hiddenSenderIds },
+        ...(cursor && { _id: { $lt: new ObjectId(cursor) } }),
+      })
+      .sort({ _id: -1 })
+      // Una de más: dice si hay otra página.
+      .limit(NOTIFICATION_PAGE_SIZE + 1)
+      .toArray();
+    const notifications = rows.slice(0, NOTIFICATION_PAGE_SIZE);
+
+    return {
+      notifications,
+      nextCursor:
+        rows.length > NOTIFICATION_PAGE_SIZE
+          ? notifications.at(-1)!._id.toString()
+          : null,
+    };
   }
 
   async deleteByUser(userId: string, session: ClientSession) {

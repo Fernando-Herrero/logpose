@@ -294,10 +294,6 @@
         "title": "Buscar",
         "body": "Próximamente: búsqueda de usuarios y publicaciones."
       },
-      "notifications": {
-        "title": "Notificaciones",
-        "body": "Próximamente: alertas de actividad y menciones."
-      },
       "settings": {
         "title": "Ajustes"
       },
@@ -456,6 +452,19 @@
     "meta_title": "Página no encontrada — LogPose",
     "title": "404 — Página no encontrada",
     "message": "¡Oops! No pudimos encontrar esta página."
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "empty": "Aún no tienes notificaciones",
+    "load_more": "Cargar más notificaciones",
+    "types": {
+      "follow": "{{name}} ha empezado a seguirte",
+      "like": "A {{name}} le gusta tu publicación",
+      "bookmark": "{{name}} ha guardado tu publicación",
+      "retweet": "{{name}} ha retuiteado tu publicación",
+      "comment": "{{name}} ha comentado tu publicación",
+      "reply": "{{name}} ha respondido a tu comentario"
+    }
   },
   "posts": {
     "like_action": "Me gusta",

@@ -114,6 +114,12 @@ export class CommentsPersistence implements OnModuleInit {
     );
   }
 
+  findActiveByIds(ids: ObjectId[]) {
+    return this.comments
+      .find({ _id: { $in: ids }, isDeleted: false })
+      .toArray();
+  }
+
   /** Quita el like de la cuenta si está en `likes` y lo añade si no; `null` si el comentario ya no existe. */
   toggleLike(id: ObjectId, userId: ObjectId, session: ClientSession) {
     return this.comments.findOneAndUpdate(

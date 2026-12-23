@@ -20,7 +20,7 @@ A web app for One Piece fans: mark the episodes you have watched, level up and p
 - **Admin panel:** users, warnings and suspensions, contact messages and failed notifications.
 - **Three languages** (Spanish, English and Japanese) and accessibility settings for text size, contrast and motion.
 
-Not built yet: collectible cards, search and the notifications page.
+Not built yet: collectible cards and search.
 
 Lighthouse on the landing page, December 2026: 99 in performance on desktop and 85 on mobile; 100 in accessibility, best practices and SEO on both.
 

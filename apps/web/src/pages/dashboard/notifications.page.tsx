@@ -1,16 +1,11 @@
 import type { GetServerSideProps } from 'next';
 
-import { DashboardPlaceholderPageContent } from '@/features/dashboard/page-content/placeholder.page-content';
 import { withDashboardLayout } from '@/features/dashboard/with-dashboard-layout';
+import NotificationsPageContent from '@/features/notifications/notifications.page-content';
 import { getDashboardPageProps } from '@/integrations/auth/server';
 
 function DashboardNotificationsPage() {
-  return (
-    <DashboardPlaceholderPageContent
-      titleKey="dashboard.pages.notifications.title"
-      bodyKey="dashboard.pages.notifications.body"
-    />
-  );
+  return <NotificationsPageContent />;
 }
 
 export const getServerSideProps: GetServerSideProps = getDashboardPageProps;

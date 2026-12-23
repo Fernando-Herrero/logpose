@@ -1,11 +1,44 @@
 import * as z from 'zod/v4';
 
 import { mongoIdParamsSchema, mongoIdSchema } from '../../common/id.schemas.js';
+import { postAuthorSchema } from '../../common/post.schemas.js';
 import { userSummarySchema } from '../../common/user.schemas.js';
+
+export const NOTIFICATION_PAGE_SIZE = 20;
+
+export const notificationTypeSchema = z.enum([
+  'follow',
+  'like',
+  'bookmark',
+  'retweet',
+  'comment',
+  'reply',
+]);
+
+export const notificationSchema = z.object({
+  _id: z.string(),
+  type: notificationTypeSchema,
+  from: postAuthorSchema,
+  /** Falta en un follow, y si el post ya no existe o ya no se puede ver. */
+  postId: z.string().optional(),
+  /** El texto del comentario, o el del post si el aviso es de un post. */
+  excerpt: z.string().optional(),
+  createdAt: z.string().optional(),
+});
+
+export const listNotificationsInputSchema = z.object({
+  /** El `_id` de la última notificación de la página anterior. */
+  cursor: mongoIdSchema.optional(),
+});
+
+export const notificationPageSchema = z.object({
+  notifications: z.array(notificationSchema),
+  nextCursor: mongoIdSchema.nullable(),
+});
 
 export const failedNotificationSchema = z.object({
   _id: z.string(),
-  type: z.enum(['follow', 'like', 'bookmark', 'retweet', 'comment', 'reply']),
+  type: notificationTypeSchema,
   /** `null` si la cuenta ya no existe. */
   from: userSummarySchema.nullable(),
   to: userSummarySchema.nullable(),

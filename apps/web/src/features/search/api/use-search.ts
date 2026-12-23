@@ -7,3 +7,9 @@ export function useSearchUsers(search: string) {
     allQueriesOptions.profile.searchInfinite(search),
   );
 }
+
+export function useSearchPosts(search: string) {
+  return useSuspenseInfiniteQuery(
+    allQueriesOptions.posts.searchInfinite(search),
+  );
+}

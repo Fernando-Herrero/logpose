@@ -43,6 +43,13 @@ export class PostsPersistence implements OnModuleInit {
       { key: { likes: 1, createdAt: -1, _id: -1 } },
       { key: { bookmarks: 1, createdAt: -1, _id: -1 } },
       { key: { retweetOf: 1 } },
+      {
+        key: { text: 'text' },
+        // Palabras tal cual, en cualquier idioma. Sin `language_override`, Mongo
+        // usaría el `language` del post, que siempre es «es».
+        default_language: 'none',
+        language_override: 'textIndexLanguage',
+      },
     ]);
   }
 

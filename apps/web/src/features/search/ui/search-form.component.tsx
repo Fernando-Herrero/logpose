@@ -1,4 +1,4 @@
-import { SEARCH_MAX_LENGTH } from '@logpose/contracts/features/users/schemas';
+import { SEARCH_MAX_LENGTH } from '@logpose/contracts/common/search.schemas';
 import { Button, Flex, TextField } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import { type SubmitEvent, useEffect, useRef } from 'react';

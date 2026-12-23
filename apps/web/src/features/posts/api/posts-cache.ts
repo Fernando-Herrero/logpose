@@ -14,9 +14,13 @@ export type PostsFeedInfiniteData = InfiniteData<
   string | undefined
 >;
 
-const postPagesKeys = [postsKeys.feeds(), profileKeys.postsTabs()];
+const postPagesKeys = [
+  postsKeys.feeds(),
+  postsKeys.searches(),
+  profileKeys.postsTabs(),
+];
 
-/** Las dos vistas del feed y las pestañas del perfil guardan lo mismo: páginas `{ posts, nextCursor }`. */
+/** Las dos vistas del feed, las búsquedas y las pestañas del perfil guardan lo mismo: páginas `{ posts, nextCursor }`. */
 function mapPostPages(
   queryClient: QueryClient,
   mapPosts: (posts: PostPublic[]) => PostPublic[],

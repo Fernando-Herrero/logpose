@@ -2,6 +2,7 @@ import * as z from 'zod/v4';
 
 import { mongoIdSchema } from '../../common/id.schemas.js';
 import { postPageQuerySchema } from '../../common/post.schemas.js';
+import { searchTextSchema } from '../../common/search.schemas.js';
 import {
   accessibilityPreferencesSchema,
   notificationPreferencesSchema,
@@ -97,11 +98,9 @@ export const userListEntrySchema = userSummarySchema.extend({
   warningsCount: z.number().int(),
 });
 
-export const SEARCH_MAX_LENGTH = 50;
-
 export const listUsersInputSchema = z.object({
   cursor: mongoIdSchema.optional(),
-  search: z.string().trim().min(1).max(SEARCH_MAX_LENGTH).optional(),
+  search: searchTextSchema.optional(),
 });
 
 export const searchUsersInputSchema = listUsersInputSchema.required({

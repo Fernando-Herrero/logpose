@@ -16,6 +16,7 @@ import { NotificationsWorker } from '../notifications/notifications.worker.js';
 import type { UserDocument } from '../users/user.mappers.js';
 import { UsersPersistence } from '../users/users.persistence.js';
 import { PostInteractionsPersistence } from './post-interactions.persistence.js';
+import { PostSearchService } from './post-search.service.js';
 import type { PostDocument } from './posts.mappers.js';
 import { PostsPersistence } from './posts.persistence.js';
 import { PostsService } from './posts.service.js';
@@ -73,6 +74,7 @@ let usersPersistence: UsersPersistence;
 let postsPersistence: PostsPersistence;
 let interactionsPersistence: PostInteractionsPersistence;
 let service: PostsService;
+let searchService: PostSearchService;
 let worker: NotificationsWorker;
 
 beforeAll(async () => {
@@ -102,9 +104,15 @@ beforeAll(async () => {
     notificationsService,
   );
   postsPersistence = new PostsPersistence(db.collection('posts'));
+  await postsPersistence.onModuleInit();
   interactionsPersistence = new PostInteractionsPersistence(
     db.collection('posts'),
     postsPersistence,
+  );
+  searchService = new PostSearchService(
+    postsPersistence,
+    interactionsPersistence,
+    usersPersistence,
   );
   service = new PostsService(
     postsPersistence,
@@ -1022,6 +1030,60 @@ describe('PostsService, notificaciones de like y bookmark', () => {
     expect(after[0]!.read).toBe(true);
     expect(String(after[0]!._id)).toBe(String(before!._id));
     expect(after[0]!.createdAt).toEqual(before!.createdAt);
+  });
+});
+
+describe('PostSearchService.search', () => {
+  let seed: Awaited<ReturnType<typeof seedOwnerWithPosts>>;
+  const found = async (viewer: UserViewer, search: string) =>
+    (await searchService.search({ search }, viewer)).posts.map(
+      post => post._id,
+    );
+
+  beforeAll(async () => {
+    seed = await seedOwnerWithPosts('buscador');
+    const texts = {
+      [seed.publicId]: '¡El árbol de Shabondy!',
+      [seed.followersId]: 'Shabondy para mis seguidores',
+      [seed.privateId]: 'Shabondy solo para mí',
+    };
+    for (const [id, text] of Object.entries(texts)) {
+      await db
+        .collection('posts')
+        .updateOne({ _id: new ObjectId(id) }, { $set: { text } });
+    }
+  });
+
+  it('cada uno encuentra solo lo que puede ver', async () => {
+    await expect(found(userViewer(seed.otherId), 'shabondy')).resolves.toEqual([
+      seed.publicId,
+    ]);
+    expect(
+      (await found(userViewer(seed.followerId), 'shabondy')).sort(),
+    ).toEqual([seed.publicId, seed.followersId].sort());
+    await expect(
+      found(userViewer(seed.ownerId), 'shabondy'),
+    ).resolves.toHaveLength(3);
+  });
+
+  it.each([
+    ['sin tildes ni mayúsculas', 'ARBOL', 1],
+    ['con signos alrededor', '#shabondy, "arbol"', 1],
+    ['exige todas las palabras', 'arbol seguidores', 0],
+    ['un guion delante no excluye', '-shabondy', 1],
+    ['solo signos', '"!?', 0],
+  ])('%s', async (_name, search, count) => {
+    await expect(found(userViewer(seed.otherId), search)).resolves.toHaveLength(
+      count,
+    );
+  });
+
+  it('un retweet no repite su original', async () => {
+    await service.toggleRetweet(seed.publicId, userViewer(seed.followerId));
+
+    await expect(found(userViewer(seed.otherId), 'arbol')).resolves.toEqual([
+      seed.publicId,
+    ]);
   });
 });
 

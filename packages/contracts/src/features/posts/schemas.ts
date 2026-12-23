@@ -2,6 +2,7 @@ import * as z from 'zod/v4';
 
 import { mongoIdParamsSchema } from '../../common/id.schemas.js';
 import { postPageQuerySchema } from '../../common/post.schemas.js';
+import { searchTextSchema } from '../../common/search.schemas.js';
 
 export const postIdParamsSchema = mongoIdParamsSchema();
 
@@ -15,6 +16,10 @@ export const listPostsInputSchema = postPageQuerySchema.extend({
 });
 
 export type ListPostsInput = z.infer<typeof listPostsInputSchema>;
+
+export const searchPostsInputSchema = postPageQuerySchema.extend({
+  search: searchTextSchema,
+});
 
 export const toggleLikeOutputSchema = z.object({
   liked: z.boolean(),

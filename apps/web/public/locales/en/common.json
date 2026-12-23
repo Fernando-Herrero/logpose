@@ -671,7 +671,10 @@
     "placeholder": "Name, username or post",
     "submit": "Search",
     "empty": "No results for “{{search}}”",
-    "load_more": "Load more results"
+    "load_more": "Load more results",
+    "tabs_label": "What to search",
+    "people": "People",
+    "posts": "Posts"
   },
   "serie": {
     "meta_title": "Timeline — LogPose",

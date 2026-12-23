@@ -8,6 +8,7 @@ import {
 import {
   listPostsInputSchema,
   postIdParamsSchema,
+  searchPostsInputSchema,
   toggleBookmarkOutputSchema,
   toggleLikeOutputSchema,
   toggleRetweetOutputSchema,
@@ -32,6 +33,17 @@ export const postsContract = oc
           'List the "all" or "following" feed (cursor pagination); "following" requires a session',
       })
       .input(listPostsInputSchema)
+      .errors(postsErrors)
+      .output(postPageSchema),
+
+    search: oc
+      .route({
+        method: 'GET',
+        path: '/search',
+        description:
+          'Search original posts with every word, newest first (cursor pagination)',
+      })
+      .input(searchPostsInputSchema)
       .errors(postsErrors)
       .output(postPageSchema),
 

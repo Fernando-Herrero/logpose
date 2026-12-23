@@ -23,6 +23,19 @@ export const getPostsQueriesOptions = (client: OrpcClient) => ({
       getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
     }),
 
+  searchInfinite: (search: string) =>
+    infiniteQueryOptions({
+      queryKey: postsKeys.search(search),
+      queryFn: ({ pageParam }) =>
+        client.posts.search({
+          search,
+          limit: POST_FEED_PAGE_SIZE,
+          cursor: pageParam,
+        }),
+      initialPageParam: undefined as PostCursor | undefined,
+      getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
+    }),
+
   /** `null` si no existe o el viewer no puede verlo: la página lo cuenta, no es un fallo. */
   detail: (postId: string) =>
     queryOptions({

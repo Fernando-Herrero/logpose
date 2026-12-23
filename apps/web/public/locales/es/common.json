@@ -671,7 +671,10 @@
     "placeholder": "Nombre, usuario o publicación",
     "submit": "Buscar",
     "empty": "No hay resultados para «{{search}}»",
-    "load_more": "Cargar más resultados"
+    "load_more": "Cargar más resultados",
+    "tabs_label": "Qué buscar",
+    "people": "Personas",
+    "posts": "Publicaciones"
   },
   "serie": {
     "meta_title": "Cronología — LogPose",

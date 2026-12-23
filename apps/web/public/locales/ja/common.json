@@ -284,7 +284,8 @@
       "help": "ヘルプ",
       "search_placeholder": "LogPose内を検索",
       "search_close": "検索を閉じる",
-      "logout": "ログアウト"
+      "logout": "ログアウト",
+      "notifications_unread_other": "通知、未読{{count}}件"
     },
     "pages": {
       "search": {
@@ -460,7 +461,8 @@
       "retweet": "{{name}}さんがあなたの投稿をリツイートしました",
       "comment": "{{name}}さんがあなたの投稿にコメントしました",
       "reply": "{{name}}さんがあなたのコメントに返信しました"
-    }
+    },
+    "unread": "未読"
   },
   "posts": {
     "like_action": "いいね",

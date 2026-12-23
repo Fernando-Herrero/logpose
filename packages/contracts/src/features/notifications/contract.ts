@@ -7,8 +7,10 @@ import {
   failedNotificationPageSchema,
   listFailedNotificationsInputSchema,
   listNotificationsInputSchema,
+  markNotificationsReadInputSchema,
   notificationPageSchema,
   retryAllFailedNotificationsOutputSchema,
+  unreadNotificationCountSchema,
 } from './schemas.js';
 
 const failedNotificationErrors = {
@@ -30,6 +32,24 @@ export const notificationsContract = oc
       })
       .input(listNotificationsInputSchema)
       .output(notificationPageSchema),
+
+    unreadCount: oc
+      .route({
+        method: 'GET',
+        path: '/unread-count',
+        description: 'Count own unread notifications',
+      })
+      .output(unreadNotificationCountSchema),
+
+    markRead: oc
+      .route({
+        method: 'POST',
+        path: '/read',
+        description:
+          'Mark own notifications as read, up to the given one; returns how many are left',
+      })
+      .input(markNotificationsReadInputSchema)
+      .output(unreadNotificationCountSchema),
 
     failed: oc.prefix('/failed').router({
       list: oc

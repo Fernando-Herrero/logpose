@@ -72,11 +72,28 @@ export class NotificationInboxService {
             type: row.type,
             from: serializeAuthorEmbed(sender),
             ...(post && { postId: post._id.toString(), excerpt: source?.text }),
+            read: row.read,
             createdAt: row.createdAt?.toISOString(),
           },
         ];
       }),
       nextCursor,
     };
+  }
+
+  /** Cuenta lo mismo que enseña `list`: sin las de cuentas suspendidas. */
+  async unreadCount(viewer: UserViewer) {
+    return {
+      count: await this.notificationsPersistence.countUnread(
+        viewer.id,
+        await this.hiddenSenders(viewer),
+      ),
+    };
+  }
+
+  async markRead(viewer: UserViewer, upTo: string) {
+    await this.notificationsPersistence.markRead(viewer.id, upTo);
+
+    return this.unreadCount(viewer);
   }
 }

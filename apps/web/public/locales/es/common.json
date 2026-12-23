@@ -287,7 +287,9 @@
       "help": "Ayuda",
       "search_placeholder": "Buscar en LogPose",
       "search_close": "Cerrar búsqueda",
-      "logout": "Salir"
+      "logout": "Salir",
+      "notifications_unread_one": "Notificaciones, {{count}} sin leer",
+      "notifications_unread_other": "Notificaciones, {{count}} sin leer"
     },
     "pages": {
       "search": {
@@ -464,7 +466,8 @@
       "retweet": "{{name}} ha retuiteado tu publicación",
       "comment": "{{name}} ha comentado tu publicación",
       "reply": "{{name}} ha respondido a tu comentario"
-    }
+    },
+    "unread": "Sin leer"
   },
   "posts": {
     "like_action": "Me gusta",

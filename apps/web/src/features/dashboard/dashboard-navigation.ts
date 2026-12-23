@@ -95,10 +95,6 @@ export function getDashboardNavItems(isAdmin: boolean): DashboardNavItem[] {
     : DASHBOARD_MAIN_NAV_ITEMS;
 }
 
-export const DASHBOARD_TOPBAR_NAV_ITEMS = DASHBOARD_NAV_ITEMS.filter(
-  item => item.id === 'search' || item.id === 'notifications',
-);
-
 export function getDashboardActiveTab(pathname: string) {
   if (pathname === '/dashboard') return 'home';
 

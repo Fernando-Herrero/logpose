@@ -16,4 +16,19 @@ export class NotificationInboxController {
         this.inbox.list(requireViewer(context.request), input),
     );
   }
+
+  @Implement(contract.notifications.unreadCount)
+  unreadCount() {
+    return implement(contract.notifications.unreadCount).handler(
+      ({ context }) => this.inbox.unreadCount(requireViewer(context.request)),
+    );
+  }
+
+  @Implement(contract.notifications.markRead)
+  markRead() {
+    return implement(contract.notifications.markRead).handler(
+      ({ input, context }) =>
+        this.inbox.markRead(requireViewer(context.request), input.upTo),
+    );
+  }
 }

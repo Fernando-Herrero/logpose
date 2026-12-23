@@ -14,10 +14,16 @@ type NotificationItemProps = {
 
 export function NotificationItem({ notification }: NotificationItemProps) {
   const { t } = useTranslation();
-  const { type, from, postId, excerpt, createdAt } = notification;
+  const { type, from, postId, excerpt, read, createdAt } = notification;
 
   return (
-    <Flex asChild gap="3" align="start" p="4">
+    <Flex
+      asChild
+      gap="3"
+      align="start"
+      p="4"
+      className={read ? undefined : 'bg-highlight/10'}
+    >
       <li>
         <PostAuthorAvatar author={from} />
         <Link
@@ -34,6 +40,9 @@ export function NotificationItem({ notification }: NotificationItemProps) {
             weight="medium"
             className="text-highlight wrap-anywhere underline-offset-2 group-hover:underline"
           >
+            {read ? null : (
+              <span className="sr-only">{t('notifications.unread')}: </span>
+            )}
             {t(`notifications.types.${type}`, {
               name: getUserDisplayName(from),
             })}

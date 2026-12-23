@@ -23,6 +23,7 @@ export const notificationSchema = z.object({
   postId: z.string().optional(),
   /** El texto del comentario, o el del post si el aviso es de un post. */
   excerpt: z.string().optional(),
+  read: z.boolean(),
   createdAt: z.string().optional(),
 });
 
@@ -34,6 +35,15 @@ export const listNotificationsInputSchema = z.object({
 export const notificationPageSchema = z.object({
   notifications: z.array(notificationSchema),
   nextCursor: mongoIdSchema.nullable(),
+});
+
+export const markNotificationsReadInputSchema = z.object({
+  /** La más nueva que se ha visto: las que lleguen después siguen sin leer. */
+  upTo: mongoIdSchema,
+});
+
+export const unreadNotificationCountSchema = z.object({
+  count: z.number().int().nonnegative(),
 });
 
 export const failedNotificationSchema = z.object({

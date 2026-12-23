@@ -287,7 +287,9 @@
       "help": "Help",
       "search_placeholder": "Search LogPose",
       "search_close": "Close search",
-      "logout": "Log out"
+      "logout": "Log out",
+      "notifications_unread_one": "Notifications, {{count}} unread",
+      "notifications_unread_other": "Notifications, {{count}} unread"
     },
     "pages": {
       "search": {
@@ -464,7 +466,8 @@
       "retweet": "{{name}} retweeted your post",
       "comment": "{{name}} commented on your post",
       "reply": "{{name}} replied to your comment"
-    }
+    },
+    "unread": "Unread"
   },
   "posts": {
     "like_action": "Like",

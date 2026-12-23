@@ -1,4 +1,4 @@
-import { infiniteQueryOptions } from '@tanstack/react-query';
+import { infiniteQueryOptions, queryOptions } from '@tanstack/react-query';
 
 import { notificationsKeys } from '@/features/notifications/api/notifications.keys';
 import type { OrpcClient } from '@/integrations/orpc/orpc.client';
@@ -11,5 +11,13 @@ export const getNotificationsQueriesOptions = (client: OrpcClient) => ({
         client.notifications.list({ cursor: pageParam }),
       initialPageParam: undefined as string | undefined,
       getNextPageParam: lastPage => lastPage.nextCursor ?? undefined,
+    }),
+
+  unreadCount: () =>
+    queryOptions({
+      queryKey: notificationsKeys.unreadCount(),
+      queryFn: () => client.notifications.unreadCount(),
+      // Una vez por minuto, y solo con la pestaña a la vista.
+      refetchInterval: 60_000,
     }),
 });

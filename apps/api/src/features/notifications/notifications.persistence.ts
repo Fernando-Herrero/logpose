@@ -110,6 +110,21 @@ export class NotificationsPersistence implements OnModuleInit {
     };
   }
 
+  countUnread(to: string, hiddenSenderIds: ObjectId[]) {
+    return this.notifications.countDocuments({
+      to: new ObjectId(to),
+      read: false,
+      from: { $nin: hiddenSenderIds },
+    });
+  }
+
+  async markRead(to: string, upTo: string) {
+    await this.notifications.updateMany(
+      { to: new ObjectId(to), read: false, _id: { $lte: new ObjectId(upTo) } },
+      { $set: { read: true, updatedAt: new Date() } },
+    );
+  }
+
   async deleteByUser(userId: string, session: ClientSession) {
     const user = new ObjectId(userId);
     await this.notifications.deleteMany(

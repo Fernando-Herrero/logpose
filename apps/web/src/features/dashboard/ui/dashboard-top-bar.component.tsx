@@ -1,26 +1,14 @@
 import { Flex, Text } from '@radix-ui/themes';
-import Link from 'next/link';
-import { useRouter } from 'next/router';
-import { useTranslation } from 'next-i18next/pages';
 
-import { Icon } from '@/components/icons/icon';
-import { DASHBOARD_TOPBAR_NAV_ITEMS } from '@/features/dashboard/dashboard-navigation';
 import { DashboardAccountMenu } from '@/features/dashboard/ui/dashboard-account-menu.component';
-import { DashboardNavButton } from '@/features/dashboard/ui/dashboard-nav-button.component';
+import { DashboardNotificationsButton } from '@/features/dashboard/ui/dashboard-notifications-button.component';
 import { DashboardSearchBar } from '@/features/dashboard/ui/dashboard-search-bar.component';
 
 type DashboardTopBarProps = {
   sectionLabel: string;
 };
 
-const TOPBAR_ICON_ITEMS = DASHBOARD_TOPBAR_NAV_ITEMS.filter(
-  item => item.id !== 'search',
-);
-
 export function DashboardTopBar({ sectionLabel }: DashboardTopBarProps) {
-  const router = useRouter();
-  const { t } = useTranslation();
-
   return (
     <Flex
       asChild
@@ -41,26 +29,7 @@ export function DashboardTopBar({ sectionLabel }: DashboardTopBarProps) {
         <Flex align="center" gap="3">
           <DashboardSearchBar />
 
-          {TOPBAR_ICON_ITEMS.map(item => {
-            const active = router.pathname.startsWith(item.href);
-            const NavIcon = Icon[item.icon];
-
-            return (
-              <DashboardNavButton
-                key={item.id}
-                asChild
-                active={active}
-                aria-label={t(item.labelKey)}
-              >
-                <Link
-                  href={item.href}
-                  aria-current={active ? 'page' : undefined}
-                >
-                  <NavIcon />
-                </Link>
-              </DashboardNavButton>
-            );
-          })}
+          <DashboardNotificationsButton />
 
           <DashboardAccountMenu />
         </Flex>

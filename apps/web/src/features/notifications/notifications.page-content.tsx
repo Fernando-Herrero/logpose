@@ -1,10 +1,13 @@
 import { Box, Button, Flex, Heading, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
-import { Suspense } from 'react';
+import { Suspense, useEffect } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
-import { useNotificationsInfinite } from '@/features/notifications/api/use-notifications';
+import {
+  useMarkNotificationsReadMutation,
+  useNotificationsInfinite,
+} from '@/features/notifications/api/use-notifications';
 import { NotificationItem } from '@/features/notifications/ui/notification-item.component';
 import { PostFeedSkeleton } from '@/features/posts/ui/post-card-skeleton.component';
 
@@ -13,6 +16,12 @@ function NotificationList() {
   const { data, fetchNextPage, hasNextPage, isFetchingNextPage } =
     useNotificationsInfinite();
   const notifications = data.pages.flatMap(page => page.notifications);
+  const { mutate: markRead } = useMarkNotificationsReadMutation();
+  const newestUnreadId = notifications.find(({ read }) => !read)?._id;
+
+  useEffect(() => {
+    if (newestUnreadId) markRead(newestUnreadId);
+  }, [newestUnreadId, markRead]);
 
   if (notifications.length === 0) {
     return (

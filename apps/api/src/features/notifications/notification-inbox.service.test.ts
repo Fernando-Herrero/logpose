@@ -182,3 +182,35 @@ describe('NotificationInboxService.list', () => {
     });
   });
 });
+
+describe('NotificationInboxService: sin leer', () => {
+  it('marcar hasta una deja sin leer las que llegaron después y las ajenas', async () => {
+    const [old, seen, late] = [
+      newNotification({ postId: new ObjectId() }),
+      newNotification(),
+      newNotification({ type: 'follow', postId: undefined }),
+    ];
+    const foreign = newNotification({ to: zoro, from: luffy });
+    await seed(old, seen, foreign, late);
+
+    await expect(inbox.unreadCount(viewer)).resolves.toEqual({ count: 3 });
+    await expect(inbox.markRead(viewer, seen._id.toString())).resolves.toEqual({
+      count: 1,
+    });
+    await expect(inbox.list(viewer, {})).resolves.toMatchObject({
+      notifications: [{ read: false }, { read: true }, { read: true }],
+    });
+    await expect(
+      inbox.unreadCount({ ...viewer, id: zoro.toString() }),
+    ).resolves.toEqual({ count: 1 });
+  });
+
+  it('no cuenta las de una cuenta suspendida', async () => {
+    await db
+      .collection('users')
+      .updateOne({ _id: buggy }, { $set: { isActive: false } });
+    await seed(newNotification(), newNotification({ from: buggy }));
+
+    await expect(inbox.unreadCount(viewer)).resolves.toEqual({ count: 1 });
+  });
+});

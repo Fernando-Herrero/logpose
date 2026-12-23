@@ -180,16 +180,26 @@ export class CommentsService {
         },
         session,
       );
-      await this.notificationsService.notify(
-        {
-          type: 'comment',
-          to: post.userId.toString(),
-          from: viewer.id,
-          postId,
-          commentId: commentId.toString(),
-        },
-        session,
-      );
+      const notice = {
+        from: viewer.id,
+        postId,
+        commentId: commentId.toString(),
+      };
+
+      if (parent) {
+        await this.notificationsService.notify(
+          { ...notice, type: 'reply', to: parent.author.toString() },
+          session,
+        );
+      }
+
+      // Si le responden en su propio post, le basta el aviso de respuesta.
+      if (!parent || !parent.author.equals(post.userId)) {
+        await this.notificationsService.notify(
+          { ...notice, type: 'comment', to: post.userId.toString() },
+          session,
+        );
+      }
 
       const [synced] = await this.commentCounts.sync([post._id], session);
 

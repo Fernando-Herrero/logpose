@@ -55,7 +55,8 @@
         "bookmark": "Guardado",
         "follow": "Nuevo seguidor",
         "retweet": "Retweet",
-        "comment": "Comentario"
+        "comment": "Comentario",
+        "reply": "Respuesta"
       },
       "row_title": "{{type}} de {{from}} a {{to}}",
       "deleted_account": "una cuenta borrada",
@@ -798,7 +799,7 @@
     "notifications": {
       "description": "Elige de qué actividad quieres recibir notificaciones.",
       "likes": "Me gusta en mis publicaciones",
-      "comments": "Comentarios en mis publicaciones",
+      "comments": "Comentarios en mis publicaciones y respuestas a los míos",
       "follows": "Nuevos seguidores",
       "bookmarks": "Guardados de mis publicaciones",
       "retweets": "Retweets de mis publicaciones"

@@ -295,6 +295,19 @@ describe('CommentsService.list', () => {
 describe('CommentsService: respuestas', () => {
   const reply = (parentId: string, viewer: UserViewer, text: string) =>
     service.create(postId, viewer, text, parentId);
+  /** Avisos que deja en la cola la respuesta de buggy a un comentario de `author`. */
+  const noticesOfReplyTo = async (author: UserViewer) => {
+    await comment(author, 'Me he perdido');
+    const id = await lastId();
+    await db.collection('notification_events').deleteMany({});
+    await reply(id, viewerOf(ids.buggy), 'Otra vez');
+
+    const events = await db.collection('notification_events').find().toArray();
+    return events.map(({ notification }) => [
+      notification.type,
+      notification.to,
+    ]);
+  };
   const replies = (parentId: string, viewer: UserViewer = luffy) =>
     service.list(postId, viewer, { parentId });
 
@@ -313,6 +326,19 @@ describe('CommentsService: respuestas', () => {
       comments: [{ text: 'Otra vez' }, { text: 'Es el mapa' }],
       nextCursor: null,
     });
+  });
+
+  it('avisa a quien le responden y al autor del post', async () => {
+    await expect(noticesOfReplyTo(zoro)).resolves.toEqual([
+      ['reply', zoro.id],
+      ['comment', luffy.id],
+    ]);
+  });
+
+  it('si le responden al autor del post, recibe un solo aviso', async () => {
+    await expect(noticesOfReplyTo(luffy)).resolves.toEqual([
+      ['reply', luffy.id],
+    ]);
   });
 
   it('la segunda página sigue donde acaba la primera', async () => {

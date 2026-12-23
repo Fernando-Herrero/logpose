@@ -54,7 +54,8 @@
         "bookmark": "ブックマーク",
         "follow": "新しいフォロワー",
         "retweet": "リツイート",
-        "comment": "コメント"
+        "comment": "コメント",
+        "reply": "返信"
       },
       "row_title": "{{from}}から{{to}}への{{type}}",
       "deleted_account": "削除されたアカウント",
@@ -788,7 +789,7 @@
     "notifications": {
       "description": "通知を受け取るアクティビティを選択してください。",
       "likes": "自分の投稿へのいいね",
-      "comments": "自分の投稿へのコメント",
+      "comments": "自分の投稿へのコメントと自分のコメントへの返信",
       "follows": "新しいフォロワー",
       "bookmarks": "自分の投稿のブックマーク",
       "retweets": "自分の投稿のリツイート"

@@ -55,7 +55,8 @@
         "bookmark": "Bookmark",
         "follow": "New follower",
         "retweet": "Retweet",
-        "comment": "Comment"
+        "comment": "Comment",
+        "reply": "Reply"
       },
       "row_title": "{{type}} from {{from}} to {{to}}",
       "deleted_account": "a deleted account",
@@ -798,7 +799,7 @@
     "notifications": {
       "description": "Choose which activity you want to be notified about.",
       "likes": "Likes on my posts",
-      "comments": "Comments on my posts",
+      "comments": "Comments on my posts and replies to my comments",
       "follows": "New followers",
       "bookmarks": "Bookmarks of my posts",
       "retweets": "Retweets of my posts"

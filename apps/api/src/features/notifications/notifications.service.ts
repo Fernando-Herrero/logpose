@@ -21,6 +21,7 @@ const PREFERENCE_BY_TYPE: Record<
   like: 'likes',
   bookmark: 'bookmarks',
   comment: 'comments',
+  reply: 'comments',
   follow: 'follows',
   retweet: 'retweets',
 };

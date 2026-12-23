@@ -29,7 +29,7 @@ export function CharacterCardComponent({
           <picture className="z-20 block size-full transition-transform duration-300 group-hover:scale-105 lg:absolute lg:top-0 lg:left-3 lg:group-hover:scale-110">
             <source
               srcSet={images[2]}
-              media="(min-width: 1024px)"
+              media="(min-width: 1280px)"
               type="image/webp"
             />
             <source

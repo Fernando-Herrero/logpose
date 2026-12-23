@@ -128,12 +128,7 @@ const newComment = (
   images: [],
   likes: [],
   repliesCount: 0,
-  isReply: false,
-  hashtags: [],
-  mentions: [],
   isDeleted: false,
-  source: 'web',
-  language: 'es',
   createdAt: new Date('2026-01-01T01:00:00Z'),
   updatedAt: new Date('2026-01-01T01:00:00Z'),
   ...extra,
@@ -265,7 +260,6 @@ async function seed() {
     }),
     newComment(comment.buggyOnLuffy2, post.luffy, ids.buggy),
     newComment(comment.zoroReplyToBuggy, post.luffy, ids.zoro, {
-      isReply: true,
       parentComment: comment.buggyOnLuffy1,
     }),
     newComment(comment.zoroOnLuffy, post.luffy, ids.zoro, {
@@ -273,11 +267,9 @@ async function seed() {
       repliesCount: 2,
     }),
     newComment(comment.buggyReplyToZoro, post.luffy, ids.buggy, {
-      isReply: true,
       parentComment: comment.zoroOnLuffy,
     }),
     newComment(comment.luffyReplyToZoro, post.luffy, ids.luffy, {
-      isReply: true,
       parentComment: comment.zoroOnLuffy,
     }),
     newComment(comment.luffyDeletedOnLuffy, post.luffy, ids.luffy, {

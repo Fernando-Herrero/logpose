@@ -16,12 +16,7 @@ export type CommentDocument = {
   images: string[];
   likes: ObjectId[];
   repliesCount: number;
-  isReply: boolean;
-  hashtags: string[];
-  mentions: string[];
   isDeleted: boolean;
-  source: string;
-  language: string;
   parentComment?: ObjectId;
   createdAt?: Date;
   updatedAt?: Date;
@@ -81,12 +76,7 @@ export class CommentsPersistence implements OnModuleInit {
         images: [],
         likes: [],
         repliesCount: 0,
-        isReply: false,
-        hashtags: [],
-        mentions: [],
         isDeleted: false,
-        source: 'web',
-        language: 'es',
         createdAt: now,
         updatedAt: now,
       },

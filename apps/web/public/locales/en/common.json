@@ -56,7 +56,8 @@
         "follow": "New follower",
         "retweet": "Retweet",
         "comment": "Comment",
-        "reply": "Reply"
+        "reply": "Reply",
+        "comment_like": "Comment like"
       },
       "row_title": "{{type}} from {{from}} to {{to}}",
       "deleted_account": "a deleted account",
@@ -465,7 +466,8 @@
       "bookmark": "{{name}} bookmarked your post",
       "retweet": "{{name}} retweeted your post",
       "comment": "{{name}} commented on your post",
-      "reply": "{{name}} replied to your comment"
+      "reply": "{{name}} replied to your comment",
+      "comment_like": "{{name}} liked your comment"
     },
     "unread": "Unread"
   },
@@ -810,7 +812,7 @@
     },
     "notifications": {
       "description": "Choose which activity you want to be notified about.",
-      "likes": "Likes on my posts",
+      "likes": "Likes on my posts and comments",
       "comments": "Comments on my posts and replies to my comments",
       "follows": "New followers",
       "bookmarks": "Bookmarks of my posts",

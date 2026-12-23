@@ -241,7 +241,22 @@ export class CommentsService {
         throw new ORPCError('COMMENT_NOT_FOUND');
       }
 
-      return likesFor(updated.likes, viewer, suspended);
+      const likes = likesFor(updated.likes, viewer, suspended);
+
+      if (likes.userLiked) {
+        await this.notificationsService.notify(
+          {
+            type: 'comment_like',
+            to: comment.author.toString(),
+            from: viewer.id,
+            postId: comment.postId.toString(),
+            commentId,
+          },
+          session,
+        );
+      }
+
+      return likes;
     });
   }
 

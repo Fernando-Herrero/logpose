@@ -19,6 +19,7 @@ const PREFERENCE_BY_TYPE: Record<
   keyof UserPreferences['notifications']
 > = {
   like: 'likes',
+  comment_like: 'likes',
   bookmark: 'bookmarks',
   comment: 'comments',
   reply: 'comments',

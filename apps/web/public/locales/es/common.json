@@ -56,7 +56,8 @@
         "follow": "Nuevo seguidor",
         "retweet": "Retweet",
         "comment": "Comentario",
-        "reply": "Respuesta"
+        "reply": "Respuesta",
+        "comment_like": "Me gusta en un comentario"
       },
       "row_title": "{{type}} de {{from}} a {{to}}",
       "deleted_account": "una cuenta borrada",
@@ -465,7 +466,8 @@
       "bookmark": "{{name}} ha guardado tu publicación",
       "retweet": "{{name}} ha retuiteado tu publicación",
       "comment": "{{name}} ha comentado tu publicación",
-      "reply": "{{name}} ha respondido a tu comentario"
+      "reply": "{{name}} ha respondido a tu comentario",
+      "comment_like": "A {{name}} le gusta tu comentario"
     },
     "unread": "Sin leer"
   },
@@ -810,7 +812,7 @@
     },
     "notifications": {
       "description": "Elige de qué actividad quieres recibir notificaciones.",
-      "likes": "Me gusta en mis publicaciones",
+      "likes": "Me gusta en mis publicaciones y comentarios",
       "comments": "Comentarios en mis publicaciones y respuestas a los míos",
       "follows": "Nuevos seguidores",
       "bookmarks": "Guardados de mis publicaciones",

@@ -13,6 +13,7 @@ export const notificationTypeSchema = z.enum([
   'retweet',
   'comment',
   'reply',
+  'comment_like',
 ]);
 
 export const notificationSchema = z.object({

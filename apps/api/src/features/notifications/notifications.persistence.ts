@@ -33,7 +33,7 @@ export type NewNotification =
       postId: string;
     }
   | {
-      type: 'comment' | 'reply';
+      type: 'comment' | 'reply' | 'comment_like';
       to: string;
       from: string;
       postId: string;

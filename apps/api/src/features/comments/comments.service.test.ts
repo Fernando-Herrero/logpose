@@ -495,6 +495,20 @@ describe('CommentsService.toggleLike', () => {
     });
   });
 
+  it('darlo avisa al autor del comentario; quitarlo, no', async () => {
+    await comment(zoro, 'Me he perdido');
+    const commentId = await lastId();
+    await db.collection('notification_events').deleteMany({});
+
+    await like(luffy);
+    await like(luffy);
+
+    const events = await db.collection('notification_events').find().toArray();
+    expect(events.map(({ notification }) => notification)).toEqual([
+      { type: 'comment_like', to: zoro.id, from: luffy.id, postId, commentId },
+    ]);
+  });
+
   it('el de una cuenta suspendida no cuenta', async () => {
     await comment(zoro, 'Me he perdido');
     await like(viewerOf(ids.buggy));

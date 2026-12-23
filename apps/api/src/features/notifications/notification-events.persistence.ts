@@ -70,7 +70,7 @@ export class NotificationEventsPersistence implements OnModuleInit {
     await this.events.deleteOne({ _id: id, lockedBy });
   }
 
-  /** Vuelve a la cola tras 2^intentos s, o queda `failed` si ya no quedan reintentos. */
+  /** Vuelve a la cola tras 2^intentos s, o queda `failed` si ya no quedan reintentos; dice si ha quedado `failed`. */
   async fail(
     event: NotificationEventDocument,
     lockedBy: string,
@@ -78,18 +78,21 @@ export class NotificationEventsPersistence implements OnModuleInit {
     now: Date,
   ) {
     const attempts = event.attempts + 1;
-    await this.events.updateOne(
+    const exhausted = attempts > MAX_RETRIES;
+    const { modifiedCount } = await this.events.updateOne(
       { _id: event._id, lockedBy },
       {
         $set: {
           attempts,
-          status: attempts > MAX_RETRIES ? 'failed' : 'pending',
+          status: exhausted ? 'failed' : 'pending',
           availableAt: new Date(now.getTime() + 2 ** attempts * 1000),
           lastError: { message, at: now },
         },
         $unset: { lockedBy: '' },
       },
     );
+
+    return exhausted && modifiedCount === 1;
   }
 
   async findFailedPage({

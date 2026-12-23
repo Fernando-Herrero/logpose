@@ -1,6 +1,7 @@
 import 'reflect-metadata';
 
 import { DEFAULT_USER_PREFERENCES } from '@logpose/contracts/common/user.schemas';
+import { Logger } from '@nestjs/common';
 import { type ClientSession, type Db, MongoClient, ObjectId } from 'mongodb';
 import { MongoMemoryServer } from 'mongodb-memory-server';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
@@ -159,11 +160,12 @@ describe('NotificationsWorker.processPending', () => {
     expect(await eventsFor(to)).toHaveLength(0);
   });
 
-  it('las esperas entre intentos son 2, 4, 8, 16 y 32 s, y el sexto fallo deja el evento failed', async () => {
+  it('las esperas entre intentos son 2, 4, 8, 16 y 32 s, y solo el sexto fallo se registra como error y deja el evento failed', async () => {
     const from = await create('wk_backoff_from');
     const to = await create('wk_backoff_to');
     await notificationsService.notify({ type: 'follow', to, from }, session);
 
+    const logError = vi.spyOn(Logger.prototype, 'error');
     await failNotifications();
     try {
       // Intento 1 ahora; los siguientes en cuanto vence cada espera.
@@ -171,6 +173,7 @@ describe('NotificationsWorker.processPending', () => {
       let clock = 0;
       for (const [index, wait] of waits.entries()) {
         clock += wait;
+        expect(logError).not.toHaveBeenCalled();
         if (index > 0) {
           // Un segundo antes de que venza la espera, no se toca.
           await worker.processPending(() => secondsFromNow(clock - 1));
@@ -182,11 +185,15 @@ describe('NotificationsWorker.processPending', () => {
 
       const [event] = await eventsFor(to);
       expect(event).toMatchObject({ status: 'failed', attempts: 6 });
+      expect(logError).toHaveBeenCalledExactlyOnceWith(
+        expect.stringContaining(event!._id.toString()),
+      );
       expect(event!.lastError.message).toBeTruthy();
 
       await worker.processPending(() => secondsFromNow(1_000));
       expect((await eventsFor(to))[0]).toMatchObject({ attempts: 6 });
     } finally {
+      logError.mockRestore();
       await restoreNotifications();
     }
 
@@ -270,7 +277,7 @@ describe('NotificationsWorker.processPending', () => {
         from: new ObjectId().toString(),
       },
       status: 'pending',
-      attempts: 0,
+      attempts: 5,
       availableAt: secondsFromNow(30),
       lockedBy: 'otro-host:1',
       createdAt: new Date(),
@@ -280,7 +287,9 @@ describe('NotificationsWorker.processPending', () => {
     );
     await events.insertOne(event);
 
-    await eventsPersistence.fail(event, 'este-host:2', 'boom', new Date());
+    await expect(
+      eventsPersistence.fail(event, 'este-host:2', 'boom', new Date()),
+    ).resolves.toBe(false);
     await eventsPersistence.complete(event._id, 'este-host:2');
 
     await expect(events.findOne({ _id: event._id })).resolves.toEqual(event);

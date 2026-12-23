@@ -32,8 +32,10 @@ export class NotificationsWorker extends PollingWorker {
         await this.events.complete(event._id, this.lockedBy);
       } catch (error) {
         const message = error instanceof Error ? error.message : String(error);
-        this.logger.warn(`event ${event._id.toString()}: ${message}`);
-        await this.events.fail(event, this.lockedBy, message, clock());
+        const log = `event ${event._id.toString()}: ${message}`;
+        this.logger.warn(log);
+        if (await this.events.fail(event, this.lockedBy, message, clock()))
+          this.logger.error(`no retries left, ${log}`);
       }
     }
   }

@@ -32,7 +32,7 @@ export function DashboardNotificationsButton() {
       >
         <Icon.Bell />
         {count > 0 ? (
-          <span className="text-deep absolute -top-0.5 -right-0.5 min-w-4 rounded-full bg-(--orange-9) px-1 text-center text-[10px] leading-4 font-bold">
+          <span className="text-deep absolute -top-1 -right-1 min-w-4 rounded-full bg-(--orange-9) px-1 text-center text-[10px] leading-[16px] font-bold">
             {count > 99 ? '99+' : count}
           </span>
         ) : null}

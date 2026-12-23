@@ -38,7 +38,7 @@ function NotificationList() {
 
   return (
     <Flex direction="column" gap="4">
-      <ul className="card divide-highlight/15 m-0 list-none divide-y overflow-hidden p-0">
+      <ul className="card divide-highlight/15 m-0 list-none divide-y overflow-hidden rounded-lg p-0">
         {notifications.map(notification => (
           <NotificationItem
             key={notification._id}

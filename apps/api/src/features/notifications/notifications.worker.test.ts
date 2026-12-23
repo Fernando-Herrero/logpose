@@ -135,6 +135,44 @@ describe('NotificationsWorker.processPending', () => {
     expect(await eventsFor(to)).toHaveLength(0);
   });
 
+  it('cada comentario avisa por separado, y con `comments` apagado no avisa', async () => {
+    const from = await create('wk_comment_from');
+    const to = await create('wk_comment_to');
+    const postId = new ObjectId().toString();
+    const notifyComment = (commentId: ObjectId) =>
+      notificationsService.notify(
+        { type: 'comment', to, from, postId, commentId: commentId.toString() },
+        session,
+      );
+    const [first, second] = [new ObjectId(), new ObjectId()];
+
+    await notifyComment(first);
+    await notifyComment(second);
+    await worker.processPending();
+    await db
+      .collection('users')
+      .updateOne(
+        { _id: new ObjectId(to) },
+        { $set: { 'preferences.notifications.comments': false } },
+      );
+    await notifyComment(new ObjectId());
+    await worker.processPending();
+
+    const saved = await notificationsTo(to);
+    expect(saved).toHaveLength(2);
+    expect(saved).toEqual(
+      expect.arrayContaining(
+        [first, second].map(commentId =>
+          expect.objectContaining({
+            type: 'comment',
+            postId: new ObjectId(postId),
+            commentId,
+          }),
+        ),
+      ),
+    );
+  });
+
   it('si crear la notificación falla, el evento sigue pending con attempts 1 y no se reintenta hasta 2 s después', async () => {
     const from = await create('wk_retry_from');
     const to = await create('wk_retry_to');

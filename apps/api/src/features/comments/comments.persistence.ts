@@ -75,8 +75,7 @@ export class CommentsPersistence implements OnModuleInit {
     session: ClientSession,
   ) {
     const now = new Date();
-
-    await this.comments.insertOne(
+    const { insertedId } = await this.comments.insertOne(
       {
         ...data,
         _id: new ObjectId(),
@@ -95,6 +94,8 @@ export class CommentsPersistence implements OnModuleInit {
       },
       { session },
     );
+
+    return insertedId;
   }
 
   findActiveById(id: string) {

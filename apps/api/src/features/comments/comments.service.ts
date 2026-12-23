@@ -9,6 +9,7 @@ import {
   type Viewer,
   visiblePostsFilter,
 } from '../auth/access.js';
+import { NotificationsService } from '../notifications/notifications.service.js';
 import { assertWithinPostLimits } from '../posts/post-limits.js';
 import { PostsPersistence } from '../posts/posts.persistence.js';
 import { lockViewer } from '../users/require-user.js';
@@ -24,6 +25,7 @@ export class CommentsService {
     private readonly commentCounts: CommentCountsService,
     private readonly postsPersistence: PostsPersistence,
     private readonly usersPersistence: UsersPersistence,
+    private readonly notificationsService: NotificationsService,
     private readonly transactions: MongoTransactionService,
   ) {}
 
@@ -88,8 +90,18 @@ export class CommentsService {
         throw new ORPCError('POST_NOT_FOUND');
       }
 
-      await this.commentsPersistence.insert(
+      const commentId = await this.commentsPersistence.insert(
         { postId: post._id, author: author._id, text },
+        session,
+      );
+      await this.notificationsService.notify(
+        {
+          type: 'comment',
+          to: post.userId.toString(),
+          from: viewer.id,
+          postId,
+          commentId: commentId.toString(),
+        },
         session,
       );
 

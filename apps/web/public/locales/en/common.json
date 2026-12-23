@@ -54,7 +54,8 @@
         "like": "Like",
         "bookmark": "Bookmark",
         "follow": "New follower",
-        "retweet": "Retweet"
+        "retweet": "Retweet",
+        "comment": "Comment"
       },
       "row_title": "{{type}} from {{from}} to {{to}}",
       "deleted_account": "a deleted account",

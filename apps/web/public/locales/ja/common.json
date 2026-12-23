@@ -53,7 +53,8 @@
         "like": "いいね",
         "bookmark": "ブックマーク",
         "follow": "新しいフォロワー",
-        "retweet": "リツイート"
+        "retweet": "リツイート",
+        "comment": "コメント"
       },
       "row_title": "{{from}}から{{to}}への{{type}}",
       "deleted_account": "削除されたアカウント",

@@ -17,7 +17,12 @@ import { CommentsModule } from './comments.module.js';
 import { CommentsService } from './comments.service.js';
 
 const DB_NAME = 'test';
-const COLLECTIONS = ['users', 'posts', 'comments'] as const;
+const COLLECTIONS = [
+  'users',
+  'posts',
+  'comments',
+  'notification_events',
+] as const;
 
 const ids = {
   luffy: new ObjectId(),
@@ -180,6 +185,25 @@ describe('CommentsService.create', () => {
       .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
 
     await expect(comment(zoro, 'Hola')).resolves.toEqual({ commentsCount: 1 });
+  });
+
+  it('deja en la cola el aviso al autor del post, con su comentario', async () => {
+    await comment(zoro, 'Y yo el mejor espadachín');
+    const saved = await db.collection('comments').findOne({});
+
+    await expect(
+      db.collection('notification_events').find().toArray(),
+    ).resolves.toMatchObject([
+      {
+        notification: {
+          type: 'comment',
+          to: luffy.id,
+          from: zoro.id,
+          postId,
+          commentId: saved!._id.toString(),
+        },
+      },
+    ]);
   });
 
   it('dos a la vez cuentan los dos', async () => {

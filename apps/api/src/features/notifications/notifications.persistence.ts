@@ -26,6 +26,13 @@ export type NewNotification =
       to: string;
       from: string;
       postId: string;
+    }
+  | {
+      type: 'comment';
+      to: string;
+      from: string;
+      postId: string;
+      commentId: string;
     };
 
 @Injectable()
@@ -56,9 +63,12 @@ export class NotificationsPersistence implements OnModuleInit {
         type: notification.type,
         to: new ObjectId(notification.to),
         from: new ObjectId(notification.from),
-        ...(notification.type === 'follow'
-          ? {}
-          : { postId: new ObjectId(notification.postId) }),
+        ...('postId' in notification && {
+          postId: new ObjectId(notification.postId),
+        }),
+        ...('commentId' in notification && {
+          commentId: new ObjectId(notification.commentId),
+        }),
         read: false,
         createdAt: now,
         updatedAt: now,

@@ -5,7 +5,7 @@ import { userSummarySchema } from '../../common/user.schemas.js';
 
 export const failedNotificationSchema = z.object({
   _id: z.string(),
-  type: z.enum(['follow', 'like', 'bookmark', 'retweet']),
+  type: z.enum(['follow', 'like', 'bookmark', 'retweet', 'comment']),
   /** `null` si la cuenta ya no existe. */
   from: userSummarySchema.nullable(),
   to: userSummarySchema.nullable(),

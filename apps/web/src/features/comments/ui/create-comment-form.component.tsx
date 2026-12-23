@@ -32,7 +32,7 @@ export function CreateCommentForm({ postId }: { postId: string }) {
 
   return (
     <form
-      className="mt-6"
+      className="mb-6"
       onSubmit={event => {
         event.preventDefault();
         void form.handleSubmit();

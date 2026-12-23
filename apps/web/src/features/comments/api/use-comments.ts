@@ -1,9 +1,21 @@
-import { useMutation, useQueryClient } from '@tanstack/react-query';
+import {
+  useMutation,
+  useQueryClient,
+  useSuspenseInfiniteQuery,
+} from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next/pages';
 import { toast } from 'sonner';
 
+import { commentsKeys } from '@/features/comments/api/comments.keys';
 import { patchPostInCaches } from '@/features/posts/api/posts-cache';
 import { client } from '@/integrations/orpc/orpc.client';
+import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
+
+export function useCommentsInfinite(postId: string) {
+  return useSuspenseInfiniteQuery(
+    allQueriesOptions.comments.listInfinite(postId),
+  );
+}
 
 export function useCreateCommentMutation(postId: string) {
   const queryClient = useQueryClient();
@@ -17,6 +29,9 @@ export function useCreateCommentMutation(postId: string) {
     },
     onSuccess: ({ commentsCount }) => {
       patchPostInCaches(queryClient, postId, { commentsCount });
+      void queryClient.invalidateQueries({
+        queryKey: commentsKeys.list(postId),
+      });
       toast.success(t('posts.comment_success'));
     },
   });

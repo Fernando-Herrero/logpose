@@ -497,6 +497,8 @@
     "create_char_limit_reached": "最大 {{max}} 文字に達しました",
     "image_alt": "画像 {{index}} / {{total}}",
     "comments_label": "コメント",
+    "comments_empty": "まだコメントはありません",
+    "comments_load_more": "さらにコメントを読み込む",
     "comment_label": "あなたのコメント",
     "comment_placeholder": "コメントを書く",
     "comment_submit": "コメントする",

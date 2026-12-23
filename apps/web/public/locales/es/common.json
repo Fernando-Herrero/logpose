@@ -501,6 +501,8 @@
     "create_char_limit_reached": "Has alcanzado el máximo de {{max}} caracteres",
     "image_alt": "Imagen {{index}} de {{total}}",
     "comments_label": "Comentarios",
+    "comments_empty": "Aún no hay comentarios",
+    "comments_load_more": "Cargar más comentarios",
     "comment_label": "Tu comentario",
     "comment_placeholder": "Escribe un comentario",
     "comment_submit": "Comentar",

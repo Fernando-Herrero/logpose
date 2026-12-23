@@ -3,11 +3,24 @@ import { Implement, implement } from '@orpc/nest';
 
 import { contract } from '../../integrations/orpc/orpc.contract.js';
 import { requireViewer } from '../../integrations/orpc/orpc-context.js';
+import { Public } from '../auth/public.decorator.js';
 import { CommentsService } from './comments.service.js';
 
 @Controller()
 export class CommentsController {
   constructor(private readonly commentsService: CommentsService) {}
+
+  @Public()
+  @Implement(contract.comments.list)
+  list() {
+    return implement(contract.comments.list).handler(({ input, context }) =>
+      this.commentsService.list(
+        input.params.id,
+        context.request.viewer,
+        input.query.cursor,
+      ),
+    );
+  }
 
   @Implement(contract.comments.create)
   create() {

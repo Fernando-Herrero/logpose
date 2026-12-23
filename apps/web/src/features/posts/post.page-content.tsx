@@ -7,7 +7,7 @@ import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
 import { Icon } from '@/components/icons/icon';
-import { CreateCommentForm } from '@/features/comments/ui/create-comment-form.component';
+import { PostComments } from '@/features/comments/ui/post-comments.component';
 import { useDeletePostMutation, usePost } from '@/features/posts/api/use-posts';
 import { PostCard } from '@/features/posts/ui/post-card.component';
 import { PostCardSkeleton } from '@/features/posts/ui/post-card-skeleton.component';
@@ -38,7 +38,7 @@ function PostDetail({ postId }: { postId: string }) {
         }
         isDeleting={deletePost.isPending}
       />
-      <CreateCommentForm postId={postId} />
+      <PostComments postId={postId} />
     </>
   );
 }

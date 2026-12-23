@@ -1,4 +1,5 @@
 import { InjectCollection } from '@jperezmart/nest-mongodb';
+import { COMMENT_PAGE_SIZE } from '@logpose/contracts/features/comments/schemas';
 import { Injectable, type OnModuleInit } from '@nestjs/common';
 import {
   type ClientSession,
@@ -37,8 +38,36 @@ export class CommentsPersistence implements OnModuleInit {
   async onModuleInit() {
     await this.comments.createIndexes([
       { key: { author: 1, postId: 1 } },
-      { key: { postId: 1 } },
+      { key: { postId: 1, _id: -1 } },
     ]);
+  }
+
+  /** Una página de comentarios del post, del más nuevo al más viejo. */
+  async findPage(
+    postId: ObjectId,
+    hiddenAuthorIds: ObjectId[],
+    cursor?: string,
+  ) {
+    const rows = await this.comments
+      .find({
+        postId,
+        author: { $nin: hiddenAuthorIds },
+        isDeleted: false,
+        ...(cursor && { _id: { $lt: new ObjectId(cursor) } }),
+      })
+      .sort({ _id: -1 })
+      // Uno de más: dice si hay otra página.
+      .limit(COMMENT_PAGE_SIZE + 1)
+      .toArray();
+    const comments = rows.slice(0, COMMENT_PAGE_SIZE);
+
+    return {
+      comments,
+      nextCursor:
+        rows.length > COMMENT_PAGE_SIZE
+          ? comments.at(-1)!._id.toString()
+          : null,
+    };
   }
 
   async insert(

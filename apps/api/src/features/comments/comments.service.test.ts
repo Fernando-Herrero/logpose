@@ -3,6 +3,7 @@ import 'reflect-metadata';
 import { MongoModule } from '@jperezmart/nest-mongodb';
 import { POST_TEXT_MAX_LENGTH } from '@logpose/contracts/common/post.schemas';
 import { DEFAULT_USER_PREFERENCES } from '@logpose/contracts/common/user.schemas';
+import { COMMENT_PAGE_SIZE } from '@logpose/contracts/features/comments/schemas';
 import { Test, type TestingModule } from '@nestjs/testing';
 import { type Db, MongoClient, ObjectId } from 'mongodb';
 import { MongoMemoryReplSet } from 'mongodb-memory-server';
@@ -21,6 +22,7 @@ const COLLECTIONS = ['users', 'posts', 'comments'] as const;
 const ids = {
   luffy: new ObjectId(),
   zoro: new ObjectId(),
+  buggy: new ObjectId(),
 };
 const posts = {
   public: new ObjectId(),
@@ -139,7 +141,11 @@ beforeEach(async () => {
   );
   await db
     .collection<UserDocument>('users')
-    .insertMany([newUser(ids.luffy, 'luffy'), newUser(ids.zoro, 'zoro')]);
+    .insertMany([
+      newUser(ids.luffy, 'luffy'),
+      newUser(ids.zoro, 'zoro'),
+      newUser(ids.buggy, 'buggy'),
+    ]);
   await db
     .collection<PostDocument>('posts')
     .insertMany([
@@ -188,5 +194,60 @@ describe('CommentsService.create', () => {
     await expect(
       comment(zoro, 'a'.repeat(POST_TEXT_MAX_LENGTH + 1)),
     ).rejects.toMatchObject({ code: 'FORBIDDEN' });
+  });
+});
+
+describe('CommentsService.list', () => {
+  const textsFor = async (viewer: UserViewer) =>
+    (await service.list(postId, viewer)).comments.map(({ text }) => text);
+
+  it('sin sesión llegan los más nuevos primero, con su autor', async () => {
+    await comment(zoro, 'Y yo el mejor espadachín');
+    await comment(luffy, 'Vamos');
+
+    await expect(
+      service.list(postId, { kind: 'anonymous' }),
+    ).resolves.toMatchObject({
+      comments: [
+        { text: 'Vamos', author: { username: 'luffy' } },
+        { text: 'Y yo el mejor espadachín', author: { username: 'zoro' } },
+      ],
+      nextCursor: null,
+    });
+  });
+
+  it('los de un post privado ajeno lanzan POST_NOT_FOUND', async () => {
+    await expect(
+      service.list(posts.private.toString(), zoro),
+    ).rejects.toMatchObject({ code: 'POST_NOT_FOUND' });
+  });
+
+  it('los de una cuenta suspendida solo los ve el admin', async () => {
+    await comment(viewerOf(ids.buggy), 'Soy el gran capitán Buggy');
+    await comment(zoro, 'Hola');
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
+
+    await expect(textsFor(luffy)).resolves.toEqual(['Hola']);
+    await expect(textsFor({ ...luffy, role: 'admin' })).resolves.toEqual([
+      'Hola',
+      'Soy el gran capitán Buggy',
+    ]);
+  });
+
+  it('la segunda página sigue donde acaba la primera, sin repetir', async () => {
+    for (let index = 0; index <= COMMENT_PAGE_SIZE; index++) {
+      await comment(zoro, String(index));
+    }
+
+    const first = await service.list(postId, zoro);
+    const second = await service.list(postId, zoro, first.nextCursor!);
+
+    expect(first.comments).toHaveLength(COMMENT_PAGE_SIZE);
+    expect(second).toMatchObject({
+      comments: [{ text: '0' }],
+      nextCursor: null,
+    });
   });
 });

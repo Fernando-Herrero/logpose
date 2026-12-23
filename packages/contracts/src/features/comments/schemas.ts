@@ -12,6 +12,8 @@ export const commentPublicSchema = z.object({
   _id: z.string(),
   author: postAuthorSchema,
   text: z.string(),
+  likesCount: z.number(),
+  userLiked: z.boolean(),
   createdAt: z.string().optional(),
 });
 
@@ -30,6 +32,11 @@ export const createCommentInputSchema = mongoIdParamsSchema().extend({
 });
 
 export const commentIdParamsSchema = mongoIdParamsSchema();
+
+export const toggleCommentLikeOutputSchema = commentPublicSchema.pick({
+  likesCount: true,
+  userLiked: true,
+});
 
 export const commentsCountOutputSchema = z.object({
   /** Los que le quedan al post tras el cambio, para el contador de su tarjeta. */

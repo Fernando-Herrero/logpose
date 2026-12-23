@@ -33,6 +33,17 @@ export class CommentsController {
     );
   }
 
+  @Implement(contract.comments.toggleLike)
+  toggleLike() {
+    return implement(contract.comments.toggleLike).handler(
+      ({ input, context }) =>
+        this.commentsService.toggleLike(
+          input.params.id,
+          requireViewer(context.request),
+        ),
+    );
+  }
+
   @Implement(contract.comments.delete)
   delete() {
     return implement(contract.comments.delete).handler(({ input, context }) =>

@@ -15,7 +15,6 @@ export type CommentDocument = {
   text: string;
   images: string[];
   likes: ObjectId[];
-  likesCount: number;
   repliesCount: number;
   isReply: boolean;
   hashtags: string[];
@@ -81,7 +80,6 @@ export class CommentsPersistence implements OnModuleInit {
         _id: new ObjectId(),
         images: [],
         likes: [],
-        likesCount: 0,
         repliesCount: 0,
         isReply: false,
         hashtags: [],
@@ -100,6 +98,27 @@ export class CommentsPersistence implements OnModuleInit {
 
   findActiveById(id: string) {
     return this.comments.findOne({ _id: new ObjectId(id), isDeleted: false });
+  }
+
+  /** Quita el like de la cuenta si está en `likes` y lo añade si no; `null` si el comentario ya no existe. */
+  toggleLike(id: ObjectId, userId: ObjectId, session: ClientSession) {
+    return this.comments.findOneAndUpdate(
+      { _id: id, isDeleted: false },
+      [
+        {
+          $set: {
+            likes: {
+              $cond: [
+                { $in: [userId, '$likes'] },
+                { $setDifference: ['$likes', [userId]] },
+                { $concatArrays: ['$likes', [userId]] },
+              ],
+            },
+          },
+        },
+      ],
+      { returnDocument: 'after', session },
+    );
   }
 
   /** `false` si ya estaba borrado. */
@@ -174,7 +193,7 @@ export class CommentsPersistence implements OnModuleInit {
     // simplificación: sin índice en `likes`, recorre comments; vale hasta decenas de miles.
     await this.comments.updateMany(
       { likes: author },
-      { $pull: { likes: author }, $inc: { likesCount: -1 } },
+      { $pull: { likes: author } },
       { session },
     );
 

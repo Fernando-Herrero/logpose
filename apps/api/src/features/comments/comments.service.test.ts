@@ -163,6 +163,9 @@ beforeEach(async () => {
 const comment = (viewer: UserViewer, text: string) =>
   service.create(postId, viewer, text);
 
+/** Id del comentario más nuevo del post. */
+const lastId = async () => (await service.list(postId, luffy)).comments[0]!._id;
+
 describe('CommentsService.create', () => {
   it('guarda el comentario y sube el contador del post', async () => {
     await comment(zoro, 'Y yo el mejor espadachín');
@@ -285,11 +288,67 @@ describe('CommentsService.list', () => {
   });
 });
 
-describe('CommentsService.delete', () => {
-  /** Id del comentario más nuevo del post. */
-  const lastId = async () =>
-    (await service.list(postId, luffy)).comments[0]!._id;
+describe('CommentsService.toggleLike', () => {
+  const like = async (viewer: UserViewer) =>
+    service.toggleLike(await lastId(), viewer);
 
+  it('lo da, sale en la lista solo como suyo, y otra vez lo quita', async () => {
+    await comment(zoro, 'Me he perdido');
+
+    await expect(like(luffy)).resolves.toEqual({
+      likesCount: 1,
+      userLiked: true,
+    });
+    await expect(service.list(postId, luffy)).resolves.toMatchObject({
+      comments: [{ likesCount: 1, userLiked: true }],
+    });
+    await expect(
+      service.list(postId, { kind: 'anonymous' }),
+    ).resolves.toMatchObject({
+      comments: [{ likesCount: 1, userLiked: false }],
+    });
+    await expect(like(luffy)).resolves.toEqual({
+      likesCount: 0,
+      userLiked: false,
+    });
+  });
+
+  it('el de una cuenta suspendida no cuenta', async () => {
+    await comment(zoro, 'Me he perdido');
+    await like(viewerOf(ids.buggy));
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
+
+    await expect(service.list(postId, zoro)).resolves.toMatchObject({
+      comments: [{ likesCount: 0 }],
+    });
+    await expect(like(luffy)).resolves.toMatchObject({ likesCount: 1 });
+  });
+
+  it('en un comentario de una cuenta suspendida lanza COMMENT_NOT_FOUND', async () => {
+    await comment(viewerOf(ids.buggy), 'Soy el gran capitán Buggy');
+    const id = await lastId();
+    await db
+      .collection('users')
+      .updateOne({ _id: ids.buggy }, { $set: { isActive: false } });
+
+    await expect(service.toggleLike(id, luffy)).rejects.toMatchObject({
+      code: 'COMMENT_NOT_FOUND',
+    });
+  });
+
+  it('en un post que no ve lanza POST_NOT_FOUND', async () => {
+    await service.create(posts.private.toString(), luffy, 'Solo para mí');
+    const { comments } = await service.list(posts.private.toString(), luffy);
+
+    await expect(
+      service.toggleLike(comments[0]!._id, zoro),
+    ).rejects.toMatchObject({ code: 'POST_NOT_FOUND' });
+  });
+});
+
+describe('CommentsService.delete', () => {
   it.each([
     ['su autor', zoro],
     ['el admin', { ...viewerOf(ids.buggy), role: 'admin' } as const],

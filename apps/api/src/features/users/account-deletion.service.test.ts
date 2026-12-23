@@ -127,7 +127,6 @@ const newComment = (
   text: 'comentario',
   images: [],
   likes: [],
-  likesCount: 0,
   repliesCount: 0,
   isReply: false,
   hashtags: [],
@@ -271,7 +270,6 @@ async function seed() {
     }),
     newComment(comment.zoroOnLuffy, post.luffy, ids.zoro, {
       likes: [ids.buggy, ids.luffy],
-      likesCount: 2,
       repliesCount: 2,
     }),
     newComment(comment.buggyReplyToZoro, post.luffy, ids.buggy, {
@@ -291,7 +289,6 @@ async function seed() {
     newComment(comment.buggyOnBuggy, post.buggyOriginal, ids.buggy),
     newComment(comment.kaidoOnKaido, post.kaido, ids.kaido, {
       likes: [ids.kaido],
-      likesCount: 1,
     }),
   ]);
 
@@ -645,7 +642,6 @@ describe('AccountDeletionService.delete: referencias en documentos ajenos', () =
 
     expect(await findById('comments', comment.zoroOnLuffy)).toMatchObject({
       likes: [ids.luffy],
-      likesCount: 1,
     });
   });
 

@@ -1,10 +1,17 @@
+import type {
+  commentPageSchema,
+  toggleCommentLikeOutputSchema,
+} from '@logpose/contracts/features/comments/schemas';
 import {
+  type InfiniteData,
+  type QueryClient,
   useMutation,
   useQueryClient,
   useSuspenseInfiniteQuery,
 } from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next/pages';
 import { toast } from 'sonner';
+import type * as z from 'zod/v4';
 
 import { commentsKeys } from '@/features/comments/api/comments.keys';
 import { patchPostInCaches } from '@/features/posts/api/posts-cache';
@@ -33,6 +40,56 @@ export function useCreateCommentMutation(postId: string) {
         queryKey: commentsKeys.list(postId),
       });
       toast.success(t('posts.comment_success'));
+    },
+  });
+}
+
+type CommentLike = z.infer<typeof toggleCommentLikeOutputSchema>;
+
+function patchCommentLike(
+  queryClient: QueryClient,
+  postId: string,
+  commentId: string,
+  patch: (like: CommentLike) => CommentLike,
+) {
+  queryClient.setQueryData<InfiniteData<z.infer<typeof commentPageSchema>>>(
+    commentsKeys.list(postId),
+    data =>
+      data && {
+        ...data,
+        pages: data.pages.map(page => ({
+          ...page,
+          comments: page.comments.map(comment =>
+            comment._id === commentId
+              ? { ...comment, ...patch(comment) }
+              : comment,
+          ),
+        })),
+      },
+  );
+}
+
+/** Aplicarlo dos veces lo deja como estaba: sirve también para deshacer. */
+const flipLike = ({ likesCount, userLiked }: CommentLike): CommentLike => ({
+  likesCount: likesCount + (userLiked ? -1 : 1),
+  userLiked: !userLiked,
+});
+
+export function useToggleCommentLikeMutation(postId: string) {
+  const queryClient = useQueryClient();
+
+  return useMutation({
+    mutationFn: (commentId: string) =>
+      client.comments.toggleLike({ params: { id: commentId } }),
+    onMutate: async commentId => {
+      await queryClient.cancelQueries({ queryKey: commentsKeys.list(postId) });
+      patchCommentLike(queryClient, postId, commentId, flipLike);
+    },
+    onError: (_error, commentId) => {
+      patchCommentLike(queryClient, postId, commentId, flipLike);
+    },
+    onSuccess: (like, commentId) => {
+      patchCommentLike(queryClient, postId, commentId, () => like);
     },
   });
 }

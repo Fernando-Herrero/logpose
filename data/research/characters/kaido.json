@@ -72,7 +72,9 @@
         "chapter": 795
       },
       "description": {
-        "es": "Forma humana: la criatura más fuerte del mundo."
+        "es": "Forma humana: la criatura más fuerte del mundo.",
+        "en": "Human form: the strongest creature in the world.",
+        "ja": "「この世における最強生物」の人の姿。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
@@ -92,7 +94,9 @@
         "chapter": 921
       },
       "description": {
-        "es": "Dragón azur oriental gigante (Zoan mítica)."
+        "es": "Dragón azur oriental gigante (Zoan mítica).",
+        "en": "Giant azure dragon (Mythical Zoan).",
+        "ja": "巨大な青龍の姿（動物系幻獣種）。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
@@ -107,11 +111,13 @@
         "ja": "カイドウ（人獣型）"
       },
       "firstAppearance": {
-        "episode": 1049,
-        "chapter": 1025
+        "episode": 1021,
+        "chapter": 1005
       },
       "description": {
-        "es": "Forma humano-dragón en el tejado de Onigashima."
+        "es": "Forma humano-dragón en el tejado de Onigashima.",
+        "en": "Human-dragon form on the roof of Onigashima.",
+        "ja": "鬼ヶ島の屋上で見せた人獣型。"
       },
       "suggestedRarity": "legendary"
     },
@@ -127,7 +133,9 @@
         "chapter": 1049
       },
       "description": {
-        "es": "Flashback de su pasado como soldado."
+        "es": "Flashback de su pasado, antes de ser Yonko.",
+        "en": "Flashback to his past, before he became an Emperor.",
+        "ja": "四皇になる前の過去を描く回想。"
       },
       "suggestedRarity": "uncommon"
     }
@@ -140,11 +148,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Kaidou",
-      "field": "forms[kaido-dragon].firstAppearance (dudoso, verificar)"
-    },
-    {
-      "url": "https://onepiece.fandom.com/wiki/Kaidou",
-      "field": "forms[kaido-hybrid].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

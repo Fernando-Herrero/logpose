@@ -54,13 +54,15 @@
         "chapter": 97
       },
       "description": {
-        "es": "Capitán de Loguetown que persigue a Luffy hasta Arabasta."
+        "es": "Capitán de la Marina en Loguetown; Logia del humo.",
+        "en": "Marine captain in Loguetown; smoke Logia.",
+        "ja": "ローグタウンの海軍大佐。煙の自然系。"
       },
       "abilities": [
         "Moku Moku no Mi",
         "Jitte de kairoseki"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "smoker-post-timeskip",
@@ -70,18 +72,20 @@
         "ja": "スモーカー (2年後)"
       },
       "firstAppearance": {
-        "episode": 579,
-        "chapter": 655
+        "episode": 572,
+        "chapter": 652
       },
       "description": {
-        "es": "Vicealmirante de la G-5 en Punk Hazard, con Haki de armadura."
+        "es": "Vicealmirante de la G-5.",
+        "en": "Vice admiral of G-5.",
+        "ja": "G-5の海軍中将。"
       },
       "abilities": [
         "Moku Moku no Mi",
         "White Blow",
         "Haki"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],

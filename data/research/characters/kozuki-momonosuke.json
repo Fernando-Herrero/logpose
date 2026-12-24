@@ -52,11 +52,13 @@
         "ja": "モモの助 (龍)"
       },
       "firstAppearance": {
-        "episode": 609,
+        "episode": 610,
         "chapter": 684
       },
       "description": {
-        "es": "Dragoncito rosa en Punk Hazard tras comer la fruta artificial de Vegapunk."
+        "es": "Dragoncito rosa que Luffy encuentra en Punk Hazard.",
+        "en": "Little pink dragon Luffy finds on Punk Hazard.",
+        "ja": "ルフィがパンクハザードで出会った桃色の小さな龍。"
       },
       "abilities": [
         "Uo Uo no Mi artificial"
@@ -71,11 +73,13 @@
         "ja": "モモの助 (子供)"
       },
       "firstAppearance": {
-        "episode": 624,
-        "chapter": 698
+        "episode": 622,
+        "chapter": 696
       },
       "description": {
-        "es": "Hijo de Oden, viaja con los Sombrero de Paja hasta Wano."
+        "es": "Se reencuentra con Kin'emon tras recuperar su forma humana.",
+        "en": "Reunites with Kin'emon after regaining his human form.",
+        "ja": "人の姿に戻り、錦えもんと再会する。"
       },
       "abilities": [],
       "suggestedRarity": "common"
@@ -88,17 +92,19 @@
         "ja": "モモの助 (大人)"
       },
       "firstAppearance": {
-        "episode": 1043,
+        "episode": 1047,
         "chapter": 1023
       },
       "description": {
-        "es": "Shinobu lo envejece 20 años para que levante Onigashima como gran dragón."
+        "es": "Shinobu lo envejece 20 años para que levante Onigashima como gran dragón.",
+        "en": "Shinobu ages him 20 years so that, as a great dragon, he can lift Onigashima.",
+        "ja": "しのぶの力で20年分成長し、巨大な龍となって鬼ヶ島を支える。"
       },
       "abilities": [
         "Uo Uo no Mi, Modelo Seiryu",
         "Bolas de fuego"
       ],
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     },
     {
       "slug": "kozuki-momonosuke-shogun",
@@ -112,7 +118,9 @@
         "chapter": 1051
       },
       "description": {
-        "es": "Nuevo shogun de Wano tras la caída de Kaido."
+        "es": "Nuevo shogun de Wano tras la caída de Kaido.",
+        "en": "New shogun of Wano after Kaido's fall.",
+        "ja": "カイドウが倒れたあと、ワノ国の新しい将軍となる。"
       },
       "abilities": [],
       "suggestedRarity": "rare"
@@ -126,7 +134,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Kozuki_Momonosuke",
-      "field": "forms[kozuki-momonosuke-child], forms[kozuki-momonosuke-adult], affiliations[1].from (dudoso)"
+      "field": "affiliations[1].from (dudoso)"
     }
   ]
 }

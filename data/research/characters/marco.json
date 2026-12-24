@@ -53,16 +53,18 @@
         "ja": "不死鳥マルコ"
       },
       "firstAppearance": {
-        "episode": 316,
-        "chapter": 434
+        "episode": 151,
+        "chapter": 234
       },
       "description": {
-        "es": "Primer comandante de Barbablanca."
+        "es": "Primer comandante de Barbablanca.",
+        "en": "First commander of the Whitebeard Pirates.",
+        "ja": "白ひげ海賊団の一番隊隊長。"
       },
       "abilities": [
         "Tori Tori no Mi, Modelo Fénix"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "marco-phoenix",
@@ -72,11 +74,13 @@
         "ja": "不死鳥形態"
       },
       "firstAppearance": {
-        "episode": 464,
-        "chapter": 556
+        "episode": 463,
+        "chapter": 553
       },
       "description": {
-        "es": "Transformación completa en fénix de llamas azules en Marineford."
+        "es": "Transformación completa en fénix de llamas azules en Marineford.",
+        "en": "Full transformation into a blue-flamed phoenix at Marineford.",
+        "ja": "マリンフォードで見せた、青い炎の不死鳥への変身。"
       },
       "abilities": [
         "Llamas de la resurrección",
@@ -96,13 +100,15 @@
         "chapter": 909
       },
       "description": {
-        "es": "Médico en la isla Sphinx; se une al asalto a Onigashima."
+        "es": "Médico en la isla Sphinx.",
+        "en": "Doctor on the island of Sphinx.",
+        "ja": "スフィンクスで暮らす医者。"
       },
       "abilities": [
         "Regeneración",
         "Haki"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -117,7 +123,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Marco",
-      "field": "forms[marco-phoenix], affiliations[1].from (dudoso)"
+      "field": "affiliations[1].from (dudoso)"
     }
   ]
 }

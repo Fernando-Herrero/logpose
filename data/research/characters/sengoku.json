@@ -47,9 +47,11 @@
         "chapter": 234
       },
       "description": {
-        "es": "Almirante de Flota durante la Guerra de Marineford."
+        "es": "Almirante de Flota, al mando de toda la Marina.",
+        "en": "Fleet Admiral, in command of all the Marines.",
+        "ja": "全海兵を率いる海軍元帥。"
       },
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "sengoku-daibutsu",
@@ -59,11 +61,13 @@
         "ja": "センゴク（大仏）"
       },
       "firstAppearance": {
-        "episode": 481,
+        "episode": 480,
         "chapter": 571
       },
       "description": {
-        "es": "Zoan mítica: Buda dorado gigante con ondas de choque."
+        "es": "Zoan mítica: Buda dorado gigante con ondas de choque.",
+        "en": "Mythical Zoan: giant golden Buddha with shock waves.",
+        "ja": "衝撃波を放つ巨大な黄金の大仏（動物系幻獣種）。"
       },
       "suggestedRarity": "legendary"
     },
@@ -75,11 +79,13 @@
         "ja": "大目付センゴク"
       },
       "firstAppearance": {
-        "episode": 746,
-        "chapter": 801
+        "episode": 740,
+        "chapter": 796
       },
       "description": {
-        "es": "Retirado del cargo, con su cabra y galletas."
+        "es": "Retirado del cargo, con su cabra y galletas.",
+        "en": "Retired from his post, with his goat and rice crackers.",
+        "ja": "元帥を退き、ヤギとおかきを連れている。"
       },
       "suggestedRarity": "uncommon"
     }
@@ -92,11 +98,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Sengoku",
-      "field": "forms[sengoku-daibutsu].firstAppearance (dudoso, verificar)"
-    },
-    {
-      "url": "https://onepiece.fandom.com/wiki/Sengoku",
-      "field": "forms[sengoku-inspector].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

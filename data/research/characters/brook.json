@@ -60,7 +60,9 @@
         "chapter": 442
       },
       "description": {
-        "es": "Esqueleto con afro, superviviente del Rumbar Pirates."
+        "es": "Esqueleto con afro y espadachín a la deriva en un barco fantasma.",
+        "en": "Skeleton swordsman with an afro, adrift on a ghost ship.",
+        "ja": "幽霊船で漂流していたアフロのガイコツ剣士。"
       },
       "suggestedRarity": "common"
     },
@@ -72,13 +74,15 @@
         "ja": "ソウルキング"
       },
       "firstAppearance": {
-        "episode": 516,
-        "chapter": 597
+        "episode": 517,
+        "chapter": 598
       },
       "description": {
-        "es": "Estrella del rock tras dos años de gira; regreso en concierto en Sabaody."
+        "es": "Estrella del rock en el último concierto de su gira en Sabaody.",
+        "en": "Rock star at the final concert of his tour in Sabaody.",
+        "ja": "シャボンディ諸島でツアー最終公演を行うロックスター。"
       },
-      "suggestedRarity": "rare",
+      "suggestedRarity": "uncommon",
       "abilities": [
         "Soul Solid"
       ]
@@ -91,11 +95,13 @@
         "ja": "魂"
       },
       "firstAppearance": {
-        "episode": 565,
-        "chapter": 643
+        "episode": 549,
+        "chapter": 628
       },
       "description": {
-        "es": "Separa su alma del cuerpo y la proyecta fuera de él."
+        "es": "Separa su alma del cuerpo y la proyecta fuera de él.",
+        "en": "Separates his soul from his body and sends it out.",
+        "ja": "魂を体から切り離して外へ飛ばす。"
       },
       "suggestedRarity": "rare"
     }
@@ -115,11 +121,11 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Brook/Abilities_and_Powers",
-      "field": "forms[brook-soul] (cita 643/565)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Brook",
-      "field": "forms[soul-king-brook] (cap/ep de memoria, verificar); affiliations[rumbar-pirates] es pasado, sin fechas de serie"
+      "field": "forms"
     }
   ]
 }

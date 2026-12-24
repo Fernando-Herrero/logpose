@@ -34,14 +34,16 @@
         "ja": "コブラ王"
       },
       "firstAppearance": {
-        "episode": 92,
+        "episode": 91,
         "chapter": 155
       },
       "description": {
-        "es": "Rey de Arabasta durante la guerra civil provocada por Crocodile."
+        "es": "Rey de Arabasta, un país al borde de la guerra civil.",
+        "en": "King of Arabasta, a country on the brink of civil war.",
+        "ja": "内乱寸前のアラバスタを治める国王。"
       },
       "abilities": [],
-      "suggestedRarity": "uncommon"
+      "suggestedRarity": "common"
     },
     {
       "slug": "nefertari-cobra-reverie",
@@ -51,14 +53,16 @@
         "ja": "世界会議のコブラ"
       },
       "firstAppearance": {
-        "episode": 885,
+        "episode": 889,
         "chapter": 908
       },
       "description": {
-        "es": "Pregunta a los Gorosei por Nefertari D. Lili."
+        "es": "Pregunta a los Gorosei por Nefertari D. Lili.",
+        "en": "Asks the Five Elders about Nefertari D. Lili.",
+        "ja": "五老星にネフェルタリ・D・リリィについて尋ねる。"
       },
       "abilities": [],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -73,7 +77,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Nefertari_Cobra",
-      "field": "forms[nefertari-cobra-reverie] (dudoso)"
+      "field": "forms"
     }
   ]
 }

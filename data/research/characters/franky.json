@@ -75,7 +75,9 @@
         "chapter": 329
       },
       "description": {
-        "es": "Cyborg funcionando a cola, jefe de la Franky Family."
+        "es": "Cyborg funcionando a cola, jefe de la Franky Family.",
+        "en": "Cola-powered cyborg and boss of the Franky Family.",
+        "ja": "コーラで動くサイボーグ。フランキー一家の親分。"
       },
       "suggestedRarity": "common",
       "abilities": [
@@ -91,11 +93,13 @@
         "ja": "フランキー"
       },
       "firstAppearance": {
-        "episode": 514,
-        "chapter": 596
+        "episode": 517,
+        "chapter": 598
       },
       "description": {
-        "es": "Cuerpo Iron Pirate (BF-37) reconstruido en Baldimore."
+        "es": "Cuerpo Iron Pirate (BF-37) reconstruido en Baldimore.",
+        "en": "Rebuilt body, the BF-37, made in Baldimore.",
+        "ja": "バルジモアで改造した新しい体「BF-37」。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
@@ -107,33 +111,19 @@
       "slug": "general-franky",
       "name": {
         "es": "General Franky",
-        "en": "Iron Pirate General Franky",
-        "ja": "将軍フランキー"
-      },
-      "firstAppearance": {
-        "episode": 621,
-        "chapter": 695
-      },
-      "description": {
-        "es": "Armadura mecánica pilotada (Iron Pirate General Franky)."
-      },
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "franky-shogun",
-      "name": {
-        "es": "Franky Shogun",
-        "en": "Iron Pirate Franky Shogun",
+        "en": "General Franky",
         "ja": "フランキー将軍"
       },
       "firstAppearance": {
-        "episode": 668,
-        "chapter": 739
+        "episode": 557,
+        "chapter": 636
       },
       "description": {
-        "es": "Robot gigante formado por la unión de General Franky y sus vehículos."
+        "es": "Robot gigante que pilota Franky, formado por dos de sus vehículos.",
+        "en": "Giant robot piloted by Franky, built from two of his vehicles.",
+        "ja": "二台の乗り物が合体した、フランキーが操縦する巨大ロボ。"
       },
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [
@@ -148,11 +138,11 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Franky/Abilities_and_Powers",
-      "field": "forms[general-franky,franky-post-timeskip]"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Franky",
-      "field": "firstAppearance, affiliations, forms[franky-shogun] (cap/ep de memoria, verificar)"
+      "field": "firstAppearance, affiliations (cap/ep de memoria, verificar)"
     }
   ]
 }

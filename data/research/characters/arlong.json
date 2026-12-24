@@ -57,29 +57,15 @@
         "chapter": 69
       },
       "description": {
-        "es": "Hombre-pez tiburón sierra, señor de Arlong Park."
+        "es": "Hombre-pez tiburón sierra, señor de Arlong Park.",
+        "en": "Saw-shark fish-man and lord of Arlong Park.",
+        "ja": "アーロンパークを支配するノコギリザメの魚人。"
       },
-      "suggestedRarity": "uncommon",
+      "suggestedRarity": "common",
       "abilities": [
         "Shark On Darts",
         "Tooth Gum"
       ]
-    },
-    {
-      "slug": "arlong-kiribachi",
-      "name": {
-        "es": "Arlong con Kiribachi",
-        "en": "Arlong with Kiribachi",
-        "ja": "キリバチのアーロン"
-      },
-      "firstAppearance": {
-        "episode": 42,
-        "chapter": 92
-      },
-      "description": {
-        "es": "Desenvaina la Kiribachi en el combate final contra Luffy."
-      },
-      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -90,7 +76,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Arlong",
-      "field": "forms[arlong-kiribachi].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

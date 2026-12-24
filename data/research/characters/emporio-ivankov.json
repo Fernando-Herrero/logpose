@@ -63,13 +63,15 @@
         "chapter": 537
       },
       "description": {
-        "es": "Reina del nivel 5.5 de Impel Down; salva a Luffy con hormonas."
+        "es": "Reina del nivel 5.5 de Impel Down; salva a Luffy con hormonas.",
+        "en": "Queen of Level 5.5 in Impel Down; saves Luffy with hormones.",
+        "ja": "インペルダウンLEVEL5.5の女王。ホルモンでルフィを救う。"
       },
       "abilities": [
         "Horu Horu no Mi",
         "Death Wink"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "emporio-ivankov-female",
@@ -79,16 +81,18 @@
         "ja": "イワ子"
       },
       "firstAppearance": {
-        "episode": 446,
-        "chapter": 540
+        "episode": 445,
+        "chapter": 542
       },
       "description": {
-        "es": "Se transforma en mujer con sus propias hormonas."
+        "es": "Se transforma en mujer con sus propias hormonas.",
+        "en": "Turns into a woman with their own hormones.",
+        "ja": "自らのホルモンで女性の姿になる。"
       },
       "abilities": [
         "Horu Horu no Mi"
       ],
-      "suggestedRarity": "uncommon"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -103,7 +107,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Emporio_Ivankov",
-      "field": "affiliations[*], forms[emporio-ivankov-female] (dudoso)"
+      "field": "affiliations[*] (dudoso)"
     }
   ]
 }

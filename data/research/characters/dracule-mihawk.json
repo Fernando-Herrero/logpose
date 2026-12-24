@@ -54,33 +54,15 @@
         "chapter": 49
       },
       "description": {
-        "es": "Derrota a Zoro en el Baratie con un cuchillito."
+        "es": "Derrota a Zoro en el Baratie con un cuchillito.",
+        "en": "Beats Zoro at the Baratie with a tiny knife.",
+        "ja": "バラティエで小さなナイフだけでゾロを破る。"
       },
       "abilities": [
         "Yoru",
         "Esgrima"
       ],
       "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "dracule-mihawk-marineford",
-      "name": {
-        "es": "Mihawk en Marineford",
-        "en": "Mihawk (Marineford)",
-        "ja": "頂上戦争のミホーク"
-      },
-      "firstAppearance": {
-        "episode": 462,
-        "chapter": 553
-      },
-      "description": {
-        "es": "Partiendo icebergs y persiguiendo a Luffy en la Guerra en la Cumbre."
-      },
-      "abilities": [
-        "Yoru",
-        "Haki"
-      ],
-      "suggestedRarity": "rare"
     },
     {
       "slug": "dracule-mihawk-cross-guild",
@@ -90,17 +72,19 @@
         "ja": "クロスギルドのミホーク"
       },
       "firstAppearance": {
-        "episode": 1083,
-        "chapter": 1056
+        "episode": 1086,
+        "chapter": 1058
       },
       "description": {
-        "es": "Líder de facto de Cross Guild con Crocodile y Buggy."
+        "es": "Líder de Cross Guild junto a Crocodile.",
+        "en": "Leader of Cross Guild alongside Crocodile.",
+        "ja": "クロコダイルと並ぶクロスギルドの中心人物。"
       },
       "abilities": [
         "Yoru",
         "Haki"
       ],
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -111,7 +95,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Dracule_Mihawk",
-      "field": "forms[dracule-mihawk-marineford] (dudoso)"
+      "field": "forms"
     }
   ]
 }

@@ -54,9 +54,11 @@
         "chapter": 449
       },
       "description": {
-        "es": "Shichibukai que roba sombras para su ejército de zombis."
+        "es": "Shichibukai que roba sombras para su ejército de zombis.",
+        "en": "Warlord who steals shadows for his zombie army.",
+        "ja": "影を奪ってゾンビ軍団を作る七武海。"
       },
-      "suggestedRarity": "rare",
+      "suggestedRarity": "uncommon",
       "abilities": [
         "Brick Bat",
         "Doppelman"
@@ -74,7 +76,9 @@
         "chapter": 481
       },
       "description": {
-        "es": "Absorbe 1000 sombras y se convierte en un gigante."
+        "es": "Absorbe 1000 sombras y se convierte en un gigante.",
+        "en": "Absorbs 1,000 shadows and becomes a giant.",
+        "ja": "千の影を取り込み、巨人のような姿になる。"
       },
       "suggestedRarity": "legendary"
     },
@@ -90,7 +94,9 @@
         "chapter": 925
       },
       "description": {
-        "es": "Asalta Hachinosu para rescatar a Absalom."
+        "es": "Asalta Hachinosu para rescatar a Absalom.",
+        "en": "Storms Hachinosu to rescue Absalom.",
+        "ja": "アブサロムを取り戻すためハチノスに乗り込む。"
       },
       "suggestedRarity": "uncommon"
     }

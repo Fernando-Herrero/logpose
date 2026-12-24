@@ -53,17 +53,19 @@
         "ja": "白馬のキャベンディッシュ"
       },
       "firstAppearance": {
-        "episode": 634,
-        "chapter": 704
+        "episode": 632,
+        "chapter": 703
       },
       "description": {
-        "es": "Pirata narcisista que compite en el Coliseo Corrida."
+        "es": "Pirata narcisista que compite en el Coliseo Corrida.",
+        "en": "Vain pirate competing at the Corrida Colosseum.",
+        "ja": "コリーダコロシアムに出場するナルシストの海賊。"
       },
       "abilities": [
         "Durandal",
         "Esgrima"
       ],
-      "suggestedRarity": "uncommon"
+      "suggestedRarity": "common"
     },
     {
       "slug": "cavendish-hakuba",
@@ -73,11 +75,13 @@
         "ja": "ハクバ"
       },
       "firstAppearance": {
-        "episode": 652,
+        "episode": 651,
         "chapter": 721
       },
       "description": {
-        "es": "Su alter ego asesino que actúa mientras duerme."
+        "es": "Su alter ego asesino que actúa mientras duerme.",
+        "en": "His murderous other self, who acts while he sleeps.",
+        "ja": "眠っている間に現れる殺人鬼の人格。"
       },
       "abilities": [
         "Velocidad sobrehumana"
@@ -93,7 +97,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Cavendish",
-      "field": "forms[cavendish-hakuba] (dudoso)"
+      "field": "forms"
     }
   ]
 }

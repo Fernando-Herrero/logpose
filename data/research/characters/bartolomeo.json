@@ -53,53 +53,18 @@
         "ja": "人喰いのバルトロメオ"
       },
       "firstAppearance": {
-        "episode": 636,
+        "episode": 635,
         "chapter": 706
       },
       "description": {
-        "es": "Superfán de Luffy en el Coliseo Corrida."
+        "es": "Pirata del Coliseo Corrida al que el público abuchea.",
+        "en": "Pirate at the Corrida Colosseum, booed by the whole crowd.",
+        "ja": "コリーダコロシアムで観客から嫌われる海賊。"
       },
       "abilities": [
         "Bari Bari no Mi"
       ],
       "suggestedRarity": "uncommon"
-    },
-    {
-      "slug": "bartolomeo-barrier",
-      "name": {
-        "es": "Bartolomeo: barrera",
-        "en": "Bartolomeo: Barrier",
-        "ja": "バリアボール"
-      },
-      "firstAppearance": {
-        "episode": 674,
-        "chapter": 742
-      },
-      "description": {
-        "es": "Usa sus barreras para proteger a los aliados en Dressrosa."
-      },
-      "abilities": [
-        "Barrier Ball",
-        "Barrier Crash"
-      ],
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "bartolomeo-grand-fleet",
-      "name": {
-        "es": "Bartolomeo, Gran Flota",
-        "en": "Bartolomeo (Grand Fleet)",
-        "ja": "大船団のバルトロメオ"
-      },
-      "firstAppearance": {
-        "episode": 745,
-        "chapter": 800
-      },
-      "description": {
-        "es": "Jura lealtad como 2.º barco de la Gran Flota del Sombrero de Paja."
-      },
-      "abilities": [],
-      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -110,7 +75,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Bartolomeo",
-      "field": "forms[bartolomeo-barrier] (dudoso)"
+      "field": "forms"
     }
   ]
 }

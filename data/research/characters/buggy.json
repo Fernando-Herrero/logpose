@@ -90,7 +90,9 @@
         "chapter": 9
       },
       "description": {
-        "es": "Capitán de los Piratas de Buggy en Orange Town; Bara Bara no Mi."
+        "es": "Capitán de los Piratas de Buggy en Orange Town; Bara Bara no Mi.",
+        "en": "Captain of the Buggy Pirates in Orange Town; Chop-Chop Fruit.",
+        "ja": "オレンジの町のバギー海賊団船長。バラバラの実の能力者。"
       },
       "suggestedRarity": "common",
       "abilities": [
@@ -106,11 +108,13 @@
         "ja": "バギー（インペルダウン）"
       },
       "firstAppearance": {
-        "episode": 430,
-        "chapter": 529
+        "episode": 423,
+        "chapter": 526
       },
       "description": {
-        "es": "Uniforme de preso y coleta durante la fuga de Impel Down y Marineford."
+        "es": "Con uniforme de preso, busca cómo fugarse de Impel Down.",
+        "en": "In prison stripes, looking for a way out of Impel Down.",
+        "ja": "囚人服姿でインペルダウンからの脱獄をねらう。"
       },
       "suggestedRarity": "uncommon"
     },
@@ -126,9 +130,11 @@
         "chapter": 700
       },
       "description": {
-        "es": "Aspecto post-timeskip como Shichibukai, con capa y sombrero de tricornio."
+        "es": "Shichibukai con capa y sombrero de tricornio.",
+        "en": "Warlord with a cape and a tricorne hat.",
+        "ja": "マントと三角帽の七武海。"
       },
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "buggy-emperor",
@@ -142,7 +148,9 @@
         "chapter": 1058
       },
       "description": {
-        "es": "Presidente nominal de Cross Guild y Yonko."
+        "es": "Cara visible de Cross Guild y, sin buscarlo, Yonko.",
+        "en": "Face of Cross Guild and, without meaning to, an Emperor.",
+        "ja": "クロスギルドの表の顔。成り行きで四皇になった。"
       },
       "suggestedRarity": "legendary"
     }
@@ -155,11 +163,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Buggy",
-      "field": "forms[buggy-impel-down].firstAppearance (dudoso, verificar)"
-    },
-    {
-      "url": "https://onepiece.fandom.com/wiki/Buggy",
-      "field": "forms[buggy-star-clown].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

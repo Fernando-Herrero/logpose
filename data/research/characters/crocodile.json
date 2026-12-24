@@ -72,7 +72,9 @@
         "chapter": 126
       },
       "description": {
-        "es": "Shichibukai y líder secreto de Baroque Works en Arabasta."
+        "es": "Shichibukai y líder secreto de Baroque Works en Arabasta.",
+        "en": "Warlord and secret leader of Baroque Works in Arabasta.",
+        "ja": "アラバスタの七武海。バロックワークスの秘密の社長。"
       },
       "suggestedRarity": "rare",
       "abilities": [
@@ -84,16 +86,18 @@
     {
       "slug": "crocodile-impel-down",
       "name": {
-        "es": "Crocodile (Impel Down y Marineford)",
+        "es": "Crocodile (Impel Down)",
         "en": "Crocodile (Impel Down)",
         "ja": "クロコダイル（インペルダウン）"
       },
       "firstAppearance": {
-        "episode": 446,
+        "episode": 442,
         "chapter": 540
       },
       "description": {
-        "es": "Liberado del nivel 6 se alía con Luffy en la fuga y en Marineford."
+        "es": "Preso del nivel 6 de Impel Down que ofrece aliarse con Luffy.",
+        "en": "Level 6 prisoner in Impel Down who offers to team up with Luffy.",
+        "ja": "インペルダウンLEVEL6の囚人。ルフィに共闘を持ちかける。"
       },
       "suggestedRarity": "uncommon"
     },
@@ -105,13 +109,15 @@
         "ja": "クロコダイル（クロスギルド）"
       },
       "firstAppearance": {
-        "episode": 1083,
-        "chapter": 1056
+        "episode": 1086,
+        "chapter": 1058
       },
       "description": {
-        "es": "Aspecto post-timeskip como cofundador de Cross Guild."
+        "es": "Cofundador de Cross Guild con Mihawk.",
+        "en": "Co-founder of Cross Guild with Mihawk.",
+        "ja": "ミホークとともにクロスギルドを設立した。"
       },
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -126,11 +132,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Crocodile",
-      "field": "forms[crocodile-impel-down].firstAppearance (dudoso, verificar)"
-    },
-    {
-      "url": "https://onepiece.fandom.com/wiki/Crocodile",
-      "field": "forms[crocodile-cross-guild].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

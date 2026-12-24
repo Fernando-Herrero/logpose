@@ -108,29 +108,14 @@
         "chapter": 498
       },
       "description": {
-        "es": "Capitán de los Piratas Heart y uno de los Supernovas en Sabaody."
+        "es": "Capitán de los Piratas Heart y uno de los Supernovas en Sabaody.",
+        "en": "Captain of the Heart Pirates and one of the Supernovas in Sabaody.",
+        "ja": "ハートの海賊団船長で、シャボンディの超新星の一人。"
       },
       "abilities": [
         "Room",
         "Shambles"
       ],
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "trafalgar-law-child",
-      "name": {
-        "es": "Law niño (Flevance)",
-        "en": "Young Law",
-        "ja": "幼少期のロー"
-      },
-      "firstAppearance": {
-        "episode": 699,
-        "chapter": 761
-      },
-      "description": {
-        "es": "Superviviente de Flevance con el síndrome del plomo ámbar, junto a Corazón."
-      },
-      "abilities": [],
       "suggestedRarity": "uncommon"
     },
     {
@@ -145,7 +130,9 @@
         "chapter": 659
       },
       "description": {
-        "es": "Tras la elipsis, Shichibukai en Punk Hazard."
+        "es": "Tras la elipsis, Shichibukai en Punk Hazard.",
+        "en": "After the timeskip, a Warlord on Punk Hazard.",
+        "ja": "二年後、七武海としてパンクハザードに現れる。"
       },
       "abilities": [
         "Room",
@@ -156,45 +143,23 @@
       "suggestedRarity": "rare"
     },
     {
-      "slug": "trafalgar-law-gamma-knife",
+      "slug": "trafalgar-law-child",
       "name": {
-        "es": "Law: Gamma Knife",
-        "en": "Law: Gamma Knife",
-        "ja": "ガンマナイフ"
+        "es": "Law niño (Flevance)",
+        "en": "Young Law",
+        "ja": "幼少期のロー"
       },
       "firstAppearance": {
-        "episode": 715,
-        "chapter": 781
+        "episode": 700,
+        "chapter": 761
       },
       "description": {
-        "es": "Usa Gamma Knife contra Doflamingo en Dressrosa."
+        "es": "Superviviente de Flevance, enfermo de plomo ámbar.",
+        "en": "Flevance survivor, ill with Amber Lead Syndrome.",
+        "ja": "珀鉛病を患うフレバンスの生き残り。"
       },
-      "abilities": [
-        "Gamma Knife",
-        "Counter Shock"
-      ],
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "trafalgar-law-awakened",
-      "name": {
-        "es": "Law despertado",
-        "en": "Law (Awakened)",
-        "ja": "覚醒ロー"
-      },
-      "firstAppearance": {
-        "episode": 1035,
-        "chapter": 1037
-      },
-      "description": {
-        "es": "Despierta la Ope Ope no Mi contra Big Mom en Onigashima."
-      },
-      "abilities": [
-        "Shock Wille",
-        "Puncture Wille",
-        "K-Room"
-      ],
-      "suggestedRarity": "legendary"
+      "abilities": [],
+      "suggestedRarity": "common"
     }
   ],
   "keyEvents": [],
@@ -205,7 +170,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Trafalgar_D._Water_Law",
-      "field": "affiliations[0], affiliations[3], affiliations[4].from, forms[trafalgar-law-child], forms[trafalgar-law-gamma-knife], forms[trafalgar-law-awakened] (dudoso)"
+      "field": "affiliations[0], affiliations[3], affiliations[4].from (dudoso)"
     }
   ]
 }

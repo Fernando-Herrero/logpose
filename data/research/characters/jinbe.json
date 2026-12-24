@@ -93,9 +93,11 @@
         "chapter": 528
       },
       "description": {
-        "es": "Ex-Shichibukai preso en Impel Down que se une a la fuga de Luffy."
+        "es": "Ex Shichibukai encerrado en Impel Down por negarse a luchar contra Barbablanca.",
+        "en": "Former Warlord jailed in Impel Down for refusing to fight Whitebeard.",
+        "ja": "白ひげとの戦いを拒み、インペルダウンに投獄された元七武海。"
       },
-      "suggestedRarity": "uncommon",
+      "suggestedRarity": "common",
       "abilities": [
         "Karate de los gyojin"
       ]
@@ -112,7 +114,9 @@
         "chapter": 622
       },
       "description": {
-        "es": "Joven capitán de los Piratas del Sol en el flashback de la Isla Gyojin."
+        "es": "Miembro de los Piratas del Sol en el flashback de la Isla Gyojin.",
+        "en": "Member of the Sun Pirates in the Fish-Man Island flashback.",
+        "ja": "魚人島の回想で描かれる、タイヨウの海賊団時代の姿。"
       },
       "suggestedRarity": "uncommon"
     },
@@ -128,7 +132,9 @@
         "chapter": 976
       },
       "description": {
-        "es": "Se une oficialmente como timonel en Wano."
+        "es": "Se une oficialmente como timonel en Wano.",
+        "en": "Officially joins as helmsman in Wano.",
+        "ja": "ワノ国で操舵手として正式に仲間入りする。"
       },
       "suggestedRarity": "rare",
       "abilities": [
@@ -156,7 +162,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Jinbe",
-      "field": "firstAppearance (silueta en cap. 233/ep 151; aparición completa 528/430 de memoria), forms[jinbe-sun-pirates] (de memoria, verificar)"
+      "field": "firstAppearance (silueta en cap. 233/ep 151; aparición completa 528/430 de memoria) (de memoria, verificar)"
     }
   ]
 }

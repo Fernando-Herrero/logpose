@@ -35,46 +35,12 @@
         "chapter": 612
       },
       "description": {
-        "es": "Princesa sirena gigante encerrada en la Torre del Caparazón Duro."
+        "es": "Princesa sirena gigante encerrada en la Torre del Caparazón Duro.",
+        "en": "Giant mermaid princess shut away in the Hard-Shell Tower.",
+        "ja": "硬殻塔にこもる巨大な人魚姫。"
       },
       "abilities": [],
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "shirahoshi-poseidon",
-      "name": {
-        "es": "Shirahoshi, Poseidón",
-        "en": "Shirahoshi (Poseidon)",
-        "ja": "ポセイドン"
-      },
-      "firstAppearance": {
-        "episode": 567,
-        "chapter": 648
-      },
-      "description": {
-        "es": "Se revela que es el arma ancestral Poseidón, capaz de hablar con los reyes marinos."
-      },
-      "abilities": [
-        "Hablar con reyes marinos"
-      ],
-      "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "shirahoshi-reverie",
-      "name": {
-        "es": "Shirahoshi en la Levely",
-        "en": "Shirahoshi (Reverie)",
-        "ja": "世界会議のしらほし"
-      },
-      "firstAppearance": {
-        "episode": 880,
-        "chapter": 905
-      },
-      "description": {
-        "es": "Viaja a Mary Geoise para la Levely."
-      },
-      "abilities": [],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -85,7 +51,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Shirahoshi",
-      "field": "forms[shirahoshi-poseidon], forms[shirahoshi-reverie] (dudoso)"
+      "field": "forms"
     }
   ]
 }

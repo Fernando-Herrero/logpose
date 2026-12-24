@@ -50,7 +50,9 @@
         "chapter": 1061
       },
       "description": {
-        "es": "Satélite del mal; recibe a los Sombrero de Paja en Egghead."
+        "es": "Satélite del mal; recibe a los Sombrero de Paja en Egghead.",
+        "en": "Satellite of evil; meets the Straw Hats at Egghead.",
+        "ja": "「悪」のサテライト。エッグヘッドで麦わらの一味を迎える。"
       },
       "abilities": [],
       "suggestedRarity": "uncommon"
@@ -67,7 +69,9 @@
         "chapter": 1062
       },
       "description": {
-        "es": "Satélite del bien que coordina a los demás."
+        "es": "Satélite del bien que coordina a los demás.",
+        "en": "Satellite of good who coordinates the others.",
+        "ja": "ほかのサテライトをまとめる「正」のサテライト。"
       },
       "abilities": [],
       "suggestedRarity": "uncommon"
@@ -84,29 +88,14 @@
         "chapter": 1066
       },
       "description": {
-        "es": "Cuerpo original de Vegapunk, el hombre con el cerebro de 500 años."
+        "es": "Cuerpo original de Vegapunk, el hombre con el cerebro de 500 años.",
+        "en": "Vegapunk's original body, said to be 500 years ahead in science.",
+        "ja": "ベガパンクの本体。科学力は500年先を行くといわれる。"
       },
       "abilities": [
         "Nomi Nomi no Mi"
       ],
       "suggestedRarity": "rare"
-    },
-    {
-      "slug": "vegapunk-broadcast",
-      "name": {
-        "es": "Mensaje de Vegapunk",
-        "en": "Vegapunk's Broadcast",
-        "ja": "ベガパンクの放送"
-      },
-      "firstAppearance": {
-        "episode": 1144,
-        "chapter": 1113
-      },
-      "description": {
-        "es": "Su mensaje póstumo al mundo sobre el Siglo Vacío."
-      },
-      "abilities": [],
-      "suggestedRarity": "legendary"
     }
   ],
   "keyEvents": [],
@@ -121,7 +110,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Vegapunk",
-      "field": "forms[vegapunk-shaka], forms[vegapunk-broadcast] (dudoso)"
+      "field": "forms"
     }
   ]
 }

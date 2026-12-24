@@ -81,68 +81,15 @@
         "chapter": 154
       },
       "description": {
-        "es": "Comandante de Barbablanca con la Mera Mera no Mi; llega a Arabasta buscando a Barbanegra."
+        "es": "Comandante de Barbablanca con la Mera Mera no Mi; llega a Arabasta buscando a Barbanegra.",
+        "en": "Whitebeard commander with the Flame-Flame Fruit; arrives in Arabasta looking for Blackbeard.",
+        "ja": "メラメラの実を持つ白ひげ海賊団の隊長。黒ひげを追ってアラバスタに現れる。"
       },
       "abilities": [
         "Hiken",
         "Logia de fuego"
       ],
       "suggestedRarity": "rare"
-    },
-    {
-      "slug": "portgas-d-ace-hiken",
-      "name": {
-        "es": "Ace: Hiken",
-        "en": "Ace: Fire Fist (technique)",
-        "ja": "火拳"
-      },
-      "firstAppearance": {
-        "episode": 95,
-        "chapter": 159
-      },
-      "description": {
-        "es": "Destruye en solitario la flota de Baroque Works con su técnica insignia."
-      },
-      "abilities": [
-        "Hiken"
-      ],
-      "suggestedRarity": "uncommon"
-    },
-    {
-      "slug": "portgas-d-ace-dai-enkai",
-      "name": {
-        "es": "Ace: Dai Enkai Entei",
-        "en": "Ace: Great Flame Commandment: Flame Emperor",
-        "ja": "大炎戒 炎帝"
-      },
-      "firstAppearance": {
-        "episode": 325,
-        "chapter": 440
-      },
-      "description": {
-        "es": "Duelo contra Barbanegra en la isla Banaro con su ataque más poderoso."
-      },
-      "abilities": [
-        "Dai Enkai Entei"
-      ],
-      "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "portgas-d-ace-child",
-      "name": {
-        "es": "Ace niño",
-        "en": "Young Ace",
-        "ja": "幼少期のエース"
-      },
-      "firstAppearance": {
-        "episode": 494,
-        "chapter": 582
-      },
-      "description": {
-        "es": "Infancia en el monte Corvo con Luffy y Sabo; sake de hermanos."
-      },
-      "abilities": [],
-      "suggestedRarity": "uncommon"
     },
     {
       "slug": "portgas-d-ace-marineford",
@@ -156,12 +103,33 @@
         "chapter": 550
       },
       "description": {
-        "es": "En el cadalso de Marineford; muere protegiendo a Luffy de Akainu."
+        "es": "Encadenado en el cadalso de Marineford, a la espera de su ejecución.",
+        "en": "Chained on the scaffold at Marineford, awaiting execution.",
+        "ja": "マリンフォードの処刑台で鎖につながれ、処刑を待つ。"
       },
       "abilities": [
         "Haki del Rey latente"
       ],
       "suggestedRarity": "legendary"
+    },
+    {
+      "slug": "portgas-d-ace-child",
+      "name": {
+        "es": "Ace niño",
+        "en": "Young Ace",
+        "ja": "幼少期のエース"
+      },
+      "firstAppearance": {
+        "episode": 493,
+        "chapter": 582
+      },
+      "description": {
+        "es": "Infancia en el monte Corvo, con la familia Dadan.",
+        "en": "Childhood on Mt. Colubo with the Dadan Family.",
+        "ja": "コルボ山のダダン一家のもとで過ごした幼少期。"
+      },
+      "abilities": [],
+      "suggestedRarity": "common"
     }
   ],
   "keyEvents": [
@@ -178,7 +146,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Portgas_D._Ace",
-      "field": "affiliations[0], affiliations[3].from, forms[portgas-d-ace-child], forms[portgas-d-ace-marineford] (dudoso)"
+      "field": "affiliations[0], affiliations[3].from (dudoso)"
     }
   ]
 }

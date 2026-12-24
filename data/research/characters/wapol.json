@@ -50,7 +50,9 @@
         "chapter": 131
       },
       "description": {
-        "es": "Rey tirano de Drum que come de todo con la Baku Baku no Mi."
+        "es": "Rey tirano de Drum que come de todo con la Baku Baku no Mi.",
+        "en": "Tyrant king of Drum who eats anything with the Munch-Munch Fruit.",
+        "ja": "バクバクの実で何でも食べるドラムの暴君。"
       },
       "suggestedRarity": "common",
       "abilities": [
@@ -69,7 +71,9 @@
         "chapter": 147
       },
       "description": {
-        "es": "Se come su castillo y se convierte en una casa."
+        "es": "Se come su castillo y se convierte en una casa.",
+        "en": "Eats his surroundings and turns into a house.",
+        "ja": "食べたものを取り込み、家の姿になる。"
       },
       "suggestedRarity": "uncommon"
     }
@@ -82,7 +86,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Wapol",
-      "field": "forms[wapol-house].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Wapol",

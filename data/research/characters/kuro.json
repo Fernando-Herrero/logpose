@@ -42,14 +42,16 @@
         "chapter": 23
       },
       "description": {
-        "es": "Disfrazado de mayordomo de Kaya en el Pueblo Syrup."
+        "es": "Mayordomo de Kaya en el Pueblo Syrup.",
+        "en": "Kaya's butler in Syrup Village.",
+        "ja": "シロップ村でカヤに仕える執事。"
       },
       "suggestedRarity": "common"
     },
     {
       "slug": "kuro-thousand-plans",
       "name": {
-        "es": "Kuro de los Mil Planes",
+        "es": "Kuro de los Cien Planes",
         "en": "Kuro of a Hundred Plans",
         "ja": "百計のクロ"
       },
@@ -58,7 +60,9 @@
         "chapter": 33
       },
       "description": {
-        "es": "Capitán con garras de gato y Nuki Ashi."
+        "es": "Capitán con garras de gato y Nuki Ashi.",
+        "en": "Captain with cat claws and Silent Step.",
+        "ja": "猫の爪と「抜き足」を使う船長。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
@@ -79,7 +83,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Kuro",
-      "field": "forms[kuro-thousand-plans].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

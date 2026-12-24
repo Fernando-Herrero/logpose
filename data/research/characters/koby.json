@@ -63,7 +63,9 @@
         "chapter": 2
       },
       "description": {
-        "es": "Primer amigo de Luffy en el viaje."
+        "es": "Primer amigo de Luffy en el viaje.",
+        "en": "Luffy's first friend on his journey.",
+        "ja": "ルフィが旅で最初に出会った友達。"
       },
       "abilities": [],
       "suggestedRarity": "common"
@@ -80,52 +82,32 @@
         "chapter": 432
       },
       "description": {
-        "es": "Reaparece entrenado por Garp junto a Helmeppo."
+        "es": "Reaparece entrenado por Garp junto a Helmeppo.",
+        "en": "Returns alongside Helmeppo after training under Garp.",
+        "ja": "ガープに鍛えられ、ヘルメッポとともに再登場する。"
       },
       "abilities": [
         "Rokushiki (parcial)"
       ],
+      "suggestedRarity": "common"
+    },
+    {
+      "slug": "koby-post-timeskip",
+      "name": {
+        "es": "Koby (post-salto temporal)",
+        "en": "Koby (Post-Timeskip)",
+        "ja": "コビー（2年後）"
+      },
+      "firstAppearance": {
+        "episode": 780,
+        "chapter": null
+      },
+      "description": {
+        "es": "Oficial de la Marina tras dos años de entrenamiento.",
+        "en": "Marine officer after two years of training.",
+        "ja": "二年間の修業を経た海軍将校。"
+      },
       "suggestedRarity": "uncommon"
-    },
-    {
-      "slug": "koby-marineford",
-      "name": {
-        "es": "Koby en Marineford",
-        "en": "Koby (Marineford)",
-        "ja": "頂上戦争のコビー"
-      },
-      "firstAppearance": {
-        "episode": 488,
-        "chapter": 580
-      },
-      "description": {
-        "es": "Su grito detiene la guerra y despierta su Haki de observación."
-      },
-      "abilities": [
-        "Haki de observación"
-      ],
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "koby-honesty-impact",
-      "name": {
-        "es": "Koby, el Héroe de Rocky Port",
-        "en": "Koby: Honesty Impact",
-        "ja": "オネスティ・インパクト"
-      },
-      "firstAppearance": {
-        "episode": 1113,
-        "chapter": 1080
-      },
-      "description": {
-        "es": "Capitán de SWORD; destruye la mano-isla de Pizarro en Hachinosu."
-      },
-      "abilities": [
-        "Honesty Impact",
-        "Haki",
-        "Rokushiki"
-      ],
-      "suggestedRarity": "legendary"
     }
   ],
   "keyEvents": [],
@@ -144,7 +126,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Koby",
-      "field": "forms[koby-marineford] (dudoso)"
+      "field": "forms"
     }
   ]
 }

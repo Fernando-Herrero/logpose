@@ -38,13 +38,15 @@
         "ja": "大将・緑牛"
       },
       "firstAppearance": {
-        "episode": 1080,
-        "chapter": 1053
+        "episode": 1079,
+        "chapter": 1052
       },
       "description": {
-        "es": "Aparece en Wano tras la derrota de Kaido."
+        "es": "Aparece en Wano tras la derrota de Kaido.",
+        "en": "Appears in Wano after Kaido's defeat.",
+        "ja": "カイドウの敗北後にワノ国へ現れる。"
       },
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "ryokugyu-forest",
@@ -58,9 +60,11 @@
         "chapter": 1054
       },
       "description": {
-        "es": "Logia del bosque que absorbe nutrientes."
+        "es": "Logia del bosque que absorbe nutrientes.",
+        "en": "Forest Logia that drains nutrients.",
+        "ja": "養分を吸い取る森の自然系。"
       },
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -71,7 +75,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Aramaki",
-      "field": "forms[ryokugyu-forest].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

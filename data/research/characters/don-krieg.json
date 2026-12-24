@@ -42,9 +42,11 @@
         "chapter": 45
       },
       "description": {
-        "es": "Almirante pirata del East Blue con armadura llena de armas."
+        "es": "Almirante pirata del East Blue con armadura llena de armas.",
+        "en": "Pirate admiral of the East Blue in armor packed with weapons.",
+        "ja": "武器だらけの鎧をまとう東の海の海賊提督。"
       },
-      "suggestedRarity": "uncommon",
+      "suggestedRarity": "common",
       "abilities": [
         "MH5",
         "Daisensō"

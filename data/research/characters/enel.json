@@ -38,29 +38,15 @@
         "chapter": 254
       },
       "description": {
-        "es": "Dios autoproclamado de Skypiea; Logia del rayo y Mantra."
+        "es": "Dios autoproclamado de Skypiea; Logia del rayo y Mantra.",
+        "en": "Self-proclaimed god of Skypiea; lightning Logia and Mantra.",
+        "ja": "スカイピアの神を名乗る男。雷の自然系で心綱を使う。"
       },
       "suggestedRarity": "rare",
       "abilities": [
         "El Thor",
         "Mantra"
       ]
-    },
-    {
-      "slug": "enel-raigo",
-      "name": {
-        "es": "Enel (Raigo)",
-        "en": "Enel (Raigo)",
-        "ja": "エネル（雷迎）"
-      },
-      "firstAppearance": {
-        "episode": 190,
-        "chapter": 294
-      },
-      "description": {
-        "es": "Condensa las nubes en una esfera de tormenta para borrar Skypiea."
-      },
-      "suggestedRarity": "legendary"
     },
     {
       "slug": "enel-amaru",
@@ -71,10 +57,12 @@
       },
       "firstAppearance": {
         "episode": 192,
-        "chapter": 296
+        "chapter": 297
       },
       "description": {
-        "es": "Forma de dios del trueno al máximo voltaje contra Luffy."
+        "es": "Forma de dios del trueno al máximo voltaje contra Luffy.",
+        "en": "Thunder god form at full voltage against Luffy.",
+        "ja": "ルフィとの戦いで見せた、最大電圧の雷神の姿。"
       },
       "suggestedRarity": "legendary"
     }
@@ -87,7 +75,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Enel",
-      "field": "forms[enel-amaru].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Enel",

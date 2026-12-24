@@ -47,56 +47,37 @@
         "ja": "拳骨のガープ"
       },
       "firstAppearance": {
-        "episode": 313,
-        "chapter": 431
+        "episode": 68,
+        "chapter": 92
       },
       "description": {
-        "es": "Héroe de la Marina y abuelo de Luffy en Water 7."
+        "es": "Vicealmirante que toma a Koby y a Helmeppo como aprendices.",
+        "en": "Vice admiral who takes on Koby and Helmeppo as trainees.",
+        "ja": "コビーとヘルメッポを弟子にする海軍中将。"
       },
       "abilities": [
         "Fist of Love",
         "Haki"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
-      "slug": "monkey-d-garp-marineford",
+      "slug": "monkey-d-garp-post-timeskip",
       "name": {
-        "es": "Garp en Marineford",
-        "en": "Garp (Marineford)",
-        "ja": "頂上戦争のガープ"
+        "es": "Garp (post-salto temporal)",
+        "en": "Garp (Post-Timeskip)",
+        "ja": "ガープ（2年後）"
       },
       "firstAppearance": {
-        "episode": 462,
-        "chapter": 553
+        "episode": 780,
+        "chapter": null
       },
       "description": {
-        "es": "Se enfrenta a su dilema entre la justicia y su nieto Ace."
+        "es": "Con la barba y el pelo ya canosos, sigue en la Marina.",
+        "en": "His beard and hair now grey, he is still with the Marines.",
+        "ja": "ひげも髪も白くなったが、今も海軍にいる。"
       },
-      "abilities": [
-        "Haki"
-      ],
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "monkey-d-garp-galaxy-impact",
-      "name": {
-        "es": "Garp: Galaxy Impact",
-        "en": "Garp: Galaxy Impact",
-        "ja": "ギャラクシーインパクト"
-      },
-      "firstAppearance": {
-        "episode": 1121,
-        "chapter": 1087
-      },
-      "description": {
-        "es": "Rescate de Koby en Hachinosu; arrasa la ciudad con un solo puñetazo."
-      },
-      "abilities": [
-        "Galaxy Impact",
-        "Haki del Rey"
-      ],
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "monkey-d-garp-young",
@@ -106,11 +87,13 @@
         "ja": "若き日のガープ"
       },
       "firstAppearance": {
-        "episode": 1128,
-        "chapter": 1096
+        "episode": 958,
+        "chapter": 957
       },
       "description": {
-        "es": "Héroe del incidente de God Valley junto a Roger."
+        "es": "Héroe del incidente de God Valley junto a Roger.",
+        "en": "Hero of the God Valley Incident alongside Roger.",
+        "ja": "ロジャーと共闘したゴッドバレー事件の英雄。"
       },
       "abilities": [
         "Haki"
@@ -134,7 +117,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Monkey_D._Garp",
-      "field": "forms[monkey-d-garp-marineford], forms[monkey-d-garp-young] (dudoso)"
+      "field": "forms"
     }
   ]
 }

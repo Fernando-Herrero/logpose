@@ -59,12 +59,14 @@
         "chapter": 804
       },
       "description": {
-        "es": "Mink guerrera de Zou que se cuela con los Sombrero de Paja."
+        "es": "Mink coneja y guerrera de Zou.",
+        "en": "Rabbit mink and warrior of Zou.",
+        "ja": "ゾウで暮らすウサギのミンク族の戦士。"
       },
       "abilities": [
         "Electro"
       ],
-      "suggestedRarity": "uncommon"
+      "suggestedRarity": "common"
     },
     {
       "slug": "carrot-sulong",
@@ -74,11 +76,13 @@
         "ja": "月の獅子 キャロット"
       },
       "firstAppearance": {
-        "episode": 876,
-        "chapter": 895
+        "episode": 862,
+        "chapter": 888
       },
       "description": {
-        "es": "Transformación Sulong bajo la luna llena para frenar a la flota de Big Mom."
+        "es": "Transformación Sulong bajo la luna llena para frenar a la flota de Big Mom.",
+        "en": "Sulong transformation under the full moon to stop Big Mom's fleet.",
+        "ja": "満月の下で月の獅子となり、ビッグ・マムの艦隊を止める。"
       },
       "abilities": [
         "Sulong",
@@ -98,10 +102,12 @@
         "chapter": 1115
       },
       "description": {
-        "es": "Nuevo atuendo como gobernante del Ducado de Mokomo."
+        "es": "Nuevo atuendo como gobernante del Ducado de Mokomo.",
+        "en": "New outfit as ruler of the Mokomo Dukedom.",
+        "ja": "モコモ公国の王としての新しい装い。"
       },
       "abilities": [],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -112,7 +118,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Carrot",
-      "field": "forms[carrot-sulong] (dudoso)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Carrot",

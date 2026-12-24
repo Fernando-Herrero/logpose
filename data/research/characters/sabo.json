@@ -66,10 +66,12 @@
         "chapter": 583
       },
       "description": {
-        "es": "Hermano jurado de Ace y Luffy; su barco es atacado por un Dragón Celestial."
+        "es": "Hermano jurado de Ace y Luffy.",
+        "en": "Sworn brother of Ace and Luffy.",
+        "ja": "エースとルフィの義兄弟。"
       },
       "abilities": [],
-      "suggestedRarity": "uncommon"
+      "suggestedRarity": "common"
     },
     {
       "slug": "sabo-lucy",
@@ -83,13 +85,15 @@
         "chapter": 731
       },
       "description": {
-        "es": "Toma el disfraz de Lucy para competir por la Mera Mera no Mi en el Coliseo Corrida."
+        "es": "Toma el disfraz de Lucy para competir por la Mera Mera no Mi en el Coliseo Corrida.",
+        "en": "Takes over the Lucy disguise to compete for the Flame-Flame Fruit at the Corrida Colosseum.",
+        "ja": "ルーシーの変装を引き継ぎ、メラメラの実をかけてコロシアムに出場する。"
       },
       "abilities": [
         "Ryusoken",
         "Haki"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "sabo-mera-mera",
@@ -99,37 +103,18 @@
         "ja": "メラメラの実のサボ"
       },
       "firstAppearance": {
-        "episode": 679,
+        "episode": 678,
         "chapter": 744
       },
       "description": {
-        "es": "Come la fruta de Ace y estrena el Hiken en Dressrosa."
+        "es": "Come la fruta de Ace y estrena el Hiken en Dressrosa.",
+        "en": "Eats Ace's fruit and uses Fire Fist for the first time in Dressrosa.",
+        "ja": "エースの実を食べ、ドレスローザで初めて火拳を放つ。"
       },
       "abilities": [
         "Hiken",
         "Ryusoken",
         "Logia de fuego"
-      ],
-      "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "sabo-flame-emperor",
-      "name": {
-        "es": "Sabo Emperador de las Llamas",
-        "en": "\"Flame Emperor\" Sabo",
-        "ja": "炎帝サボ"
-      },
-      "firstAppearance": {
-        "episode": 1081,
-        "chapter": 1054
-      },
-      "description": {
-        "es": "Tras la Levely y el incidente de Lulusia recibe el epíteto 'Emperador de las Llamas'."
-      },
-      "abilities": [
-        "Mera Mera no Mi",
-        "Ryusoken",
-        "Haki"
       ],
       "suggestedRarity": "legendary"
     }
@@ -148,7 +133,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Sabo",
-      "field": "affiliations[*].to, forms[sabo-lucy], forms[sabo-mera-mera] (dudoso)"
+      "field": "affiliations[*].to (dudoso)"
     }
   ]
 }

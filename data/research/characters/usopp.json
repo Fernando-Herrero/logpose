@@ -87,7 +87,9 @@
         "chapter": 23
       },
       "description": {
-        "es": "Mentiroso de Syrup con tirachinas."
+        "es": "Mentiroso de Syrup con tirachinas.",
+        "en": "Liar from Syrup Village with a slingshot.",
+        "ja": "パチンコを使うシロップ村のうそつき。"
       },
       "suggestedRarity": "common"
     },
@@ -99,11 +101,13 @@
         "ja": "そげキング"
       },
       "firstAppearance": {
-        "episode": 269,
-        "chapter": 383
+        "episode": 257,
+        "chapter": 365
       },
       "description": {
-        "es": "Alter ego enmascarado, rey de los francotiradores, en Water 7 y Enies Lobby. Su recompensa de 30M se emitió a nombre de Sogeking."
+        "es": "Tirador enmascarado que dice venir de la isla de los francotiradores.",
+        "en": "Masked marksman who claims to come from Sniper Island.",
+        "ja": "狙撃の島から来たという仮面の狙撃手。"
       },
       "suggestedRarity": "rare",
       "abilities": [
@@ -118,35 +122,18 @@
         "ja": "ウソップ"
       },
       "firstAppearance": {
-        "episode": 515,
-        "chapter": 596
+        "episode": 517,
+        "chapter": 598
       },
       "description": {
-        "es": "Vuelve de Boin más musculoso y con Pop Greens."
+        "es": "Vuelve de Boin más musculoso y con Pop Greens.",
+        "en": "Returns from Boin more muscular and with Pop Greens.",
+        "ja": "たくましくなり、ポップグリーンを手にボーイン列島から戻る。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
         "Kabuto",
         "Pop Green"
-      ]
-    },
-    {
-      "slug": "god-usopp",
-      "name": {
-        "es": "God Usopp",
-        "en": "God Usopp",
-        "ja": "ゴッド・ウソップ"
-      },
-      "firstAppearance": {
-        "episode": 735,
-        "chapter": 792
-      },
-      "description": {
-        "es": "Tras derrotar a Sugar le llaman Dios en Dressrosa; despierta el Haki de Observación."
-      },
-      "suggestedRarity": "rare",
-      "abilities": [
-        "Haki de Observación"
       ]
     }
   ],
@@ -162,11 +149,11 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Usopp/History",
-      "field": "forms[sogeking] y affiliations (vuelta en cap. 438/ep 323)"
+      "field": "affiliations (vuelta en cap. 438/ep 323)"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Usopp",
-      "field": "firstAppearance, forms[god-usopp] (cap/ep de memoria, verificar)"
+      "field": "firstAppearance (cap/ep de memoria, verificar)"
     }
   ]
 }

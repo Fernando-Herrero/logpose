@@ -59,12 +59,14 @@
         "chapter": 103
       },
       "description": {
-        "es": "Agente de Baroque Works en Whisky Peak."
+        "es": "Agente de Baroque Works en Whisky Peak.",
+        "en": "Baroque Works agent in Whisky Peak.",
+        "ja": "ウイスキーピークのバロックワークス社員。"
       },
       "abilities": [
         "Peacock Slasher"
       ],
-      "suggestedRarity": "uncommon"
+      "suggestedRarity": "common"
     },
     {
       "slug": "nefertari-vivi-princess",
@@ -74,17 +76,19 @@
         "ja": "ビビ王女"
       },
       "firstAppearance": {
-        "episode": 64,
+        "episode": 65,
         "chapter": 108
       },
       "description": {
-        "es": "Revela su identidad y viaja con los Sombrero de Paja hacia Arabasta."
+        "es": "Se descubre que es la princesa de Arabasta.",
+        "en": "Revealed to be the princess of Arabasta.",
+        "ja": "アラバスタの王女であることが明かされる。"
       },
       "abilities": [
         "Peacock Slasher",
         "Karoo"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "nefertari-vivi-farewell",
@@ -94,14 +98,16 @@
         "ja": "仲間の印"
       },
       "firstAppearance": {
-        "episode": 130,
+        "episode": 129,
         "chapter": 216
       },
       "description": {
-        "es": "Despedida de los Sombrero de Paja con el brazo en alto."
+        "es": "Despedida de los Sombrero de Paja con el brazo en alto.",
+        "en": "Says goodbye to the Straw Hats with her arm raised.",
+        "ja": "腕を掲げて麦わらの一味に別れを告げる。"
       },
       "abilities": [],
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     },
     {
       "slug": "nefertari-vivi-reverie",
@@ -111,14 +117,16 @@
         "ja": "世界会議のビビ"
       },
       "firstAppearance": {
-        "episode": 880,
-        "chapter": 905
+        "episode": 776,
+        "chapter": 822
       },
       "description": {
-        "es": "Asiste a la Levely tras la elipsis; después desaparece."
+        "es": "Zarpa hacia la Levely en representación de Arabasta.",
+        "en": "Sets sail for the Reverie on behalf of Arabasta.",
+        "ja": "アラバスタを代表して世界会議へ向かう。"
       },
       "abilities": [],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -129,7 +137,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Nefertari_Vivi",
-      "field": "affiliations[*] y forms[nefertari-vivi-princess], forms[nefertari-vivi-reverie] (dudoso)"
+      "field": "affiliations[*] (dudoso)"
     }
   ]
 }

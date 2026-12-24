@@ -54,9 +54,11 @@
         "chapter": 664
       },
       "description": {
-        "es": "Científico de Punk Hazard; Logia del gas."
+        "es": "Científico de Punk Hazard; Logia del gas.",
+        "en": "Scientist on Punk Hazard; gas Logia.",
+        "ja": "パンクハザードの科学者。ガスの自然系。"
       },
-      "suggestedRarity": "rare",
+      "suggestedRarity": "uncommon",
       "abilities": [
         "Gastanet",
         "Shinokuni"
@@ -74,9 +76,11 @@
         "chapter": 664
       },
       "description": {
-        "es": "Se transforma en gas y elimina el oxígeno."
+        "es": "Se transforma en gas y elimina el oxígeno.",
+        "en": "Turns into gas and removes the oxygen around him.",
+        "ja": "体をガスに変え、周囲の酸素を奪う。"
       },
-      "suggestedRarity": "uncommon"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -91,7 +95,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Caesar_Clown",
-      "field": "forms[caesar-clown-gas-form].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

@@ -42,25 +42,11 @@
         "chapter": 701
       },
       "description": {
-        "es": "Almirante ciego que controla la gravedad."
+        "es": "Almirante ciego que controla la gravedad.",
+        "en": "Blind admiral who controls gravity.",
+        "ja": "重力を操る盲目の海軍大将。"
       },
-      "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "fujitora-meteor",
-      "name": {
-        "es": "Fujitora invoca un meteorito",
-        "en": "Fujitora's Meteor",
-        "ja": "藤虎の隕石"
-      },
-      "firstAppearance": {
-        "episode": 687,
-        "chapter": 751
-      },
-      "description": {
-        "es": "Hace caer meteoritos sobre Dressrosa."
-      },
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],

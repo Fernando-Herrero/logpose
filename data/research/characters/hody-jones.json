@@ -34,13 +34,15 @@
         "ja": "ホーディ・ジョーンズ"
       },
       "firstAppearance": {
-        "episode": 527,
-        "chapter": 608
+        "episode": 530,
+        "chapter": 611
       },
       "description": {
-        "es": "Capitán de los Nuevos Piratas Hombres-pez."
+        "es": "Capitán de los Nuevos Piratas Hombres-pez.",
+        "en": "Captain of the New Fish-Man Pirates.",
+        "ja": "新魚人海賊団の船長。"
       },
-      "suggestedRarity": "uncommon"
+      "suggestedRarity": "common"
     },
     {
       "slug": "hody-jones-energy-steroid",
@@ -54,7 +56,9 @@
         "chapter": 638
       },
       "description": {
-        "es": "Sobredosis de esteroides que acentúa sus rasgos de tiburón."
+        "es": "Sobredosis de esteroides que acentúa sus rasgos de tiburón.",
+        "en": "An Energy Steroid overdose brings out his shark features.",
+        "ja": "E・Sの過剰摂取でサメの特徴が際立つ。"
       },
       "suggestedRarity": "rare"
     },
@@ -70,7 +74,9 @@
         "chapter": 650
       },
       "description": {
-        "es": "Envejece por el abuso de Energy Steroid."
+        "es": "Envejece por el abuso de Energy Steroid.",
+        "en": "Grown old from abusing Energy Steroids.",
+        "ja": "E・Sの乱用で老いてしまった姿。"
       },
       "suggestedRarity": "common"
     }
@@ -83,7 +89,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Hody_Jones",
-      "field": "forms[hody-jones-aged].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Hody_Jones",

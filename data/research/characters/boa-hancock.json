@@ -60,30 +60,15 @@
         "chapter": 516
       },
       "description": {
-        "es": "Emperatriz de Amazon Lily y Shichibukai."
+        "es": "Emperatriz de Amazon Lily y Shichibukai.",
+        "en": "Empress of Amazon Lily and Warlord of the Sea.",
+        "ja": "アマゾン・リリーの皇帝にして七武海。"
       },
       "abilities": [
         "Mero Mero Mellow",
         "Slave Arrow",
         "Pistol Kiss"
       ],
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "boa-hancock-gorgon",
-      "name": {
-        "es": "Hancock y la marca del Dragón Celestial",
-        "en": "Hancock (Gorgon past)",
-        "ja": "ゴルゴン三姉妹"
-      },
-      "firstAppearance": {
-        "episode": 415,
-        "chapter": 521
-      },
-      "description": {
-        "es": "Revela su pasado como esclava de los Dragones Celestiales."
-      },
-      "abilities": [],
       "suggestedRarity": "uncommon"
     },
     {
@@ -94,17 +79,19 @@
         "ja": "頂上戦争のハンコック"
       },
       "firstAppearance": {
-        "episode": 459,
-        "chapter": 550
+        "episode": 458,
+        "chapter": null
       },
       "description": {
-        "es": "Lucha del lado de Luffy en la Guerra en la Cumbre."
+        "es": "Acude a Marineford como Shichibukai.",
+        "en": "Answers the call to Marineford as a Warlord.",
+        "ja": "七武海としてマリンフォードに召集される。"
       },
       "abilities": [
         "Perfume Femur",
         "Slave Arrow"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "boa-hancock-post-timeskip",
@@ -114,17 +101,19 @@
         "ja": "ハンコック (2年後)"
       },
       "firstAppearance": {
-        "episode": 1086,
-        "chapter": 1058
+        "episode": 1087,
+        "chapter": 1059
       },
       "description": {
-        "es": "Pierde el cargo de Shichibukai y se enfrenta a Barbanegra y la Marina en Amazon Lily."
+        "es": "Se enfrenta a Barbanegra y a la Marina en Amazon Lily.",
+        "en": "Faces Blackbeard and the Marines on Amazon Lily.",
+        "ja": "アマゾン・リリーで黒ひげと海軍を迎え撃つ。"
       },
       "abilities": [
         "Mero Mero no Mi",
         "Haki del Rey"
       ],
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -135,7 +124,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Boa_Hancock",
-      "field": "affiliations[1].to (abolición de los Shichibukai), forms[boa-hancock-gorgon], forms[boa-hancock-marineford], forms[boa-hancock-post-timeskip] (dudoso)"
+      "field": "affiliations[1].to (abolición de los Shichibukai) (dudoso)"
     }
   ]
 }

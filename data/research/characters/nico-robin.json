@@ -84,7 +84,9 @@
         "chapter": 114
       },
       "description": {
-        "es": "Vicepresidenta de Baroque Works y socia de Crocodile."
+        "es": "Vicepresidenta de Baroque Works y socia de Crocodile.",
+        "en": "Vice president of Baroque Works and Crocodile's partner.",
+        "ja": "バロックワークスの副社長でクロコダイルの相棒。"
       },
       "suggestedRarity": "uncommon"
     },
@@ -100,7 +102,9 @@
         "chapter": 218
       },
       "description": {
-        "es": "Arqueóloga de los Mugiwara."
+        "es": "Arqueóloga de los Mugiwara.",
+        "en": "The Straw Hats' archaeologist.",
+        "ja": "麦わらの一味の考古学者。"
       },
       "suggestedRarity": "common",
       "abilities": [
@@ -119,7 +123,9 @@
         "chapter": 598
       },
       "description": {
-        "es": "Vuelve tras dos años con el Ejército Revolucionario."
+        "es": "Vuelve tras dos años con el Ejército Revolucionario.",
+        "en": "Returns after two years with the Revolutionary Army.",
+        "ja": "革命軍と過ごした二年を経て戻る。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
@@ -139,7 +145,9 @@
         "chapter": 1021
       },
       "description": {
-        "es": "Forma demoníaca gigante contra Black Maria en Onigashima."
+        "es": "Forma demoníaca gigante contra Black Maria en Onigashima.",
+        "en": "Giant demonic form against Black Maria on Onigashima.",
+        "ja": "鬼ヶ島のブラックマリア戦で見せた巨大な悪魔の姿。"
       },
       "suggestedRarity": "legendary"
     }
@@ -160,7 +168,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Nico_Robin",
-      "field": "forms[robin-demonio-fleur], affiliations[revolutionary-army] (fechas aproximadas)"
+      "field": "affiliations[revolutionary-army] (fechas aproximadas)"
     }
   ]
 }

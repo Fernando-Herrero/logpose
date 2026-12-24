@@ -96,7 +96,9 @@
         "chapter": 1
       },
       "description": {
-        "es": "Aspecto clásico con chaleco rojo y sombrero de paja."
+        "es": "Aspecto clásico con chaleco rojo y sombrero de paja.",
+        "en": "Classic look with a red vest and a straw hat.",
+        "ja": "赤いベストと麦わら帽子のおなじみの姿。"
       },
       "suggestedRarity": "common"
     },
@@ -112,7 +114,9 @@
         "chapter": 387
       },
       "description": {
-        "es": "Bombea sangre a mayor velocidad: cuerpo humeante y velocidad extrema. Estrenado contra Blueno."
+        "es": "Bombea sangre a mayor velocidad: cuerpo humeante y velocidad extrema.",
+        "en": "Pumps his blood faster: steaming body and extreme speed.",
+        "ja": "血流を加速させ、体から蒸気を上げて高速で動く。"
       },
       "suggestedRarity": "rare",
       "abilities": [
@@ -132,7 +136,9 @@
         "chapter": 388
       },
       "description": {
-        "es": "Infla los huesos para crear extremidades gigantes. Estrenado contra Blueno."
+        "es": "Infla los huesos para crear extremidades gigantes.",
+        "en": "Inflates his bones to create giant limbs.",
+        "ja": "骨に空気を入れて手足を巨大化させる。"
       },
       "suggestedRarity": "rare",
       "abilities": [
@@ -148,11 +154,13 @@
         "ja": "ナイトメアルフィ"
       },
       "firstAppearance": {
-        "episode": 371,
-        "chapter": 481
+        "episode": 370,
+        "chapter": 475
       },
       "description": {
-        "es": "Luffy absorbe 100 sombras en Thriller Bark y se vuelve gigante y azulado."
+        "es": "Luffy absorbe 100 sombras en Thriller Bark y se vuelve gigante y azulado.",
+        "en": "Luffy absorbs 100 shadows on Thriller Bark and turns huge and blue.",
+        "ja": "スリラーバークで百の影を取り込み、青く巨大な姿になる。"
       },
       "suggestedRarity": "rare"
     },
@@ -168,7 +176,9 @@
         "chapter": 598
       },
       "description": {
-        "es": "Regreso a Sabaody tras dos años de entrenamiento con Rayleigh: cicatriz en X y Haki."
+        "es": "Regreso a Sabaody tras dos años de entrenamiento con Rayleigh: cicatriz en X y Haki.",
+        "en": "Returns to Sabaody after two years training with Rayleigh, with an X-shaped scar and Haki.",
+        "ja": "レイリーとの二年の修業を終えて帰還。胸に×の傷があり、覇気を使う。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
@@ -186,10 +196,12 @@
       },
       "firstAppearance": {
         "episode": 633,
-        "chapter": 705
+        "chapter": 703
       },
       "description": {
-        "es": "Disfraz de gladiador en el Coliseo Corrida de Dressrosa."
+        "es": "Disfraz de gladiador en el Coliseo Corrida de Dressrosa.",
+        "en": "Gladiator disguise at the Corrida Colosseum in Dressrosa.",
+        "ja": "ドレスローザのコリーダコロシアムでの剣闘士の変装。"
       },
       "suggestedRarity": "uncommon"
     },
@@ -205,7 +217,9 @@
         "chapter": 784
       },
       "description": {
-        "es": "Músculo hinchado y recubierto de Haki de Armadura; rebota sin parar. Estrenado contra Doflamingo."
+        "es": "Músculo hinchado y recubierto de Haki de Armadura; rebota sin parar.",
+        "en": "Inflated muscles coated in Armament Haki; never stops bouncing.",
+        "ja": "武装色の覇気で覆った筋肉をふくらませ、弾み続ける。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
@@ -226,7 +240,9 @@
         "chapter": 842
       },
       "description": {
-        "es": "Forma esférica tras comer galletas, usada contra Cracker."
+        "es": "Forma esférica tras comer galletas, usada contra Cracker.",
+        "en": "Round form after eating biscuits, used against Cracker.",
+        "ja": "ビスケットを食べて丸くなった姿。クラッカー戦で使用。"
       },
       "suggestedRarity": "rare"
     },
@@ -242,7 +258,9 @@
         "chapter": 895
       },
       "description": {
-        "es": "Forma de velocidad con golpes que cambian de trayectoria, creada contra Katakuri."
+        "es": "Forma de velocidad con golpes que cambian de trayectoria, creada contra Katakuri.",
+        "en": "Speed form whose punches change direction, created to fight Katakuri.",
+        "ja": "拳の軌道が変わる速度重視の姿。カタクリ戦で編み出した。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
@@ -258,29 +276,15 @@
         "ja": "ルフィ太郎"
       },
       "firstAppearance": {
-        "episode": 892,
-        "chapter": 911
+        "episode": 897,
+        "chapter": 912
       },
       "description": {
-        "es": "Disfraz de kimono en el País de Wano."
+        "es": "Disfraz de kimono en el País de Wano.",
+        "en": "Kimono disguise in Wano Country.",
+        "ja": "ワノ国での着物姿の変装。"
       },
       "suggestedRarity": "uncommon"
-    },
-    {
-      "slug": "luffy-advanced-conquerors-haki",
-      "name": {
-        "es": "Luffy (Haki del Rey avanzado)",
-        "en": "Luffy (Advanced Conqueror's Haki)",
-        "ja": "覇王色の覇気を纏う"
-      },
-      "firstAppearance": {
-        "episode": 1028,
-        "chapter": 1010
-      },
-      "description": {
-        "es": "Recubre sus ataques con Haki del Rey en el tejado de Onigashima contra Kaido."
-      },
-      "suggestedRarity": "legendary"
     },
     {
       "slug": "luffy-gear-fifth",
@@ -294,7 +298,9 @@
         "chapter": 1044
       },
       "description": {
-        "es": "Despertar de la fruta Hito Hito modelo Nika: el Dios Sol Nika."
+        "es": "Despertar de la fruta Hito Hito modelo Nika: el Dios Sol Nika.",
+        "en": "Awakening of the Human-Human Fruit, Model: Nika, the Sun God.",
+        "ja": "ヒトヒトの実 モデル“ニカ”の覚醒。太陽の神の姿。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
@@ -328,12 +334,8 @@
       "field": "forms"
     },
     {
-      "url": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy/Abilities_and_Powers",
-      "field": "forms[luffy-nightmare] (cap/ep dudoso, 481/371 de memoria)"
-    },
-    {
       "url": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
-      "field": "forms[luffy-lucy,luffytaro] (cap/ep de memoria, verificar)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Straw_Hat_Grand_Fleet",

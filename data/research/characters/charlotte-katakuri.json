@@ -42,7 +42,9 @@
         "chapter": 860
       },
       "description": {
-        "es": "Comandante Dulce con Haki de observación que ve el futuro."
+        "es": "Comandante Dulce con Haki de observación que ve el futuro.",
+        "en": "Sweet Commander whose Observation Haki sees the future.",
+        "ja": "見聞色の覇気で未来を見るスイート三将星。"
       },
       "suggestedRarity": "rare",
       "abilities": [
@@ -62,25 +64,11 @@
         "chapter": 883
       },
       "description": {
-        "es": "Muestra su boca y se toma en serio el combate."
+        "es": "Muestra su boca y se toma en serio el combate.",
+        "en": "Shows his mouth and takes the fight seriously.",
+        "ja": "隠していた口元を見せ、本気で戦う。"
       },
       "suggestedRarity": "rare"
-    },
-    {
-      "slug": "charlotte-katakuri-awakened",
-      "name": {
-        "es": "Katakuri despertado",
-        "en": "Awakened Katakuri",
-        "ja": "カタクリ（覚醒）"
-      },
-      "firstAppearance": {
-        "episode": 858,
-        "chapter": 885
-      },
-      "description": {
-        "es": "Despertar de la Mochi Mochi no Mi: el entorno se vuelve mochi."
-      },
-      "suggestedRarity": "legendary"
     }
   ],
   "keyEvents": [],
@@ -95,7 +83,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Charlotte_Katakuri",
-      "field": "forms[charlotte-katakuri-awakened].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

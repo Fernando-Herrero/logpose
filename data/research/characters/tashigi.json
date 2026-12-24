@@ -54,7 +54,9 @@
         "chapter": 96
       },
       "description": {
-        "es": "Espadachina de la Marina que choca con Zoro en Loguetown."
+        "es": "Espadachina de la Marina que choca con Zoro en Loguetown.",
+        "en": "Marine swordswoman who crosses blades with Zoro in Loguetown.",
+        "ja": "ローグタウンでゾロと剣を交える海軍の女剣士。"
       },
       "abilities": [
         "Shigure"
@@ -73,7 +75,9 @@
         "chapter": 652
       },
       "description": {
-        "es": "Capitana de la G-5 en Punk Hazard."
+        "es": "Capitana de la G-5.",
+        "en": "Captain in G-5.",
+        "ja": "G-5の海軍大佐。"
       },
       "abilities": [
         "Shigure",

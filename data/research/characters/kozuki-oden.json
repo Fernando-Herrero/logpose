@@ -65,17 +65,19 @@
         "ja": "若き日のおでん"
       },
       "firstAppearance": {
-        "episode": 959,
+        "episode": 960,
         "chapter": 960
       },
       "description": {
-        "es": "El samurái salvaje de Wano antes de hacerse a la mar."
+        "es": "El samurái salvaje de Wano antes de hacerse a la mar.",
+        "en": "Wano's wild samurai before setting out to sea.",
+        "ja": "海へ出る前の、ワノ国の型破りな侍。"
       },
       "abilities": [
         "Oden Nitoryu",
         "Haki del Rey"
       ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "kozuki-oden-roger-pirates",
@@ -89,13 +91,15 @@
         "chapter": 966
       },
       "description": {
-        "es": "Viaja con Roger hasta Laugh Tale y lee los Poneglyph."
+        "es": "Se une al viaje de Roger para leer los Poneglyph.",
+        "en": "Joins Roger's voyage to read the Poneglyphs.",
+        "ja": "ポーネグリフを読むため、ロジャーの航海に加わる。"
       },
       "abilities": [
         "Togen Totsuka",
         "Oden Nitoryu"
       ],
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     },
     {
       "slug": "kozuki-oden-boiled",
@@ -109,7 +113,9 @@
         "chapter": 971
       },
       "description": {
-        "es": "Aguanta una hora en la olla para salvar a sus vasallos."
+        "es": "Aguanta una hora en la olla para salvar a sus vasallos.",
+        "en": "Endures an hour in the boiling pot to save his retainers.",
+        "ja": "家臣を救うため、釜茹でに一時間耐え抜く。"
       },
       "abilities": [],
       "suggestedRarity": "legendary"
@@ -127,7 +133,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Kozuki_Oden",
-      "field": "affiliations[*], forms[*] (dudoso)"
+      "field": "affiliations[*] (dudoso)"
     }
   ]
 }

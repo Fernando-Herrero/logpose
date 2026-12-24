@@ -71,36 +71,19 @@
         "ja": "暴君くま"
       },
       "firstAppearance": {
-        "episode": 373,
-        "chapter": 473
+        "episode": 151,
+        "chapter": 233
       },
       "description": {
-        "es": "Shichibukai en Thriller Bark; separa a los Sombrero de Paja en Sabaody."
+        "es": "Shichibukai silencioso que siempre lleva una Biblia.",
+        "en": "Silent Warlord who always carries a Bible.",
+        "ja": "いつも聖書を持ち歩く寡黙な七武海。"
       },
       "abilities": [
         "Nikyu Nikyu no Mi",
         "Ursus Shock"
       ],
-      "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "bartholomew-kuma-pacifista",
-      "name": {
-        "es": "Kuma Pacifista",
-        "en": "Kuma (Pacifista)",
-        "ja": "パシフィスタくま"
-      },
-      "firstAppearance": {
-        "episode": 468,
-        "chapter": 559
-      },
-      "description": {
-        "es": "Convertido en arma humana sin voluntad por Vegapunk."
-      },
-      "abilities": [
-        "Rayo láser"
-      ],
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "bartholomew-kuma-young",
@@ -110,11 +93,13 @@
         "ja": "若き日のくま"
       },
       "firstAppearance": {
-        "episode": 1125,
-        "chapter": 1095
+        "episode": 1131,
+        "chapter": 1097
       },
       "description": {
-        "es": "Rey de Sorbet y héroe de los libertadores en el flashback de Egghead."
+        "es": "El joven Kuma que sirve en la iglesia del Reino de Sorbet.",
+        "en": "Young Kuma, who serves at the church in the Sorbet Kingdom.",
+        "ja": "ソルベ王国の教会で暮らす若き日のくま。"
       },
       "abilities": [
         "Pad Ho"
@@ -130,7 +115,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Bartholomew_Kuma",
-      "field": "affiliations[1].from, affiliations[3], forms[*].firstAppearance (dudoso)"
+      "field": "affiliations[1].from, affiliations[3] (dudoso)"
     }
   ]
 }

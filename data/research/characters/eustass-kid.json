@@ -66,9 +66,11 @@
         "chapter": 498
       },
       "description": {
-        "es": "Supernova de Sabaody con poderes magnéticos."
+        "es": "Supernova de Sabaody con poderes magnéticos.",
+        "en": "Supernova in Sabaody with magnetic powers.",
+        "ja": "磁力を操るシャボンディの超新星。"
       },
-      "suggestedRarity": "uncommon",
+      "suggestedRarity": "common",
       "abilities": [
         "Repel",
         "Punk Gibson"
@@ -86,29 +88,11 @@
         "chapter": 677
       },
       "description": {
-        "es": "Pierde el brazo izquierdo contra Shanks y lo sustituye por uno metálico."
+        "es": "Con un brazo metálico en lugar del izquierdo.",
+        "en": "With a metal arm in place of his left one.",
+        "ja": "失った左腕の代わりに金属の義手をつけている。"
       },
-      "suggestedRarity": "rare"
-    },
-    {
-      "slug": "eustass-kid-awakened",
-      "name": {
-        "es": "Kid despertado (Damned Punk)",
-        "en": "Awakened Kid (Damned Punk)",
-        "ja": "ユースタス・キッド（覚醒）"
-      },
-      "firstAppearance": {
-        "episode": 1056,
-        "chapter": 1030
-      },
-      "description": {
-        "es": "Despertar de la Jiki Jiki no Mi contra Big Mom."
-      },
-      "suggestedRarity": "legendary",
-      "abilities": [
-        "Damned Punk",
-        "Haki del Rey"
-      ]
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -123,11 +107,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Eustass_Kid",
-      "field": "forms[eustass-kid-post-timeskip].firstAppearance (dudoso, verificar)"
-    },
-    {
-      "url": "https://onepiece.fandom.com/wiki/Eustass_Kid",
-      "field": "forms[eustass-kid-awakened].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

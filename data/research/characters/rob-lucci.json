@@ -59,7 +59,9 @@
         "chapter": 323
       },
       "description": {
-        "es": "Carpintero de Galley-La con la paloma Hattori."
+        "es": "Carpintero de Galley-La con la paloma Hattori.",
+        "en": "Galley-La shipwright with his pigeon Hattori.",
+        "ja": "ハトのハットリを連れたガレーラの船大工。"
       },
       "suggestedRarity": "common"
     },
@@ -72,12 +74,14 @@
       },
       "firstAppearance": {
         "episode": 243,
-        "chapter": 345
+        "chapter": 342
       },
       "description": {
-        "es": "Agente más fuerte del CP9, maestro del Rokushiki."
+        "es": "Agente más fuerte del CP9, maestro del Rokushiki.",
+        "en": "CP9's strongest agent and master of the Six Powers.",
+        "ja": "六式を極めたCP9最強の男。"
       },
-      "suggestedRarity": "rare",
+      "suggestedRarity": "uncommon",
       "abilities": [
         "Rokushiki",
         "Rokuogan"
@@ -92,10 +96,12 @@
       },
       "firstAppearance": {
         "episode": 246,
-        "chapter": 349
+        "chapter": 346
       },
       "description": {
-        "es": "Forma humano-leopardo de la Neko Neko no Mi."
+        "es": "Forma humano-leopardo de la Neko Neko no Mi.",
+        "en": "Human-leopard form of the Cat-Cat Fruit.",
+        "ja": "ネコネコの実の人獣型。"
       },
       "suggestedRarity": "rare"
     },
@@ -111,7 +117,9 @@
         "chapter": 1069
       },
       "description": {
-        "es": "Despertar de su Zoan en Egghead."
+        "es": "Despertar de su Zoan en Egghead.",
+        "en": "Awakening of his Zoan on Egghead.",
+        "ja": "エッグヘッドで見せた動物系の覚醒。"
       },
       "suggestedRarity": "legendary"
     }

@@ -47,9 +47,11 @@
         "chapter": 303
       },
       "description": {
-        "es": "Almirante perezoso de la Justicia Holgazana; Logia del hielo."
+        "es": "Almirante perezoso de la Justicia Holgazana; Logia del hielo.",
+        "en": "Easygoing admiral of Lazy Justice; ice Logia.",
+        "ja": "「だらけきった正義」の海軍大将。氷の自然系。"
       },
-      "suggestedRarity": "legendary",
+      "suggestedRarity": "rare",
       "abilities": [
         "Ice Age",
         "Ice Time"
@@ -64,12 +66,14 @@
       },
       "firstAppearance": {
         "episode": 624,
-        "chapter": 697
+        "chapter": 698
       },
       "description": {
-        "es": "Ex almirante que recorre el mar en bicicleta."
+        "es": "Ex almirante que va por libre tras dejar la Marina.",
+        "en": "Former admiral who goes his own way after leaving the Marines.",
+        "ja": "海軍を去り、自由に動く元大将。"
       },
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     },
     {
       "slug": "aokiji-blackbeard",
@@ -79,13 +83,15 @@
         "ja": "クザン（黒ひげ海賊団）"
       },
       "firstAppearance": {
-        "episode": 1115,
+        "episode": 1114,
         "chapter": 1081
       },
       "description": {
-        "es": "Capitán del Décimo Barco de Barbanegra."
+        "es": "Capitán del Décimo Barco de Barbanegra.",
+        "en": "Captain of the Blackbeard Pirates' tenth ship.",
+        "ja": "黒ひげ海賊団の十番船船長。"
       },
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -96,7 +102,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Kuzan",
-      "field": "forms[aokiji-wanderer].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

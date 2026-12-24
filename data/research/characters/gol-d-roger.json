@@ -45,10 +45,12 @@
         "chapter": 1
       },
       "description": {
-        "es": "Sus últimas palabras en Loguetown abren la Gran Era Pirata."
+        "es": "Sus últimas palabras en Loguetown abren la Gran Era Pirata.",
+        "en": "His last words in Loguetown begin the Great Pirate Era.",
+        "ja": "ローグタウンでの最期の言葉が大海賊時代の幕を開ける。"
       },
       "abilities": [],
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     },
     {
       "slug": "gol-d-roger-kamusari",
@@ -58,34 +60,17 @@
         "ja": "神避"
       },
       "firstAppearance": {
-        "episode": 966,
+        "episode": 965,
         "chapter": 966
       },
       "description": {
-        "es": "Choque con Barbablanca usando Kamusari."
+        "es": "Choque con Barbablanca usando Kamusari.",
+        "en": "Clashes with Whitebeard using Divine Departure.",
+        "ja": "「神避」で白ひげと激突する。"
       },
       "abilities": [
         "Kamusari",
         "Haki del Rey"
-      ],
-      "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "gol-d-roger-pirate-king",
-      "name": {
-        "es": "Roger, Rey de los Piratas",
-        "en": "Pirate King Roger",
-        "ja": "海賊王ロジャー"
-      },
-      "firstAppearance": {
-        "episode": 968,
-        "chapter": 967
-      },
-      "description": {
-        "es": "Llega a Laugh Tale y se ríe de la historia del One Piece."
-      },
-      "abilities": [
-        "Voz de todas las cosas"
       ],
       "suggestedRarity": "legendary"
     }
@@ -102,7 +87,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Gol_D._Roger",
-      "field": "forms[*] (dudoso)"
+      "field": "forms"
     }
   ]
 }

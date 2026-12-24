@@ -45,31 +45,13 @@
         "chapter": 500
       },
       "description": {
-        "es": "Recubridor en Sabaody; enseña Haki a Luffy durante la elipsis."
+        "es": "Recubridor de barcos en Sabaody.",
+        "en": "Ship coater in Sabaody.",
+        "ja": "シャボンディ諸島のコーティング屋。"
       },
       "abilities": [
         "Haki del Rey",
         "Haki"
-      ],
-      "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "silvers-rayleigh-vs-kizaru",
-      "name": {
-        "es": "Rayleigh contra Kizaru",
-        "en": "Rayleigh vs Kizaru",
-        "ja": "黄猿とレイリー"
-      },
-      "firstAppearance": {
-        "episode": 404,
-        "chapter": 512
-      },
-      "description": {
-        "es": "Frena a Kizaru en Sabaody para cubrir la huida."
-      },
-      "abilities": [
-        "Haki",
-        "Esgrima"
       ],
       "suggestedRarity": "rare"
     },
@@ -81,11 +63,13 @@
         "ja": "若き日のレイリー"
       },
       "firstAppearance": {
-        "episode": 963,
-        "chapter": 964
+        "episode": 959,
+        "chapter": 958
       },
       "description": {
-        "es": "Mano derecha de Roger en la era de los Piratas de Roger."
+        "es": "Mano derecha de Roger en la era de los Piratas de Roger.",
+        "en": "Roger's right-hand man in the days of the Roger Pirates.",
+        "ja": "ロジャー海賊団時代のロジャーの右腕。"
       },
       "abilities": [],
       "suggestedRarity": "rare"
@@ -107,7 +91,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Silvers_Rayleigh",
-      "field": "forms[silvers-rayleigh-young] (dudoso)"
+      "field": "forms"
     }
   ]
 }

@@ -54,29 +54,15 @@
         "chapter": 397
       },
       "description": {
-        "es": "Almirante de la Justicia Absoluta; Logia del magma."
+        "es": "Almirante de la Justicia Absoluta; Logia del magma.",
+        "en": "Admiral of Absolute Justice; magma Logia.",
+        "ja": "「徹底的な正義」を掲げる海軍大将。マグマの自然系。"
       },
-      "suggestedRarity": "legendary",
+      "suggestedRarity": "rare",
       "abilities": [
         "Dai Funka",
         "Inugami Guren"
       ]
-    },
-    {
-      "slug": "akainu-marineford",
-      "name": {
-        "es": "Akainu en Marineford",
-        "en": "Akainu at Marineford",
-        "ja": "頂上戦争の赤犬"
-      },
-      "firstAppearance": {
-        "episode": 483,
-        "chapter": 574
-      },
-      "description": {
-        "es": "Mata a Ace y atraviesa a Luffy."
-      },
-      "suggestedRarity": "legendary"
     },
     {
       "slug": "akainu-fleet-admiral",
@@ -86,13 +72,15 @@
         "ja": "元帥サカズキ"
       },
       "firstAppearance": {
-        "episode": 570,
-        "chapter": 650
+        "episode": 629,
+        "chapter": 700
       },
       "description": {
-        "es": "Almirante de Flota tras vencer a Kuzan en Punk Hazard."
+        "es": "Almirante de Flota tras vencer a Kuzan en Punk Hazard.",
+        "en": "Fleet Admiral after defeating Kuzan on Punk Hazard.",
+        "ja": "パンクハザードでクザンを破り、元帥となった。"
       },
-      "suggestedRarity": "legendary"
+      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [],
@@ -107,7 +95,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Sakazuki",
-      "field": "forms[akainu-marineford].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

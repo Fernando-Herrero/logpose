@@ -39,6 +39,25 @@
   "bounties": [],
   "forms": [
     {
+      "slug": "yamato-child",
+      "name": {
+        "es": "Yamato niño",
+        "en": "Young Yamato",
+        "ja": "幼少期のヤマト"
+      },
+      "firstAppearance": {
+        "episode": 972,
+        "chapter": 971
+      },
+      "description": {
+        "es": "Presenció la ejecución de Oden y heredó su diario.",
+        "en": "Witnessed Oden's execution and inherited his journal.",
+        "ja": "おでんの処刑を見届け、その日誌を受け継ぐ。"
+      },
+      "abilities": [],
+      "suggestedRarity": "common"
+    },
+    {
       "slug": "yamato-oden",
       "name": {
         "es": "Yamato, 'Kozuki Oden'",
@@ -46,11 +65,13 @@
         "ja": "ヤマト"
       },
       "firstAppearance": {
-        "episode": 983,
+        "episode": 992,
         "chapter": 984
       },
       "description": {
-        "es": "Se presenta como Oden en el bosque de Onigashima con su kanabo."
+        "es": "Se presenta como Oden en el bosque de Onigashima con su kanabo.",
+        "en": "Calls himself Oden on Onigashima, wielding a kanabo.",
+        "ja": "鬼ヶ島でおでんを名乗り、金棒を振るう。"
       },
       "abilities": [
         "Haki del Rey",
@@ -66,11 +87,13 @@
         "ja": "ヤマト 人獣型"
       },
       "firstAppearance": {
-        "episode": 1033,
-        "chapter": 1018
+        "episode": 1041,
+        "chapter": 1019
       },
       "description": {
-        "es": "Forma lobo divino contra Kaido en el tejado de Onigashima."
+        "es": "Forma lobo divino contra Kaido en el tejado de Onigashima.",
+        "en": "Divine wolf form against Kaido on the roof of Onigashima.",
+        "ja": "鬼ヶ島の屋上のカイドウ戦で見せた、神の狼の姿。"
       },
       "abilities": [
         "Narikabura Arrow",
@@ -78,23 +101,6 @@
         "Haki del Rey"
       ],
       "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "yamato-child",
-      "name": {
-        "es": "Yamato niño",
-        "en": "Young Yamato",
-        "ja": "幼少期のヤマト"
-      },
-      "firstAppearance": {
-        "episode": 987,
-        "chapter": 985
-      },
-      "description": {
-        "es": "Presenció la ejecución de Oden y heredó su diario."
-      },
-      "abilities": [],
-      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -109,7 +115,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Yamato",
-      "field": "forms[*].firstAppearance (dudoso)"
+      "field": "forms"
     }
   ]
 }

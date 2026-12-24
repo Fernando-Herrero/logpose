@@ -54,7 +54,9 @@
         "chapter": 134
       },
       "description": {
-        "es": "Forma híbrida pequeña, su aspecto por defecto."
+        "es": "Forma híbrida pequeña, su aspecto por defecto.",
+        "en": "Small hybrid form, his usual look.",
+        "ja": "小さな人獣型。普段の姿。"
       },
       "suggestedRarity": "common"
     },
@@ -66,11 +68,13 @@
         "ja": "重量強化"
       },
       "firstAppearance": {
-        "episode": 84,
-        "chapter": 140
+        "episode": 83,
+        "chapter": 138
       },
       "description": {
-        "es": "Forma humana musculosa."
+        "es": "Forma humana musculosa.",
+        "en": "Muscular human form.",
+        "ja": "筋肉質な人型。"
       },
       "suggestedRarity": "common"
     },
@@ -86,7 +90,9 @@
         "chapter": 149
       },
       "description": {
-        "es": "Los Rumble Ball desbloquean Jumping, Arm, Horn y Guard Point contra Wapol."
+        "es": "Los Rumble Ball desbloquean Jumping, Arm, Horn y Guard Point contra Wapol.",
+        "en": "Rumble Balls unlock Jumping, Arm, Horn and Guard Point against Wapol.",
+        "ja": "ランブルボールで飛力・腕力・角・毛皮強化を使い分け、ワポルと戦う。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
@@ -108,7 +114,9 @@
         "chapter": 407
       },
       "description": {
-        "es": "Gigante descontrolado tras tres Rumble Ball contra Kumadori."
+        "es": "Gigante descontrolado tras tres Rumble Ball contra Kumadori.",
+        "en": "Uncontrolled giant after three Rumble Balls against Kumadori.",
+        "ja": "クマドリ戦で三個目のランブルボールを食べ、暴走した巨大な姿。"
       },
       "suggestedRarity": "legendary"
     },
@@ -124,29 +132,15 @@
         "chapter": 598
       },
       "description": {
-        "es": "Regresa de Torino con nuevos puntos sin necesidad de Rumble Ball."
+        "es": "Regresa de Torino con nuevos puntos sin necesidad de Rumble Ball.",
+        "en": "Returns from Torino with new points that need no Rumble Ball.",
+        "ja": "ランブルボールなしで使える新しい変形を身につけ、トリノ王国から戻る。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
         "Kung Fu Point",
         "Horn Point"
       ]
-    },
-    {
-      "slug": "chopper-monster-point-controlled",
-      "name": {
-        "es": "Chopper Monster Point (controlado)",
-        "en": "Monster Point (controlled)",
-        "ja": "怪物強化"
-      },
-      "firstAppearance": {
-        "episode": 591,
-        "chapter": 665
-      },
-      "description": {
-        "es": "Domina el Monster Point durante tres minutos con un Rumble Ball."
-      },
-      "suggestedRarity": "rare"
     }
   ],
   "keyEvents": [
@@ -161,7 +155,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper/Abilities_and_Powers",
-      "field": "forms (Monster Point 407/290 y controlado 665/591 inferidos de citas cercanas, verificar)"
+      "field": "forms"
     }
   ]
 }

@@ -93,7 +93,9 @@
         "chapter": 43
       },
       "description": {
-        "es": "Cocinero del Baratie de traje negro."
+        "es": "Cocinero del Baratie de traje negro.",
+        "en": "Baratie cook in a black suit.",
+        "ja": "黒いスーツを着たバラティエの料理人。"
       },
       "suggestedRarity": "common",
       "abilities": [
@@ -108,11 +110,13 @@
         "ja": "Mr.プリンス"
       },
       "firstAppearance": {
-        "episode": 109,
-        "chapter": 177
+        "episode": 108,
+        "chapter": 175
       },
       "description": {
-        "es": "Alias que usa en Alabasta para infiltrarse en Rain Dinners."
+        "es": "Alias que usa en Alabasta para infiltrarse en Rain Dinners.",
+        "en": "Alias he uses in Arabasta to sneak into Rain Dinners.",
+        "ja": "アラバスタでレインディナーズに潜入するときの偽名。"
       },
       "suggestedRarity": "uncommon"
     },
@@ -124,11 +128,13 @@
         "ja": "悪魔風脚"
       },
       "firstAppearance": {
-        "episode": 305,
-        "chapter": 421
+        "episode": 298,
+        "chapter": 415
       },
       "description": {
-        "es": "Pierna al rojo vivo por fricción; estrenada contra Jabra en Enies Lobby."
+        "es": "Pierna al rojo vivo por fricción; estrenada contra Jabra en Enies Lobby.",
+        "en": "Leg made red-hot by friction, first used against Jabra at Enies Lobby.",
+        "ja": "摩擦で赤熱させた脚。エニエス・ロビーのジャブラ戦で初披露。"
       },
       "suggestedRarity": "rare",
       "abilities": [
@@ -143,11 +149,13 @@
         "ja": "サンジ"
       },
       "firstAppearance": {
-        "episode": 519,
-        "chapter": 602
+        "episode": 517,
+        "chapter": 598
       },
       "description": {
-        "es": "Vuelve del Reino Kamabakka con el flequillo cambiado de lado y Sky Walk."
+        "es": "Vuelve del Reino Kamabakka con el flequillo cambiado de lado y Sky Walk.",
+        "en": "Returns from the Kamabakka Kingdom with his fringe on the other side and Sky Walk.",
+        "ja": "前髪の分け目を変え、空中歩行を身につけてカマバッカ王国から戻る。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
@@ -163,11 +171,13 @@
         "ja": "レイドスーツ ステルスブラック"
       },
       "firstAppearance": {
-        "episode": 794,
-        "chapter": 833
+        "episode": 925,
+        "chapter": 931
       },
       "description": {
-        "es": "Traje de Germa que lo hace invisible."
+        "es": "Traje de Germa que lo hace invisible.",
+        "en": "Germa suit that makes him invisible.",
+        "ja": "透明になれるジェルマのスーツ。"
       },
       "suggestedRarity": "rare",
       "abilities": [
@@ -186,7 +196,9 @@
         "chapter": 1034
       },
       "description": {
-        "es": "Llamas azules tras despertar su exoesqueleto Germa, contra Queen en Onigashima."
+        "es": "Llamas azules tras despertar su exoesqueleto Germa, contra Queen en Onigashima.",
+        "en": "Blue flames after his Germa exoskeleton awakens, against Queen on Onigashima.",
+        "ja": "ジェルマの外骨格が目覚めたあとの青い炎。鬼ヶ島のクイーン戦で使用。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
@@ -212,11 +224,11 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Sanji/Abilities_and_Powers",
-      "field": "forms[sanji-stealth-black,sanji-ifrit-jambe]"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Sanji",
-      "field": "forms[sanji-mr-prince,sanji-diable-jambe,sanji-post-timeskip] (cap/ep de memoria, verificar)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Germa_66",

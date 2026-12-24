@@ -78,28 +78,14 @@
         "chapter": 651
       },
       "description": {
-        "es": "Yonko y reina de Totto Land."
+        "es": "Yonko y reina de Totto Land.",
+        "en": "Emperor of the Sea and queen of Totto Land.",
+        "ja": "四皇の一人で、万国の女王。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
         "Soul Pocus"
       ]
-    },
-    {
-      "slug": "charlotte-linlin-homies",
-      "name": {
-        "es": "Big Mom con Zeus, Prometheus y Napoleon",
-        "en": "Big Mom with Zeus, Prometheus and Napoleon",
-        "ja": "ゼウス・プロメテウス・ナポレオン"
-      },
-      "firstAppearance": {
-        "episode": 788,
-        "chapter": 829
-      },
-      "description": {
-        "es": "Con sus tres homies con fragmentos de su alma."
-      },
-      "suggestedRarity": "legendary"
     },
     {
       "slug": "charlotte-linlin-young",
@@ -113,7 +99,9 @@
         "chapter": 866
       },
       "description": {
-        "es": "Flashback de su infancia en Elbaph."
+        "es": "Flashback de su infancia en Elbaph.",
+        "en": "Flashback to her childhood on Elbaph.",
+        "ja": "エルバフで過ごした幼少期の回想。"
       },
       "suggestedRarity": "uncommon"
     },
@@ -125,13 +113,15 @@
         "ja": "おリン"
       },
       "firstAppearance": {
-        "episode": 924,
+        "episode": 926,
         "chapter": 931
       },
       "description": {
-        "es": "Pierde la memoria en Wano y protege a Tama."
+        "es": "Pierde la memoria en Wano y protege a Tama.",
+        "en": "Loses her memory in Wano and looks after Tama.",
+        "ja": "ワノ国で記憶を失い、お玉を守る。"
       },
-      "suggestedRarity": "rare"
+      "suggestedRarity": "uncommon"
     }
   ],
   "keyEvents": [],
@@ -142,11 +132,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Charlotte_Linlin",
-      "field": "forms[charlotte-linlin-obasan].firstAppearance (dudoso, verificar)"
-    },
-    {
-      "url": "https://onepiece.fandom.com/wiki/Charlotte_Linlin",
-      "field": "forms[charlotte-linlin-homies].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

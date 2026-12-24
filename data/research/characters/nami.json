@@ -66,28 +66,11 @@
         "chapter": 8
       },
       "description": {
-        "es": "Ladrona y navegante de Cocoyasi."
+        "es": "Ladrona que solo roba a piratas y navegante con mucho talento.",
+        "en": "Thief who only steals from pirates, and a gifted navigator.",
+        "ja": "海賊専門の泥棒で、優れた航海士。"
       },
       "suggestedRarity": "common"
-    },
-    {
-      "slug": "nami-clima-tact",
-      "name": {
-        "es": "Nami con Clima-Tact",
-        "en": "Nami (Clima-Tact)",
-        "ja": "天候棒"
-      },
-      "firstAppearance": {
-        "episode": 117,
-        "chapter": 191
-      },
-      "description": {
-        "es": "Primer uso del Clima-Tact de Usopp contra Miss Doublefinger."
-      },
-      "suggestedRarity": "uncommon",
-      "abilities": [
-        "Thunderbolt Tempo"
-      ]
     },
     {
       "slug": "nami-post-timeskip",
@@ -101,30 +84,13 @@
         "chapter": 598
       },
       "description": {
-        "es": "Vuelve de Weatheria con el Sorcery Clima-Tact."
+        "es": "Vuelve de Weatheria con el Sorcery Clima-Tact.",
+        "en": "Returns from Weatheria with the Sorcery Clima-Tact.",
+        "ja": "魔法の天候棒を手にウェザリアから戻る。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
         "Sorcery Clima-Tact"
-      ]
-    },
-    {
-      "slug": "nami-zeus",
-      "name": {
-        "es": "Nami con Zeus",
-        "en": "Nami (Zeus)",
-        "ja": "ゼウス"
-      },
-      "firstAppearance": {
-        "episode": 1034,
-        "chapter": 1013
-      },
-      "description": {
-        "es": "Zeus, la nube de Big Mom, se une al Clima-Tact."
-      },
-      "suggestedRarity": "rare",
-      "abilities": [
-        "Zeus Breeze Tempo"
       ]
     }
   ],

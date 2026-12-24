@@ -81,7 +81,9 @@
         "chapter": 3
       },
       "description": {
-        "es": "Cazador de piratas con haramaki verde y bandana negra."
+        "es": "Cazador de piratas con haramaki verde y bandana negra.",
+        "en": "Pirate hunter with a green haramaki and a black bandana.",
+        "ja": "緑の腹巻きと黒い手ぬぐいの海賊狩り。"
       },
       "suggestedRarity": "common",
       "abilities": [
@@ -96,11 +98,13 @@
         "ja": "阿修羅"
       },
       "firstAppearance": {
-        "episode": 301,
+        "episode": 300,
         "chapter": 417
       },
       "description": {
-        "es": "Técnica de nueve espadas (tres cabezas y seis brazos) estrenada contra Kaku en Enies Lobby."
+        "es": "Técnica de nueve espadas (tres cabezas y seis brazos) estrenada contra Kaku en Enies Lobby.",
+        "en": "Nine-sword technique, with three heads and six arms, first used against Kaku at Enies Lobby.",
+        "ja": "三つの顔と六本の腕で放つ九刀流。エニエス・ロビーのカク戦で初披露。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
@@ -115,11 +119,13 @@
         "ja": "ゾロ"
       },
       "firstAppearance": {
-        "episode": 517,
+        "episode": 518,
         "chapter": 598
       },
       "description": {
-        "es": "Regresa tras entrenar con Mihawk: cicatriz en el ojo izquierdo, Haki de Armadura."
+        "es": "Regresa tras entrenar con Mihawk: cicatriz en el ojo izquierdo, Haki de Armadura.",
+        "en": "Returns from training with Mihawk with a scar over his left eye and Armament Haki.",
+        "ja": "ミホークとの修業を終えて帰還。左目に傷があり、武装色の覇気を使う。"
       },
       "suggestedRarity": "uncommon",
       "abilities": [
@@ -137,52 +143,15 @@
         "ja": "ゾロ十郎"
       },
       "firstAppearance": {
-        "episode": 893,
-        "chapter": 912
+        "episode": 892,
+        "chapter": 909
       },
       "description": {
-        "es": "Disfraz de samurái en el País de Wano."
+        "es": "Disfraz de samurái en el País de Wano.",
+        "en": "Samurai disguise in Wano Country.",
+        "ja": "ワノ国での侍の変装。"
       },
       "suggestedRarity": "uncommon"
-    },
-    {
-      "slug": "zoro-enma",
-      "name": {
-        "es": "Zoro con Enma",
-        "en": "Zoro (Enma)",
-        "ja": "閻魔"
-      },
-      "firstAppearance": {
-        "episode": 956,
-        "chapter": 955
-      },
-      "description": {
-        "es": "Recibe Enma, la espada de Oden, que absorbe su Haki."
-      },
-      "suggestedRarity": "rare",
-      "abilities": [
-        "Enma"
-      ]
-    },
-    {
-      "slug": "zoro-king-of-hell",
-      "name": {
-        "es": "Zoro Rey del Infierno (Haki del Rey)",
-        "en": "King of Hell Three Sword Style",
-        "ja": "三刀流 King of Hell"
-      },
-      "firstAppearance": {
-        "episode": 1027,
-        "chapter": 1010
-      },
-      "description": {
-        "es": "Despierta el Haki del Rey y lo imbuye en sus espadas en el tejado de Onigashima."
-      },
-      "suggestedRarity": "legendary",
-      "abilities": [
-        "Haki del Rey",
-        "Kokujo O Tatsumaki"
-      ]
     }
   ],
   "keyEvents": [
@@ -210,7 +179,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Roronoa_Zoro",
-      "field": "forms[zoro-asura,zorojuro] (cap/ep de memoria, verificar)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Roronoa_Zoro",

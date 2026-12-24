@@ -69,7 +69,9 @@
         "chapter": 1
       },
       "description": {
-        "es": "Entrega el sombrero de paja a Luffy y pierde el brazo."
+        "es": "Entrega el sombrero de paja a Luffy y pierde el brazo.",
+        "en": "Gives the straw hat to Luffy and loses his arm.",
+        "ja": "ルフィに麦わら帽子を託し、片腕を失う。"
       },
       "suggestedRarity": "rare"
     },
@@ -81,32 +83,15 @@
         "ja": "頂上戦争を止めるシャンクス"
       },
       "firstAppearance": {
-        "episode": 489,
-        "chapter": 580
+        "episode": 488,
+        "chapter": 579
       },
       "description": {
-        "es": "Llega a Marineford y pone fin a la guerra."
+        "es": "Llega a Marineford y pone fin a la guerra.",
+        "en": "Arrives at Marineford and ends the war.",
+        "ja": "マリンフォードに現れ、戦争を終わらせる。"
       },
       "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "shanks-kamusari",
-      "name": {
-        "es": "Shanks (Kamusari)",
-        "en": "Shanks (Divine Departure)",
-        "ja": "神避"
-      },
-      "firstAppearance": {
-        "episode": 1112,
-        "chapter": 1079
-      },
-      "description": {
-        "es": "Derrota a Kid con un solo golpe de Haki del Rey."
-      },
-      "suggestedRarity": "legendary",
-      "abilities": [
-        "Haki del Rey"
-      ]
     }
   ],
   "keyEvents": [],
@@ -121,7 +106,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Shanks",
-      "field": "forms[shanks-kamusari].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

@@ -69,7 +69,9 @@
         "chapter": 234
       },
       "description": {
-        "es": "El hombre más fuerte del mundo, Yonko."
+        "es": "El hombre más fuerte del mundo, Yonko.",
+        "en": "The strongest man in the world, an Emperor of the Sea.",
+        "ja": "「世界最強の男」と呼ばれる四皇。"
       },
       "suggestedRarity": "legendary",
       "abilities": [
@@ -84,27 +86,13 @@
         "ja": "頂上戦争の白ひげ"
       },
       "firstAppearance": {
-        "episode": 459,
-        "chapter": 550
+        "episode": 461,
+        "chapter": 551
       },
       "description": {
-        "es": "Parte el mar y la isla para salvar a Ace."
-      },
-      "suggestedRarity": "legendary"
-    },
-    {
-      "slug": "edward-newgate-final-stand",
-      "name": {
-        "es": "Barbablanca muere en pie",
-        "en": "Whitebeard's Last Stand",
-        "ja": "仁王立ちの白ひげ"
-      },
-      "firstAppearance": {
-        "episode": 485,
-        "chapter": 576
-      },
-      "description": {
-        "es": "Muere de pie sin una sola herida en la espalda."
+        "es": "Llega a Marineford con su flota para salvar a Ace.",
+        "en": "Arrives at Marineford with his fleet to save Ace.",
+        "ja": "エースを救うため艦隊を率いてマリンフォードに現れる。"
       },
       "suggestedRarity": "legendary"
     }
@@ -117,7 +105,7 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Edward_Newgate",
-      "field": "forms[edward-newgate-marineford].firstAppearance (dudoso, verificar)"
+      "field": "forms"
     }
   ]
 }

@@ -298,7 +298,15 @@
       },
       "cards": {
         "title": "Cartas",
-        "body": "Próximamente: tu colección de cartas desbloqueadas viendo la serie."
+        "count": "{{unlocked}} de {{total}} cartas",
+        "locked": "Bloqueada",
+        "episode": "Episodio {{number}}",
+        "rarity": {
+          "common": "Común",
+          "uncommon": "Poco común",
+          "rare": "Rara",
+          "legendary": "Legendaria"
+        }
       },
       "admin": {
         "title": "Administración"

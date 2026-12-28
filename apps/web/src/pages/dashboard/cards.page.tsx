@@ -1,18 +1,14 @@
 import type { GetServerSideProps } from 'next';
 
-import { DashboardPlaceholderPageContent } from '@/features/dashboard/page-content/placeholder.page-content';
+import CardsPageContent from '@/features/cards/cards.page-content';
 import { withDashboardLayout } from '@/features/dashboard/with-dashboard-layout';
 import { getDashboardPageProps } from '@/integrations/auth/server';
 
 function DashboardCardsPage() {
-  return (
-    <DashboardPlaceholderPageContent
-      titleKey="dashboard.pages.cards.title"
-      bodyKey="dashboard.pages.cards.body"
-    />
-  );
+  return <CardsPageContent />;
 }
 
-export const getServerSideProps: GetServerSideProps = getDashboardPageProps;
+export const getServerSideProps: GetServerSideProps = context =>
+  getDashboardPageProps(context, ['cards']);
 
 export default withDashboardLayout(DashboardCardsPage);

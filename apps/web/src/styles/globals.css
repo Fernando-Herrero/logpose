@@ -192,6 +192,14 @@
   @apply hover:bg-transparent active:bg-transparent;
 }
 
+/* Back of a locked collectible card */
+@utility card-back {
+  background: repeating-conic-gradient(
+    var(--color-raised) 0 10deg,
+    var(--color-page) 10deg 20deg
+  );
+}
+
 /* Clickable card or tile: the one hover they all share */
 @utility clickable {
   @apply hover:border-highlight/40 transition-colors;

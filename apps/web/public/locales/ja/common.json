@@ -294,7 +294,15 @@
       },
       "cards": {
         "title": "カード",
-        "body": "近日公開：シリーズを見て解放したカードのコレクション。"
+        "count": "{{total}}枚中{{unlocked}}枚",
+        "locked": "未解除",
+        "episode": "第{{number}}話",
+        "rarity": {
+          "common": "コモン",
+          "uncommon": "アンコモン",
+          "rare": "レア",
+          "legendary": "レジェンダリー"
+        }
       },
       "admin": {
         "title": "管理"

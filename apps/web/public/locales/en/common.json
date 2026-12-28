@@ -298,7 +298,15 @@
       },
       "cards": {
         "title": "Cards",
-        "body": "Coming soon: your collection of cards unlocked by watching the series."
+        "count": "{{unlocked}} of {{total}} cards",
+        "locked": "Locked",
+        "episode": "Episode {{number}}",
+        "rarity": {
+          "common": "Common",
+          "uncommon": "Uncommon",
+          "rare": "Rare",
+          "legendary": "Legendary"
+        }
       },
       "admin": {
         "title": "Admin"

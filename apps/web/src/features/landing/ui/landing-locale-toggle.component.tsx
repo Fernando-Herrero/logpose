@@ -1,19 +1,20 @@
-import { Flex, Select, Text } from '@radix-ui/themes';
+import { Flex, Text } from '@radix-ui/themes';
 import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next/pages';
 
+import { Select } from '@/components/select/select.component';
 import { LOCALE_FLAGS, LOCALES } from '@/integrations/next-i18next/constants';
 import { useLocale } from '@/integrations/next-i18next/use-locale';
 
 type LandingLocaleToggleComponentProps = {
   compactLabel?: boolean;
-  variant?: 'soft' | 'ghost';
+  variant?: 'surface' | 'ghost';
   className?: string;
 };
 
 export function LandingLocaleToggleComponent({
   compactLabel = false,
-  variant = 'soft',
+  variant,
   className,
 }: LandingLocaleToggleComponentProps) {
   const router = useRouter();
@@ -24,7 +25,8 @@ export function LandingLocaleToggleComponent({
     : t(`landing.locales.${activeLocale}`);
 
   return (
-    <Select.Root
+    <Select
+      aria-label={t('landing.nav.language')}
       value={activeLocale}
       onValueChange={locale =>
         router.push(router.pathname, router.asPath, {
@@ -32,35 +34,24 @@ export function LandingLocaleToggleComponent({
           scroll: false,
         })
       }
+      options={LOCALES.map(locale => ({
+        value: locale,
+        label: (
+          <Flex align="center" gap="2">
+            <span aria-hidden>{LOCALE_FLAGS[locale]}</span>
+            {t(`landing.locales.${locale}`)}
+          </Flex>
+        ),
+      }))}
+      variant={variant}
+      className={className}
     >
-      <Select.Trigger
-        variant={variant}
-        color="gray"
-        aria-label={t('landing.nav.language')}
-        className={className}
-      >
-        <Flex as="span" align="center" gap="2">
-          <span aria-hidden>{LOCALE_FLAGS[activeLocale]}</span>
-          <Text size="2" className="uppercase">
-            {triggerLabel}
-          </Text>
-        </Flex>
-      </Select.Trigger>
-      <Select.Content
-        position="popper"
-        sideOffset={6}
-        highContrast
-        className="z-70"
-      >
-        {LOCALES.map(locale => (
-          <Select.Item key={locale} value={locale}>
-            <Flex align="center" gap="2">
-              <span aria-hidden>{LOCALE_FLAGS[locale]}</span>
-              {t(`landing.locales.${locale}`)}
-            </Flex>
-          </Select.Item>
-        ))}
-      </Select.Content>
-    </Select.Root>
+      <Flex as="span" align="center" gap="2">
+        <span aria-hidden>{LOCALE_FLAGS[activeLocale]}</span>
+        <Text size="2" className="uppercase">
+          {triggerLabel}
+        </Text>
+      </Flex>
+    </Select>
   );
 }

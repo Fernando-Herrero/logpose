@@ -42,7 +42,7 @@ pages/<ruta>.page.tsx              → thin: routing + getServerSideProps + getL
 
 **Vertical grande:** se parte por tema dentro de sí, cada tema con su `api/`, su `ui/` y sus páginas: `features/admin/{users,moderation,messages,notifications,catalog}/`. Lo que comparten los temas (claves, `query-options`, caché, layout) se queda en la raíz del vertical. Una pieza del admin que se ve en otro feature, como avisar desde el menú de un post, vive en el admin y ese feature la importa.
 
-**Shared real:** `components/error-boundary/` (`PageError`, `QueryErrorFallback`), `components/icons/`, `components/map-header/`, `components/verified-badge/`, `features/dashboard/` layout.
+**Shared real:** `components/error-boundary/` (`PageError`, `QueryErrorFallback`), `components/icons/`, `components/map-header/`, `components/select/` (en vez del `Select` de Radix), `components/verified-badge/`, `features/dashboard/` layout.
 
 **Contenido compartido entre público y dashboard:** cuando la misma pantalla debe existir dentro y fuera de la sesión (FAQ, contacto, tripulación), el contenido vive en un vertical neutro — `features/help/` — y cada lado aporta solo su layout: `LandingPublicLayout` en la landing, `SettingsPageShell` en el dashboard. **Nunca duplicar el contenido ni enlazar desde el dashboard a una ruta de la landing:** sacaría al usuario con sesión a la pantalla con login/registro.
 

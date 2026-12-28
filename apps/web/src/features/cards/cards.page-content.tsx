@@ -5,7 +5,6 @@ import {
   Grid,
   Heading,
   SegmentedControl,
-  Select,
   Skeleton,
   Text,
 } from '@radix-ui/themes';
@@ -16,6 +15,7 @@ import { Suspense } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
+import { Select } from '@/components/select/select.component';
 import { useAuthSession } from '@/features/auth/api/use-auth';
 import { useUnlockedCards } from '@/features/cards/api/use-cards';
 import { CardItem } from '@/features/cards/ui/card-item.component';
@@ -77,23 +77,18 @@ function CardGrid({ lastWatchedEpisode }: { lastWatchedEpisode: number }) {
             </SegmentedControl.Item>
           ))}
         </SegmentedControl.Root>
-        <Select.Root
+        <Select
+          aria-label={t('dashboard.pages.cards.filters.rarity_label')}
           value={rarity}
           onValueChange={value => setFilters(value, status)}
-        >
-          <Select.Trigger
-            aria-label={t('dashboard.pages.cards.filters.rarity_label')}
-          />
-          <Select.Content>
-            {RARITIES.map(value => (
-              <Select.Item key={value} value={value}>
-                {value === 'all'
-                  ? t('dashboard.pages.cards.filters.all_rarities')
-                  : t(`dashboard.pages.cards.rarity.${value}`)}
-              </Select.Item>
-            ))}
-          </Select.Content>
-        </Select.Root>
+          options={RARITIES.map(value => ({
+            value,
+            label:
+              value === 'all'
+                ? t('dashboard.pages.cards.filters.all_rarities')
+                : t(`dashboard.pages.cards.rarity.${value}`),
+          }))}
+        />
       </Flex>
       {visibleCards.length === 0 ? (
         <Text as="p" size="2" className="text-foreground/75">

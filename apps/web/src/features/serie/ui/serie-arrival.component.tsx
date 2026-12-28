@@ -1,7 +1,8 @@
-import { Box, Flex, Select, Text, TextField } from '@radix-ui/themes';
+import { Box, Flex, Text, TextField } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 import { useState } from 'react';
 
+import { Select } from '@/components/select/select.component';
 import {
   useSerieTotalEpisodes,
   useSuspenseSerieAllArcs,
@@ -53,16 +54,15 @@ export function SerieArrival({
       <Flex align="end" gap="2" wrap="wrap">
         <Text as="label" size="1" className="text-foreground/70">
           {t('serie.arrival_arc_label')}
-          <Select.Root value={arc.slug} onValueChange={setArcSlug}>
-            <Select.Trigger className="mt-1 flex" />
-            <Select.Content position="popper" highContrast>
-              {aheadArcs.map(item => (
-                <Select.Item key={item.slug} value={item.slug}>
-                  {arcName(item.slug)}
-                </Select.Item>
-              ))}
-            </Select.Content>
-          </Select.Root>
+          <Select
+            value={arc.slug}
+            onValueChange={setArcSlug}
+            options={aheadArcs.map(item => ({
+              value: item.slug,
+              label: arcName(item.slug),
+            }))}
+            className="mt-1 flex"
+          />
         </Text>
         <Text as="label" size="1" className="text-foreground/70">
           {t('serie.arrival_per_day_label')}

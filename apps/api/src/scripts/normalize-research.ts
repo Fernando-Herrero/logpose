@@ -81,6 +81,8 @@ const charactersSchema = z.array(
         slug: z.string(),
         firstAppearance: z.object({ episode: z.number().int().positive() }),
         suggestedRarity: cardRaritySchema,
+        name: summarySchema,
+        description: summarySchema,
       }),
     ),
   }),
@@ -222,17 +224,40 @@ export function normalizeResearch(input: unknown) {
 }
 
 export function normalizeCards(input: unknown) {
-  return charactersSchema
-    .parse(input)
-    .flatMap(character =>
-      character.forms.map((form): Card => ({
-        slug: form.slug,
-        characterSlug: character.slug,
-        rarity: form.suggestedRarity,
-        episode: form.firstAppearance.episode,
-      })),
-    )
-    .sort((a, b) => a.episode - b.episode);
+  const characters = charactersSchema.parse(input);
+  const forms = characters.flatMap(character => character.forms);
+
+  const slugs = forms.map(form => form.slug);
+  const repeated = slugs.find((slug, index) => slugs.indexOf(slug) !== index);
+  if (repeated) {
+    throw new Error(`Card ${repeated} is repeated`);
+  }
+
+  const cardTexts = (locale: Locale) =>
+    Object.fromEntries(
+      forms.map(form => [
+        form.slug,
+        { name: form.name[locale], description: form.description[locale] },
+      ]),
+    );
+
+  return {
+    cards: characters
+      .flatMap(character =>
+        character.forms.map((form): Card => ({
+          slug: form.slug,
+          characterSlug: character.slug,
+          rarity: form.suggestedRarity,
+          episode: form.firstAppearance.episode,
+        })),
+      )
+      .sort((a, b) => a.episode - b.episode),
+    cardTexts: {
+      es: cardTexts('es'),
+      en: cardTexts('en'),
+      ja: cardTexts('ja'),
+    },
+  };
 }
 
 if (import.meta.main) {
@@ -258,7 +283,7 @@ if (import.meta.main) {
 
   const { sagas, arcs, episodes, locales, arcTexts } =
     normalizeResearch(research);
-  const cards = normalizeCards(
+  const { cards, cardTexts } = normalizeCards(
     readdirSync(charactersDir).map(file =>
       readJson(path.join(charactersDir, file)),
     ),
@@ -271,6 +296,7 @@ if (import.meta.main) {
     const localeDir = path.join(root, 'apps/web/public/locales', locale);
     const arcsDir = path.join(localeDir, 'serie-arcs');
     writeJson(path.join(localeDir, 'serie.json'), locales[locale]);
+    writeJson(path.join(localeDir, 'cards.json'), cardTexts[locale]);
     // Se vacía antes: un arco renombrado no deja su fichero viejo suelto.
     rmSync(arcsDir, { recursive: true, force: true });
     mkdirSync(arcsDir);

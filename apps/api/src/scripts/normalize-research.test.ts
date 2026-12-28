@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { normalizeResearch } from './normalize-research.js';
+import { normalizeCards, normalizeResearch } from './normalize-research.js';
 
 const noRewards = {
   characters: [],
@@ -573,5 +573,25 @@ describe('normalizeResearch', () => {
   it('lanza si la entrada no es un array de sagas', () => {
     expect(() => normalizeResearch({})).toThrow();
     expect(() => normalizeResearch(null)).toThrow();
+  });
+});
+
+describe('normalizeCards', () => {
+  it('lanza si dos cartas tienen el mismo slug, aunque sean de personajes distintos', () => {
+    const text = { es: 'a', en: 'a', ja: 'a' };
+    const form = {
+      slug: 'gear-second',
+      firstAppearance: { episode: 272 },
+      suggestedRarity: 'rare',
+      name: text,
+      description: text,
+    };
+
+    expect(() =>
+      normalizeCards([
+        { slug: 'luffy', forms: [form] },
+        { slug: 'zoro', forms: [form] },
+      ]),
+    ).toThrow('gear-second');
   });
 });

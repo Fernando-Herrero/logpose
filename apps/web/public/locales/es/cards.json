@@ -1,0 +1,658 @@
+{
+  "akainu-admiral": {
+    "name": "Almirante Akainu",
+    "description": "Almirante de la Justicia Absoluta; Logia del magma."
+  },
+  "akainu-fleet-admiral": {
+    "name": "Almirante de Flota Sakazuki",
+    "description": "Almirante de Flota tras vencer a Kuzan en Punk Hazard."
+  },
+  "aokiji-admiral": {
+    "name": "Almirante Aokiji",
+    "description": "Almirante perezoso de la Justicia Holgazana; Logia del hielo."
+  },
+  "aokiji-blackbeard": {
+    "name": "Kuzan (Piratas de Barbanegra)",
+    "description": "Capitán del Décimo Barco de Barbanegra."
+  },
+  "aokiji-wanderer": {
+    "name": "Kuzan errante",
+    "description": "Ex almirante que va por libre tras dejar la Marina."
+  },
+  "arlong-saw": {
+    "name": "Arlong el Sierra",
+    "description": "Hombre-pez tiburón sierra, señor de Arlong Park."
+  },
+  "bartholomew-kuma-tyrant": {
+    "name": "Kuma el Tirano",
+    "description": "Shichibukai silencioso que siempre lleva una Biblia."
+  },
+  "bartholomew-kuma-young": {
+    "name": "Kuma joven (Libertador)",
+    "description": "El joven Kuma que sirve en la iglesia del Reino de Sorbet."
+  },
+  "bartolomeo-cannibal": {
+    "name": "Bartolomeo el Caníbal",
+    "description": "Pirata del Coliseo Corrida al que el público abuchea."
+  },
+  "boa-hancock-empress": {
+    "name": "Hancock, la Emperatriz Pirata",
+    "description": "Emperatriz de Amazon Lily y Shichibukai."
+  },
+  "boa-hancock-marineford": {
+    "name": "Hancock en Marineford",
+    "description": "Acude a Marineford como Shichibukai."
+  },
+  "boa-hancock-post-timeskip": {
+    "name": "Hancock tras la elipsis",
+    "description": "Se enfrenta a Barbanegra y a la Marina en Amazon Lily."
+  },
+  "brook-pre-timeskip": {
+    "name": "Brook (pre-salto temporal)",
+    "description": "Esqueleto con afro y espadachín a la deriva en un barco fantasma."
+  },
+  "brook-soul": {
+    "name": "Brook (alma separada)",
+    "description": "Separa su alma del cuerpo y la proyecta fuera de él."
+  },
+  "buggy-emperor": {
+    "name": "Emperador Buggy",
+    "description": "Cara visible de Cross Guild y, sin buscarlo, Yonko."
+  },
+  "buggy-impel-down": {
+    "name": "Buggy (Impel Down)",
+    "description": "Con uniforme de preso, busca cómo fugarse de Impel Down."
+  },
+  "buggy-orange-town": {
+    "name": "Buggy el Payaso",
+    "description": "Capitán de los Piratas de Buggy en Orange Town; Bara Bara no Mi."
+  },
+  "buggy-star-clown": {
+    "name": "Buggy el Payaso Estrella",
+    "description": "Shichibukai con capa y sombrero de tricornio."
+  },
+  "caesar-clown-gas-form": {
+    "name": "Caesar forma de gas",
+    "description": "Se transforma en gas y elimina el oxígeno."
+  },
+  "caesar-clown-master": {
+    "name": "Master Caesar",
+    "description": "Científico de Punk Hazard; Logia del gas."
+  },
+  "carrot-mink": {
+    "name": "Carrot la mink coneja",
+    "description": "Mink coneja y guerrera de Zou."
+  },
+  "carrot-ruler": {
+    "name": "Carrot, gobernante de Mokomo",
+    "description": "Nuevo atuendo como gobernante del Ducado de Mokomo."
+  },
+  "carrot-sulong": {
+    "name": "Carrot Sulong",
+    "description": "Transformación Sulong bajo la luna llena para frenar a la flota de Big Mom."
+  },
+  "cavendish-hakuba": {
+    "name": "Hakuba",
+    "description": "Su alter ego asesino que actúa mientras duerme."
+  },
+  "cavendish-white-horse": {
+    "name": "Cavendish del Caballo Blanco",
+    "description": "Pirata narcisista que compite en el Coliseo Corrida."
+  },
+  "charlotte-katakuri-sweet-commander": {
+    "name": "Katakuri (Comandante Dulce)",
+    "description": "Comandante Dulce con Haki de observación que ve el futuro."
+  },
+  "charlotte-katakuri-unmasked": {
+    "name": "Katakuri sin bufanda",
+    "description": "Muestra su boca y se toma en serio el combate."
+  },
+  "charlotte-linlin-big-mom": {
+    "name": "Big Mom",
+    "description": "Yonko y reina de Totto Land."
+  },
+  "charlotte-linlin-obasan": {
+    "name": "Big Mom amnésica (Obasan)",
+    "description": "Pierde la memoria en Wano y protege a Tama."
+  },
+  "charlotte-linlin-young": {
+    "name": "Linlin de niña",
+    "description": "Flashback de su infancia en Elbaph."
+  },
+  "chopper-brain-point": {
+    "name": "Chopper Brain Point",
+    "description": "Forma híbrida pequeña, su aspecto por defecto."
+  },
+  "chopper-heavy-point": {
+    "name": "Chopper Heavy Point",
+    "description": "Forma humana musculosa."
+  },
+  "chopper-monster-point": {
+    "name": "Chopper Monster Point",
+    "description": "Gigante descontrolado tras tres Rumble Ball contra Kumadori."
+  },
+  "chopper-post-timeskip": {
+    "name": "Chopper (post-salto temporal)",
+    "description": "Regresa de Torino con nuevos puntos sin necesidad de Rumble Ball."
+  },
+  "chopper-rumble-ball": {
+    "name": "Chopper Rumble Ball (Points)",
+    "description": "Los Rumble Ball desbloquean Jumping, Arm, Horn y Guard Point contra Wapol."
+  },
+  "crocodile-cross-guild": {
+    "name": "Crocodile (Cross Guild)",
+    "description": "Cofundador de Cross Guild con Mihawk."
+  },
+  "crocodile-impel-down": {
+    "name": "Crocodile (Impel Down)",
+    "description": "Preso del nivel 6 de Impel Down que ofrece aliarse con Luffy."
+  },
+  "crocodile-mr-0": {
+    "name": "Sir Crocodile (Mr. 0)",
+    "description": "Shichibukai y líder secreto de Baroque Works en Arabasta."
+  },
+  "don-krieg-armor": {
+    "name": "Don Krieg con armadura",
+    "description": "Almirante pirata del East Blue con armadura llena de armas."
+  },
+  "donquixote-doflamingo-warlord": {
+    "name": "Doflamingo (Shichibukai)",
+    "description": "Shichibukai con abrigo de plumas rosa."
+  },
+  "dracule-mihawk-baratie": {
+    "name": "Ojos de Halcón (Baratie)",
+    "description": "Derrota a Zoro en el Baratie con un cuchillito."
+  },
+  "dracule-mihawk-cross-guild": {
+    "name": "Mihawk, Cross Guild",
+    "description": "Líder de Cross Guild junto a Crocodile."
+  },
+  "edward-newgate-marineford": {
+    "name": "Barbablanca en Marineford",
+    "description": "Llega a Marineford con su flota para salvar a Ace."
+  },
+  "edward-newgate-whitebeard": {
+    "name": "Barbablanca",
+    "description": "El hombre más fuerte del mundo, Yonko."
+  },
+  "emporio-ivankov-female": {
+    "name": "Ivankov forma femenina",
+    "description": "Se transforma en mujer con sus propias hormonas."
+  },
+  "emporio-ivankov-queen": {
+    "name": "Ivankov, reina de Newkama Land",
+    "description": "Reina del nivel 5.5 de Impel Down; salva a Luffy con hormonas."
+  },
+  "enel-amaru": {
+    "name": "Enel 200 millones de voltios Amaru",
+    "description": "Forma de dios del trueno al máximo voltaje contra Luffy."
+  },
+  "enel-god": {
+    "name": "Dios Enel",
+    "description": "Dios autoproclamado de Skypiea; Logia del rayo y Mantra."
+  },
+  "eustass-kid-post-timeskip": {
+    "name": "Eustass Kid (post-timeskip)",
+    "description": "Con un brazo metálico en lugar del izquierdo."
+  },
+  "eustass-kid-supernova": {
+    "name": "Eustass Kid (Supernova)",
+    "description": "Supernova de Sabaody con poderes magnéticos."
+  },
+  "franky-post-timeskip": {
+    "name": "Franky (post-salto temporal)",
+    "description": "Cuerpo Iron Pirate (BF-37) reconstruido en Baldimore."
+  },
+  "franky-pre-timeskip": {
+    "name": "Franky (pre-salto temporal)",
+    "description": "Cyborg funcionando a cola, jefe de la Franky Family."
+  },
+  "fujitora-admiral": {
+    "name": "Almirante Fujitora",
+    "description": "Almirante ciego que controla la gravedad."
+  },
+  "gecko-moria-post-timeskip": {
+    "name": "Gecko Moria (post-timeskip)",
+    "description": "Asalta Hachinosu para rescatar a Absalom."
+  },
+  "gecko-moria-shadows-asgard": {
+    "name": "Moria Shadow's Asgard",
+    "description": "Absorbe 1000 sombras y se convierte en un gigante."
+  },
+  "gecko-moria-thriller-bark": {
+    "name": "Gecko Moria (Thriller Bark)",
+    "description": "Shichibukai que roba sombras para su ejército de zombis."
+  },
+  "general-franky": {
+    "name": "General Franky",
+    "description": "Robot gigante que pilota Franky, formado por dos de sus vehículos."
+  },
+  "gol-d-roger-execution": {
+    "name": "Roger ejecutado",
+    "description": "Sus últimas palabras en Loguetown abren la Gran Era Pirata."
+  },
+  "gol-d-roger-kamusari": {
+    "name": "Roger: Kamusari",
+    "description": "Choque con Barbablanca usando Kamusari."
+  },
+  "hody-jones-aged": {
+    "name": "Hody envejecido",
+    "description": "Envejece por el abuso de Energy Steroid."
+  },
+  "hody-jones-energy-steroid": {
+    "name": "Hody con Energy Steroid",
+    "description": "Sobredosis de esteroides que acentúa sus rasgos de tiburón."
+  },
+  "hody-jones-new-fish-man": {
+    "name": "Hody Jones",
+    "description": "Capitán de los Nuevos Piratas Hombres-pez."
+  },
+  "jinbe-straw-hat": {
+    "name": "Jinbe Mugiwara",
+    "description": "Se une oficialmente como timonel en Wano."
+  },
+  "jinbe-sun-pirates": {
+    "name": "Jinbe (Piratas del Sol)",
+    "description": "Miembro de los Piratas del Sol en el flashback de la Isla Gyojin."
+  },
+  "jinbe-warlord": {
+    "name": "Jinbe Shichibukai",
+    "description": "Ex Shichibukai encerrado en Impel Down por negarse a luchar contra Barbablanca."
+  },
+  "kaido-dragon": {
+    "name": "Kaido forma dragón",
+    "description": "Dragón azur oriental gigante (Zoan mítica)."
+  },
+  "kaido-human": {
+    "name": "Kaido de las Bestias",
+    "description": "Forma humana: la criatura más fuerte del mundo."
+  },
+  "kaido-hybrid": {
+    "name": "Kaido forma híbrida",
+    "description": "Forma humano-dragón en el tejado de Onigashima."
+  },
+  "kaido-young": {
+    "name": "Kaido joven",
+    "description": "Flashback de su pasado, antes de ser Yonko."
+  },
+  "kizaru-sabaody": {
+    "name": "Almirante Kizaru",
+    "description": "Almirante que se mueve a la velocidad de la luz; Logia de la luz."
+  },
+  "koby-cabin-boy": {
+    "name": "Koby, grumete de Alvida",
+    "description": "Primer amigo de Luffy en el viaje."
+  },
+  "koby-post-timeskip": {
+    "name": "Koby (post-salto temporal)",
+    "description": "Oficial de la Marina tras dos años de entrenamiento."
+  },
+  "koby-water-seven": {
+    "name": "Koby suboficial",
+    "description": "Reaparece entrenado por Garp junto a Helmeppo."
+  },
+  "kozuki-momonosuke-adult": {
+    "name": "Momonosuke adulto",
+    "description": "Shinobu lo envejece 20 años para que levante Onigashima como gran dragón."
+  },
+  "kozuki-momonosuke-child": {
+    "name": "Momonosuke niño",
+    "description": "Se reencuentra con Kin'emon tras recuperar su forma humana."
+  },
+  "kozuki-momonosuke-dragon": {
+    "name": "Momonosuke dragón",
+    "description": "Dragoncito rosa que Luffy encuentra en Punk Hazard."
+  },
+  "kozuki-momonosuke-shogun": {
+    "name": "Shogun Momonosuke",
+    "description": "Nuevo shogun de Wano tras la caída de Kaido."
+  },
+  "kozuki-oden-boiled": {
+    "name": "Oden en la olla hirviendo",
+    "description": "Aguanta una hora en la olla para salvar a sus vasallos."
+  },
+  "kozuki-oden-roger-pirates": {
+    "name": "Oden con los Piratas de Roger",
+    "description": "Se une al viaje de Roger para leer los Poneglyph."
+  },
+  "kozuki-oden-young": {
+    "name": "Oden joven",
+    "description": "El samurái salvaje de Wano antes de hacerse a la mar."
+  },
+  "kuro-klahadore": {
+    "name": "Klahadore",
+    "description": "Mayordomo de Kaya en el Pueblo Syrup."
+  },
+  "kuro-thousand-plans": {
+    "name": "Kuro de los Cien Planes",
+    "description": "Capitán con garras de gato y Nuki Ashi."
+  },
+  "luffy-gear-fifth": {
+    "name": "Luffy Gear Fifth",
+    "description": "Despertar de la fruta Hito Hito modelo Nika: el Dios Sol Nika."
+  },
+  "luffy-gear-fourth-boundman": {
+    "name": "Luffy Gear Fourth: Boundman",
+    "description": "Músculo hinchado y recubierto de Haki de Armadura; rebota sin parar."
+  },
+  "luffy-gear-fourth-snakeman": {
+    "name": "Luffy Gear Fourth: Snakeman",
+    "description": "Forma de velocidad con golpes que cambian de trayectoria, creada contra Katakuri."
+  },
+  "luffy-gear-fourth-tankman": {
+    "name": "Luffy Gear Fourth: Tankman",
+    "description": "Forma esférica tras comer galletas, usada contra Cracker."
+  },
+  "luffy-gear-second": {
+    "name": "Luffy Gear Second",
+    "description": "Bombea sangre a mayor velocidad: cuerpo humeante y velocidad extrema."
+  },
+  "luffy-gear-third": {
+    "name": "Luffy Gear Third",
+    "description": "Infla los huesos para crear extremidades gigantes."
+  },
+  "luffy-lucy": {
+    "name": "Lucy",
+    "description": "Disfraz de gladiador en el Coliseo Corrida de Dressrosa."
+  },
+  "luffy-nightmare": {
+    "name": "Nightmare Luffy",
+    "description": "Luffy absorbe 100 sombras en Thriller Bark y se vuelve gigante y azulado."
+  },
+  "luffy-post-timeskip": {
+    "name": "Luffy (post-salto temporal)",
+    "description": "Regreso a Sabaody tras dos años de entrenamiento con Rayleigh: cicatriz en X y Haki."
+  },
+  "luffy-pre-timeskip": {
+    "name": "Luffy (pre-salto temporal)",
+    "description": "Aspecto clásico con chaleco rojo y sombrero de paja."
+  },
+  "luffytaro": {
+    "name": "Luffytaro",
+    "description": "Disfraz de kimono en el País de Wano."
+  },
+  "marco-commander": {
+    "name": "Marco el Fénix",
+    "description": "Primer comandante de Barbablanca."
+  },
+  "marco-phoenix": {
+    "name": "Marco forma fénix",
+    "description": "Transformación completa en fénix de llamas azules en Marineford."
+  },
+  "marco-wano": {
+    "name": "Marco médico (Wano)",
+    "description": "Médico en la isla Sphinx."
+  },
+  "marshall-d-teach-blackbeard": {
+    "name": "Barbanegra",
+    "description": "Pirata al que Luffy conoce en Jaya y que cree en los sueños."
+  },
+  "marshall-d-teach-emperor": {
+    "name": "Emperador Barbanegra",
+    "description": "Yonko con la barba partida y abrigo de capitán."
+  },
+  "miss-all-sunday": {
+    "name": "Miss All Sunday",
+    "description": "Vicepresidenta de Baroque Works y socia de Crocodile."
+  },
+  "monkey-d-dragon-loguetown": {
+    "name": "Dragon en Loguetown",
+    "description": "Hombre encapuchado que aparece en Loguetown bajo la tormenta."
+  },
+  "monkey-d-dragon-young": {
+    "name": "Dragon joven (Marina)",
+    "description": "Antiguo marine que lucha junto a los Combatientes por la Libertad."
+  },
+  "monkey-d-garp-hero": {
+    "name": "Garp el Puño",
+    "description": "Vicealmirante que toma a Koby y a Helmeppo como aprendices."
+  },
+  "monkey-d-garp-post-timeskip": {
+    "name": "Garp (post-salto temporal)",
+    "description": "Con la barba y el pelo ya canosos, sigue en la Marina."
+  },
+  "monkey-d-garp-young": {
+    "name": "Garp joven (God Valley)",
+    "description": "Héroe del incidente de God Valley junto a Roger."
+  },
+  "nami-post-timeskip": {
+    "name": "Nami (post-salto temporal)",
+    "description": "Vuelve de Weatheria con el Sorcery Clima-Tact."
+  },
+  "nami-pre-timeskip": {
+    "name": "Nami (pre-salto temporal)",
+    "description": "Ladrona que solo roba a piratas y navegante con mucho talento."
+  },
+  "nefertari-cobra-king": {
+    "name": "Rey Cobra",
+    "description": "Rey de Arabasta, un país al borde de la guerra civil."
+  },
+  "nefertari-cobra-reverie": {
+    "name": "Cobra en la Levely",
+    "description": "Pregunta a los Gorosei por Nefertari D. Lili."
+  },
+  "nefertari-vivi-farewell": {
+    "name": "Vivi: la marca de la amistad",
+    "description": "Despedida de los Sombrero de Paja con el brazo en alto."
+  },
+  "nefertari-vivi-miss-wednesday": {
+    "name": "Miss Wednesday",
+    "description": "Agente de Baroque Works en Whisky Peak."
+  },
+  "nefertari-vivi-princess": {
+    "name": "Vivi, princesa de Arabasta",
+    "description": "Se descubre que es la princesa de Arabasta."
+  },
+  "nefertari-vivi-reverie": {
+    "name": "Vivi en la Levely",
+    "description": "Zarpa hacia la Levely en representación de Arabasta."
+  },
+  "portgas-d-ace-child": {
+    "name": "Ace niño",
+    "description": "Infancia en el monte Corvo, con la familia Dadan."
+  },
+  "portgas-d-ace-fire-fist": {
+    "name": "Ace Puño de Fuego",
+    "description": "Comandante de Barbablanca con la Mera Mera no Mi; llega a Arabasta buscando a Barbanegra."
+  },
+  "portgas-d-ace-marineford": {
+    "name": "Ace en Marineford",
+    "description": "Encadenado en el cadalso de Marineford, a la espera de su ejecución."
+  },
+  "rob-lucci-awakened": {
+    "name": "Lucci despertado",
+    "description": "Despertar de su Zoan en Egghead."
+  },
+  "rob-lucci-cp9": {
+    "name": "Rob Lucci (CP9)",
+    "description": "Agente más fuerte del CP9, maestro del Rokushiki."
+  },
+  "rob-lucci-galley-la": {
+    "name": "Lucci (Galley-La)",
+    "description": "Carpintero de Galley-La con la paloma Hattori."
+  },
+  "rob-lucci-leopard": {
+    "name": "Lucci forma híbrida leopardo",
+    "description": "Forma humano-leopardo de la Neko Neko no Mi."
+  },
+  "robin-demonio-fleur": {
+    "name": "Robin Demonio Fleur",
+    "description": "Forma demoníaca gigante contra Black Maria en Onigashima."
+  },
+  "robin-post-timeskip": {
+    "name": "Robin (post-salto temporal)",
+    "description": "Vuelve tras dos años con el Ejército Revolucionario."
+  },
+  "robin-pre-timeskip": {
+    "name": "Robin (pre-salto temporal)",
+    "description": "Arqueóloga de los Mugiwara."
+  },
+  "ryokugyu-admiral": {
+    "name": "Almirante Ryokugyu",
+    "description": "Aparece en Wano tras la derrota de Kaido."
+  },
+  "ryokugyu-forest": {
+    "name": "Ryokugyu forma bosque",
+    "description": "Logia del bosque que absorbe nutrientes."
+  },
+  "sabo-child": {
+    "name": "Sabo niño",
+    "description": "Hermano jurado de Ace y Luffy."
+  },
+  "sabo-lucy": {
+    "name": "Sabo disfrazado de Lucy",
+    "description": "Toma el disfraz de Lucy para competir por la Mera Mera no Mi en el Coliseo Corrida."
+  },
+  "sabo-mera-mera": {
+    "name": "Sabo con la Mera Mera no Mi",
+    "description": "Come la fruta de Ace y estrena el Hiken en Dressrosa."
+  },
+  "sanji-diable-jambe": {
+    "name": "Sanji Diable Jambe",
+    "description": "Pierna al rojo vivo por fricción; estrenada contra Jabra en Enies Lobby."
+  },
+  "sanji-ifrit-jambe": {
+    "name": "Sanji Ifrit Jambe",
+    "description": "Llamas azules tras despertar su exoesqueleto Germa, contra Queen en Onigashima."
+  },
+  "sanji-mr-prince": {
+    "name": "Mr. Prince",
+    "description": "Alias que usa en Alabasta para infiltrarse en Rain Dinners."
+  },
+  "sanji-post-timeskip": {
+    "name": "Sanji (post-salto temporal)",
+    "description": "Vuelve del Reino Kamabakka con el flequillo cambiado de lado y Sky Walk."
+  },
+  "sanji-pre-timeskip": {
+    "name": "Sanji (pre-salto temporal)",
+    "description": "Cocinero del Baratie de traje negro."
+  },
+  "sanji-stealth-black": {
+    "name": "Sanji Raid Suit: Stealth Black",
+    "description": "Traje de Germa que lo hace invisible."
+  },
+  "sengoku-daibutsu": {
+    "name": "Sengoku forma Buda",
+    "description": "Zoan mítica: Buda dorado gigante con ondas de choque."
+  },
+  "sengoku-fleet-admiral": {
+    "name": "Almirante de Flota Sengoku",
+    "description": "Almirante de Flota, al mando de toda la Marina."
+  },
+  "sengoku-inspector": {
+    "name": "Sengoku inspector general",
+    "description": "Retirado del cargo, con su cabra y galletas."
+  },
+  "shanks-foosha": {
+    "name": "Shanks en el Pueblo Foosha",
+    "description": "Entrega el sombrero de paja a Luffy y pierde el brazo."
+  },
+  "shanks-marineford": {
+    "name": "Shanks detiene Marineford",
+    "description": "Llega a Marineford y pone fin a la guerra."
+  },
+  "shirahoshi-princess": {
+    "name": "Princesa Shirahoshi",
+    "description": "Princesa sirena gigante encerrada en la Torre del Caparazón Duro."
+  },
+  "silvers-rayleigh-coater": {
+    "name": "Rayleigh, el Rey Oscuro",
+    "description": "Recubridor de barcos en Sabaody."
+  },
+  "silvers-rayleigh-young": {
+    "name": "Rayleigh joven",
+    "description": "Mano derecha de Roger en la era de los Piratas de Roger."
+  },
+  "smoker-loguetown": {
+    "name": "Smoker, el Cazador Blanco",
+    "description": "Capitán de la Marina en Loguetown; Logia del humo."
+  },
+  "smoker-post-timeskip": {
+    "name": "Smoker vicealmirante (G-5)",
+    "description": "Vicealmirante de la G-5."
+  },
+  "sogeking": {
+    "name": "Sogeking",
+    "description": "Tirador enmascarado que dice venir de la isla de los francotiradores."
+  },
+  "soul-king-brook": {
+    "name": "Soul King Brook",
+    "description": "Estrella del rock en el último concierto de su gira en Sabaody."
+  },
+  "tashigi-loguetown": {
+    "name": "Tashigi (Loguetown)",
+    "description": "Espadachina de la Marina que choca con Zoro en Loguetown."
+  },
+  "tashigi-post-timeskip": {
+    "name": "Tashigi capitana (G-5)",
+    "description": "Capitana de la G-5."
+  },
+  "trafalgar-law-child": {
+    "name": "Law niño (Flevance)",
+    "description": "Superviviente de Flevance, enfermo de plomo ámbar."
+  },
+  "trafalgar-law-pre-timeskip": {
+    "name": "Law (Sabaody)",
+    "description": "Capitán de los Piratas Heart y uno de los Supernovas en Sabaody."
+  },
+  "trafalgar-law-warlord": {
+    "name": "Law Shichibukai",
+    "description": "Tras la elipsis, Shichibukai en Punk Hazard."
+  },
+  "usopp-post-timeskip": {
+    "name": "Usopp (post-salto temporal)",
+    "description": "Vuelve de Boin más musculoso y con Pop Greens."
+  },
+  "usopp-pre-timeskip": {
+    "name": "Usopp (pre-salto temporal)",
+    "description": "Mentiroso de Syrup con tirachinas."
+  },
+  "vegapunk-lilith": {
+    "name": "Vegapunk Lilith (Mal)",
+    "description": "Satélite del mal; recibe a los Sombrero de Paja en Egghead."
+  },
+  "vegapunk-shaka": {
+    "name": "Vegapunk Shaka (Bien)",
+    "description": "Satélite del bien que coordina a los demás."
+  },
+  "vegapunk-stella": {
+    "name": "Vegapunk Stella",
+    "description": "Cuerpo original de Vegapunk, el hombre con el cerebro de 500 años."
+  },
+  "wapol-house": {
+    "name": "Wapol House",
+    "description": "Se come su castillo y se convierte en una casa."
+  },
+  "wapol-tin-plate": {
+    "name": "Wapol Hojalata",
+    "description": "Rey tirano de Drum que come de todo con la Baku Baku no Mi."
+  },
+  "yamato-child": {
+    "name": "Yamato niño",
+    "description": "Presenció la ejecución de Oden y heredó su diario."
+  },
+  "yamato-hybrid": {
+    "name": "Yamato forma híbrida (Okuchi no Makami)",
+    "description": "Forma lobo divino contra Kaido en el tejado de Onigashima."
+  },
+  "yamato-oden": {
+    "name": "Yamato, 'Kozuki Oden'",
+    "description": "Se presenta como Oden en el bosque de Onigashima con su kanabo."
+  },
+  "zoro-asura": {
+    "name": "Zoro Asura",
+    "description": "Técnica de nueve espadas (tres cabezas y seis brazos) estrenada contra Kaku en Enies Lobby."
+  },
+  "zoro-post-timeskip": {
+    "name": "Zoro (post-salto temporal)",
+    "description": "Regresa tras entrenar con Mihawk: cicatriz en el ojo izquierdo, Haki de Armadura."
+  },
+  "zoro-pre-timeskip": {
+    "name": "Zoro (pre-salto temporal)",
+    "description": "Cazador de piratas con haramaki verde y bandana negra."
+  },
+  "zorojuro": {
+    "name": "Zorojuro",
+    "description": "Disfraz de samurái en el País de Wano."
+  }
+}

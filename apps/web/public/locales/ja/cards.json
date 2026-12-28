@@ -1,0 +1,658 @@
+{
+  "akainu-admiral": {
+    "name": "大将・赤犬",
+    "description": "「徹底的な正義」を掲げる海軍大将。マグマの自然系。"
+  },
+  "akainu-fleet-admiral": {
+    "name": "元帥サカズキ",
+    "description": "パンクハザードでクザンを破り、元帥となった。"
+  },
+  "aokiji-admiral": {
+    "name": "大将・青キジ",
+    "description": "「だらけきった正義」の海軍大将。氷の自然系。"
+  },
+  "aokiji-blackbeard": {
+    "name": "クザン（黒ひげ海賊団）",
+    "description": "黒ひげ海賊団の十番船船長。"
+  },
+  "aokiji-wanderer": {
+    "name": "放浪のクザン",
+    "description": "海軍を去り、自由に動く元大将。"
+  },
+  "arlong-saw": {
+    "name": "ノコギリのアーロン",
+    "description": "アーロンパークを支配するノコギリザメの魚人。"
+  },
+  "bartholomew-kuma-tyrant": {
+    "name": "暴君くま",
+    "description": "いつも聖書を持ち歩く寡黙な七武海。"
+  },
+  "bartholomew-kuma-young": {
+    "name": "若き日のくま",
+    "description": "ソルベ王国の教会で暮らす若き日のくま。"
+  },
+  "bartolomeo-cannibal": {
+    "name": "人喰いのバルトロメオ",
+    "description": "コリーダコロシアムで観客から嫌われる海賊。"
+  },
+  "boa-hancock-empress": {
+    "name": "海賊女帝ボア・ハンコック",
+    "description": "アマゾン・リリーの皇帝にして七武海。"
+  },
+  "boa-hancock-marineford": {
+    "name": "頂上戦争のハンコック",
+    "description": "七武海としてマリンフォードに召集される。"
+  },
+  "boa-hancock-post-timeskip": {
+    "name": "ハンコック (2年後)",
+    "description": "アマゾン・リリーで黒ひげと海軍を迎え撃つ。"
+  },
+  "brook-pre-timeskip": {
+    "name": "ブルック",
+    "description": "幽霊船で漂流していたアフロのガイコツ剣士。"
+  },
+  "brook-soul": {
+    "name": "魂",
+    "description": "魂を体から切り離して外へ飛ばす。"
+  },
+  "buggy-emperor": {
+    "name": "四皇バギー",
+    "description": "クロスギルドの表の顔。成り行きで四皇になった。"
+  },
+  "buggy-impel-down": {
+    "name": "バギー（インペルダウン）",
+    "description": "囚人服姿でインペルダウンからの脱獄をねらう。"
+  },
+  "buggy-orange-town": {
+    "name": "道化のバギー",
+    "description": "オレンジの町のバギー海賊団船長。バラバラの実の能力者。"
+  },
+  "buggy-star-clown": {
+    "name": "千両道化のバギー",
+    "description": "マントと三角帽の七武海。"
+  },
+  "caesar-clown-gas-form": {
+    "name": "シーザー（ガス）",
+    "description": "体をガスに変え、周囲の酸素を奪う。"
+  },
+  "caesar-clown-master": {
+    "name": "M・シーザー",
+    "description": "パンクハザードの科学者。ガスの自然系。"
+  },
+  "carrot-mink": {
+    "name": "キャロット",
+    "description": "ゾウで暮らすウサギのミンク族の戦士。"
+  },
+  "carrot-ruler": {
+    "name": "モコモ公国の王キャロット",
+    "description": "モコモ公国の王としての新しい装い。"
+  },
+  "carrot-sulong": {
+    "name": "月の獅子 キャロット",
+    "description": "満月の下で月の獅子となり、ビッグ・マムの艦隊を止める。"
+  },
+  "cavendish-hakuba": {
+    "name": "ハクバ",
+    "description": "眠っている間に現れる殺人鬼の人格。"
+  },
+  "cavendish-white-horse": {
+    "name": "白馬のキャベンディッシュ",
+    "description": "コリーダコロシアムに出場するナルシストの海賊。"
+  },
+  "charlotte-katakuri-sweet-commander": {
+    "name": "スイート三将星カタクリ",
+    "description": "見聞色の覇気で未来を見るスイート三将星。"
+  },
+  "charlotte-katakuri-unmasked": {
+    "name": "素顔のカタクリ",
+    "description": "隠していた口元を見せ、本気で戦う。"
+  },
+  "charlotte-linlin-big-mom": {
+    "name": "ビッグ・マム",
+    "description": "四皇の一人で、万国の女王。"
+  },
+  "charlotte-linlin-obasan": {
+    "name": "おリン",
+    "description": "ワノ国で記憶を失い、お玉を守る。"
+  },
+  "charlotte-linlin-young": {
+    "name": "幼少期のリンリン",
+    "description": "エルバフで過ごした幼少期の回想。"
+  },
+  "chopper-brain-point": {
+    "name": "頭脳強化",
+    "description": "小さな人獣型。普段の姿。"
+  },
+  "chopper-heavy-point": {
+    "name": "重量強化",
+    "description": "筋肉質な人型。"
+  },
+  "chopper-monster-point": {
+    "name": "怪物強化",
+    "description": "クマドリ戦で三個目のランブルボールを食べ、暴走した巨大な姿。"
+  },
+  "chopper-post-timeskip": {
+    "name": "チョッパー",
+    "description": "ランブルボールなしで使える新しい変形を身につけ、トリノ王国から戻る。"
+  },
+  "chopper-rumble-ball": {
+    "name": "ランブルボール",
+    "description": "ランブルボールで飛力・腕力・角・毛皮強化を使い分け、ワポルと戦う。"
+  },
+  "crocodile-cross-guild": {
+    "name": "クロコダイル（クロスギルド）",
+    "description": "ミホークとともにクロスギルドを設立した。"
+  },
+  "crocodile-impel-down": {
+    "name": "クロコダイル（インペルダウン）",
+    "description": "インペルダウンLEVEL6の囚人。ルフィに共闘を持ちかける。"
+  },
+  "crocodile-mr-0": {
+    "name": "サー・クロコダイル",
+    "description": "アラバスタの七武海。バロックワークスの秘密の社長。"
+  },
+  "don-krieg-armor": {
+    "name": "首領・クリーク",
+    "description": "武器だらけの鎧をまとう東の海の海賊提督。"
+  },
+  "donquixote-doflamingo-warlord": {
+    "name": "天夜叉ドフラミンゴ",
+    "description": "ピンクの羽コートの七武海。"
+  },
+  "dracule-mihawk-baratie": {
+    "name": "鷹の目のミホーク",
+    "description": "バラティエで小さなナイフだけでゾロを破る。"
+  },
+  "dracule-mihawk-cross-guild": {
+    "name": "クロスギルドのミホーク",
+    "description": "クロコダイルと並ぶクロスギルドの中心人物。"
+  },
+  "edward-newgate-marineford": {
+    "name": "頂上戦争の白ひげ",
+    "description": "エースを救うため艦隊を率いてマリンフォードに現れる。"
+  },
+  "edward-newgate-whitebeard": {
+    "name": "白ひげ",
+    "description": "「世界最強の男」と呼ばれる四皇。"
+  },
+  "emporio-ivankov-female": {
+    "name": "イワ子",
+    "description": "自らのホルモンで女性の姿になる。"
+  },
+  "emporio-ivankov-queen": {
+    "name": "イワンコフ女王",
+    "description": "インペルダウンLEVEL5.5の女王。ホルモンでルフィを救う。"
+  },
+  "enel-amaru": {
+    "name": "MAX2億V・雷神",
+    "description": "ルフィとの戦いで見せた、最大電圧の雷神の姿。"
+  },
+  "enel-god": {
+    "name": "神・エネル",
+    "description": "スカイピアの神を名乗る男。雷の自然系で心綱を使う。"
+  },
+  "eustass-kid-post-timeskip": {
+    "name": "ユースタス・キッド（2年後）",
+    "description": "失った左腕の代わりに金属の義手をつけている。"
+  },
+  "eustass-kid-supernova": {
+    "name": "ユースタス・キッド（超新星）",
+    "description": "磁力を操るシャボンディの超新星。"
+  },
+  "franky-post-timeskip": {
+    "name": "フランキー",
+    "description": "バルジモアで改造した新しい体「BF-37」。"
+  },
+  "franky-pre-timeskip": {
+    "name": "フランキー",
+    "description": "コーラで動くサイボーグ。フランキー一家の親分。"
+  },
+  "fujitora-admiral": {
+    "name": "大将・藤虎",
+    "description": "重力を操る盲目の海軍大将。"
+  },
+  "gecko-moria-post-timeskip": {
+    "name": "ゲッコー・モリア（2年後）",
+    "description": "アブサロムを取り戻すためハチノスに乗り込む。"
+  },
+  "gecko-moria-shadows-asgard": {
+    "name": "影の集合地",
+    "description": "千の影を取り込み、巨人のような姿になる。"
+  },
+  "gecko-moria-thriller-bark": {
+    "name": "ゲッコー・モリア",
+    "description": "影を奪ってゾンビ軍団を作る七武海。"
+  },
+  "general-franky": {
+    "name": "フランキー将軍",
+    "description": "二台の乗り物が合体した、フランキーが操縦する巨大ロボ。"
+  },
+  "gol-d-roger-execution": {
+    "name": "処刑台のロジャー",
+    "description": "ローグタウンでの最期の言葉が大海賊時代の幕を開ける。"
+  },
+  "gol-d-roger-kamusari": {
+    "name": "神避",
+    "description": "「神避」で白ひげと激突する。"
+  },
+  "hody-jones-aged": {
+    "name": "老いたホーディ",
+    "description": "E・Sの乱用で老いてしまった姿。"
+  },
+  "hody-jones-energy-steroid": {
+    "name": "ホーディ（E・S）",
+    "description": "E・Sの過剰摂取でサメの特徴が際立つ。"
+  },
+  "hody-jones-new-fish-man": {
+    "name": "ホーディ・ジョーンズ",
+    "description": "新魚人海賊団の船長。"
+  },
+  "jinbe-straw-hat": {
+    "name": "ジンベエ",
+    "description": "ワノ国で操舵手として正式に仲間入りする。"
+  },
+  "jinbe-sun-pirates": {
+    "name": "ジンベエ",
+    "description": "魚人島の回想で描かれる、タイヨウの海賊団時代の姿。"
+  },
+  "jinbe-warlord": {
+    "name": "ジンベエ",
+    "description": "白ひげとの戦いを拒み、インペルダウンに投獄された元七武海。"
+  },
+  "kaido-dragon": {
+    "name": "カイドウ（龍）",
+    "description": "巨大な青龍の姿（動物系幻獣種）。"
+  },
+  "kaido-human": {
+    "name": "百獣のカイドウ",
+    "description": "「この世における最強生物」の人の姿。"
+  },
+  "kaido-hybrid": {
+    "name": "カイドウ（人獣型）",
+    "description": "鬼ヶ島の屋上で見せた人獣型。"
+  },
+  "kaido-young": {
+    "name": "若き日のカイドウ",
+    "description": "四皇になる前の過去を描く回想。"
+  },
+  "kizaru-sabaody": {
+    "name": "大将・黄猿",
+    "description": "光の速さで動く海軍大将。光の自然系。"
+  },
+  "koby-cabin-boy": {
+    "name": "アルビダ海賊団のコビー",
+    "description": "ルフィが旅で最初に出会った友達。"
+  },
+  "koby-post-timeskip": {
+    "name": "コビー（2年後）",
+    "description": "二年間の修業を経た海軍将校。"
+  },
+  "koby-water-seven": {
+    "name": "曹長コビー",
+    "description": "ガープに鍛えられ、ヘルメッポとともに再登場する。"
+  },
+  "kozuki-momonosuke-adult": {
+    "name": "モモの助 (大人)",
+    "description": "しのぶの力で20年分成長し、巨大な龍となって鬼ヶ島を支える。"
+  },
+  "kozuki-momonosuke-child": {
+    "name": "モモの助 (子供)",
+    "description": "人の姿に戻り、錦えもんと再会する。"
+  },
+  "kozuki-momonosuke-dragon": {
+    "name": "モモの助 (龍)",
+    "description": "ルフィがパンクハザードで出会った桃色の小さな龍。"
+  },
+  "kozuki-momonosuke-shogun": {
+    "name": "将軍モモの助",
+    "description": "カイドウが倒れたあと、ワノ国の新しい将軍となる。"
+  },
+  "kozuki-oden-boiled": {
+    "name": "釜茹でのおでん",
+    "description": "家臣を救うため、釜茹でに一時間耐え抜く。"
+  },
+  "kozuki-oden-roger-pirates": {
+    "name": "ロジャー海賊団のおでん",
+    "description": "ポーネグリフを読むため、ロジャーの航海に加わる。"
+  },
+  "kozuki-oden-young": {
+    "name": "若き日のおでん",
+    "description": "海へ出る前の、ワノ国の型破りな侍。"
+  },
+  "kuro-klahadore": {
+    "name": "クラハドール",
+    "description": "シロップ村でカヤに仕える執事。"
+  },
+  "kuro-thousand-plans": {
+    "name": "百計のクロ",
+    "description": "猫の爪と「抜き足」を使う船長。"
+  },
+  "luffy-gear-fifth": {
+    "name": "ギア5",
+    "description": "ヒトヒトの実 モデル“ニカ”の覚醒。太陽の神の姿。"
+  },
+  "luffy-gear-fourth-boundman": {
+    "name": "ギア4 バウンドマン",
+    "description": "武装色の覇気で覆った筋肉をふくらませ、弾み続ける。"
+  },
+  "luffy-gear-fourth-snakeman": {
+    "name": "ギア4 スネイクマン",
+    "description": "拳の軌道が変わる速度重視の姿。カタクリ戦で編み出した。"
+  },
+  "luffy-gear-fourth-tankman": {
+    "name": "ギア4 タンクマン",
+    "description": "ビスケットを食べて丸くなった姿。クラッカー戦で使用。"
+  },
+  "luffy-gear-second": {
+    "name": "ギア2",
+    "description": "血流を加速させ、体から蒸気を上げて高速で動く。"
+  },
+  "luffy-gear-third": {
+    "name": "ギア3",
+    "description": "骨に空気を入れて手足を巨大化させる。"
+  },
+  "luffy-lucy": {
+    "name": "ルーシー",
+    "description": "ドレスローザのコリーダコロシアムでの剣闘士の変装。"
+  },
+  "luffy-nightmare": {
+    "name": "ナイトメアルフィ",
+    "description": "スリラーバークで百の影を取り込み、青く巨大な姿になる。"
+  },
+  "luffy-post-timeskip": {
+    "name": "ルフィ",
+    "description": "レイリーとの二年の修業を終えて帰還。胸に×の傷があり、覇気を使う。"
+  },
+  "luffy-pre-timeskip": {
+    "name": "ルフィ",
+    "description": "赤いベストと麦わら帽子のおなじみの姿。"
+  },
+  "luffytaro": {
+    "name": "ルフィ太郎",
+    "description": "ワノ国での着物姿の変装。"
+  },
+  "marco-commander": {
+    "name": "不死鳥マルコ",
+    "description": "白ひげ海賊団の一番隊隊長。"
+  },
+  "marco-phoenix": {
+    "name": "不死鳥形態",
+    "description": "マリンフォードで見せた、青い炎の不死鳥への変身。"
+  },
+  "marco-wano": {
+    "name": "ワノ国のマルコ",
+    "description": "スフィンクスで暮らす医者。"
+  },
+  "marshall-d-teach-blackbeard": {
+    "name": "黒ひげ",
+    "description": "ルフィがジャヤで出会った、夢を信じる海賊。"
+  },
+  "marshall-d-teach-emperor": {
+    "name": "四皇・黒ひげ",
+    "description": "分かれたひげと船長のコートをまとう四皇。"
+  },
+  "miss-all-sunday": {
+    "name": "ミス・オールサンデー",
+    "description": "バロックワークスの副社長でクロコダイルの相棒。"
+  },
+  "monkey-d-dragon-loguetown": {
+    "name": "ローグタウンのドラゴン",
+    "description": "嵐のローグタウンに現れたフードの男。"
+  },
+  "monkey-d-dragon-young": {
+    "name": "若き日のドラゴン",
+    "description": "自勇軍とともに戦う元海兵。"
+  },
+  "monkey-d-garp-hero": {
+    "name": "拳骨のガープ",
+    "description": "コビーとヘルメッポを弟子にする海軍中将。"
+  },
+  "monkey-d-garp-post-timeskip": {
+    "name": "ガープ（2年後）",
+    "description": "ひげも髪も白くなったが、今も海軍にいる。"
+  },
+  "monkey-d-garp-young": {
+    "name": "若き日のガープ",
+    "description": "ロジャーと共闘したゴッドバレー事件の英雄。"
+  },
+  "nami-post-timeskip": {
+    "name": "ナミ",
+    "description": "魔法の天候棒を手にウェザリアから戻る。"
+  },
+  "nami-pre-timeskip": {
+    "name": "ナミ",
+    "description": "海賊専門の泥棒で、優れた航海士。"
+  },
+  "nefertari-cobra-king": {
+    "name": "コブラ王",
+    "description": "内乱寸前のアラバスタを治める国王。"
+  },
+  "nefertari-cobra-reverie": {
+    "name": "世界会議のコブラ",
+    "description": "五老星にネフェルタリ・D・リリィについて尋ねる。"
+  },
+  "nefertari-vivi-farewell": {
+    "name": "仲間の印",
+    "description": "腕を掲げて麦わらの一味に別れを告げる。"
+  },
+  "nefertari-vivi-miss-wednesday": {
+    "name": "ミス・ウェンズデー",
+    "description": "ウイスキーピークのバロックワークス社員。"
+  },
+  "nefertari-vivi-princess": {
+    "name": "ビビ王女",
+    "description": "アラバスタの王女であることが明かされる。"
+  },
+  "nefertari-vivi-reverie": {
+    "name": "世界会議のビビ",
+    "description": "アラバスタを代表して世界会議へ向かう。"
+  },
+  "portgas-d-ace-child": {
+    "name": "幼少期のエース",
+    "description": "コルボ山のダダン一家のもとで過ごした幼少期。"
+  },
+  "portgas-d-ace-fire-fist": {
+    "name": "火拳のエース",
+    "description": "メラメラの実を持つ白ひげ海賊団の隊長。黒ひげを追ってアラバスタに現れる。"
+  },
+  "portgas-d-ace-marineford": {
+    "name": "頂上戦争のエース",
+    "description": "マリンフォードの処刑台で鎖につながれ、処刑を待つ。"
+  },
+  "rob-lucci-awakened": {
+    "name": "ルッチ（覚醒）",
+    "description": "エッグヘッドで見せた動物系の覚醒。"
+  },
+  "rob-lucci-cp9": {
+    "name": "ロブ・ルッチ（CP9）",
+    "description": "六式を極めたCP9最強の男。"
+  },
+  "rob-lucci-galley-la": {
+    "name": "ルッチ（ガレーラ）",
+    "description": "ハトのハットリを連れたガレーラの船大工。"
+  },
+  "rob-lucci-leopard": {
+    "name": "ルッチ（人獣型）",
+    "description": "ネコネコの実の人獣型。"
+  },
+  "robin-demonio-fleur": {
+    "name": "悪魔咲き",
+    "description": "鬼ヶ島のブラックマリア戦で見せた巨大な悪魔の姿。"
+  },
+  "robin-post-timeskip": {
+    "name": "ロビン",
+    "description": "革命軍と過ごした二年を経て戻る。"
+  },
+  "robin-pre-timeskip": {
+    "name": "ロビン",
+    "description": "麦わらの一味の考古学者。"
+  },
+  "ryokugyu-admiral": {
+    "name": "大将・緑牛",
+    "description": "カイドウの敗北後にワノ国へ現れる。"
+  },
+  "ryokugyu-forest": {
+    "name": "緑牛（森）",
+    "description": "養分を吸い取る森の自然系。"
+  },
+  "sabo-child": {
+    "name": "幼少期のサボ",
+    "description": "エースとルフィの義兄弟。"
+  },
+  "sabo-lucy": {
+    "name": "ルーシー (サボ)",
+    "description": "ルーシーの変装を引き継ぎ、メラメラの実をかけてコロシアムに出場する。"
+  },
+  "sabo-mera-mera": {
+    "name": "メラメラの実のサボ",
+    "description": "エースの実を食べ、ドレスローザで初めて火拳を放つ。"
+  },
+  "sanji-diable-jambe": {
+    "name": "悪魔風脚",
+    "description": "摩擦で赤熱させた脚。エニエス・ロビーのジャブラ戦で初披露。"
+  },
+  "sanji-ifrit-jambe": {
+    "name": "魔神風脚",
+    "description": "ジェルマの外骨格が目覚めたあとの青い炎。鬼ヶ島のクイーン戦で使用。"
+  },
+  "sanji-mr-prince": {
+    "name": "Mr.プリンス",
+    "description": "アラバスタでレインディナーズに潜入するときの偽名。"
+  },
+  "sanji-post-timeskip": {
+    "name": "サンジ",
+    "description": "前髪の分け目を変え、空中歩行を身につけてカマバッカ王国から戻る。"
+  },
+  "sanji-pre-timeskip": {
+    "name": "サンジ",
+    "description": "黒いスーツを着たバラティエの料理人。"
+  },
+  "sanji-stealth-black": {
+    "name": "レイドスーツ ステルスブラック",
+    "description": "透明になれるジェルマのスーツ。"
+  },
+  "sengoku-daibutsu": {
+    "name": "センゴク（大仏）",
+    "description": "衝撃波を放つ巨大な黄金の大仏（動物系幻獣種）。"
+  },
+  "sengoku-fleet-admiral": {
+    "name": "元帥センゴク",
+    "description": "全海兵を率いる海軍元帥。"
+  },
+  "sengoku-inspector": {
+    "name": "大目付センゴク",
+    "description": "元帥を退き、ヤギとおかきを連れている。"
+  },
+  "shanks-foosha": {
+    "name": "フーシャ村のシャンクス",
+    "description": "ルフィに麦わら帽子を託し、片腕を失う。"
+  },
+  "shanks-marineford": {
+    "name": "頂上戦争を止めるシャンクス",
+    "description": "マリンフォードに現れ、戦争を終わらせる。"
+  },
+  "shirahoshi-princess": {
+    "name": "しらほし姫",
+    "description": "硬殻塔にこもる巨大な人魚姫。"
+  },
+  "silvers-rayleigh-coater": {
+    "name": "冥王レイリー",
+    "description": "シャボンディ諸島のコーティング屋。"
+  },
+  "silvers-rayleigh-young": {
+    "name": "若き日のレイリー",
+    "description": "ロジャー海賊団時代のロジャーの右腕。"
+  },
+  "smoker-loguetown": {
+    "name": "白猟のスモーカー",
+    "description": "ローグタウンの海軍大佐。煙の自然系。"
+  },
+  "smoker-post-timeskip": {
+    "name": "スモーカー (2年後)",
+    "description": "G-5の海軍中将。"
+  },
+  "sogeking": {
+    "name": "そげキング",
+    "description": "狙撃の島から来たという仮面の狙撃手。"
+  },
+  "soul-king-brook": {
+    "name": "ソウルキング",
+    "description": "シャボンディ諸島でツアー最終公演を行うロックスター。"
+  },
+  "tashigi-loguetown": {
+    "name": "たしぎ (ローグタウン)",
+    "description": "ローグタウンでゾロと剣を交える海軍の女剣士。"
+  },
+  "tashigi-post-timeskip": {
+    "name": "たしぎ (2年後)",
+    "description": "G-5の海軍大佐。"
+  },
+  "trafalgar-law-child": {
+    "name": "幼少期のロー",
+    "description": "珀鉛病を患うフレバンスの生き残り。"
+  },
+  "trafalgar-law-pre-timeskip": {
+    "name": "トラファルガー・ロー (2年前)",
+    "description": "ハートの海賊団船長で、シャボンディの超新星の一人。"
+  },
+  "trafalgar-law-warlord": {
+    "name": "七武海ロー",
+    "description": "二年後、七武海としてパンクハザードに現れる。"
+  },
+  "usopp-post-timeskip": {
+    "name": "ウソップ",
+    "description": "たくましくなり、ポップグリーンを手にボーイン列島から戻る。"
+  },
+  "usopp-pre-timeskip": {
+    "name": "ウソップ",
+    "description": "パチンコを使うシロップ村のうそつき。"
+  },
+  "vegapunk-lilith": {
+    "name": "ベガパンク・リリス",
+    "description": "「悪」のサテライト。エッグヘッドで麦わらの一味を迎える。"
+  },
+  "vegapunk-shaka": {
+    "name": "ベガパンク・シャカ",
+    "description": "ほかのサテライトをまとめる「正」のサテライト。"
+  },
+  "vegapunk-stella": {
+    "name": "ベガパンク・ステラ",
+    "description": "ベガパンクの本体。科学力は500年先を行くといわれる。"
+  },
+  "wapol-house": {
+    "name": "ワポルハウス",
+    "description": "食べたものを取り込み、家の姿になる。"
+  },
+  "wapol-tin-plate": {
+    "name": "ブリキのワポル",
+    "description": "バクバクの実で何でも食べるドラムの暴君。"
+  },
+  "yamato-child": {
+    "name": "幼少期のヤマト",
+    "description": "おでんの処刑を見届け、その日誌を受け継ぐ。"
+  },
+  "yamato-hybrid": {
+    "name": "ヤマト 人獣型",
+    "description": "鬼ヶ島の屋上のカイドウ戦で見せた、神の狼の姿。"
+  },
+  "yamato-oden": {
+    "name": "ヤマト",
+    "description": "鬼ヶ島でおでんを名乗り、金棒を振るう。"
+  },
+  "zoro-asura": {
+    "name": "阿修羅",
+    "description": "三つの顔と六本の腕で放つ九刀流。エニエス・ロビーのカク戦で初披露。"
+  },
+  "zoro-post-timeskip": {
+    "name": "ゾロ",
+    "description": "ミホークとの修業を終えて帰還。左目に傷があり、武装色の覇気を使う。"
+  },
+  "zoro-pre-timeskip": {
+    "name": "ゾロ",
+    "description": "緑の腹巻きと黒い手ぬぐいの海賊狩り。"
+  },
+  "zorojuro": {
+    "name": "ゾロ十郎",
+    "description": "ワノ国での侍の変装。"
+  }
+}

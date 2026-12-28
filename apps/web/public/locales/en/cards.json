@@ -1,0 +1,658 @@
+{
+  "akainu-admiral": {
+    "name": "Admiral Akainu",
+    "description": "Admiral of Absolute Justice; magma Logia."
+  },
+  "akainu-fleet-admiral": {
+    "name": "Fleet Admiral Sakazuki",
+    "description": "Fleet Admiral after defeating Kuzan on Punk Hazard."
+  },
+  "aokiji-admiral": {
+    "name": "Admiral Aokiji",
+    "description": "Easygoing admiral of Lazy Justice; ice Logia."
+  },
+  "aokiji-blackbeard": {
+    "name": "Kuzan (Blackbeard Pirates)",
+    "description": "Captain of the Blackbeard Pirates' tenth ship."
+  },
+  "aokiji-wanderer": {
+    "name": "Wandering Kuzan",
+    "description": "Former admiral who goes his own way after leaving the Marines."
+  },
+  "arlong-saw": {
+    "name": "Arlong the Saw",
+    "description": "Saw-shark fish-man and lord of Arlong Park."
+  },
+  "bartholomew-kuma-tyrant": {
+    "name": "\"Tyrant\" Kuma",
+    "description": "Silent Warlord who always carries a Bible."
+  },
+  "bartholomew-kuma-young": {
+    "name": "Young Kuma",
+    "description": "Young Kuma, who serves at the church in the Sorbet Kingdom."
+  },
+  "bartolomeo-cannibal": {
+    "name": "\"Cannibal\" Bartolomeo",
+    "description": "Pirate at the Corrida Colosseum, booed by the whole crowd."
+  },
+  "boa-hancock-empress": {
+    "name": "Pirate Empress Boa Hancock",
+    "description": "Empress of Amazon Lily and Warlord of the Sea."
+  },
+  "boa-hancock-marineford": {
+    "name": "Hancock (Marineford)",
+    "description": "Answers the call to Marineford as a Warlord."
+  },
+  "boa-hancock-post-timeskip": {
+    "name": "Hancock (post-timeskip)",
+    "description": "Faces Blackbeard and the Marines on Amazon Lily."
+  },
+  "brook-pre-timeskip": {
+    "name": "Brook (Pre-Timeskip)",
+    "description": "Skeleton swordsman with an afro, adrift on a ghost ship."
+  },
+  "brook-soul": {
+    "name": "Brook (Soul Form)",
+    "description": "Separates his soul from his body and sends it out."
+  },
+  "buggy-emperor": {
+    "name": "Emperor Buggy",
+    "description": "Face of Cross Guild and, without meaning to, an Emperor."
+  },
+  "buggy-impel-down": {
+    "name": "Buggy (Impel Down)",
+    "description": "In prison stripes, looking for a way out of Impel Down."
+  },
+  "buggy-orange-town": {
+    "name": "Buggy the Clown",
+    "description": "Captain of the Buggy Pirates in Orange Town; Chop-Chop Fruit."
+  },
+  "buggy-star-clown": {
+    "name": "Buggy the Star Clown",
+    "description": "Warlord with a cape and a tricorne hat."
+  },
+  "caesar-clown-gas-form": {
+    "name": "Caesar Gas Form",
+    "description": "Turns into gas and removes the oxygen around him."
+  },
+  "caesar-clown-master": {
+    "name": "Master Caesar",
+    "description": "Scientist on Punk Hazard; gas Logia."
+  },
+  "carrot-mink": {
+    "name": "Carrot",
+    "description": "Rabbit mink and warrior of Zou."
+  },
+  "carrot-ruler": {
+    "name": "Carrot (Ruler)",
+    "description": "New outfit as ruler of the Mokomo Dukedom."
+  },
+  "carrot-sulong": {
+    "name": "Carrot (Sulong)",
+    "description": "Sulong transformation under the full moon to stop Big Mom's fleet."
+  },
+  "cavendish-hakuba": {
+    "name": "Hakuba",
+    "description": "His murderous other self, who acts while he sleeps."
+  },
+  "cavendish-white-horse": {
+    "name": "\"Cavendish of the White Horse\"",
+    "description": "Vain pirate competing at the Corrida Colosseum."
+  },
+  "charlotte-katakuri-sweet-commander": {
+    "name": "Katakuri (Sweet Commander)",
+    "description": "Sweet Commander whose Observation Haki sees the future."
+  },
+  "charlotte-katakuri-unmasked": {
+    "name": "Unmasked Katakuri",
+    "description": "Shows his mouth and takes the fight seriously."
+  },
+  "charlotte-linlin-big-mom": {
+    "name": "Big Mom",
+    "description": "Emperor of the Sea and queen of Totto Land."
+  },
+  "charlotte-linlin-obasan": {
+    "name": "Amnesiac Big Mom",
+    "description": "Loses her memory in Wano and looks after Tama."
+  },
+  "charlotte-linlin-young": {
+    "name": "Young Linlin",
+    "description": "Flashback to her childhood on Elbaph."
+  },
+  "chopper-brain-point": {
+    "name": "Brain Point",
+    "description": "Small hybrid form, his usual look."
+  },
+  "chopper-heavy-point": {
+    "name": "Heavy Point",
+    "description": "Muscular human form."
+  },
+  "chopper-monster-point": {
+    "name": "Monster Point",
+    "description": "Uncontrolled giant after three Rumble Balls against Kumadori."
+  },
+  "chopper-post-timeskip": {
+    "name": "Chopper (Post-Timeskip)",
+    "description": "Returns from Torino with new points that need no Rumble Ball."
+  },
+  "chopper-rumble-ball": {
+    "name": "Rumble Ball Points",
+    "description": "Rumble Balls unlock Jumping, Arm, Horn and Guard Point against Wapol."
+  },
+  "crocodile-cross-guild": {
+    "name": "Crocodile (Cross Guild)",
+    "description": "Co-founder of Cross Guild with Mihawk."
+  },
+  "crocodile-impel-down": {
+    "name": "Crocodile (Impel Down)",
+    "description": "Level 6 prisoner in Impel Down who offers to team up with Luffy."
+  },
+  "crocodile-mr-0": {
+    "name": "Sir Crocodile (Mr. 0)",
+    "description": "Warlord and secret leader of Baroque Works in Arabasta."
+  },
+  "don-krieg-armor": {
+    "name": "Don Krieg (Armor)",
+    "description": "Pirate admiral of the East Blue in armor packed with weapons."
+  },
+  "donquixote-doflamingo-warlord": {
+    "name": "Heavenly Yaksha Doflamingo",
+    "description": "Warlord with a pink feather coat."
+  },
+  "dracule-mihawk-baratie": {
+    "name": "\"Hawk-Eyes\" Mihawk",
+    "description": "Beats Zoro at the Baratie with a tiny knife."
+  },
+  "dracule-mihawk-cross-guild": {
+    "name": "Mihawk (Cross Guild)",
+    "description": "Leader of Cross Guild alongside Crocodile."
+  },
+  "edward-newgate-marineford": {
+    "name": "Whitebeard at Marineford",
+    "description": "Arrives at Marineford with his fleet to save Ace."
+  },
+  "edward-newgate-whitebeard": {
+    "name": "Whitebeard",
+    "description": "The strongest man in the world, an Emperor of the Sea."
+  },
+  "emporio-ivankov-female": {
+    "name": "Ivankov (female)",
+    "description": "Turns into a woman with their own hormones."
+  },
+  "emporio-ivankov-queen": {
+    "name": "Queen Ivankov",
+    "description": "Queen of Level 5.5 in Impel Down; saves Luffy with hormones."
+  },
+  "enel-amaru": {
+    "name": "Max 200,000,000 Volt Amaru",
+    "description": "Thunder god form at full voltage against Luffy."
+  },
+  "enel-god": {
+    "name": "God Enel",
+    "description": "Self-proclaimed god of Skypiea; lightning Logia and Mantra."
+  },
+  "eustass-kid-post-timeskip": {
+    "name": "Eustass Kid (post-timeskip)",
+    "description": "With a metal arm in place of his left one."
+  },
+  "eustass-kid-supernova": {
+    "name": "Eustass Kid (Supernova)",
+    "description": "Supernova in Sabaody with magnetic powers."
+  },
+  "franky-post-timeskip": {
+    "name": "Franky (Post-Timeskip)",
+    "description": "Rebuilt body, the BF-37, made in Baldimore."
+  },
+  "franky-pre-timeskip": {
+    "name": "Franky (Pre-Timeskip)",
+    "description": "Cola-powered cyborg and boss of the Franky Family."
+  },
+  "fujitora-admiral": {
+    "name": "Admiral Fujitora",
+    "description": "Blind admiral who controls gravity."
+  },
+  "gecko-moria-post-timeskip": {
+    "name": "Gecko Moria (post-timeskip)",
+    "description": "Storms Hachinosu to rescue Absalom."
+  },
+  "gecko-moria-shadows-asgard": {
+    "name": "Shadow's Asgard Moria",
+    "description": "Absorbs 1,000 shadows and becomes a giant."
+  },
+  "gecko-moria-thriller-bark": {
+    "name": "Gecko Moria",
+    "description": "Warlord who steals shadows for his zombie army."
+  },
+  "general-franky": {
+    "name": "General Franky",
+    "description": "Giant robot piloted by Franky, built from two of his vehicles."
+  },
+  "gol-d-roger-execution": {
+    "name": "Roger (execution)",
+    "description": "His last words in Loguetown begin the Great Pirate Era."
+  },
+  "gol-d-roger-kamusari": {
+    "name": "Roger: Divine Departure",
+    "description": "Clashes with Whitebeard using Divine Departure."
+  },
+  "hody-jones-aged": {
+    "name": "Aged Hody",
+    "description": "Grown old from abusing Energy Steroids."
+  },
+  "hody-jones-energy-steroid": {
+    "name": "Hody (Energy Steroid)",
+    "description": "An Energy Steroid overdose brings out his shark features."
+  },
+  "hody-jones-new-fish-man": {
+    "name": "Hody Jones",
+    "description": "Captain of the New Fish-Man Pirates."
+  },
+  "jinbe-straw-hat": {
+    "name": "Jinbe (Straw Hat)",
+    "description": "Officially joins as helmsman in Wano."
+  },
+  "jinbe-sun-pirates": {
+    "name": "Jinbe (Sun Pirates)",
+    "description": "Member of the Sun Pirates in the Fish-Man Island flashback."
+  },
+  "jinbe-warlord": {
+    "name": "Jinbe (Warlord)",
+    "description": "Former Warlord jailed in Impel Down for refusing to fight Whitebeard."
+  },
+  "kaido-dragon": {
+    "name": "Kaido Dragon Form",
+    "description": "Giant azure dragon (Mythical Zoan)."
+  },
+  "kaido-human": {
+    "name": "Kaido of the Beasts",
+    "description": "Human form: the strongest creature in the world."
+  },
+  "kaido-hybrid": {
+    "name": "Kaido Hybrid Form",
+    "description": "Human-dragon form on the roof of Onigashima."
+  },
+  "kaido-young": {
+    "name": "Young Kaido",
+    "description": "Flashback to his past, before he became an Emperor."
+  },
+  "kizaru-sabaody": {
+    "name": "Admiral Kizaru",
+    "description": "Admiral who moves at the speed of light; light Logia."
+  },
+  "koby-cabin-boy": {
+    "name": "Koby (Alvida's cabin boy)",
+    "description": "Luffy's first friend on his journey."
+  },
+  "koby-post-timeskip": {
+    "name": "Koby (Post-Timeskip)",
+    "description": "Marine officer after two years of training."
+  },
+  "koby-water-seven": {
+    "name": "Koby (Master Chief Petty Officer)",
+    "description": "Returns alongside Helmeppo after training under Garp."
+  },
+  "kozuki-momonosuke-adult": {
+    "name": "Momonosuke (adult)",
+    "description": "Shinobu ages him 20 years so that, as a great dragon, he can lift Onigashima."
+  },
+  "kozuki-momonosuke-child": {
+    "name": "Momonosuke (child)",
+    "description": "Reunites with Kin'emon after regaining his human form."
+  },
+  "kozuki-momonosuke-dragon": {
+    "name": "Momonosuke (dragon)",
+    "description": "Little pink dragon Luffy finds on Punk Hazard."
+  },
+  "kozuki-momonosuke-shogun": {
+    "name": "Shogun Momonosuke",
+    "description": "New shogun of Wano after Kaido's fall."
+  },
+  "kozuki-oden-boiled": {
+    "name": "Oden (execution)",
+    "description": "Endures an hour in the boiling pot to save his retainers."
+  },
+  "kozuki-oden-roger-pirates": {
+    "name": "Oden (Roger Pirates)",
+    "description": "Joins Roger's voyage to read the Poneglyphs."
+  },
+  "kozuki-oden-young": {
+    "name": "Young Oden",
+    "description": "Wano's wild samurai before setting out to sea."
+  },
+  "kuro-klahadore": {
+    "name": "Klahadore",
+    "description": "Kaya's butler in Syrup Village."
+  },
+  "kuro-thousand-plans": {
+    "name": "Kuro of a Hundred Plans",
+    "description": "Captain with cat claws and Silent Step."
+  },
+  "luffy-gear-fifth": {
+    "name": "Gear Fifth",
+    "description": "Awakening of the Human-Human Fruit, Model: Nika, the Sun God."
+  },
+  "luffy-gear-fourth-boundman": {
+    "name": "Gear Fourth: Boundman",
+    "description": "Inflated muscles coated in Armament Haki; never stops bouncing."
+  },
+  "luffy-gear-fourth-snakeman": {
+    "name": "Gear Fourth: Snakeman",
+    "description": "Speed form whose punches change direction, created to fight Katakuri."
+  },
+  "luffy-gear-fourth-tankman": {
+    "name": "Gear Fourth: Tankman",
+    "description": "Round form after eating biscuits, used against Cracker."
+  },
+  "luffy-gear-second": {
+    "name": "Gear Second",
+    "description": "Pumps his blood faster: steaming body and extreme speed."
+  },
+  "luffy-gear-third": {
+    "name": "Gear Third",
+    "description": "Inflates his bones to create giant limbs."
+  },
+  "luffy-lucy": {
+    "name": "Lucy",
+    "description": "Gladiator disguise at the Corrida Colosseum in Dressrosa."
+  },
+  "luffy-nightmare": {
+    "name": "Nightmare Luffy",
+    "description": "Luffy absorbs 100 shadows on Thriller Bark and turns huge and blue."
+  },
+  "luffy-post-timeskip": {
+    "name": "Luffy (Post-Timeskip)",
+    "description": "Returns to Sabaody after two years training with Rayleigh, with an X-shaped scar and Haki."
+  },
+  "luffy-pre-timeskip": {
+    "name": "Luffy (Pre-Timeskip)",
+    "description": "Classic look with a red vest and a straw hat."
+  },
+  "luffytaro": {
+    "name": "Luffytaro",
+    "description": "Kimono disguise in Wano Country."
+  },
+  "marco-commander": {
+    "name": "Marco the Phoenix",
+    "description": "First commander of the Whitebeard Pirates."
+  },
+  "marco-phoenix": {
+    "name": "Marco (Phoenix form)",
+    "description": "Full transformation into a blue-flamed phoenix at Marineford."
+  },
+  "marco-wano": {
+    "name": "Marco (Wano)",
+    "description": "Doctor on the island of Sphinx."
+  },
+  "marshall-d-teach-blackbeard": {
+    "name": "Blackbeard",
+    "description": "Pirate Luffy meets on Jaya, a believer in dreams."
+  },
+  "marshall-d-teach-emperor": {
+    "name": "Emperor Blackbeard",
+    "description": "Emperor with a split beard and a captain's coat."
+  },
+  "miss-all-sunday": {
+    "name": "Miss All Sunday",
+    "description": "Vice president of Baroque Works and Crocodile's partner."
+  },
+  "monkey-d-dragon-loguetown": {
+    "name": "Dragon (Loguetown)",
+    "description": "Hooded man who appears in Loguetown during the storm."
+  },
+  "monkey-d-dragon-young": {
+    "name": "Young Dragon",
+    "description": "Former Marine who fights alongside the Freedom Fighters."
+  },
+  "monkey-d-garp-hero": {
+    "name": "Garp \"The Fist\"",
+    "description": "Vice admiral who takes on Koby and Helmeppo as trainees."
+  },
+  "monkey-d-garp-post-timeskip": {
+    "name": "Garp (Post-Timeskip)",
+    "description": "His beard and hair now grey, he is still with the Marines."
+  },
+  "monkey-d-garp-young": {
+    "name": "Young Garp",
+    "description": "Hero of the God Valley Incident alongside Roger."
+  },
+  "nami-post-timeskip": {
+    "name": "Nami (Post-Timeskip)",
+    "description": "Returns from Weatheria with the Sorcery Clima-Tact."
+  },
+  "nami-pre-timeskip": {
+    "name": "Nami (Pre-Timeskip)",
+    "description": "Thief who only steals from pirates, and a gifted navigator."
+  },
+  "nefertari-cobra-king": {
+    "name": "King Cobra",
+    "description": "King of Arabasta, a country on the brink of civil war."
+  },
+  "nefertari-cobra-reverie": {
+    "name": "Cobra (Reverie)",
+    "description": "Asks the Five Elders about Nefertari D. Lili."
+  },
+  "nefertari-vivi-farewell": {
+    "name": "Vivi (farewell)",
+    "description": "Says goodbye to the Straw Hats with her arm raised."
+  },
+  "nefertari-vivi-miss-wednesday": {
+    "name": "Miss Wednesday",
+    "description": "Baroque Works agent in Whisky Peak."
+  },
+  "nefertari-vivi-princess": {
+    "name": "Princess Vivi",
+    "description": "Revealed to be the princess of Arabasta."
+  },
+  "nefertari-vivi-reverie": {
+    "name": "Vivi (Reverie)",
+    "description": "Sets sail for the Reverie on behalf of Arabasta."
+  },
+  "portgas-d-ace-child": {
+    "name": "Young Ace",
+    "description": "Childhood on Mt. Colubo with the Dadan Family."
+  },
+  "portgas-d-ace-fire-fist": {
+    "name": "\"Fire Fist\" Ace",
+    "description": "Whitebeard commander with the Flame-Flame Fruit; arrives in Arabasta looking for Blackbeard."
+  },
+  "portgas-d-ace-marineford": {
+    "name": "Ace (Marineford)",
+    "description": "Chained on the scaffold at Marineford, awaiting execution."
+  },
+  "rob-lucci-awakened": {
+    "name": "Awakened Lucci",
+    "description": "Awakening of his Zoan on Egghead."
+  },
+  "rob-lucci-cp9": {
+    "name": "Rob Lucci (CP9)",
+    "description": "CP9's strongest agent and master of the Six Powers."
+  },
+  "rob-lucci-galley-la": {
+    "name": "Lucci (Galley-La)",
+    "description": "Galley-La shipwright with his pigeon Hattori."
+  },
+  "rob-lucci-leopard": {
+    "name": "Lucci Leopard Hybrid",
+    "description": "Human-leopard form of the Cat-Cat Fruit."
+  },
+  "robin-demonio-fleur": {
+    "name": "Demonio Fleur",
+    "description": "Giant demonic form against Black Maria on Onigashima."
+  },
+  "robin-post-timeskip": {
+    "name": "Robin (Post-Timeskip)",
+    "description": "Returns after two years with the Revolutionary Army."
+  },
+  "robin-pre-timeskip": {
+    "name": "Robin (Pre-Timeskip)",
+    "description": "The Straw Hats' archaeologist."
+  },
+  "ryokugyu-admiral": {
+    "name": "Admiral Ryokugyu",
+    "description": "Appears in Wano after Kaido's defeat."
+  },
+  "ryokugyu-forest": {
+    "name": "Ryokugyu Forest Form",
+    "description": "Forest Logia that drains nutrients."
+  },
+  "sabo-child": {
+    "name": "Young Sabo",
+    "description": "Sworn brother of Ace and Luffy."
+  },
+  "sabo-lucy": {
+    "name": "Sabo as Lucy",
+    "description": "Takes over the Lucy disguise to compete for the Flame-Flame Fruit at the Corrida Colosseum."
+  },
+  "sabo-mera-mera": {
+    "name": "Sabo (Flame-Flame Fruit)",
+    "description": "Eats Ace's fruit and uses Fire Fist for the first time in Dressrosa."
+  },
+  "sanji-diable-jambe": {
+    "name": "Diable Jambe",
+    "description": "Leg made red-hot by friction, first used against Jabra at Enies Lobby."
+  },
+  "sanji-ifrit-jambe": {
+    "name": "Ifrit Jambe",
+    "description": "Blue flames after his Germa exoskeleton awakens, against Queen on Onigashima."
+  },
+  "sanji-mr-prince": {
+    "name": "Mr. Prince",
+    "description": "Alias he uses in Arabasta to sneak into Rain Dinners."
+  },
+  "sanji-post-timeskip": {
+    "name": "Sanji (Post-Timeskip)",
+    "description": "Returns from the Kamabakka Kingdom with his fringe on the other side and Sky Walk."
+  },
+  "sanji-pre-timeskip": {
+    "name": "Sanji (Pre-Timeskip)",
+    "description": "Baratie cook in a black suit."
+  },
+  "sanji-stealth-black": {
+    "name": "Raid Suit: Stealth Black",
+    "description": "Germa suit that makes him invisible."
+  },
+  "sengoku-daibutsu": {
+    "name": "Sengoku Buddha Form",
+    "description": "Mythical Zoan: giant golden Buddha with shock waves."
+  },
+  "sengoku-fleet-admiral": {
+    "name": "Fleet Admiral Sengoku",
+    "description": "Fleet Admiral, in command of all the Marines."
+  },
+  "sengoku-inspector": {
+    "name": "Inspector General Sengoku",
+    "description": "Retired from his post, with his goat and rice crackers."
+  },
+  "shanks-foosha": {
+    "name": "Shanks in Foosha Village",
+    "description": "Gives the straw hat to Luffy and loses his arm."
+  },
+  "shanks-marineford": {
+    "name": "Shanks Ends the War",
+    "description": "Arrives at Marineford and ends the war."
+  },
+  "shirahoshi-princess": {
+    "name": "Princess Shirahoshi",
+    "description": "Giant mermaid princess shut away in the Hard-Shell Tower."
+  },
+  "silvers-rayleigh-coater": {
+    "name": "Rayleigh \"Dark King\"",
+    "description": "Ship coater in Sabaody."
+  },
+  "silvers-rayleigh-young": {
+    "name": "Young Rayleigh",
+    "description": "Roger's right-hand man in the days of the Roger Pirates."
+  },
+  "smoker-loguetown": {
+    "name": "Smoker \"White Hunter\"",
+    "description": "Marine captain in Loguetown; smoke Logia."
+  },
+  "smoker-post-timeskip": {
+    "name": "Smoker (post-timeskip)",
+    "description": "Vice admiral of G-5."
+  },
+  "sogeking": {
+    "name": "Sogeking",
+    "description": "Masked marksman who claims to come from Sniper Island."
+  },
+  "soul-king-brook": {
+    "name": "Soul King",
+    "description": "Rock star at the final concert of his tour in Sabaody."
+  },
+  "tashigi-loguetown": {
+    "name": "Tashigi (Loguetown)",
+    "description": "Marine swordswoman who crosses blades with Zoro in Loguetown."
+  },
+  "tashigi-post-timeskip": {
+    "name": "Tashigi (post-timeskip)",
+    "description": "Captain in G-5."
+  },
+  "trafalgar-law-child": {
+    "name": "Young Law",
+    "description": "Flevance survivor, ill with Amber Lead Syndrome."
+  },
+  "trafalgar-law-pre-timeskip": {
+    "name": "Law (pre-timeskip)",
+    "description": "Captain of the Heart Pirates and one of the Supernovas in Sabaody."
+  },
+  "trafalgar-law-warlord": {
+    "name": "Law (Warlord)",
+    "description": "After the timeskip, a Warlord on Punk Hazard."
+  },
+  "usopp-post-timeskip": {
+    "name": "Usopp (Post-Timeskip)",
+    "description": "Returns from Boin more muscular and with Pop Greens."
+  },
+  "usopp-pre-timeskip": {
+    "name": "Usopp (Pre-Timeskip)",
+    "description": "Liar from Syrup Village with a slingshot."
+  },
+  "vegapunk-lilith": {
+    "name": "Vegapunk Lilith",
+    "description": "Satellite of evil; meets the Straw Hats at Egghead."
+  },
+  "vegapunk-shaka": {
+    "name": "Vegapunk Shaka",
+    "description": "Satellite of good who coordinates the others."
+  },
+  "vegapunk-stella": {
+    "name": "Vegapunk Stella",
+    "description": "Vegapunk's original body, said to be 500 years ahead in science."
+  },
+  "wapol-house": {
+    "name": "Wapol House",
+    "description": "Eats his surroundings and turns into a house."
+  },
+  "wapol-tin-plate": {
+    "name": "Wapol the Tin Plate",
+    "description": "Tyrant king of Drum who eats anything with the Munch-Munch Fruit."
+  },
+  "yamato-child": {
+    "name": "Young Yamato",
+    "description": "Witnessed Oden's execution and inherited his journal."
+  },
+  "yamato-hybrid": {
+    "name": "Yamato (Hybrid Form)",
+    "description": "Divine wolf form against Kaido on the roof of Onigashima."
+  },
+  "yamato-oden": {
+    "name": "Yamato",
+    "description": "Calls himself Oden on Onigashima, wielding a kanabo."
+  },
+  "zoro-asura": {
+    "name": "Asura",
+    "description": "Nine-sword technique, with three heads and six arms, first used against Kaku at Enies Lobby."
+  },
+  "zoro-post-timeskip": {
+    "name": "Zoro (Post-Timeskip)",
+    "description": "Returns from training with Mihawk with a scar over his left eye and Armament Haki."
+  },
+  "zoro-pre-timeskip": {
+    "name": "Zoro (Pre-Timeskip)",
+    "description": "Pirate hunter with a green haramaki and a black bandana."
+  },
+  "zorojuro": {
+    "name": "Zorojuro",
+    "description": "Samurai disguise in Wano Country."
+  }
+}

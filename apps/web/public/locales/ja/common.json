@@ -317,6 +317,7 @@
         "detail": {
           "view_card": "カードを見る",
           "view_info": "詳細を見る",
+          "enable_motion": "傾き操作をオンにする",
           "flip": "カードを裏返す",
           "no_bounty": "懸賞金情報なし",
           "reel": "このキャラクターのカード",

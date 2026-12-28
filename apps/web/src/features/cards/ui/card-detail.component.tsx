@@ -1,5 +1,5 @@
 import type { cardSchema } from '@logpose/contracts/common/card.schemas';
-import { Box, Grid } from '@radix-ui/themes';
+import { Box, Flex, Grid } from '@radix-ui/themes';
 import classNames from 'classnames';
 import { useTranslation } from 'next-i18next/pages';
 import { useState } from 'react';
@@ -9,7 +9,9 @@ import { useUnlockedCards } from '@/features/cards/api/use-cards';
 import { CardArrow } from '@/features/cards/ui/card-arrow.component';
 import { CardFlip } from '@/features/cards/ui/card-flip.component';
 import { CardInfo } from '@/features/cards/ui/card-info.component';
+import { CardMotionButton } from '@/features/cards/ui/card-motion-button.component';
 import { CardReel } from '@/features/cards/ui/card-reel.component';
+import { CardTextButton } from '@/features/cards/ui/card-text-button.component';
 
 type Card = z.infer<typeof cardSchema>;
 
@@ -59,17 +61,20 @@ export function CardDetail({
       gap={{ initial: '3', sm: '5' }}
       className="sm:pr-8"
     >
-      <button
-        type="button"
-        onClick={() => setShowInfo(!showInfo)}
-        className="text-highlight focus-visible:outline-highlight w-max cursor-pointer text-sm underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 sm:hidden"
-      >
-        {t(
-          showInfo
-            ? 'dashboard.pages.cards.detail.view_card'
-            : 'dashboard.pages.cards.detail.view_info',
-        )}
-      </button>
+      {/* `contents`: desde `sm` cada botón es una celda, y sin botones no queda fila */}
+      <Flex gap="4" className="sm:contents">
+        <CardTextButton
+          onClick={() => setShowInfo(!showInfo)}
+          className="sm:hidden"
+        >
+          {t(
+            showInfo
+              ? 'dashboard.pages.cards.detail.view_card'
+              : 'dashboard.pages.cards.detail.view_info',
+          )}
+        </CardTextButton>
+        {unlocked && !showInfo && <CardMotionButton />}
+      </Flex>
       {/* En móvil, carta y ficha comparten hueco, y la carta mide lo que deja libre el resto del modal (~295px) */}
       <Box
         className={classNames(

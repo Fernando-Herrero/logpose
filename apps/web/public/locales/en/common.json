@@ -321,6 +321,7 @@
         "detail": {
           "view_card": "View card",
           "view_info": "View details",
+          "enable_motion": "Enable motion",
           "flip": "Flip the card",
           "no_bounty": "No known bounty",
           "reel": "Their cards",

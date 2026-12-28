@@ -2,12 +2,28 @@ import type { cardSchema } from '@logpose/contracts/common/card.schemas';
 import { Box, Flex, Text } from '@radix-ui/themes';
 import Image from 'next/image';
 import { useTranslation } from 'next-i18next/pages';
+import type { PointerEvent } from 'react';
 import type * as z from 'zod/v4';
+
+import { isMotionDisabled } from '@/integrations/gsap/motion';
 
 type CardItemProps = {
   card: z.infer<typeof cardSchema>;
   unlocked: boolean;
 };
+
+/** Directo al estilo, sin `useState`: así mover el ratón no vuelve a pintar React. */
+function followPointer({
+  currentTarget,
+  clientX,
+  clientY,
+}: PointerEvent<HTMLLIElement>) {
+  if (isMotionDisabled()) return;
+  const { left, top, width, height } = currentTarget.getBoundingClientRect();
+  currentTarget.style.setProperty('--x', String((clientX - left) / width));
+  currentTarget.style.setProperty('--y', String((clientY - top) / height));
+  currentTarget.style.setProperty('--shine', '1');
+}
 
 export function CardItem({ card, unlocked }: CardItemProps) {
   const { t } = useTranslation(['common', 'cards']);
@@ -34,7 +50,10 @@ export function CardItem({ card, unlocked }: CardItemProps) {
   }
 
   return (
-    <li>
+    <li
+      onPointerMove={followPointer}
+      onPointerLeave={event => event.currentTarget.removeAttribute('style')}
+    >
       <Flex
         direction="column"
         gap="2"

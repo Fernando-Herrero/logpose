@@ -1,6 +1,50 @@
-/* Carta coleccionable: el marco dice la rareza. */
+/* Carta coleccionable: el marco y el brillo dicen la rareza.
+   `card-item.component.tsx` escribe en el `li` dónde está el ratón: `--x` y `--y` de 0 a 1, y `--shine: 1`. */
 @utility card-frame {
+  position: relative;
   background: var(--card-frame);
+  transform: perspective(700px) rotateX(calc((0.5 - var(--y, 0.5)) * 24deg))
+    rotateY(calc((var(--x, 0.5) - 0.5) * 24deg))
+    scale(calc(1 + var(--shine, 0) * 0.06));
+  transition: transform 0.5s ease-out;
+
+  :hover > & {
+    z-index: 1;
+    transition-duration: 0.1s;
+  }
+
+  /* El brillo de la rareza y, encima, el reflejo que sigue al ratón */
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+
+  &::before {
+    background: var(--card-foil);
+    mix-blend-mode: overlay;
+    /* En reposo queda un poco, para que también se note en el móvil */
+    opacity: max(
+      var(--shine, 0) * var(--card-foil-strength, 0),
+      var(--card-foil-rest, 0)
+    );
+  }
+
+  &::after {
+    background: radial-gradient(
+      circle at calc(var(--x, 0.5) * 100%) calc(var(--y, 0.5) * 100%),
+      --alpha(white / 70%),
+      --alpha(white / 10%) 35%,
+      --alpha(black / 45%) 100%
+    );
+    mix-blend-mode: overlay;
+    opacity: calc(var(--shine, 0) * 0.8);
+  }
 
   &[data-rarity='common'] {
     --card-frame: linear-gradient(160deg, #b9b2a6, #7d776d);
@@ -8,10 +52,31 @@
 
   &[data-rarity='uncommon'] {
     --card-frame: linear-gradient(160deg, #7fd1b9, #2e7d6b);
+    --card-foil: repeating-linear-gradient(
+        110deg,
+        transparent 0 6%,
+        --alpha(white / 60%) 8%,
+        transparent 10% 16%
+      )
+      calc(var(--x, 0.3) * 100%) calc(var(--y, 0.3) * 100%) / 250% 250%;
+    --card-foil-strength: 1;
   }
 
   &[data-rarity='rare'] {
     --card-frame: linear-gradient(160deg, #cfe3ff, #6f8fd8 50%, #cfe3ff);
+    --card-foil: repeating-linear-gradient(
+        115deg,
+        #ff7773 0%,
+        #ffed5f 6%,
+        #a8ff5f 12%,
+        #83fff7 18%,
+        #7894ff 24%,
+        #d875ff 30%,
+        #ff7773 36%
+      )
+      calc(var(--x, 0.3) * 100%) calc(var(--y, 0.3) * 100%) / 250% 250%;
+    --card-foil-strength: 0.85;
+    --card-foil-rest: 0.2;
   }
 
   &[data-rarity='legendary'] {
@@ -23,6 +88,20 @@
       var(--color-highlight) 80%,
       #fff3d6
     );
+    /* Destellos sobre un abanico dorado e irisado que gira alrededor del ratón */
+    --card-foil:
+      radial-gradient(white 1px, transparent 1.5px) 0 0 / 14px 14px,
+      repeating-conic-gradient(
+        from calc(var(--x, 0.3) * 180deg) at calc(var(--x, 0.3) * 100%)
+          calc(var(--y, 0.3) * 100%),
+        #ffd27f 0deg,
+        #ff8fa3 30deg,
+        #8fd3ff 60deg,
+        #c9a2ff 90deg,
+        #ffd27f 120deg
+      );
+    --card-foil-strength: 0.75;
+    --card-foil-rest: 0.3;
     box-shadow: 0 0 20px --alpha(var(--color-highlight) / 35%);
     /* El marco doble */
     outline: 1px solid --alpha(white / 70%);

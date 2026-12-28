@@ -318,7 +318,9 @@
           "title_other": "新しいカード {{current}}/{{count}}",
           "flip": "めくる",
           "next": "次へ",
-          "skip": "スキップ"
+          "skip": "スキップ",
+          "summary_other": "ほか{{count}}枚",
+          "gallery": "ギャラリーで見る"
         },
         "detail": {
           "view_card": "カードを見る",

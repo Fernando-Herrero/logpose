@@ -323,7 +323,10 @@
           "title_other": "Carta nueva {{current}} de {{count}}",
           "flip": "Descubrir",
           "next": "Siguiente",
-          "skip": "Saltar"
+          "skip": "Saltar",
+          "summary_one": "Y {{count}} carta más",
+          "summary_other": "Y {{count}} cartas más",
+          "gallery": "Ver en la galería"
         },
         "detail": {
           "view_card": "Ver carta",

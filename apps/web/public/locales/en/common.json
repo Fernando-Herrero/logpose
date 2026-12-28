@@ -323,7 +323,10 @@
           "title_other": "New card {{current}} of {{count}}",
           "flip": "Reveal",
           "next": "Next",
-          "skip": "Skip"
+          "skip": "Skip",
+          "summary_one": "And {{count}} more card",
+          "summary_other": "And {{count}} more cards",
+          "gallery": "View in the gallery"
         },
         "detail": {
           "view_card": "View card",

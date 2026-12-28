@@ -19,11 +19,14 @@ export function highestSeenBounty(
 
 const MAX_REVEALED = 5;
 
-/** Las más raras de las que se ganan al pasar de un episodio a otro, con la mejor al final. */
+/** Lo que se gana al pasar de un episodio a otro: las más raras, con la mejor al final, y el resto, con la mejor delante. */
 export function getCardsToReveal(cards: Card[], from: number, to: number) {
   const rank = ({ rarity }: Card) => cardRaritySchema.options.indexOf(rarity);
-  return cards
+  const gained = cards
     .filter(({ episode }) => episode > from && episode <= to)
-    .toSorted((a, b) => rank(a) - rank(b) || a.episode - b.episode)
-    .slice(-MAX_REVEALED);
+    .toSorted((a, b) => rank(a) - rank(b) || a.episode - b.episode);
+  return {
+    featured: gained.slice(-MAX_REVEALED),
+    rest: gained.slice(0, -MAX_REVEALED).toReversed(),
+  };
 }

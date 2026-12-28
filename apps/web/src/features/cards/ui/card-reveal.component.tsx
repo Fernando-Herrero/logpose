@@ -1,11 +1,12 @@
-import { Box, Button, Dialog, Flex, Text } from '@radix-ui/themes';
+import { Button, Dialog, Flex } from '@radix-ui/themes';
 import { useQuery } from '@tanstack/react-query';
+import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 import { useState } from 'react';
 
 import { getCardsToReveal } from '@/features/cards/cards.selectors';
-import { CardBack } from '@/features/cards/ui/card-back.component';
 import { CardFace } from '@/features/cards/ui/card-face.component';
+import { CardRevealFlip } from '@/features/cards/ui/card-reveal-flip.component';
 import { allQueriesOptions } from '@/integrations/tanstack-query/queries-options';
 
 /** Se abre solo cuando el episodio avanza y trae cartas. Al entrar en la página no revela nada. */
@@ -26,15 +27,16 @@ export function CardReveal({
   // Al volver atrás, esas cartas se vuelven a bloquear y se revelarán otra vez
   if (lastWatchedEpisode < revealedUpTo) setRevealedUpTo(lastWatchedEpisode);
 
-  const cards = getCardsToReveal(
+  const { featured, rest } = getCardsToReveal(
     data?.cards ?? [],
     revealedUpTo,
     lastWatchedEpisode,
   );
-  const card = cards[index];
-  if (!card) return null;
+  if (featured.length === 0) return null;
 
-  const isLast = index === cards.length - 1;
+  // Tras la última no hay carta: es el resumen con el resto, si lo hay
+  const card = featured[index];
+  const isLast = index === featured.length - (rest.length > 0 ? 0 : 1);
   const goTo = (nextIndex: number) => {
     setIndex(nextIndex);
     setFlipped(false);
@@ -44,7 +46,7 @@ export function CardReveal({
     goTo(0);
   };
   const advance = () => {
-    if (!flipped) setFlipped(true);
+    if (card && !flipped) setFlipped(true);
     else if (isLast) close();
     else goTo(index + 1);
   };
@@ -52,7 +54,8 @@ export function CardReveal({
   return (
     <Dialog.Root open onOpenChange={close}>
       <Dialog.Content
-        maxWidth="360px"
+        maxWidth={card ? '360px' : '600px'}
+        maxHeight="85dvh"
         aria-describedby={undefined}
         className="border-highlight/20 bg-page isolate border"
         // Sin botón que lo abriera, el foco vuelve al contenido de la página
@@ -61,43 +64,55 @@ export function CardReveal({
           document.getElementById('main')?.focus({ preventScroll: true });
         }}
       >
-        <Dialog.Title align="center" className="text-highlight">
-          {t('dashboard.pages.cards.reveal.title', {
-            count: cards.length,
-            current: index + 1,
-          })}
+        <Dialog.Title
+          align="center"
+          aria-live="polite"
+          className="text-highlight"
+        >
+          {card
+            ? t('dashboard.pages.cards.reveal.title', {
+                count: featured.length,
+                current: index + 1,
+              })
+            : t('dashboard.pages.cards.reveal.summary', { count: rest.length })}
         </Dialog.Title>
-        <Box aria-live="polite" className="mx-auto max-w-65">
-          {/* Fuera del tabulador: con el teclado ya la gira el botón de abajo, que tiene el foco */}
-          <button
+        {card ? (
+          <CardRevealFlip
             key={card.slug}
-            type="button"
-            tabIndex={-1}
-            onClick={() => setFlipped(true)}
-            data-burst={flipped ? card.rarity : undefined}
-            className="card-burst block w-full cursor-pointer text-left"
-          >
-            <span data-flipped={flipped} className="card-flip">
-              <span aria-hidden={flipped}>
-                <CardBack>
-                  <Text size="4" className="text-highlight">
-                    {t('dashboard.pages.cards.episode', {
-                      number: card.episode,
-                    })}
-                  </Text>
-                </CardBack>
-              </span>
-              <span aria-hidden={!flipped}>
-                <CardFace card={card} unlocked large />
-              </span>
-            </span>
-          </button>
-        </Box>
-        <Flex justify="center" gap="3" mt="5">
+            card={card}
+            flipped={flipped}
+            onFlip={() => setFlipped(true)}
+          />
+        ) : (
+          <Flex asChild wrap="wrap" justify="center" gap="3">
+            <ul className="m-0 list-none p-0">
+              {rest.map(restCard => (
+                <li
+                  key={restCard.slug}
+                  className="w-[calc((100%-0.75rem)/2)] sm:w-[calc((100%-1.5rem)/3)]"
+                >
+                  <CardFace card={restCard} unlocked />
+                </li>
+              ))}
+            </ul>
+          </Flex>
+        )}
+        {/* Pegado abajo: en el resumen, «Cerrar» queda a mano sin bajar por todas las cartas */}
+        <Flex
+          justify="center"
+          gap="3"
+          mt="2"
+          py="3"
+          className={
+            card
+              ? undefined
+              : 'bg-page sticky -bottom-(--dialog-content-padding) z-2 -mx-(--dialog-content-padding) -mb-(--dialog-content-padding)'
+          }
+        >
           {/* El primero, porque Radix le da el foco al abrir */}
           <Button onClick={advance}>
             {t(
-              !flipped
+              card && !flipped
                 ? 'dashboard.pages.cards.reveal.flip'
                 : isLast
                   ? 'dashboard.pages.cards.detail.close'
@@ -107,6 +122,13 @@ export function CardReveal({
           {!isLast && (
             <Button variant="soft" color="gray" onClick={close}>
               {t('dashboard.pages.cards.reveal.skip')}
+            </Button>
+          )}
+          {!card && (
+            <Button asChild variant="soft" color="gray">
+              <Link href="/dashboard/cards">
+                {t('dashboard.pages.cards.reveal.gallery')}
+              </Link>
             </Button>
           )}
         </Flex>

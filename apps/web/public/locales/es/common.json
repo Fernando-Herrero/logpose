@@ -321,6 +321,7 @@
         "reveal": {
           "title_one": "Carta nueva",
           "title_other": "Carta nueva {{current}} de {{count}}",
+          "flip": "Descubrir",
           "next": "Siguiente",
           "skip": "Saltar"
         },

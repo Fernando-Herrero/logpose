@@ -321,6 +321,7 @@
         "reveal": {
           "title_one": "New card",
           "title_other": "New card {{current}} of {{count}}",
+          "flip": "Reveal",
           "next": "Next",
           "skip": "Skip"
         },

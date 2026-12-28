@@ -156,3 +156,56 @@
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.04 .06' numOctaves='5'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .28 0 0 0 0 .12 .7 0 0 0 -.2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E"),
     #dccba4;
 }
+
+/* El destello al descubrir una carta: más grande y fuerte cuanto más rara. Va detrás de todo el modal, que lleva `isolate`. */
+@utility card-burst {
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 0.75rem;
+    box-shadow: 0 0 var(--burst-size, 0) calc(var(--burst-size, 0) / 3)
+      var(--burst-color, transparent);
+    opacity: 0;
+  }
+
+  &[data-burst='common'] {
+    --burst-size: 20px;
+    --burst-color: #b9b2a6;
+  }
+
+  &[data-burst='uncommon'] {
+    --burst-size: 35px;
+    --burst-color: #7fd1b9;
+  }
+
+  &[data-burst='rare'] {
+    --burst-size: 55px;
+    --burst-color: #8fb0ff;
+  }
+
+  &[data-burst='legendary'] {
+    --burst-size: 90px;
+    --burst-color: var(--color-highlight);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &[data-burst]::before {
+      /* Espera a que la carta acabe de girar: es un halo hueco y a media vuelta se vería el agujero */
+      animation: card-burst 1s 0.45s ease-out;
+    }
+  }
+}
+
+@keyframes card-burst {
+  30% {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}

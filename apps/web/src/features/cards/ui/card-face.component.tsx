@@ -6,6 +6,7 @@ import type { PointerEvent } from 'react';
 import type * as z from 'zod/v4';
 
 import { followDevice } from '@/features/cards/follow-device';
+import { CardBack } from '@/features/cards/ui/card-back.component';
 import { isMotionDisabled } from '@/integrations/gsap/motion';
 
 type CardFaceProps = {
@@ -35,25 +36,14 @@ export function CardFace({ card, unlocked, large = false }: CardFaceProps) {
 
   if (!unlocked) {
     return (
-      <Flex
-        as="span"
-        align="center"
-        justify="center"
-        className="card-back border-raised aspect-5/7 rounded-xl border-6"
-      >
-        <Flex
-          as="span"
-          direction="column"
-          className="bg-page rounded-lg px-2 py-1 text-center"
-        >
-          <Text size={titleSize} className="text-highlight">
-            {t('dashboard.pages.cards.episode', { number: card.episode })}
-          </Text>
-          <Text size={detailSize} className="text-foreground/65">
-            {t('dashboard.pages.cards.locked')}
-          </Text>
-        </Flex>
-      </Flex>
+      <CardBack>
+        <Text size={titleSize} className="text-highlight">
+          {t('dashboard.pages.cards.episode', { number: card.episode })}
+        </Text>
+        <Text size={detailSize} className="text-foreground/65">
+          {t('dashboard.pages.cards.locked')}
+        </Text>
+      </CardBack>
     );
   }
 

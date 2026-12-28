@@ -8,6 +8,10 @@ import {
 import path from 'node:path';
 
 import {
+  cardRaritySchema,
+  type cardSchema,
+} from '@logpose/contracts/common/card.schemas';
+import {
   ARC_END_EXPERIENCE,
   EPISODE_TYPE_EXPERIENCE,
   EVENT_EXPERIENCE,
@@ -21,6 +25,7 @@ type Saga = z.infer<typeof serie.sagaSchema>;
 type Arc = z.infer<typeof serie.arcSchema>;
 type Episode = z.infer<typeof serie.episodeSchema>;
 type ArcTexts = z.infer<typeof serie.arcTextsSchema>;
+type Card = z.infer<typeof cardSchema>;
 
 const titleSchema = z.object({
   en: z.string(),
@@ -65,6 +70,19 @@ const researchSchema = z.array(
     order: z.number().int().positive(),
     title: titleSchema.extend({ ja: z.string() }),
     arcs: z.array(arcSchema),
+  }),
+);
+
+const charactersSchema = z.array(
+  z.object({
+    slug: z.string(),
+    forms: z.array(
+      z.object({
+        slug: z.string(),
+        firstAppearance: z.object({ episode: z.number().int().positive() }),
+        suggestedRarity: cardRaritySchema,
+      }),
+    ),
   }),
 );
 
@@ -203,9 +221,24 @@ export function normalizeResearch(input: unknown) {
   };
 }
 
+export function normalizeCards(input: unknown) {
+  return charactersSchema
+    .parse(input)
+    .flatMap(character =>
+      character.forms.map((form): Card => ({
+        slug: form.slug,
+        characterSlug: character.slug,
+        rarity: form.suggestedRarity,
+        episode: form.firstAppearance.episode,
+      })),
+    )
+    .sort((a, b) => a.episode - b.episode);
+}
+
 if (import.meta.main) {
   const root = path.join(import.meta.dirname, '../../../..');
   const sagasDir = path.join(root, 'data/research/sagas');
+  const charactersDir = path.join(root, 'data/research/characters');
   const dataDir = path.join(root, 'apps/api/src/data/serie');
 
   const readJson = (file: string): object =>
@@ -225,9 +258,15 @@ if (import.meta.main) {
 
   const { sagas, arcs, episodes, locales, arcTexts } =
     normalizeResearch(research);
+  const cards = normalizeCards(
+    readdirSync(charactersDir).map(file =>
+      readJson(path.join(charactersDir, file)),
+    ),
+  );
   writeJson(path.join(dataDir, 'sagas.json'), sagas);
   writeJson(path.join(dataDir, 'arcs.json'), arcs);
   writeJson(path.join(dataDir, 'episodes.json'), episodes);
+  writeJson(path.join(dataDir, 'cards.json'), cards);
   for (const locale of ['es', 'en', 'ja'] as const) {
     const localeDir = path.join(root, 'apps/web/public/locales', locale);
     const arcsDir = path.join(localeDir, 'serie-arcs');

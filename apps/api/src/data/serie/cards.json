@@ -1,0 +1,986 @@
+[
+  {
+    "slug": "gol-d-roger-execution",
+    "characterSlug": "gol-d-roger",
+    "rarity": "rare",
+    "episode": 1
+  },
+  {
+    "slug": "koby-cabin-boy",
+    "characterSlug": "koby",
+    "rarity": "common",
+    "episode": 1
+  },
+  {
+    "slug": "luffy-pre-timeskip",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "common",
+    "episode": 1
+  },
+  {
+    "slug": "nami-pre-timeskip",
+    "characterSlug": "nami",
+    "rarity": "common",
+    "episode": 1
+  },
+  {
+    "slug": "zoro-pre-timeskip",
+    "characterSlug": "roronoa-zoro",
+    "rarity": "common",
+    "episode": 1
+  },
+  {
+    "slug": "buggy-orange-town",
+    "characterSlug": "buggy",
+    "rarity": "common",
+    "episode": 4
+  },
+  {
+    "slug": "shanks-foosha",
+    "characterSlug": "shanks",
+    "rarity": "rare",
+    "episode": 4
+  },
+  {
+    "slug": "usopp-pre-timeskip",
+    "characterSlug": "usopp",
+    "rarity": "common",
+    "episode": 8
+  },
+  {
+    "slug": "kuro-klahadore",
+    "characterSlug": "kuro",
+    "rarity": "common",
+    "episode": 9
+  },
+  {
+    "slug": "kuro-thousand-plans",
+    "characterSlug": "kuro",
+    "rarity": "uncommon",
+    "episode": 14
+  },
+  {
+    "slug": "sanji-pre-timeskip",
+    "characterSlug": "vinsmoke-sanji",
+    "rarity": "common",
+    "episode": 20
+  },
+  {
+    "slug": "don-krieg-armor",
+    "characterSlug": "don-krieg",
+    "rarity": "common",
+    "episode": 21
+  },
+  {
+    "slug": "dracule-mihawk-baratie",
+    "characterSlug": "dracule-mihawk",
+    "rarity": "legendary",
+    "episode": 23
+  },
+  {
+    "slug": "arlong-saw",
+    "characterSlug": "arlong",
+    "rarity": "common",
+    "episode": 31
+  },
+  {
+    "slug": "smoker-loguetown",
+    "characterSlug": "smoker",
+    "rarity": "uncommon",
+    "episode": 48
+  },
+  {
+    "slug": "tashigi-loguetown",
+    "characterSlug": "tashigi",
+    "rarity": "common",
+    "episode": 48
+  },
+  {
+    "slug": "monkey-d-dragon-loguetown",
+    "characterSlug": "monkey-d-dragon",
+    "rarity": "rare",
+    "episode": 52
+  },
+  {
+    "slug": "nefertari-vivi-miss-wednesday",
+    "characterSlug": "nefertari-vivi",
+    "rarity": "common",
+    "episode": 62
+  },
+  {
+    "slug": "nefertari-vivi-princess",
+    "characterSlug": "nefertari-vivi",
+    "rarity": "uncommon",
+    "episode": 65
+  },
+  {
+    "slug": "miss-all-sunday",
+    "characterSlug": "nico-robin",
+    "rarity": "uncommon",
+    "episode": 67
+  },
+  {
+    "slug": "monkey-d-garp-hero",
+    "characterSlug": "monkey-d-garp",
+    "rarity": "uncommon",
+    "episode": 68
+  },
+  {
+    "slug": "crocodile-mr-0",
+    "characterSlug": "crocodile",
+    "rarity": "rare",
+    "episode": 76
+  },
+  {
+    "slug": "wapol-tin-plate",
+    "characterSlug": "wapol",
+    "rarity": "common",
+    "episode": 79
+  },
+  {
+    "slug": "chopper-brain-point",
+    "characterSlug": "tony-tony-chopper",
+    "rarity": "common",
+    "episode": 81
+  },
+  {
+    "slug": "chopper-heavy-point",
+    "characterSlug": "tony-tony-chopper",
+    "rarity": "common",
+    "episode": 83
+  },
+  {
+    "slug": "wapol-house",
+    "characterSlug": "wapol",
+    "rarity": "uncommon",
+    "episode": 87
+  },
+  {
+    "slug": "chopper-rumble-ball",
+    "characterSlug": "tony-tony-chopper",
+    "rarity": "uncommon",
+    "episode": 88
+  },
+  {
+    "slug": "nefertari-cobra-king",
+    "characterSlug": "nefertari-cobra",
+    "rarity": "common",
+    "episode": 91
+  },
+  {
+    "slug": "portgas-d-ace-fire-fist",
+    "characterSlug": "portgas-d-ace",
+    "rarity": "rare",
+    "episode": 91
+  },
+  {
+    "slug": "sanji-mr-prince",
+    "characterSlug": "vinsmoke-sanji",
+    "rarity": "uncommon",
+    "episode": 108
+  },
+  {
+    "slug": "nefertari-vivi-farewell",
+    "characterSlug": "nefertari-vivi",
+    "rarity": "rare",
+    "episode": 129
+  },
+  {
+    "slug": "robin-pre-timeskip",
+    "characterSlug": "nico-robin",
+    "rarity": "common",
+    "episode": 130
+  },
+  {
+    "slug": "marshall-d-teach-blackbeard",
+    "characterSlug": "marshall-d-teach",
+    "rarity": "uncommon",
+    "episode": 146
+  },
+  {
+    "slug": "bartholomew-kuma-tyrant",
+    "characterSlug": "bartholomew-kuma",
+    "rarity": "uncommon",
+    "episode": 151
+  },
+  {
+    "slug": "donquixote-doflamingo-warlord",
+    "characterSlug": "donquixote-doflamingo",
+    "rarity": "rare",
+    "episode": 151
+  },
+  {
+    "slug": "edward-newgate-whitebeard",
+    "characterSlug": "edward-newgate",
+    "rarity": "legendary",
+    "episode": 151
+  },
+  {
+    "slug": "marco-commander",
+    "characterSlug": "marco",
+    "rarity": "uncommon",
+    "episode": 151
+  },
+  {
+    "slug": "sengoku-fleet-admiral",
+    "characterSlug": "sengoku",
+    "rarity": "uncommon",
+    "episode": 151
+  },
+  {
+    "slug": "enel-god",
+    "characterSlug": "enel",
+    "rarity": "rare",
+    "episode": 167
+  },
+  {
+    "slug": "enel-amaru",
+    "characterSlug": "enel",
+    "rarity": "legendary",
+    "episode": 192
+  },
+  {
+    "slug": "aokiji-admiral",
+    "characterSlug": "aokiji",
+    "rarity": "rare",
+    "episode": 225
+  },
+  {
+    "slug": "rob-lucci-galley-la",
+    "characterSlug": "rob-lucci",
+    "rarity": "common",
+    "episode": 230
+  },
+  {
+    "slug": "franky-pre-timeskip",
+    "characterSlug": "franky",
+    "rarity": "common",
+    "episode": 233
+  },
+  {
+    "slug": "rob-lucci-cp9",
+    "characterSlug": "rob-lucci",
+    "rarity": "uncommon",
+    "episode": 243
+  },
+  {
+    "slug": "rob-lucci-leopard",
+    "characterSlug": "rob-lucci",
+    "rarity": "rare",
+    "episode": 246
+  },
+  {
+    "slug": "sogeking",
+    "characterSlug": "usopp",
+    "rarity": "rare",
+    "episode": 257
+  },
+  {
+    "slug": "luffy-gear-second",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "rare",
+    "episode": 272
+  },
+  {
+    "slug": "luffy-gear-third",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "rare",
+    "episode": 273
+  },
+  {
+    "slug": "akainu-admiral",
+    "characterSlug": "akainu",
+    "rarity": "rare",
+    "episode": 278
+  },
+  {
+    "slug": "chopper-monster-point",
+    "characterSlug": "tony-tony-chopper",
+    "rarity": "legendary",
+    "episode": 290
+  },
+  {
+    "slug": "sanji-diable-jambe",
+    "characterSlug": "vinsmoke-sanji",
+    "rarity": "rare",
+    "episode": 298
+  },
+  {
+    "slug": "zoro-asura",
+    "characterSlug": "roronoa-zoro",
+    "rarity": "legendary",
+    "episode": 300
+  },
+  {
+    "slug": "koby-water-seven",
+    "characterSlug": "koby",
+    "rarity": "common",
+    "episode": 314
+  },
+  {
+    "slug": "brook-pre-timeskip",
+    "characterSlug": "brook",
+    "rarity": "common",
+    "episode": 337
+  },
+  {
+    "slug": "gecko-moria-thriller-bark",
+    "characterSlug": "gecko-moria",
+    "rarity": "uncommon",
+    "episode": 343
+  },
+  {
+    "slug": "luffy-nightmare",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "rare",
+    "episode": 370
+  },
+  {
+    "slug": "gecko-moria-shadows-asgard",
+    "characterSlug": "gecko-moria",
+    "rarity": "legendary",
+    "episode": 373
+  },
+  {
+    "slug": "eustass-kid-supernova",
+    "characterSlug": "eustass-kid",
+    "rarity": "common",
+    "episode": 392
+  },
+  {
+    "slug": "trafalgar-law-pre-timeskip",
+    "characterSlug": "trafalgar-d-water-law",
+    "rarity": "uncommon",
+    "episode": 392
+  },
+  {
+    "slug": "silvers-rayleigh-coater",
+    "characterSlug": "silvers-rayleigh",
+    "rarity": "rare",
+    "episode": 394
+  },
+  {
+    "slug": "kizaru-sabaody",
+    "characterSlug": "kizaru",
+    "rarity": "rare",
+    "episode": 398
+  },
+  {
+    "slug": "boa-hancock-empress",
+    "characterSlug": "boa-hancock",
+    "rarity": "uncommon",
+    "episode": 410
+  },
+  {
+    "slug": "buggy-impel-down",
+    "characterSlug": "buggy",
+    "rarity": "uncommon",
+    "episode": 423
+  },
+  {
+    "slug": "jinbe-warlord",
+    "characterSlug": "jinbe",
+    "rarity": "common",
+    "episode": 430
+  },
+  {
+    "slug": "emporio-ivankov-queen",
+    "characterSlug": "emporio-ivankov",
+    "rarity": "uncommon",
+    "episode": 438
+  },
+  {
+    "slug": "crocodile-impel-down",
+    "characterSlug": "crocodile",
+    "rarity": "uncommon",
+    "episode": 442
+  },
+  {
+    "slug": "emporio-ivankov-female",
+    "characterSlug": "emporio-ivankov",
+    "rarity": "rare",
+    "episode": 445
+  },
+  {
+    "slug": "boa-hancock-marineford",
+    "characterSlug": "boa-hancock",
+    "rarity": "uncommon",
+    "episode": 458
+  },
+  {
+    "slug": "portgas-d-ace-marineford",
+    "characterSlug": "portgas-d-ace",
+    "rarity": "legendary",
+    "episode": 459
+  },
+  {
+    "slug": "edward-newgate-marineford",
+    "characterSlug": "edward-newgate",
+    "rarity": "legendary",
+    "episode": 461
+  },
+  {
+    "slug": "marco-phoenix",
+    "characterSlug": "marco",
+    "rarity": "legendary",
+    "episode": 463
+  },
+  {
+    "slug": "sengoku-daibutsu",
+    "characterSlug": "sengoku",
+    "rarity": "legendary",
+    "episode": 480
+  },
+  {
+    "slug": "shanks-marineford",
+    "characterSlug": "shanks",
+    "rarity": "legendary",
+    "episode": 488
+  },
+  {
+    "slug": "portgas-d-ace-child",
+    "characterSlug": "portgas-d-ace",
+    "rarity": "common",
+    "episode": 493
+  },
+  {
+    "slug": "sabo-child",
+    "characterSlug": "sabo",
+    "rarity": "common",
+    "episode": 494
+  },
+  {
+    "slug": "soul-king-brook",
+    "characterSlug": "brook",
+    "rarity": "uncommon",
+    "episode": 517
+  },
+  {
+    "slug": "franky-post-timeskip",
+    "characterSlug": "franky",
+    "rarity": "uncommon",
+    "episode": 517
+  },
+  {
+    "slug": "luffy-post-timeskip",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "uncommon",
+    "episode": 517
+  },
+  {
+    "slug": "nami-post-timeskip",
+    "characterSlug": "nami",
+    "rarity": "uncommon",
+    "episode": 517
+  },
+  {
+    "slug": "robin-post-timeskip",
+    "characterSlug": "nico-robin",
+    "rarity": "uncommon",
+    "episode": 517
+  },
+  {
+    "slug": "chopper-post-timeskip",
+    "characterSlug": "tony-tony-chopper",
+    "rarity": "uncommon",
+    "episode": 517
+  },
+  {
+    "slug": "usopp-post-timeskip",
+    "characterSlug": "usopp",
+    "rarity": "uncommon",
+    "episode": 517
+  },
+  {
+    "slug": "sanji-post-timeskip",
+    "characterSlug": "vinsmoke-sanji",
+    "rarity": "uncommon",
+    "episode": 517
+  },
+  {
+    "slug": "zoro-post-timeskip",
+    "characterSlug": "roronoa-zoro",
+    "rarity": "uncommon",
+    "episode": 518
+  },
+  {
+    "slug": "hody-jones-new-fish-man",
+    "characterSlug": "hody-jones",
+    "rarity": "common",
+    "episode": 530
+  },
+  {
+    "slug": "shirahoshi-princess",
+    "characterSlug": "shirahoshi",
+    "rarity": "uncommon",
+    "episode": 531
+  },
+  {
+    "slug": "jinbe-sun-pirates",
+    "characterSlug": "jinbe",
+    "rarity": "uncommon",
+    "episode": 541
+  },
+  {
+    "slug": "brook-soul",
+    "characterSlug": "brook",
+    "rarity": "rare",
+    "episode": 549
+  },
+  {
+    "slug": "general-franky",
+    "characterSlug": "franky",
+    "rarity": "rare",
+    "episode": 557
+  },
+  {
+    "slug": "hody-jones-energy-steroid",
+    "characterSlug": "hody-jones",
+    "rarity": "rare",
+    "episode": 559
+  },
+  {
+    "slug": "hody-jones-aged",
+    "characterSlug": "hody-jones",
+    "rarity": "common",
+    "episode": 570
+  },
+  {
+    "slug": "charlotte-linlin-big-mom",
+    "characterSlug": "charlotte-linlin",
+    "rarity": "legendary",
+    "episode": 571
+  },
+  {
+    "slug": "smoker-post-timeskip",
+    "characterSlug": "smoker",
+    "rarity": "uncommon",
+    "episode": 572
+  },
+  {
+    "slug": "tashigi-post-timeskip",
+    "characterSlug": "tashigi",
+    "rarity": "uncommon",
+    "episode": 572
+  },
+  {
+    "slug": "trafalgar-law-warlord",
+    "characterSlug": "trafalgar-d-water-law",
+    "rarity": "rare",
+    "episode": 584
+  },
+  {
+    "slug": "caesar-clown-master",
+    "characterSlug": "caesar-clown",
+    "rarity": "uncommon",
+    "episode": 589
+  },
+  {
+    "slug": "caesar-clown-gas-form",
+    "characterSlug": "caesar-clown",
+    "rarity": "rare",
+    "episode": 589
+  },
+  {
+    "slug": "eustass-kid-post-timeskip",
+    "characterSlug": "eustass-kid",
+    "rarity": "uncommon",
+    "episode": 603
+  },
+  {
+    "slug": "kozuki-momonosuke-dragon",
+    "characterSlug": "kozuki-momonosuke",
+    "rarity": "uncommon",
+    "episode": 610
+  },
+  {
+    "slug": "kozuki-momonosuke-child",
+    "characterSlug": "kozuki-momonosuke",
+    "rarity": "common",
+    "episode": 622
+  },
+  {
+    "slug": "aokiji-wanderer",
+    "characterSlug": "aokiji",
+    "rarity": "uncommon",
+    "episode": 624
+  },
+  {
+    "slug": "akainu-fleet-admiral",
+    "characterSlug": "akainu",
+    "rarity": "rare",
+    "episode": 629
+  },
+  {
+    "slug": "buggy-star-clown",
+    "characterSlug": "buggy",
+    "rarity": "uncommon",
+    "episode": 629
+  },
+  {
+    "slug": "fujitora-admiral",
+    "characterSlug": "fujitora",
+    "rarity": "rare",
+    "episode": 630
+  },
+  {
+    "slug": "cavendish-white-horse",
+    "characterSlug": "cavendish",
+    "rarity": "common",
+    "episode": 632
+  },
+  {
+    "slug": "luffy-lucy",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "uncommon",
+    "episode": 633
+  },
+  {
+    "slug": "bartolomeo-cannibal",
+    "characterSlug": "bartolomeo",
+    "rarity": "uncommon",
+    "episode": 635
+  },
+  {
+    "slug": "cavendish-hakuba",
+    "characterSlug": "cavendish",
+    "rarity": "rare",
+    "episode": 651
+  },
+  {
+    "slug": "sabo-lucy",
+    "characterSlug": "sabo",
+    "rarity": "uncommon",
+    "episode": 663
+  },
+  {
+    "slug": "sabo-mera-mera",
+    "characterSlug": "sabo",
+    "rarity": "legendary",
+    "episode": 678
+  },
+  {
+    "slug": "trafalgar-law-child",
+    "characterSlug": "trafalgar-d-water-law",
+    "rarity": "common",
+    "episode": 700
+  },
+  {
+    "slug": "luffy-gear-fourth-boundman",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "legendary",
+    "episode": 726
+  },
+  {
+    "slug": "kaido-human",
+    "characterSlug": "kaido",
+    "rarity": "legendary",
+    "episode": 739
+  },
+  {
+    "slug": "sengoku-inspector",
+    "characterSlug": "sengoku",
+    "rarity": "uncommon",
+    "episode": 740
+  },
+  {
+    "slug": "carrot-mink",
+    "characterSlug": "carrot",
+    "rarity": "common",
+    "episode": 753
+  },
+  {
+    "slug": "nefertari-vivi-reverie",
+    "characterSlug": "nefertari-vivi",
+    "rarity": "uncommon",
+    "episode": 776
+  },
+  {
+    "slug": "koby-post-timeskip",
+    "characterSlug": "koby",
+    "rarity": "uncommon",
+    "episode": 780
+  },
+  {
+    "slug": "monkey-d-garp-post-timeskip",
+    "characterSlug": "monkey-d-garp",
+    "rarity": "uncommon",
+    "episode": 780
+  },
+  {
+    "slug": "luffy-gear-fourth-tankman",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "rare",
+    "episode": 806
+  },
+  {
+    "slug": "charlotte-katakuri-sweet-commander",
+    "characterSlug": "charlotte-katakuri",
+    "rarity": "rare",
+    "episode": 825
+  },
+  {
+    "slug": "charlotte-linlin-young",
+    "characterSlug": "charlotte-linlin",
+    "rarity": "uncommon",
+    "episode": 836
+  },
+  {
+    "slug": "charlotte-katakuri-unmasked",
+    "characterSlug": "charlotte-katakuri",
+    "rarity": "rare",
+    "episode": 856
+  },
+  {
+    "slug": "carrot-sulong",
+    "characterSlug": "carrot",
+    "rarity": "legendary",
+    "episode": 862
+  },
+  {
+    "slug": "luffy-gear-fourth-snakeman",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "legendary",
+    "episode": 870
+  },
+  {
+    "slug": "marshall-d-teach-emperor",
+    "characterSlug": "marshall-d-teach",
+    "rarity": "legendary",
+    "episode": 879
+  },
+  {
+    "slug": "nefertari-cobra-reverie",
+    "characterSlug": "nefertari-cobra",
+    "rarity": "uncommon",
+    "episode": 889
+  },
+  {
+    "slug": "marco-wano",
+    "characterSlug": "marco",
+    "rarity": "uncommon",
+    "episode": 890
+  },
+  {
+    "slug": "zorojuro",
+    "characterSlug": "roronoa-zoro",
+    "rarity": "uncommon",
+    "episode": 892
+  },
+  {
+    "slug": "luffytaro",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "uncommon",
+    "episode": 897
+  },
+  {
+    "slug": "kaido-dragon",
+    "characterSlug": "kaido",
+    "rarity": "legendary",
+    "episode": 912
+  },
+  {
+    "slug": "gecko-moria-post-timeskip",
+    "characterSlug": "gecko-moria",
+    "rarity": "uncommon",
+    "episode": 917
+  },
+  {
+    "slug": "sanji-stealth-black",
+    "characterSlug": "vinsmoke-sanji",
+    "rarity": "rare",
+    "episode": 925
+  },
+  {
+    "slug": "charlotte-linlin-obasan",
+    "characterSlug": "charlotte-linlin",
+    "rarity": "uncommon",
+    "episode": 926
+  },
+  {
+    "slug": "monkey-d-garp-young",
+    "characterSlug": "monkey-d-garp",
+    "rarity": "legendary",
+    "episode": 958
+  },
+  {
+    "slug": "silvers-rayleigh-young",
+    "characterSlug": "silvers-rayleigh",
+    "rarity": "rare",
+    "episode": 959
+  },
+  {
+    "slug": "kozuki-oden-young",
+    "characterSlug": "kozuki-oden",
+    "rarity": "uncommon",
+    "episode": 960
+  },
+  {
+    "slug": "gol-d-roger-kamusari",
+    "characterSlug": "gol-d-roger",
+    "rarity": "legendary",
+    "episode": 965
+  },
+  {
+    "slug": "kozuki-oden-roger-pirates",
+    "characterSlug": "kozuki-oden",
+    "rarity": "rare",
+    "episode": 966
+  },
+  {
+    "slug": "kozuki-oden-boiled",
+    "characterSlug": "kozuki-oden",
+    "rarity": "legendary",
+    "episode": 972
+  },
+  {
+    "slug": "yamato-child",
+    "characterSlug": "yamato",
+    "rarity": "common",
+    "episode": 972
+  },
+  {
+    "slug": "jinbe-straw-hat",
+    "characterSlug": "jinbe",
+    "rarity": "rare",
+    "episode": 980
+  },
+  {
+    "slug": "yamato-oden",
+    "characterSlug": "yamato",
+    "rarity": "rare",
+    "episode": 992
+  },
+  {
+    "slug": "kaido-hybrid",
+    "characterSlug": "kaido",
+    "rarity": "legendary",
+    "episode": 1021
+  },
+  {
+    "slug": "yamato-hybrid",
+    "characterSlug": "yamato",
+    "rarity": "legendary",
+    "episode": 1041
+  },
+  {
+    "slug": "robin-demonio-fleur",
+    "characterSlug": "nico-robin",
+    "rarity": "legendary",
+    "episode": 1044
+  },
+  {
+    "slug": "kozuki-momonosuke-adult",
+    "characterSlug": "kozuki-momonosuke",
+    "rarity": "rare",
+    "episode": 1047
+  },
+  {
+    "slug": "sanji-ifrit-jambe",
+    "characterSlug": "vinsmoke-sanji",
+    "rarity": "legendary",
+    "episode": 1061
+  },
+  {
+    "slug": "luffy-gear-fifth",
+    "characterSlug": "monkey-d-luffy",
+    "rarity": "legendary",
+    "episode": 1071
+  },
+  {
+    "slug": "kaido-young",
+    "characterSlug": "kaido",
+    "rarity": "uncommon",
+    "episode": 1076
+  },
+  {
+    "slug": "kozuki-momonosuke-shogun",
+    "characterSlug": "kozuki-momonosuke",
+    "rarity": "rare",
+    "episode": 1078
+  },
+  {
+    "slug": "ryokugyu-admiral",
+    "characterSlug": "ryokugyu",
+    "rarity": "uncommon",
+    "episode": 1079
+  },
+  {
+    "slug": "ryokugyu-forest",
+    "characterSlug": "ryokugyu",
+    "rarity": "rare",
+    "episode": 1081
+  },
+  {
+    "slug": "buggy-emperor",
+    "characterSlug": "buggy",
+    "rarity": "legendary",
+    "episode": 1086
+  },
+  {
+    "slug": "crocodile-cross-guild",
+    "characterSlug": "crocodile",
+    "rarity": "uncommon",
+    "episode": 1086
+  },
+  {
+    "slug": "dracule-mihawk-cross-guild",
+    "characterSlug": "dracule-mihawk",
+    "rarity": "rare",
+    "episode": 1086
+  },
+  {
+    "slug": "boa-hancock-post-timeskip",
+    "characterSlug": "boa-hancock",
+    "rarity": "rare",
+    "episode": 1087
+  },
+  {
+    "slug": "vegapunk-lilith",
+    "characterSlug": "vegapunk",
+    "rarity": "uncommon",
+    "episode": 1090
+  },
+  {
+    "slug": "vegapunk-shaka",
+    "characterSlug": "vegapunk",
+    "rarity": "uncommon",
+    "episode": 1091
+  },
+  {
+    "slug": "vegapunk-stella",
+    "characterSlug": "vegapunk",
+    "rarity": "rare",
+    "episode": 1096
+  },
+  {
+    "slug": "rob-lucci-awakened",
+    "characterSlug": "rob-lucci",
+    "rarity": "legendary",
+    "episode": 1100
+  },
+  {
+    "slug": "aokiji-blackbeard",
+    "characterSlug": "aokiji",
+    "rarity": "rare",
+    "episode": 1114
+  },
+  {
+    "slug": "bartholomew-kuma-young",
+    "characterSlug": "bartholomew-kuma",
+    "rarity": "rare",
+    "episode": 1131
+  },
+  {
+    "slug": "monkey-d-dragon-young",
+    "characterSlug": "monkey-d-dragon",
+    "rarity": "uncommon",
+    "episode": 1131
+  },
+  {
+    "slug": "carrot-ruler",
+    "characterSlug": "carrot",
+    "rarity": "uncommon",
+    "episode": 1148
+  }
+]

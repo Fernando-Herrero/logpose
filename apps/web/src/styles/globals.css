@@ -1,4 +1,5 @@
 @import 'tw-preset-radix';
+@import './cards.css';
 
 /* Solid orange and red buttons: Radix's white text gives ~3:1, below WCAG AA's 4.5:1 */
 :root {
@@ -190,14 +191,6 @@
 /* Ghost button with no hover or pressed fill: avatars, covers and headers show their own feedback */
 @utility button-bare {
   @apply hover:bg-transparent active:bg-transparent;
-}
-
-/* Back of a locked collectible card */
-@utility card-back {
-  background: repeating-conic-gradient(
-    var(--color-raised) 0 10deg,
-    var(--color-page) 10deg 20deg
-  );
 }
 
 /* Clickable card or tile: the one hover they all share */

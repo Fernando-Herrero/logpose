@@ -1,0 +1,41 @@
+/* Carta coleccionable: el marco dice la rareza. */
+@utility card-frame {
+  background: var(--card-frame);
+
+  &[data-rarity='common'] {
+    --card-frame: linear-gradient(160deg, #b9b2a6, #7d776d);
+  }
+
+  &[data-rarity='uncommon'] {
+    --card-frame: linear-gradient(160deg, #7fd1b9, #2e7d6b);
+  }
+
+  &[data-rarity='rare'] {
+    --card-frame: linear-gradient(160deg, #cfe3ff, #6f8fd8 50%, #cfe3ff);
+  }
+
+  &[data-rarity='legendary'] {
+    --card-frame: linear-gradient(
+      150deg,
+      #fff3d6,
+      var(--color-highlight) 30%,
+      #b88a3b 55%,
+      var(--color-highlight) 80%,
+      #fff3d6
+    );
+    box-shadow: 0 0 20px --alpha(var(--color-highlight) / 35%);
+    /* El marco doble */
+    outline: 1px solid --alpha(white / 70%);
+    outline-offset: -5px;
+  }
+}
+
+/* Reverso de una carta bloqueada */
+@utility card-back {
+  background: repeating-conic-gradient(
+    var(--color-raised) 0 10deg,
+    var(--color-page) 10deg 20deg
+  );
+  outline: 1px solid --alpha(var(--color-highlight) / 35%);
+  outline-offset: -14px;
+}

@@ -18,8 +18,12 @@ export function CardInfo({
   const { t } = useTranslation(['common', 'cards']);
 
   return (
-    <DataList.Root orientation="vertical" size="3">
-      <DataList.Item>
+    <DataList.Root
+      orientation="vertical"
+      size="3"
+      className="max-sm:grid max-sm:grid-cols-2"
+    >
+      <DataList.Item className="max-sm:col-span-2">
         <DataList.Label>
           {t('dashboard.pages.cards.detail.name')}
         </DataList.Label>
@@ -34,7 +38,7 @@ export function CardInfo({
           </Dialog.Title>
         </DataList.Value>
       </DataList.Item>
-      <DataList.Item>
+      <DataList.Item className="max-sm:col-span-2">
         <DataList.Label>
           {t('dashboard.pages.cards.detail.description')}
         </DataList.Label>

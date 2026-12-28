@@ -28,7 +28,8 @@ export function CardArrow({ direction, disabled, onClick }: CardArrowProps) {
         direction === 'previous' ? '-left-5' : '-right-5',
         disabled
           ? 'cursor-default opacity-40'
-          : 'hover:border-orange-9 hover:scale-105 hover:bg-[color-mix(in_oklab,var(--orange-9)_40%,var(--color-deep))]',
+          : // `active:` es el mismo efecto en el móvil, donde no hay hover
+            'hover:border-orange-9 active:border-orange-9 hover:scale-105 hover:bg-[color-mix(in_oklab,var(--orange-9)_40%,var(--color-deep))] active:scale-105 active:bg-[color-mix(in_oklab,var(--orange-9)_40%,var(--color-deep))]',
       )}
     >
       <Caret size={18} />

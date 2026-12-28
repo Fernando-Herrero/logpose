@@ -1,5 +1,5 @@
 import type { cardSchema } from '@logpose/contracts/common/card.schemas';
-import { Box, Grid, SegmentedControl } from '@radix-ui/themes';
+import { Box, Grid } from '@radix-ui/themes';
 import classNames from 'classnames';
 import { useTranslation } from 'next-i18next/pages';
 import { useState } from 'react';
@@ -28,7 +28,7 @@ export function CardDetail({
   const { t } = useTranslation();
   const [galleryCard, setGalleryCard] = useState(initialCard);
   const [reelCard, setReelCard] = useState<Card>();
-  const [view, setView] = useState('card');
+  const [showInfo, setShowInfo] = useState(false);
   const card = reelCard ?? galleryCard;
   const unlocked = card.episode <= lastWatchedEpisode;
   const characterCards = useUnlockedCards(lastWatchedEpisode).filter(
@@ -54,25 +54,27 @@ export function CardDetail({
 
   return (
     // El hueco de la derecha deja sitio al botón de cerrar
-    <Grid columns={{ initial: '1', sm: '2' }} gap="5" className="sm:pr-8">
-      <SegmentedControl.Root
-        aria-label={t('dashboard.pages.cards.detail.view_label')}
-        value={view}
-        onValueChange={setView}
-        className="mx-auto sm:hidden"
+    <Grid
+      columns={{ initial: '1', sm: '2' }}
+      gap={{ initial: '3', sm: '5' }}
+      className="sm:pr-8"
+    >
+      <button
+        type="button"
+        onClick={() => setShowInfo(!showInfo)}
+        className="text-highlight focus-visible:outline-highlight w-max cursor-pointer text-sm underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 sm:hidden"
       >
-        <SegmentedControl.Item value="card">
-          {t('dashboard.pages.cards.detail.view_card')}
-        </SegmentedControl.Item>
-        <SegmentedControl.Item value="info">
-          {t('dashboard.pages.cards.detail.view_info')}
-        </SegmentedControl.Item>
-      </SegmentedControl.Root>
-      {/* En móvil, carta y ficha comparten hueco: al cambiar, el carrete no se mueve */}
+        {t(
+          showInfo
+            ? 'dashboard.pages.cards.detail.view_card'
+            : 'dashboard.pages.cards.detail.view_info',
+        )}
+      </button>
+      {/* En móvil, carta y ficha comparten hueco, y la carta mide lo que deja libre el resto del modal (~295px) */}
       <Box
         className={classNames(
-          'relative mx-auto w-full max-w-75 max-sm:col-start-1 max-sm:row-start-2',
-          view !== 'card' && 'max-sm:invisible',
+          'relative mx-auto w-full max-w-75 max-sm:col-start-1 max-sm:row-start-2 max-sm:max-w-[min(100%,calc((100dvh-295px)*5/7))]',
+          showInfo && 'max-sm:invisible',
         )}
       >
         <CardFace key={card.slug} card={card} unlocked={unlocked} large />
@@ -83,7 +85,7 @@ export function CardDetail({
         aria-live="polite"
         className={classNames(
           'bg-deep rounded-xl p-5 max-sm:col-start-1 max-sm:row-start-2',
-          view !== 'info' && 'max-sm:invisible',
+          !showInfo && 'max-sm:invisible',
         )}
       >
         <CardInfo

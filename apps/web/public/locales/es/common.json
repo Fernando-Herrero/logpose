@@ -319,9 +319,8 @@
           "empty": "No hay cartas con estos filtros."
         },
         "detail": {
-          "view_label": "Vista",
-          "view_card": "Carta",
-          "view_info": "Ficha",
+          "view_card": "Ver carta",
+          "view_info": "Ver ficha",
           "reel": "Sus cartas",
           "name": "Nombre",
           "description": "Descripción",

@@ -319,9 +319,8 @@
           "empty": "No cards match these filters."
         },
         "detail": {
-          "view_label": "View",
-          "view_card": "Card",
-          "view_info": "Details",
+          "view_card": "View card",
+          "view_info": "View details",
           "reel": "Their cards",
           "name": "Name",
           "description": "Description",

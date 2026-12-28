@@ -93,8 +93,8 @@
     {
       "slug": "robin-pre-timeskip",
       "name": {
-        "es": "Robin (pre-salto temporal)",
-        "en": "Robin (Pre-Timeskip)",
+        "es": "Robin",
+        "en": "Robin",
         "ja": "ロビン"
       },
       "firstAppearance": {
@@ -114,9 +114,9 @@
     {
       "slug": "robin-post-timeskip",
       "name": {
-        "es": "Robin (post-salto temporal)",
-        "en": "Robin (Post-Timeskip)",
-        "ja": "ロビン"
+        "es": "Robin (Nuevo Mundo)",
+        "en": "Robin (New World)",
+        "ja": "ロビン（新世界）"
       },
       "firstAppearance": {
         "episode": 517,

@@ -44,11 +44,11 @@
     "description": "Answers the call to Marineford as a Warlord."
   },
   "boa-hancock-post-timeskip": {
-    "name": "Hancock (post-timeskip)",
+    "name": "Hancock (Amazon Lily)",
     "description": "Faces Blackbeard and the Marines on Amazon Lily."
   },
   "brook-pre-timeskip": {
-    "name": "Brook (Pre-Timeskip)",
+    "name": "Brook",
     "description": "Skeleton swordsman with an afro, adrift on a ghost ship."
   },
   "brook-soul": {
@@ -132,7 +132,7 @@
     "description": "Uncontrolled giant after three Rumble Balls against Kumadori."
   },
   "chopper-post-timeskip": {
-    "name": "Chopper (Post-Timeskip)",
+    "name": "Chopper (New World)",
     "description": "Returns from Torino with new points that need no Rumble Ball."
   },
   "chopper-rumble-ball": {
@@ -192,7 +192,7 @@
     "description": "Self-proclaimed god of Skypiea; lightning Logia and Mantra."
   },
   "eustass-kid-post-timeskip": {
-    "name": "Eustass Kid (post-timeskip)",
+    "name": "Eustass Kid (New World)",
     "description": "With a metal arm in place of his left one."
   },
   "eustass-kid-supernova": {
@@ -200,11 +200,11 @@
     "description": "Supernova in Sabaody with magnetic powers."
   },
   "franky-post-timeskip": {
-    "name": "Franky (Post-Timeskip)",
+    "name": "Franky (New World)",
     "description": "Rebuilt body, the BF-37, made in Baldimore."
   },
   "franky-pre-timeskip": {
-    "name": "Franky (Pre-Timeskip)",
+    "name": "Franky",
     "description": "Cola-powered cyborg and boss of the Franky Family."
   },
   "fujitora-admiral": {
@@ -212,7 +212,7 @@
     "description": "Blind admiral who controls gravity."
   },
   "gecko-moria-post-timeskip": {
-    "name": "Gecko Moria (post-timeskip)",
+    "name": "Gecko Moria (New World)",
     "description": "Storms Hachinosu to rescue Absalom."
   },
   "gecko-moria-shadows-asgard": {
@@ -284,7 +284,7 @@
     "description": "Luffy's first friend on his journey."
   },
   "koby-post-timeskip": {
-    "name": "Koby (Post-Timeskip)",
+    "name": "Koby (New World)",
     "description": "Marine officer after two years of training."
   },
   "koby-water-seven": {
@@ -360,11 +360,11 @@
     "description": "Luffy absorbs 100 shadows on Thriller Bark and turns huge and blue."
   },
   "luffy-post-timeskip": {
-    "name": "Luffy (Post-Timeskip)",
+    "name": "Luffy (New World)",
     "description": "Returns to Sabaody after two years training with Rayleigh, with an X-shaped scar and Haki."
   },
   "luffy-pre-timeskip": {
-    "name": "Luffy (Pre-Timeskip)",
+    "name": "Luffy",
     "description": "Classic look with a red vest and a straw hat."
   },
   "luffytaro": {
@@ -408,7 +408,7 @@
     "description": "Vice admiral who takes on Koby and Helmeppo as trainees."
   },
   "monkey-d-garp-post-timeskip": {
-    "name": "Garp (Post-Timeskip)",
+    "name": "Garp (New World)",
     "description": "His beard and hair now grey, he is still with the Marines."
   },
   "monkey-d-garp-young": {
@@ -416,11 +416,11 @@
     "description": "Hero of the God Valley Incident alongside Roger."
   },
   "nami-post-timeskip": {
-    "name": "Nami (Post-Timeskip)",
+    "name": "Nami (New World)",
     "description": "Returns from Weatheria with the Sorcery Clima-Tact."
   },
   "nami-pre-timeskip": {
-    "name": "Nami (Pre-Timeskip)",
+    "name": "Nami",
     "description": "Thief who only steals from pirates, and a gifted navigator."
   },
   "nefertari-cobra-king": {
@@ -480,11 +480,11 @@
     "description": "Giant demonic form against Black Maria on Onigashima."
   },
   "robin-post-timeskip": {
-    "name": "Robin (Post-Timeskip)",
+    "name": "Robin (New World)",
     "description": "Returns after two years with the Revolutionary Army."
   },
   "robin-pre-timeskip": {
-    "name": "Robin (Pre-Timeskip)",
+    "name": "Robin",
     "description": "The Straw Hats' archaeologist."
   },
   "ryokugyu-admiral": {
@@ -520,11 +520,11 @@
     "description": "Alias he uses in Arabasta to sneak into Rain Dinners."
   },
   "sanji-post-timeskip": {
-    "name": "Sanji (Post-Timeskip)",
+    "name": "Sanji (New World)",
     "description": "Returns from the Kamabakka Kingdom with his fringe on the other side and Sky Walk."
   },
   "sanji-pre-timeskip": {
-    "name": "Sanji (Pre-Timeskip)",
+    "name": "Sanji",
     "description": "Baratie cook in a black suit."
   },
   "sanji-stealth-black": {
@@ -568,7 +568,7 @@
     "description": "Marine captain in Loguetown; smoke Logia."
   },
   "smoker-post-timeskip": {
-    "name": "Smoker (post-timeskip)",
+    "name": "Vice Admiral Smoker (G-5)",
     "description": "Vice admiral of G-5."
   },
   "sogeking": {
@@ -584,7 +584,7 @@
     "description": "Marine swordswoman who crosses blades with Zoro in Loguetown."
   },
   "tashigi-post-timeskip": {
-    "name": "Tashigi (post-timeskip)",
+    "name": "Captain Tashigi (G-5)",
     "description": "Captain in G-5."
   },
   "trafalgar-law-child": {
@@ -592,7 +592,7 @@
     "description": "Flevance survivor, ill with Amber Lead Syndrome."
   },
   "trafalgar-law-pre-timeskip": {
-    "name": "Law (pre-timeskip)",
+    "name": "Law (Sabaody)",
     "description": "Captain of the Heart Pirates and one of the Supernovas in Sabaody."
   },
   "trafalgar-law-warlord": {
@@ -600,11 +600,11 @@
     "description": "After the timeskip, a Warlord on Punk Hazard."
   },
   "usopp-post-timeskip": {
-    "name": "Usopp (Post-Timeskip)",
+    "name": "Usopp (New World)",
     "description": "Returns from Boin more muscular and with Pop Greens."
   },
   "usopp-pre-timeskip": {
-    "name": "Usopp (Pre-Timeskip)",
+    "name": "Usopp",
     "description": "Liar from Syrup Village with a slingshot."
   },
   "vegapunk-lilith": {
@@ -644,11 +644,11 @@
     "description": "Nine-sword technique, with three heads and six arms, first used against Kaku at Enies Lobby."
   },
   "zoro-post-timeskip": {
-    "name": "Zoro (Post-Timeskip)",
+    "name": "Zoro (New World)",
     "description": "Returns from training with Mihawk with a scar over his left eye and Armament Haki."
   },
   "zoro-pre-timeskip": {
-    "name": "Zoro (Pre-Timeskip)",
+    "name": "Zoro",
     "description": "Pirate hunter with a green haramaki and a black bandana."
   },
   "zorojuro": {

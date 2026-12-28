@@ -87,8 +87,8 @@
     {
       "slug": "luffy-pre-timeskip",
       "name": {
-        "es": "Luffy (pre-salto temporal)",
-        "en": "Luffy (Pre-Timeskip)",
+        "es": "Luffy",
+        "en": "Luffy",
         "ja": "ルフィ"
       },
       "firstAppearance": {
@@ -167,9 +167,9 @@
     {
       "slug": "luffy-post-timeskip",
       "name": {
-        "es": "Luffy (post-salto temporal)",
-        "en": "Luffy (Post-Timeskip)",
-        "ja": "ルフィ"
+        "es": "Luffy (Nuevo Mundo)",
+        "en": "Luffy (New World)",
+        "ja": "ルフィ（新世界）"
       },
       "firstAppearance": {
         "episode": 517,

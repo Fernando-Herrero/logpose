@@ -57,8 +57,8 @@
     {
       "slug": "nami-pre-timeskip",
       "name": {
-        "es": "Nami (pre-salto temporal)",
-        "en": "Nami (Pre-Timeskip)",
+        "es": "Nami",
+        "en": "Nami",
         "ja": "ナミ"
       },
       "firstAppearance": {
@@ -75,9 +75,9 @@
     {
       "slug": "nami-post-timeskip",
       "name": {
-        "es": "Nami (post-salto temporal)",
-        "en": "Nami (Post-Timeskip)",
-        "ja": "ナミ"
+        "es": "Nami (Nuevo Mundo)",
+        "en": "Nami (New World)",
+        "ja": "ナミ（新世界）"
       },
       "firstAppearance": {
         "episode": 517,

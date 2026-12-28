@@ -84,8 +84,8 @@
     {
       "slug": "sanji-pre-timeskip",
       "name": {
-        "es": "Sanji (pre-salto temporal)",
-        "en": "Sanji (Pre-Timeskip)",
+        "es": "Sanji",
+        "en": "Sanji",
         "ja": "サンジ"
       },
       "firstAppearance": {
@@ -144,9 +144,9 @@
     {
       "slug": "sanji-post-timeskip",
       "name": {
-        "es": "Sanji (post-salto temporal)",
-        "en": "Sanji (Post-Timeskip)",
-        "ja": "サンジ"
+        "es": "Sanji (Nuevo Mundo)",
+        "en": "Sanji (New World)",
+        "ja": "サンジ（新世界）"
       },
       "firstAppearance": {
         "episode": 517,

@@ -72,8 +72,8 @@
     {
       "slug": "zoro-pre-timeskip",
       "name": {
-        "es": "Zoro (pre-salto temporal)",
-        "en": "Zoro (Pre-Timeskip)",
+        "es": "Zoro",
+        "en": "Zoro",
         "ja": "ゾロ"
       },
       "firstAppearance": {
@@ -114,9 +114,9 @@
     {
       "slug": "zoro-post-timeskip",
       "name": {
-        "es": "Zoro (post-salto temporal)",
-        "en": "Zoro (Post-Timeskip)",
-        "ja": "ゾロ"
+        "es": "Zoro (Nuevo Mundo)",
+        "en": "Zoro (New World)",
+        "ja": "ゾロ（新世界）"
       },
       "firstAppearance": {
         "episode": 518,

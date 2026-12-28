@@ -44,7 +44,7 @@
     "description": "七武海としてマリンフォードに召集される。"
   },
   "boa-hancock-post-timeskip": {
-    "name": "ハンコック (2年後)",
+    "name": "ハンコック（アマゾン・リリー）",
     "description": "アマゾン・リリーで黒ひげと海軍を迎え撃つ。"
   },
   "brook-pre-timeskip": {
@@ -132,7 +132,7 @@
     "description": "クマドリ戦で三個目のランブルボールを食べ、暴走した巨大な姿。"
   },
   "chopper-post-timeskip": {
-    "name": "チョッパー",
+    "name": "チョッパー（新世界）",
     "description": "ランブルボールなしで使える新しい変形を身につけ、トリノ王国から戻る。"
   },
   "chopper-rumble-ball": {
@@ -192,7 +192,7 @@
     "description": "スカイピアの神を名乗る男。雷の自然系で心綱を使う。"
   },
   "eustass-kid-post-timeskip": {
-    "name": "ユースタス・キッド（2年後）",
+    "name": "ユースタス・キッド（新世界）",
     "description": "失った左腕の代わりに金属の義手をつけている。"
   },
   "eustass-kid-supernova": {
@@ -200,7 +200,7 @@
     "description": "磁力を操るシャボンディの超新星。"
   },
   "franky-post-timeskip": {
-    "name": "フランキー",
+    "name": "フランキー（新世界）",
     "description": "バルジモアで改造した新しい体「BF-37」。"
   },
   "franky-pre-timeskip": {
@@ -212,7 +212,7 @@
     "description": "重力を操る盲目の海軍大将。"
   },
   "gecko-moria-post-timeskip": {
-    "name": "ゲッコー・モリア（2年後）",
+    "name": "ゲッコー・モリア（新世界）",
     "description": "アブサロムを取り戻すためハチノスに乗り込む。"
   },
   "gecko-moria-shadows-asgard": {
@@ -248,15 +248,15 @@
     "description": "新魚人海賊団の船長。"
   },
   "jinbe-straw-hat": {
-    "name": "ジンベエ",
+    "name": "ジンベエ（麦わらの一味）",
     "description": "ワノ国で操舵手として正式に仲間入りする。"
   },
   "jinbe-sun-pirates": {
-    "name": "ジンベエ",
+    "name": "ジンベエ（タイヨウの海賊団）",
     "description": "魚人島の回想で描かれる、タイヨウの海賊団時代の姿。"
   },
   "jinbe-warlord": {
-    "name": "ジンベエ",
+    "name": "ジンベエ（王下七武海）",
     "description": "白ひげとの戦いを拒み、インペルダウンに投獄された元七武海。"
   },
   "kaido-dragon": {
@@ -284,7 +284,7 @@
     "description": "ルフィが旅で最初に出会った友達。"
   },
   "koby-post-timeskip": {
-    "name": "コビー（2年後）",
+    "name": "コビー（新世界）",
     "description": "二年間の修業を経た海軍将校。"
   },
   "koby-water-seven": {
@@ -360,7 +360,7 @@
     "description": "スリラーバークで百の影を取り込み、青く巨大な姿になる。"
   },
   "luffy-post-timeskip": {
-    "name": "ルフィ",
+    "name": "ルフィ（新世界）",
     "description": "レイリーとの二年の修業を終えて帰還。胸に×の傷があり、覇気を使う。"
   },
   "luffy-pre-timeskip": {
@@ -408,7 +408,7 @@
     "description": "コビーとヘルメッポを弟子にする海軍中将。"
   },
   "monkey-d-garp-post-timeskip": {
-    "name": "ガープ（2年後）",
+    "name": "ガープ（新世界）",
     "description": "ひげも髪も白くなったが、今も海軍にいる。"
   },
   "monkey-d-garp-young": {
@@ -416,7 +416,7 @@
     "description": "ロジャーと共闘したゴッドバレー事件の英雄。"
   },
   "nami-post-timeskip": {
-    "name": "ナミ",
+    "name": "ナミ（新世界）",
     "description": "魔法の天候棒を手にウェザリアから戻る。"
   },
   "nami-pre-timeskip": {
@@ -480,7 +480,7 @@
     "description": "鬼ヶ島のブラックマリア戦で見せた巨大な悪魔の姿。"
   },
   "robin-post-timeskip": {
-    "name": "ロビン",
+    "name": "ロビン（新世界）",
     "description": "革命軍と過ごした二年を経て戻る。"
   },
   "robin-pre-timeskip": {
@@ -520,7 +520,7 @@
     "description": "アラバスタでレインディナーズに潜入するときの偽名。"
   },
   "sanji-post-timeskip": {
-    "name": "サンジ",
+    "name": "サンジ（新世界）",
     "description": "前髪の分け目を変え、空中歩行を身につけてカマバッカ王国から戻る。"
   },
   "sanji-pre-timeskip": {
@@ -568,7 +568,7 @@
     "description": "ローグタウンの海軍大佐。煙の自然系。"
   },
   "smoker-post-timeskip": {
-    "name": "スモーカー (2年後)",
+    "name": "スモーカー中将（G-5）",
     "description": "G-5の海軍中将。"
   },
   "sogeking": {
@@ -584,7 +584,7 @@
     "description": "ローグタウンでゾロと剣を交える海軍の女剣士。"
   },
   "tashigi-post-timeskip": {
-    "name": "たしぎ (2年後)",
+    "name": "たしぎ大佐（G-5）",
     "description": "G-5の海軍大佐。"
   },
   "trafalgar-law-child": {
@@ -592,7 +592,7 @@
     "description": "珀鉛病を患うフレバンスの生き残り。"
   },
   "trafalgar-law-pre-timeskip": {
-    "name": "トラファルガー・ロー (2年前)",
+    "name": "トラファルガー・ロー（シャボンディ諸島）",
     "description": "ハートの海賊団船長で、シャボンディの超新星の一人。"
   },
   "trafalgar-law-warlord": {
@@ -600,7 +600,7 @@
     "description": "二年後、七武海としてパンクハザードに現れる。"
   },
   "usopp-post-timeskip": {
-    "name": "ウソップ",
+    "name": "ウソップ（新世界）",
     "description": "たくましくなり、ポップグリーンを手にボーイン列島から戻る。"
   },
   "usopp-pre-timeskip": {
@@ -644,7 +644,7 @@
     "description": "三つの顔と六本の腕で放つ九刀流。エニエス・ロビーのカク戦で初披露。"
   },
   "zoro-post-timeskip": {
-    "name": "ゾロ",
+    "name": "ゾロ（新世界）",
     "description": "ミホークとの修業を終えて帰還。左目に傷があり、武装色の覇気を使う。"
   },
   "zoro-pre-timeskip": {

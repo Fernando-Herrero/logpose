@@ -78,8 +78,8 @@
     {
       "slug": "usopp-pre-timeskip",
       "name": {
-        "es": "Usopp (pre-salto temporal)",
-        "en": "Usopp (Pre-Timeskip)",
+        "es": "Usopp",
+        "en": "Usopp",
         "ja": "ウソップ"
       },
       "firstAppearance": {
@@ -117,9 +117,9 @@
     {
       "slug": "usopp-post-timeskip",
       "name": {
-        "es": "Usopp (post-salto temporal)",
-        "en": "Usopp (Post-Timeskip)",
-        "ja": "ウソップ"
+        "es": "Usopp (Nuevo Mundo)",
+        "en": "Usopp (New World)",
+        "ja": "ウソップ（新世界）"
       },
       "firstAppearance": {
         "episode": 517,

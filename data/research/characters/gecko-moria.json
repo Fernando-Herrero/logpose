@@ -36,7 +36,7 @@
   "bounties": [
     {
       "amount": 320000000,
-      "episode": null,
+      "episode": 349,
       "chapter": 455,
       "eventSlug": null
     }
@@ -110,6 +110,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Gecko_Moria",
       "field": "bounties[320000000].episode (el anime omitió la cifra) (dudoso, verificar)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Gecko_Moria",
+      "field": "bounties[320000000].episode (elegido, la serie no lo fecha: adapta el capítulo 455, que da la cifra)"
     }
   ]
 }

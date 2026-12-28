@@ -36,7 +36,7 @@
   "bounties": [
     {
       "amount": 500000000,
-      "episode": null,
+      "episode": 1113,
       "chapter": null,
       "eventSlug": null
     }
@@ -101,6 +101,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Smoker",
       "field": "affiliations[0].to (dudoso)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Smoker",
+      "field": "bounties[500000000].episode (elegido, la serie no lo fecha: se explican las recompensas de Cross Guild)"
     }
   ]
 }

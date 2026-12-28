@@ -24,7 +24,7 @@
   "bounties": [
     {
       "amount": 16000000,
-      "episode": null,
+      "episode": 14,
       "chapter": null,
       "eventSlug": null
     }
@@ -84,6 +84,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Kuro",
       "field": "forms"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Kuro",
+      "field": "bounties[16000000].episode (elegido, la serie no lo fecha: ya se sabe que Klahadore es Kuro)"
     }
   ]
 }

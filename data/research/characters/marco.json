@@ -39,7 +39,7 @@
   "bounties": [
     {
       "amount": 1374000000,
-      "episode": null,
+      "episode": 151,
       "chapter": null,
       "eventSlug": null
     }
@@ -124,6 +124,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Marco",
       "field": "affiliations[1].from (dudoso)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Marco",
+      "field": "bounties[1374000000].episode (elegido, la serie no lo fecha: su primera aparición)"
     }
   ]
 }

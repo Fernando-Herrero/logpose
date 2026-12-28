@@ -48,7 +48,7 @@
   "bounties": [
     {
       "amount": 81000000,
-      "episode": null,
+      "episode": 76,
       "chapter": null,
       "eventSlug": null
     },
@@ -133,6 +133,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Crocodile",
       "field": "forms"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Crocodile",
+      "field": "bounties[81000000].episode (elegido, la serie no lo fecha: su primera carta)"
     }
   ]
 }

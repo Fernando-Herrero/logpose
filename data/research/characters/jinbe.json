@@ -57,13 +57,13 @@
   "bounties": [
     {
       "amount": 76000000,
-      "episode": null,
+      "episode": 541,
       "chapter": null,
       "eventSlug": "sun-pirates-formation"
     },
     {
       "amount": 250000000,
-      "episode": null,
+      "episode": 430,
       "chapter": null,
       "eventSlug": "jinbe-warlord-invitation"
     },
@@ -75,7 +75,7 @@
     },
     {
       "amount": 1100000000,
-      "episode": 1088,
+      "episode": 1086,
       "chapter": 1058,
       "eventSlug": "wano-bounties"
     }
@@ -163,6 +163,14 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Jinbe",
       "field": "firstAppearance (silueta en cap. 233/ep 151; aparición completa 528/430 de memoria) (de memoria, verificar)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Bounty",
+      "field": "bounties[76000000].episode (elegido, la serie no lo fecha: flashback de los Piratas del Sol)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Bounty",
+      "field": "bounties[250000000].episode (elegido, la serie no lo fecha: su primera aparición, ya Shichibukai)"
     }
   ]
 }

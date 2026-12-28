@@ -36,7 +36,7 @@
   "bounties": [
     {
       "amount": 5000000000,
-      "episode": null,
+      "episode": 1113,
       "chapter": null,
       "eventSlug": null
     }
@@ -96,6 +96,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Sakazuki",
       "field": "forms"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Sakazuki",
+      "field": "bounties[5000000000].episode (elegido, la serie no lo fecha: se explican las recompensas de Cross Guild)"
     }
   ]
 }

@@ -45,7 +45,14 @@
       "to": null
     }
   ],
-  "bounties": [],
+  "bounties": [
+    {
+      "amount": null,
+      "episode": 314,
+      "chapter": 432,
+      "eventSlug": null
+    }
+  ],
   "forms": [
     {
       "slug": "monkey-d-dragon-loguetown",
@@ -96,11 +103,11 @@
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Monkey_D._Dragon",
-      "field": "bounties (desconocida)"
+      "field": "forms"
     },
     {
       "url": "https://onepiece.fandom.com/wiki/Monkey_D._Dragon",
-      "field": "forms"
+      "field": "bounties (el criminal más buscado, cifra desconocida; episodio elegido: se revela quién es)"
     }
   ]
 }

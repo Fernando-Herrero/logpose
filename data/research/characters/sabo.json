@@ -48,7 +48,7 @@
   "bounties": [
     {
       "amount": 602000000,
-      "episode": null,
+      "episode": 663,
       "chapter": null,
       "eventSlug": null
     }
@@ -134,6 +134,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Sabo",
       "field": "affiliations[*].to (dudoso)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Sabo",
+      "field": "bounties[602000000].episode (elegido, la serie no lo fecha: se descubre que está vivo)"
     }
   ]
 }

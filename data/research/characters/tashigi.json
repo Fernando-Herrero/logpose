@@ -36,7 +36,7 @@
   "bounties": [
     {
       "amount": 100000000,
-      "episode": null,
+      "episode": 1113,
       "chapter": null,
       "eventSlug": null
     }
@@ -99,6 +99,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Tashigi",
       "field": "origin (no confirmado)"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Tashigi",
+      "field": "bounties[100000000].episode (elegido, la serie no lo fecha: se explican las recompensas de Cross Guild)"
     }
   ]
 }

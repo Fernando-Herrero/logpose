@@ -30,9 +30,9 @@
   "bounties": [
     {
       "amount": 33000000,
-      "episode": 519,
-      "chapter": 600,
-      "eventSlug": "brook-bounty-confirmed"
+      "episode": 381,
+      "chapter": 489,
+      "eventSlug": "brook-bounty-33m"
     },
     {
       "amount": 83000000,
@@ -42,7 +42,7 @@
     },
     {
       "amount": 383000000,
-      "episode": 1088,
+      "episode": 1086,
       "chapter": 1058,
       "eventSlug": "wano-bounties"
     }

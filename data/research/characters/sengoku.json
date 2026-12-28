@@ -33,7 +33,14 @@
       "to": null
     }
   ],
-  "bounties": [],
+  "bounties": [
+    {
+      "amount": 3000000000,
+      "episode": 1113,
+      "chapter": null,
+      "eventSlug": null
+    }
+  ],
   "forms": [
     {
       "slug": "sengoku-fleet-admiral",
@@ -99,6 +106,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Sengoku",
       "field": "forms"
+    },
+    {
+      "url": "https://amkstation.com/it/one-piece-7-highest-cross-guild-bounties/",
+      "field": "bounties[3000000000] (al menos 3 coronas de Cross Guild, una sola fuente de fans; episodio elegido) (dudoso, verificar)"
     }
   ]
 }

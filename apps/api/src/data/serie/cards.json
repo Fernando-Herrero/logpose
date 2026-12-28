@@ -3,984 +3,2562 @@
     "slug": "gol-d-roger-execution",
     "characterSlug": "gol-d-roger",
     "rarity": "rare",
-    "episode": 1
+    "episode": 1,
+    "bounties": [
+      {
+        "amount": 5564800000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "koby-cabin-boy",
     "characterSlug": "koby",
     "rarity": "common",
-    "episode": 1
+    "episode": 1,
+    "bounties": [
+      {
+        "amount": 500000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "luffy-pre-timeskip",
     "characterSlug": "monkey-d-luffy",
     "rarity": "common",
-    "episode": 1
+    "episode": 1,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "nami-pre-timeskip",
     "characterSlug": "nami",
     "rarity": "common",
-    "episode": 1
+    "episode": 1,
+    "bounties": [
+      {
+        "amount": 16000000,
+        "episode": 320
+      },
+      {
+        "amount": 66000000,
+        "episode": 746
+      },
+      {
+        "amount": 366000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "zoro-pre-timeskip",
     "characterSlug": "roronoa-zoro",
     "rarity": "common",
-    "episode": 1
+    "episode": 1,
+    "bounties": [
+      {
+        "amount": 60000000,
+        "episode": 128
+      },
+      {
+        "amount": 120000000,
+        "episode": 320
+      },
+      {
+        "amount": 320000000,
+        "episode": 746
+      },
+      {
+        "amount": 1111000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "buggy-orange-town",
     "characterSlug": "buggy",
     "rarity": "common",
-    "episode": 4
+    "episode": 4,
+    "bounties": [
+      {
+        "amount": 15000000,
+        "episode": 45
+      },
+      {
+        "amount": 3189000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "shanks-foosha",
     "characterSlug": "shanks",
     "rarity": "rare",
-    "episode": 4
+    "episode": 4,
+    "bounties": [
+      {
+        "amount": 1040000000,
+        "episode": 314
+      },
+      {
+        "amount": 4048900000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "usopp-pre-timeskip",
     "characterSlug": "usopp",
     "rarity": "common",
-    "episode": 8
+    "episode": 8,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 320
+      },
+      {
+        "amount": 200000000,
+        "episode": 746
+      },
+      {
+        "amount": 500000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "kuro-klahadore",
     "characterSlug": "kuro",
     "rarity": "common",
-    "episode": 9
+    "episode": 9,
+    "bounties": [
+      {
+        "amount": 16000000,
+        "episode": 14
+      }
+    ]
   },
   {
     "slug": "kuro-thousand-plans",
     "characterSlug": "kuro",
     "rarity": "uncommon",
-    "episode": 14
+    "episode": 14,
+    "bounties": [
+      {
+        "amount": 16000000,
+        "episode": 14
+      }
+    ]
   },
   {
     "slug": "sanji-pre-timeskip",
     "characterSlug": "vinsmoke-sanji",
     "rarity": "common",
-    "episode": 20
+    "episode": 20,
+    "bounties": [
+      {
+        "amount": 77000000,
+        "episode": 320
+      },
+      {
+        "amount": 177000000,
+        "episode": 746
+      },
+      {
+        "amount": 330000000,
+        "episode": 879
+      },
+      {
+        "amount": 1032000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "don-krieg-armor",
     "characterSlug": "don-krieg",
     "rarity": "common",
-    "episode": 21
+    "episode": 21,
+    "bounties": [
+      {
+        "amount": 17000000,
+        "episode": 45
+      }
+    ]
   },
   {
     "slug": "dracule-mihawk-baratie",
     "characterSlug": "dracule-mihawk",
     "rarity": "legendary",
-    "episode": 23
+    "episode": 23,
+    "bounties": [
+      {
+        "amount": 3590000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "arlong-saw",
     "characterSlug": "arlong",
     "rarity": "common",
-    "episode": 31
+    "episode": 31,
+    "bounties": [
+      {
+        "amount": 20000000,
+        "episode": 31
+      }
+    ]
   },
   {
     "slug": "smoker-loguetown",
     "characterSlug": "smoker",
     "rarity": "uncommon",
-    "episode": 48
+    "episode": 48,
+    "bounties": [
+      {
+        "amount": 500000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "tashigi-loguetown",
     "characterSlug": "tashigi",
     "rarity": "common",
-    "episode": 48
+    "episode": 48,
+    "bounties": [
+      {
+        "amount": 100000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "monkey-d-dragon-loguetown",
     "characterSlug": "monkey-d-dragon",
     "rarity": "rare",
-    "episode": 52
+    "episode": 52,
+    "bounties": [
+      {
+        "amount": null,
+        "episode": 314
+      }
+    ]
   },
   {
     "slug": "nefertari-vivi-miss-wednesday",
     "characterSlug": "nefertari-vivi",
     "rarity": "common",
-    "episode": 62
+    "episode": 62,
+    "bounties": []
   },
   {
     "slug": "nefertari-vivi-princess",
     "characterSlug": "nefertari-vivi",
     "rarity": "uncommon",
-    "episode": 65
+    "episode": 65,
+    "bounties": []
   },
   {
     "slug": "miss-all-sunday",
     "characterSlug": "nico-robin",
     "rarity": "uncommon",
-    "episode": 67
+    "episode": 67,
+    "bounties": [
+      {
+        "amount": 79000000,
+        "episode": 122
+      },
+      {
+        "amount": 80000000,
+        "episode": 320
+      },
+      {
+        "amount": 130000000,
+        "episode": 746
+      },
+      {
+        "amount": 930000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "monkey-d-garp-hero",
     "characterSlug": "monkey-d-garp",
     "rarity": "uncommon",
-    "episode": 68
+    "episode": 68,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1121
+      }
+    ]
   },
   {
     "slug": "crocodile-mr-0",
     "characterSlug": "crocodile",
     "rarity": "rare",
-    "episode": 76
+    "episode": 76,
+    "bounties": [
+      {
+        "amount": 81000000,
+        "episode": 76
+      },
+      {
+        "amount": 1965000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "wapol-tin-plate",
     "characterSlug": "wapol",
     "rarity": "common",
-    "episode": 79
+    "episode": 79,
+    "bounties": []
   },
   {
     "slug": "chopper-brain-point",
     "characterSlug": "tony-tony-chopper",
     "rarity": "common",
-    "episode": 81
+    "episode": 81,
+    "bounties": [
+      {
+        "amount": 50,
+        "episode": 320
+      },
+      {
+        "amount": 100,
+        "episode": 746
+      },
+      {
+        "amount": 1000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "chopper-heavy-point",
     "characterSlug": "tony-tony-chopper",
     "rarity": "common",
-    "episode": 83
+    "episode": 83,
+    "bounties": [
+      {
+        "amount": 50,
+        "episode": 320
+      },
+      {
+        "amount": 100,
+        "episode": 746
+      },
+      {
+        "amount": 1000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "wapol-house",
     "characterSlug": "wapol",
     "rarity": "uncommon",
-    "episode": 87
+    "episode": 87,
+    "bounties": []
   },
   {
     "slug": "chopper-rumble-ball",
     "characterSlug": "tony-tony-chopper",
     "rarity": "uncommon",
-    "episode": 88
+    "episode": 88,
+    "bounties": [
+      {
+        "amount": 50,
+        "episode": 320
+      },
+      {
+        "amount": 100,
+        "episode": 746
+      },
+      {
+        "amount": 1000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "nefertari-cobra-king",
     "characterSlug": "nefertari-cobra",
     "rarity": "common",
-    "episode": 91
+    "episode": 91,
+    "bounties": []
   },
   {
     "slug": "portgas-d-ace-fire-fist",
     "characterSlug": "portgas-d-ace",
     "rarity": "rare",
-    "episode": 91
+    "episode": 91,
+    "bounties": [
+      {
+        "amount": 550000000,
+        "episode": 91
+      }
+    ]
   },
   {
     "slug": "sanji-mr-prince",
     "characterSlug": "vinsmoke-sanji",
     "rarity": "uncommon",
-    "episode": 108
+    "episode": 108,
+    "bounties": [
+      {
+        "amount": 77000000,
+        "episode": 320
+      },
+      {
+        "amount": 177000000,
+        "episode": 746
+      },
+      {
+        "amount": 330000000,
+        "episode": 879
+      },
+      {
+        "amount": 1032000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "nefertari-vivi-farewell",
     "characterSlug": "nefertari-vivi",
     "rarity": "rare",
-    "episode": 129
+    "episode": 129,
+    "bounties": []
   },
   {
     "slug": "robin-pre-timeskip",
     "characterSlug": "nico-robin",
     "rarity": "common",
-    "episode": 130
+    "episode": 130,
+    "bounties": [
+      {
+        "amount": 79000000,
+        "episode": 122
+      },
+      {
+        "amount": 80000000,
+        "episode": 320
+      },
+      {
+        "amount": 130000000,
+        "episode": 746
+      },
+      {
+        "amount": 930000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "marshall-d-teach-blackbeard",
     "characterSlug": "marshall-d-teach",
     "rarity": "uncommon",
-    "episode": 146
+    "episode": 146,
+    "bounties": [
+      {
+        "amount": 0,
+        "episode": 917
+      },
+      {
+        "amount": 2247600000,
+        "episode": 917
+      },
+      {
+        "amount": 3996000000,
+        "episode": 1087
+      }
+    ]
   },
   {
     "slug": "bartholomew-kuma-tyrant",
     "characterSlug": "bartholomew-kuma",
     "rarity": "uncommon",
-    "episode": 151
+    "episode": 151,
+    "bounties": [
+      {
+        "amount": 296000000,
+        "episode": 151
+      }
+    ]
   },
   {
     "slug": "donquixote-doflamingo-warlord",
     "characterSlug": "donquixote-doflamingo",
     "rarity": "rare",
-    "episode": 151
+    "episode": 151,
+    "bounties": [
+      {
+        "amount": 340000000,
+        "episode": 151
+      }
+    ]
   },
   {
     "slug": "edward-newgate-whitebeard",
     "characterSlug": "edward-newgate",
     "rarity": "legendary",
-    "episode": 151
+    "episode": 151,
+    "bounties": [
+      {
+        "amount": 5046000000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "marco-commander",
     "characterSlug": "marco",
     "rarity": "uncommon",
-    "episode": 151
+    "episode": 151,
+    "bounties": [
+      {
+        "amount": 1374000000,
+        "episode": 151
+      }
+    ]
   },
   {
     "slug": "sengoku-fleet-admiral",
     "characterSlug": "sengoku",
     "rarity": "uncommon",
-    "episode": 151
+    "episode": 151,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "enel-god",
     "characterSlug": "enel",
     "rarity": "rare",
-    "episode": 167
+    "episode": 167,
+    "bounties": []
   },
   {
     "slug": "enel-amaru",
     "characterSlug": "enel",
     "rarity": "legendary",
-    "episode": 192
+    "episode": 192,
+    "bounties": []
   },
   {
     "slug": "aokiji-admiral",
     "characterSlug": "aokiji",
     "rarity": "rare",
-    "episode": 225
+    "episode": 225,
+    "bounties": []
   },
   {
     "slug": "rob-lucci-galley-la",
     "characterSlug": "rob-lucci",
     "rarity": "common",
-    "episode": 230
+    "episode": 230,
+    "bounties": []
   },
   {
     "slug": "franky-pre-timeskip",
     "characterSlug": "franky",
     "rarity": "common",
-    "episode": 233
+    "episode": 233,
+    "bounties": [
+      {
+        "amount": 44000000,
+        "episode": 320
+      },
+      {
+        "amount": 94000000,
+        "episode": 746
+      },
+      {
+        "amount": 394000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "rob-lucci-cp9",
     "characterSlug": "rob-lucci",
     "rarity": "uncommon",
-    "episode": 243
+    "episode": 243,
+    "bounties": []
   },
   {
     "slug": "rob-lucci-leopard",
     "characterSlug": "rob-lucci",
     "rarity": "rare",
-    "episode": 246
+    "episode": 246,
+    "bounties": []
   },
   {
     "slug": "sogeking",
     "characterSlug": "usopp",
     "rarity": "rare",
-    "episode": 257
+    "episode": 257,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 320
+      },
+      {
+        "amount": 200000000,
+        "episode": 746
+      },
+      {
+        "amount": 500000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "luffy-gear-second",
     "characterSlug": "monkey-d-luffy",
     "rarity": "rare",
-    "episode": 272
+    "episode": 272,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "luffy-gear-third",
     "characterSlug": "monkey-d-luffy",
     "rarity": "rare",
-    "episode": 273
+    "episode": 273,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "akainu-admiral",
     "characterSlug": "akainu",
     "rarity": "rare",
-    "episode": 278
+    "episode": 278,
+    "bounties": [
+      {
+        "amount": 5000000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "chopper-monster-point",
     "characterSlug": "tony-tony-chopper",
     "rarity": "legendary",
-    "episode": 290
+    "episode": 290,
+    "bounties": [
+      {
+        "amount": 50,
+        "episode": 320
+      },
+      {
+        "amount": 100,
+        "episode": 746
+      },
+      {
+        "amount": 1000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "sanji-diable-jambe",
     "characterSlug": "vinsmoke-sanji",
     "rarity": "rare",
-    "episode": 298
+    "episode": 298,
+    "bounties": [
+      {
+        "amount": 77000000,
+        "episode": 320
+      },
+      {
+        "amount": 177000000,
+        "episode": 746
+      },
+      {
+        "amount": 330000000,
+        "episode": 879
+      },
+      {
+        "amount": 1032000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "zoro-asura",
     "characterSlug": "roronoa-zoro",
     "rarity": "legendary",
-    "episode": 300
+    "episode": 300,
+    "bounties": [
+      {
+        "amount": 60000000,
+        "episode": 128
+      },
+      {
+        "amount": 120000000,
+        "episode": 320
+      },
+      {
+        "amount": 320000000,
+        "episode": 746
+      },
+      {
+        "amount": 1111000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "koby-water-seven",
     "characterSlug": "koby",
     "rarity": "common",
-    "episode": 314
+    "episode": 314,
+    "bounties": [
+      {
+        "amount": 500000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "brook-pre-timeskip",
     "characterSlug": "brook",
     "rarity": "common",
-    "episode": 337
+    "episode": 337,
+    "bounties": [
+      {
+        "amount": 33000000,
+        "episode": 381
+      },
+      {
+        "amount": 83000000,
+        "episode": 746
+      },
+      {
+        "amount": 383000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "gecko-moria-thriller-bark",
     "characterSlug": "gecko-moria",
     "rarity": "uncommon",
-    "episode": 343
+    "episode": 343,
+    "bounties": [
+      {
+        "amount": 320000000,
+        "episode": 349
+      }
+    ]
   },
   {
     "slug": "luffy-nightmare",
     "characterSlug": "monkey-d-luffy",
     "rarity": "rare",
-    "episode": 370
+    "episode": 370,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "gecko-moria-shadows-asgard",
     "characterSlug": "gecko-moria",
     "rarity": "legendary",
-    "episode": 373
+    "episode": 373,
+    "bounties": [
+      {
+        "amount": 320000000,
+        "episode": 349
+      }
+    ]
   },
   {
     "slug": "eustass-kid-supernova",
     "characterSlug": "eustass-kid",
     "rarity": "common",
-    "episode": 392
+    "episode": 392,
+    "bounties": [
+      {
+        "amount": 315000000,
+        "episode": 392
+      },
+      {
+        "amount": 470000000,
+        "episode": 603
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "trafalgar-law-pre-timeskip",
     "characterSlug": "trafalgar-d-water-law",
     "rarity": "uncommon",
-    "episode": 392
+    "episode": 392,
+    "bounties": [
+      {
+        "amount": 200000000,
+        "episode": 392
+      },
+      {
+        "amount": 440000000,
+        "episode": 584
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "silvers-rayleigh-coater",
     "characterSlug": "silvers-rayleigh",
     "rarity": "rare",
-    "episode": 394
+    "episode": 394,
+    "bounties": [
+      {
+        "amount": null,
+        "episode": 404
+      }
+    ]
   },
   {
     "slug": "kizaru-sabaody",
     "characterSlug": "kizaru",
     "rarity": "rare",
-    "episode": 398
+    "episode": 398,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1121
+      }
+    ]
   },
   {
     "slug": "boa-hancock-empress",
     "characterSlug": "boa-hancock",
     "rarity": "uncommon",
-    "episode": 410
+    "episode": 410,
+    "bounties": [
+      {
+        "amount": 80000000,
+        "episode": 416
+      },
+      {
+        "amount": 1659000000,
+        "episode": 1087
+      }
+    ]
   },
   {
     "slug": "buggy-impel-down",
     "characterSlug": "buggy",
     "rarity": "uncommon",
-    "episode": 423
+    "episode": 423,
+    "bounties": [
+      {
+        "amount": 15000000,
+        "episode": 45
+      },
+      {
+        "amount": 3189000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "jinbe-warlord",
     "characterSlug": "jinbe",
     "rarity": "common",
-    "episode": 430
+    "episode": 430,
+    "bounties": [
+      {
+        "amount": 76000000,
+        "episode": 541
+      },
+      {
+        "amount": 250000000,
+        "episode": 430
+      },
+      {
+        "amount": 438000000,
+        "episode": 879
+      },
+      {
+        "amount": 1100000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "emporio-ivankov-queen",
     "characterSlug": "emporio-ivankov",
     "rarity": "uncommon",
-    "episode": 438
+    "episode": 438,
+    "bounties": [
+      {
+        "amount": 100000000,
+        "episode": 438
+      }
+    ]
   },
   {
     "slug": "crocodile-impel-down",
     "characterSlug": "crocodile",
     "rarity": "uncommon",
-    "episode": 442
+    "episode": 442,
+    "bounties": [
+      {
+        "amount": 81000000,
+        "episode": 76
+      },
+      {
+        "amount": 1965000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "emporio-ivankov-female",
     "characterSlug": "emporio-ivankov",
     "rarity": "rare",
-    "episode": 445
+    "episode": 445,
+    "bounties": [
+      {
+        "amount": 100000000,
+        "episode": 438
+      }
+    ]
   },
   {
     "slug": "boa-hancock-marineford",
     "characterSlug": "boa-hancock",
     "rarity": "uncommon",
-    "episode": 458
+    "episode": 458,
+    "bounties": [
+      {
+        "amount": 80000000,
+        "episode": 416
+      },
+      {
+        "amount": 1659000000,
+        "episode": 1087
+      }
+    ]
   },
   {
     "slug": "portgas-d-ace-marineford",
     "characterSlug": "portgas-d-ace",
     "rarity": "legendary",
-    "episode": 459
+    "episode": 459,
+    "bounties": [
+      {
+        "amount": 550000000,
+        "episode": 91
+      }
+    ]
   },
   {
     "slug": "edward-newgate-marineford",
     "characterSlug": "edward-newgate",
     "rarity": "legendary",
-    "episode": 461
+    "episode": 461,
+    "bounties": [
+      {
+        "amount": 5046000000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "marco-phoenix",
     "characterSlug": "marco",
     "rarity": "legendary",
-    "episode": 463
+    "episode": 463,
+    "bounties": [
+      {
+        "amount": 1374000000,
+        "episode": 151
+      }
+    ]
   },
   {
     "slug": "sengoku-daibutsu",
     "characterSlug": "sengoku",
     "rarity": "legendary",
-    "episode": 480
+    "episode": 480,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "shanks-marineford",
     "characterSlug": "shanks",
     "rarity": "legendary",
-    "episode": 488
+    "episode": 488,
+    "bounties": [
+      {
+        "amount": 1040000000,
+        "episode": 314
+      },
+      {
+        "amount": 4048900000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "portgas-d-ace-child",
     "characterSlug": "portgas-d-ace",
     "rarity": "common",
-    "episode": 493
+    "episode": 493,
+    "bounties": [
+      {
+        "amount": 550000000,
+        "episode": 91
+      }
+    ]
   },
   {
     "slug": "sabo-child",
     "characterSlug": "sabo",
     "rarity": "common",
-    "episode": 494
+    "episode": 494,
+    "bounties": [
+      {
+        "amount": 602000000,
+        "episode": 663
+      }
+    ]
   },
   {
     "slug": "soul-king-brook",
     "characterSlug": "brook",
     "rarity": "uncommon",
-    "episode": 517
+    "episode": 517,
+    "bounties": [
+      {
+        "amount": 33000000,
+        "episode": 381
+      },
+      {
+        "amount": 83000000,
+        "episode": 746
+      },
+      {
+        "amount": 383000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "franky-post-timeskip",
     "characterSlug": "franky",
     "rarity": "uncommon",
-    "episode": 517
+    "episode": 517,
+    "bounties": [
+      {
+        "amount": 44000000,
+        "episode": 320
+      },
+      {
+        "amount": 94000000,
+        "episode": 746
+      },
+      {
+        "amount": 394000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "luffy-post-timeskip",
     "characterSlug": "monkey-d-luffy",
     "rarity": "uncommon",
-    "episode": 517
+    "episode": 517,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "nami-post-timeskip",
     "characterSlug": "nami",
     "rarity": "uncommon",
-    "episode": 517
+    "episode": 517,
+    "bounties": [
+      {
+        "amount": 16000000,
+        "episode": 320
+      },
+      {
+        "amount": 66000000,
+        "episode": 746
+      },
+      {
+        "amount": 366000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "robin-post-timeskip",
     "characterSlug": "nico-robin",
     "rarity": "uncommon",
-    "episode": 517
+    "episode": 517,
+    "bounties": [
+      {
+        "amount": 79000000,
+        "episode": 122
+      },
+      {
+        "amount": 80000000,
+        "episode": 320
+      },
+      {
+        "amount": 130000000,
+        "episode": 746
+      },
+      {
+        "amount": 930000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "chopper-post-timeskip",
     "characterSlug": "tony-tony-chopper",
     "rarity": "uncommon",
-    "episode": 517
+    "episode": 517,
+    "bounties": [
+      {
+        "amount": 50,
+        "episode": 320
+      },
+      {
+        "amount": 100,
+        "episode": 746
+      },
+      {
+        "amount": 1000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "usopp-post-timeskip",
     "characterSlug": "usopp",
     "rarity": "uncommon",
-    "episode": 517
+    "episode": 517,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 320
+      },
+      {
+        "amount": 200000000,
+        "episode": 746
+      },
+      {
+        "amount": 500000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "sanji-post-timeskip",
     "characterSlug": "vinsmoke-sanji",
     "rarity": "uncommon",
-    "episode": 517
+    "episode": 517,
+    "bounties": [
+      {
+        "amount": 77000000,
+        "episode": 320
+      },
+      {
+        "amount": 177000000,
+        "episode": 746
+      },
+      {
+        "amount": 330000000,
+        "episode": 879
+      },
+      {
+        "amount": 1032000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "zoro-post-timeskip",
     "characterSlug": "roronoa-zoro",
     "rarity": "uncommon",
-    "episode": 518
+    "episode": 518,
+    "bounties": [
+      {
+        "amount": 60000000,
+        "episode": 128
+      },
+      {
+        "amount": 120000000,
+        "episode": 320
+      },
+      {
+        "amount": 320000000,
+        "episode": 746
+      },
+      {
+        "amount": 1111000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "hody-jones-new-fish-man",
     "characterSlug": "hody-jones",
     "rarity": "common",
-    "episode": 530
+    "episode": 530,
+    "bounties": []
   },
   {
     "slug": "shirahoshi-princess",
     "characterSlug": "shirahoshi",
     "rarity": "uncommon",
-    "episode": 531
+    "episode": 531,
+    "bounties": []
   },
   {
     "slug": "jinbe-sun-pirates",
     "characterSlug": "jinbe",
     "rarity": "uncommon",
-    "episode": 541
+    "episode": 541,
+    "bounties": [
+      {
+        "amount": 76000000,
+        "episode": 541
+      },
+      {
+        "amount": 250000000,
+        "episode": 430
+      },
+      {
+        "amount": 438000000,
+        "episode": 879
+      },
+      {
+        "amount": 1100000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "brook-soul",
     "characterSlug": "brook",
     "rarity": "rare",
-    "episode": 549
+    "episode": 549,
+    "bounties": [
+      {
+        "amount": 33000000,
+        "episode": 381
+      },
+      {
+        "amount": 83000000,
+        "episode": 746
+      },
+      {
+        "amount": 383000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "general-franky",
     "characterSlug": "franky",
     "rarity": "rare",
-    "episode": 557
+    "episode": 557,
+    "bounties": [
+      {
+        "amount": 44000000,
+        "episode": 320
+      },
+      {
+        "amount": 94000000,
+        "episode": 746
+      },
+      {
+        "amount": 394000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "hody-jones-energy-steroid",
     "characterSlug": "hody-jones",
     "rarity": "rare",
-    "episode": 559
+    "episode": 559,
+    "bounties": []
   },
   {
     "slug": "hody-jones-aged",
     "characterSlug": "hody-jones",
     "rarity": "common",
-    "episode": 570
+    "episode": 570,
+    "bounties": []
   },
   {
     "slug": "charlotte-linlin-big-mom",
     "characterSlug": "charlotte-linlin",
     "rarity": "legendary",
-    "episode": 571
+    "episode": 571,
+    "bounties": [
+      {
+        "amount": 50000000,
+        "episode": 838
+      },
+      {
+        "amount": 500000000,
+        "episode": 838
+      },
+      {
+        "amount": 4388000000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "smoker-post-timeskip",
     "characterSlug": "smoker",
     "rarity": "uncommon",
-    "episode": 572
+    "episode": 572,
+    "bounties": [
+      {
+        "amount": 500000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "tashigi-post-timeskip",
     "characterSlug": "tashigi",
     "rarity": "uncommon",
-    "episode": 572
+    "episode": 572,
+    "bounties": [
+      {
+        "amount": 100000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "trafalgar-law-warlord",
     "characterSlug": "trafalgar-d-water-law",
     "rarity": "rare",
-    "episode": 584
+    "episode": 584,
+    "bounties": [
+      {
+        "amount": 200000000,
+        "episode": 392
+      },
+      {
+        "amount": 440000000,
+        "episode": 584
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "caesar-clown-master",
     "characterSlug": "caesar-clown",
     "rarity": "uncommon",
-    "episode": 589
+    "episode": 589,
+    "bounties": [
+      {
+        "amount": 300000000,
+        "episode": 589
+      }
+    ]
   },
   {
     "slug": "caesar-clown-gas-form",
     "characterSlug": "caesar-clown",
     "rarity": "rare",
-    "episode": 589
+    "episode": 589,
+    "bounties": [
+      {
+        "amount": 300000000,
+        "episode": 589
+      }
+    ]
   },
   {
     "slug": "eustass-kid-post-timeskip",
     "characterSlug": "eustass-kid",
     "rarity": "uncommon",
-    "episode": 603
+    "episode": 603,
+    "bounties": [
+      {
+        "amount": 315000000,
+        "episode": 392
+      },
+      {
+        "amount": 470000000,
+        "episode": 603
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "kozuki-momonosuke-dragon",
     "characterSlug": "kozuki-momonosuke",
     "rarity": "uncommon",
-    "episode": 610
+    "episode": 610,
+    "bounties": []
   },
   {
     "slug": "kozuki-momonosuke-child",
     "characterSlug": "kozuki-momonosuke",
     "rarity": "common",
-    "episode": 622
+    "episode": 622,
+    "bounties": []
   },
   {
     "slug": "aokiji-wanderer",
     "characterSlug": "aokiji",
     "rarity": "uncommon",
-    "episode": 624
+    "episode": 624,
+    "bounties": []
   },
   {
     "slug": "akainu-fleet-admiral",
     "characterSlug": "akainu",
     "rarity": "rare",
-    "episode": 629
+    "episode": 629,
+    "bounties": [
+      {
+        "amount": 5000000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "buggy-star-clown",
     "characterSlug": "buggy",
     "rarity": "uncommon",
-    "episode": 629
+    "episode": 629,
+    "bounties": [
+      {
+        "amount": 15000000,
+        "episode": 45
+      },
+      {
+        "amount": 3189000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "fujitora-admiral",
     "characterSlug": "fujitora",
     "rarity": "rare",
-    "episode": 630
+    "episode": 630,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1121
+      }
+    ]
   },
   {
     "slug": "cavendish-white-horse",
     "characterSlug": "cavendish",
     "rarity": "common",
-    "episode": 632
+    "episode": 632,
+    "bounties": [
+      {
+        "amount": 280000000,
+        "episode": 634
+      },
+      {
+        "amount": 330000000,
+        "episode": 746
+      }
+    ]
   },
   {
     "slug": "luffy-lucy",
     "characterSlug": "monkey-d-luffy",
     "rarity": "uncommon",
-    "episode": 633
+    "episode": 633,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "bartolomeo-cannibal",
     "characterSlug": "bartolomeo",
     "rarity": "uncommon",
-    "episode": 635
+    "episode": 635,
+    "bounties": [
+      {
+        "amount": 150000000,
+        "episode": 636
+      },
+      {
+        "amount": 200000000,
+        "episode": 746
+      }
+    ]
   },
   {
     "slug": "cavendish-hakuba",
     "characterSlug": "cavendish",
     "rarity": "rare",
-    "episode": 651
+    "episode": 651,
+    "bounties": [
+      {
+        "amount": 280000000,
+        "episode": 634
+      },
+      {
+        "amount": 330000000,
+        "episode": 746
+      }
+    ]
   },
   {
     "slug": "sabo-lucy",
     "characterSlug": "sabo",
     "rarity": "uncommon",
-    "episode": 663
+    "episode": 663,
+    "bounties": [
+      {
+        "amount": 602000000,
+        "episode": 663
+      }
+    ]
   },
   {
     "slug": "sabo-mera-mera",
     "characterSlug": "sabo",
     "rarity": "legendary",
-    "episode": 678
+    "episode": 678,
+    "bounties": [
+      {
+        "amount": 602000000,
+        "episode": 663
+      }
+    ]
   },
   {
     "slug": "trafalgar-law-child",
     "characterSlug": "trafalgar-d-water-law",
     "rarity": "common",
-    "episode": 700
+    "episode": 700,
+    "bounties": [
+      {
+        "amount": 200000000,
+        "episode": 392
+      },
+      {
+        "amount": 440000000,
+        "episode": 584
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "luffy-gear-fourth-boundman",
     "characterSlug": "monkey-d-luffy",
     "rarity": "legendary",
-    "episode": 726
+    "episode": 726,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "kaido-human",
     "characterSlug": "kaido",
     "rarity": "legendary",
-    "episode": 739
+    "episode": 739,
+    "bounties": [
+      {
+        "amount": 70000000,
+        "episode": 1076
+      },
+      {
+        "amount": 4611100000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "sengoku-inspector",
     "characterSlug": "sengoku",
     "rarity": "uncommon",
-    "episode": 740
+    "episode": 740,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "carrot-mink",
     "characterSlug": "carrot",
     "rarity": "common",
-    "episode": 753
+    "episode": 753,
+    "bounties": []
   },
   {
     "slug": "nefertari-vivi-reverie",
     "characterSlug": "nefertari-vivi",
     "rarity": "uncommon",
-    "episode": 776
+    "episode": 776,
+    "bounties": []
   },
   {
     "slug": "koby-post-timeskip",
     "characterSlug": "koby",
     "rarity": "uncommon",
-    "episode": 780
+    "episode": 780,
+    "bounties": [
+      {
+        "amount": 500000000,
+        "episode": 1113
+      }
+    ]
   },
   {
     "slug": "monkey-d-garp-post-timeskip",
     "characterSlug": "monkey-d-garp",
     "rarity": "uncommon",
-    "episode": 780
+    "episode": 780,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1121
+      }
+    ]
   },
   {
     "slug": "luffy-gear-fourth-tankman",
     "characterSlug": "monkey-d-luffy",
     "rarity": "rare",
-    "episode": 806
+    "episode": 806,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "charlotte-katakuri-sweet-commander",
     "characterSlug": "charlotte-katakuri",
     "rarity": "rare",
-    "episode": 825
+    "episode": 825,
+    "bounties": [
+      {
+        "amount": 1057000000,
+        "episode": 830
+      }
+    ]
   },
   {
     "slug": "charlotte-linlin-young",
     "characterSlug": "charlotte-linlin",
     "rarity": "uncommon",
-    "episode": 836
+    "episode": 836,
+    "bounties": [
+      {
+        "amount": 50000000,
+        "episode": 838
+      },
+      {
+        "amount": 500000000,
+        "episode": 838
+      },
+      {
+        "amount": 4388000000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "charlotte-katakuri-unmasked",
     "characterSlug": "charlotte-katakuri",
     "rarity": "rare",
-    "episode": 856
+    "episode": 856,
+    "bounties": [
+      {
+        "amount": 1057000000,
+        "episode": 830
+      }
+    ]
   },
   {
     "slug": "carrot-sulong",
     "characterSlug": "carrot",
     "rarity": "legendary",
-    "episode": 862
+    "episode": 862,
+    "bounties": []
   },
   {
     "slug": "luffy-gear-fourth-snakeman",
     "characterSlug": "monkey-d-luffy",
     "rarity": "legendary",
-    "episode": 870
+    "episode": 870,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "marshall-d-teach-emperor",
     "characterSlug": "marshall-d-teach",
     "rarity": "legendary",
-    "episode": 879
+    "episode": 879,
+    "bounties": [
+      {
+        "amount": 0,
+        "episode": 917
+      },
+      {
+        "amount": 2247600000,
+        "episode": 917
+      },
+      {
+        "amount": 3996000000,
+        "episode": 1087
+      }
+    ]
   },
   {
     "slug": "nefertari-cobra-reverie",
     "characterSlug": "nefertari-cobra",
     "rarity": "uncommon",
-    "episode": 889
+    "episode": 889,
+    "bounties": []
   },
   {
     "slug": "marco-wano",
     "characterSlug": "marco",
     "rarity": "uncommon",
-    "episode": 890
+    "episode": 890,
+    "bounties": [
+      {
+        "amount": 1374000000,
+        "episode": 151
+      }
+    ]
   },
   {
     "slug": "zorojuro",
     "characterSlug": "roronoa-zoro",
     "rarity": "uncommon",
-    "episode": 892
+    "episode": 892,
+    "bounties": [
+      {
+        "amount": 60000000,
+        "episode": 128
+      },
+      {
+        "amount": 120000000,
+        "episode": 320
+      },
+      {
+        "amount": 320000000,
+        "episode": 746
+      },
+      {
+        "amount": 1111000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "luffytaro",
     "characterSlug": "monkey-d-luffy",
     "rarity": "uncommon",
-    "episode": 897
+    "episode": 897,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "kaido-dragon",
     "characterSlug": "kaido",
     "rarity": "legendary",
-    "episode": 912
+    "episode": 912,
+    "bounties": [
+      {
+        "amount": 70000000,
+        "episode": 1076
+      },
+      {
+        "amount": 4611100000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "gecko-moria-post-timeskip",
     "characterSlug": "gecko-moria",
     "rarity": "uncommon",
-    "episode": 917
+    "episode": 917,
+    "bounties": [
+      {
+        "amount": 320000000,
+        "episode": 349
+      }
+    ]
   },
   {
     "slug": "sanji-stealth-black",
     "characterSlug": "vinsmoke-sanji",
     "rarity": "rare",
-    "episode": 925
+    "episode": 925,
+    "bounties": [
+      {
+        "amount": 77000000,
+        "episode": 320
+      },
+      {
+        "amount": 177000000,
+        "episode": 746
+      },
+      {
+        "amount": 330000000,
+        "episode": 879
+      },
+      {
+        "amount": 1032000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "charlotte-linlin-obasan",
     "characterSlug": "charlotte-linlin",
     "rarity": "uncommon",
-    "episode": 926
+    "episode": 926,
+    "bounties": [
+      {
+        "amount": 50000000,
+        "episode": 838
+      },
+      {
+        "amount": 500000000,
+        "episode": 838
+      },
+      {
+        "amount": 4388000000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "monkey-d-garp-young",
     "characterSlug": "monkey-d-garp",
     "rarity": "legendary",
-    "episode": 958
+    "episode": 958,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1121
+      }
+    ]
   },
   {
     "slug": "silvers-rayleigh-young",
     "characterSlug": "silvers-rayleigh",
     "rarity": "rare",
-    "episode": 959
+    "episode": 959,
+    "bounties": [
+      {
+        "amount": null,
+        "episode": 404
+      }
+    ]
   },
   {
     "slug": "kozuki-oden-young",
     "characterSlug": "kozuki-oden",
     "rarity": "uncommon",
-    "episode": 960
+    "episode": 960,
+    "bounties": [
+      {
+        "amount": null,
+        "episode": 964
+      }
+    ]
   },
   {
     "slug": "gol-d-roger-kamusari",
     "characterSlug": "gol-d-roger",
     "rarity": "legendary",
-    "episode": 965
+    "episode": 965,
+    "bounties": [
+      {
+        "amount": 5564800000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "kozuki-oden-roger-pirates",
     "characterSlug": "kozuki-oden",
     "rarity": "rare",
-    "episode": 966
+    "episode": 966,
+    "bounties": [
+      {
+        "amount": null,
+        "episode": 964
+      }
+    ]
   },
   {
     "slug": "kozuki-oden-boiled",
     "characterSlug": "kozuki-oden",
     "rarity": "legendary",
-    "episode": 972
+    "episode": 972,
+    "bounties": [
+      {
+        "amount": null,
+        "episode": 964
+      }
+    ]
   },
   {
     "slug": "yamato-child",
     "characterSlug": "yamato",
     "rarity": "common",
-    "episode": 972
+    "episode": 972,
+    "bounties": []
   },
   {
     "slug": "jinbe-straw-hat",
     "characterSlug": "jinbe",
     "rarity": "rare",
-    "episode": 980
+    "episode": 980,
+    "bounties": [
+      {
+        "amount": 76000000,
+        "episode": 541
+      },
+      {
+        "amount": 250000000,
+        "episode": 430
+      },
+      {
+        "amount": 438000000,
+        "episode": 879
+      },
+      {
+        "amount": 1100000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "yamato-oden",
     "characterSlug": "yamato",
     "rarity": "rare",
-    "episode": 992
+    "episode": 992,
+    "bounties": []
   },
   {
     "slug": "kaido-hybrid",
     "characterSlug": "kaido",
     "rarity": "legendary",
-    "episode": 1021
+    "episode": 1021,
+    "bounties": [
+      {
+        "amount": 70000000,
+        "episode": 1076
+      },
+      {
+        "amount": 4611100000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "yamato-hybrid",
     "characterSlug": "yamato",
     "rarity": "legendary",
-    "episode": 1041
+    "episode": 1041,
+    "bounties": []
   },
   {
     "slug": "robin-demonio-fleur",
     "characterSlug": "nico-robin",
     "rarity": "legendary",
-    "episode": 1044
+    "episode": 1044,
+    "bounties": [
+      {
+        "amount": 79000000,
+        "episode": 122
+      },
+      {
+        "amount": 80000000,
+        "episode": 320
+      },
+      {
+        "amount": 130000000,
+        "episode": 746
+      },
+      {
+        "amount": 930000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "kozuki-momonosuke-adult",
     "characterSlug": "kozuki-momonosuke",
     "rarity": "rare",
-    "episode": 1047
+    "episode": 1047,
+    "bounties": []
   },
   {
     "slug": "sanji-ifrit-jambe",
     "characterSlug": "vinsmoke-sanji",
     "rarity": "legendary",
-    "episode": 1061
+    "episode": 1061,
+    "bounties": [
+      {
+        "amount": 77000000,
+        "episode": 320
+      },
+      {
+        "amount": 177000000,
+        "episode": 746
+      },
+      {
+        "amount": 330000000,
+        "episode": 879
+      },
+      {
+        "amount": 1032000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "luffy-gear-fifth",
     "characterSlug": "monkey-d-luffy",
     "rarity": "legendary",
-    "episode": 1071
+    "episode": 1071,
+    "bounties": [
+      {
+        "amount": 30000000,
+        "episode": 45
+      },
+      {
+        "amount": 100000000,
+        "episode": 128
+      },
+      {
+        "amount": 300000000,
+        "episode": 320
+      },
+      {
+        "amount": 400000000,
+        "episode": 518
+      },
+      {
+        "amount": 500000000,
+        "episode": 746
+      },
+      {
+        "amount": 1500000000,
+        "episode": 879
+      },
+      {
+        "amount": 3000000000,
+        "episode": 1080
+      }
+    ]
   },
   {
     "slug": "kaido-young",
     "characterSlug": "kaido",
     "rarity": "uncommon",
-    "episode": 1076
+    "episode": 1076,
+    "bounties": [
+      {
+        "amount": 70000000,
+        "episode": 1076
+      },
+      {
+        "amount": 4611100000,
+        "episode": 958
+      }
+    ]
   },
   {
     "slug": "kozuki-momonosuke-shogun",
     "characterSlug": "kozuki-momonosuke",
     "rarity": "rare",
-    "episode": 1078
+    "episode": 1078,
+    "bounties": []
   },
   {
     "slug": "ryokugyu-admiral",
     "characterSlug": "ryokugyu",
     "rarity": "uncommon",
-    "episode": 1079
+    "episode": 1079,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1121
+      }
+    ]
   },
   {
     "slug": "ryokugyu-forest",
     "characterSlug": "ryokugyu",
     "rarity": "rare",
-    "episode": 1081
+    "episode": 1081,
+    "bounties": [
+      {
+        "amount": 3000000000,
+        "episode": 1121
+      }
+    ]
   },
   {
     "slug": "buggy-emperor",
     "characterSlug": "buggy",
     "rarity": "legendary",
-    "episode": 1086
+    "episode": 1086,
+    "bounties": [
+      {
+        "amount": 15000000,
+        "episode": 45
+      },
+      {
+        "amount": 3189000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "crocodile-cross-guild",
     "characterSlug": "crocodile",
     "rarity": "uncommon",
-    "episode": 1086
+    "episode": 1086,
+    "bounties": [
+      {
+        "amount": 81000000,
+        "episode": 76
+      },
+      {
+        "amount": 1965000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "dracule-mihawk-cross-guild",
     "characterSlug": "dracule-mihawk",
     "rarity": "rare",
-    "episode": 1086
+    "episode": 1086,
+    "bounties": [
+      {
+        "amount": 3590000000,
+        "episode": 1086
+      }
+    ]
   },
   {
     "slug": "boa-hancock-post-timeskip",
     "characterSlug": "boa-hancock",
     "rarity": "rare",
-    "episode": 1087
+    "episode": 1087,
+    "bounties": [
+      {
+        "amount": 80000000,
+        "episode": 416
+      },
+      {
+        "amount": 1659000000,
+        "episode": 1087
+      }
+    ]
   },
   {
     "slug": "vegapunk-lilith",
     "characterSlug": "vegapunk",
     "rarity": "uncommon",
-    "episode": 1090
+    "episode": 1090,
+    "bounties": []
   },
   {
     "slug": "vegapunk-shaka",
     "characterSlug": "vegapunk",
     "rarity": "uncommon",
-    "episode": 1091
+    "episode": 1091,
+    "bounties": []
   },
   {
     "slug": "vegapunk-stella",
     "characterSlug": "vegapunk",
     "rarity": "rare",
-    "episode": 1096
+    "episode": 1096,
+    "bounties": []
   },
   {
     "slug": "rob-lucci-awakened",
     "characterSlug": "rob-lucci",
     "rarity": "legendary",
-    "episode": 1100
+    "episode": 1100,
+    "bounties": []
   },
   {
     "slug": "aokiji-blackbeard",
     "characterSlug": "aokiji",
     "rarity": "rare",
-    "episode": 1114
+    "episode": 1114,
+    "bounties": []
   },
   {
     "slug": "bartholomew-kuma-young",
     "characterSlug": "bartholomew-kuma",
     "rarity": "rare",
-    "episode": 1131
+    "episode": 1131,
+    "bounties": [
+      {
+        "amount": 296000000,
+        "episode": 151
+      }
+    ]
   },
   {
     "slug": "monkey-d-dragon-young",
     "characterSlug": "monkey-d-dragon",
     "rarity": "uncommon",
-    "episode": 1131
+    "episode": 1131,
+    "bounties": [
+      {
+        "amount": null,
+        "episode": 314
+      }
+    ]
   },
   {
     "slug": "carrot-ruler",
     "characterSlug": "carrot",
     "rarity": "uncommon",
-    "episode": 1148
+    "episode": 1148,
+    "bounties": []
   }
 ]

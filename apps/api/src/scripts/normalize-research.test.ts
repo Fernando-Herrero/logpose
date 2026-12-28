@@ -308,6 +308,7 @@ describe('normalizeResearch', () => {
       characterSlug: 'buggy',
       rarity: 'common' as const,
       episode: 46,
+      bounties: [],
     };
     const { episodes } = normalizeResearch(buildInput(), [
       { ...card, slug: 'buggy-orange-town' },
@@ -589,21 +590,33 @@ describe('normalizeResearch', () => {
 });
 
 describe('normalizeCards', () => {
-  it('lanza si dos cartas tienen el mismo slug, aunque sean de personajes distintos', () => {
-    const text = { es: 'a', en: 'a', ja: 'a' };
-    const form = {
-      slug: 'gear-second',
-      firstAppearance: { episode: 272 },
-      suggestedRarity: 'rare',
-      name: text,
-      description: text,
-    };
+  const text = { es: 'a', en: 'a', ja: 'a' };
+  const form = {
+    slug: 'gear-second',
+    firstAppearance: { episode: 272 },
+    suggestedRarity: 'rare',
+    name: text,
+    description: text,
+  };
 
+  it('lanza si dos cartas tienen el mismo slug, aunque sean de personajes distintos', () => {
     expect(() =>
       normalizeCards([
-        { slug: 'luffy', forms: [form] },
-        { slug: 'zoro', forms: [form] },
+        { slug: 'luffy', bounties: [], forms: [form] },
+        { slug: 'zoro', bounties: [], forms: [form] },
       ]),
     ).toThrow('gear-second');
+  });
+
+  it('lanza si una recompensa no dice desde qué episodio se enseña', () => {
+    expect(() =>
+      normalizeCards([
+        {
+          slug: 'ace',
+          bounties: [{ amount: 550_000_000, episode: null }],
+          forms: [form],
+        },
+      ]),
+    ).toThrow('episode');
   });
 });

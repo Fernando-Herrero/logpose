@@ -9,7 +9,7 @@ import path from 'node:path';
 
 import {
   cardRaritySchema,
-  type cardSchema,
+  cardSchema,
 } from '@logpose/contracts/common/card.schemas';
 import {
   ARC_END_EXPERIENCE,
@@ -76,6 +76,7 @@ const researchSchema = z.array(
 const charactersSchema = z.array(
   z.object({
     slug: z.string(),
+    bounties: cardSchema.shape.bounties,
     forms: z.array(
       z.object({
         slug: z.string(),
@@ -245,6 +246,7 @@ export function normalizeCards(input: unknown) {
           characterSlug: character.slug,
           rarity: form.suggestedRarity,
           episode: form.firstAppearance.episode,
+          bounties: character.bounties,
         })),
       )
       .sort((a, b) => a.episode - b.episode),

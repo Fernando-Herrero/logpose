@@ -45,7 +45,7 @@
   "bounties": [
     {
       "amount": 1040000000,
-      "episode": null,
+      "episode": 314,
       "chapter": null,
       "eventSlug": null
     },
@@ -107,6 +107,10 @@
     {
       "url": "https://onepiece.fandom.com/wiki/Shanks",
       "field": "forms"
+    },
+    {
+      "url": "https://onepiece.fandom.com/wiki/Shanks",
+      "field": "bounties[1040000000].episode (elegido, la serie no lo fecha: ya se sabe que es uno de los Cuatro Emperadores)"
     }
   ]
 }

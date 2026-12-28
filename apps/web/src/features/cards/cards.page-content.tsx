@@ -69,7 +69,6 @@ function CardGrid({ lastWatchedEpisode }: { lastWatchedEpisode: number }) {
           aria-label={t('dashboard.pages.cards.filters.status_label')}
           value={status}
           onValueChange={value => setFilters(rarity, value)}
-          className="border-highlight/15 border"
         >
           {STATUSES.map(value => (
             <SegmentedControl.Item key={value} value={value}>

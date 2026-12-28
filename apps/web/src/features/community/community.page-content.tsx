@@ -109,7 +109,7 @@ export default function CommunityPageContent() {
             { shallow: true },
           )
         }
-        className="border-highlight/15 mb-6 w-full border"
+        className="mb-6 w-full"
       >
         <SegmentedControl.Item value="all">
           {t('community.feed_all')}

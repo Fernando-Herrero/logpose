@@ -194,7 +194,7 @@ export function ProfilePostsTabs({
                 setActiveTab(selectedTab.key);
               }
             }}
-            className="profile-posts-segmented border-highlight/15 w-max min-w-full border [&_.rt-SegmentedControlItem]:shrink-0 [&_.rt-SegmentedControlItem]:whitespace-nowrap"
+            className="w-max min-w-full [&_.rt-SegmentedControlItem]:shrink-0 [&_.rt-SegmentedControlItem]:whitespace-nowrap"
           >
             {tabs.map(tab => (
               <SegmentedControl.Item

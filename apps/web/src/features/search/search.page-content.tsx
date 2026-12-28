@@ -57,7 +57,7 @@ export default function SearchPageContent() {
                 { shallow: true },
               )
             }
-            className="border-highlight/15 mb-6 w-full border"
+            className="mb-6 w-full"
           >
             <SegmentedControl.Item value="people">
               {t('search.people')}

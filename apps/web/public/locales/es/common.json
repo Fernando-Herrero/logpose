@@ -321,6 +321,7 @@
         "detail": {
           "view_card": "Ver carta",
           "view_info": "Ver ficha",
+          "flip": "Dar la vuelta a la carta",
           "reel": "Sus cartas",
           "name": "Nombre",
           "description": "Descripción",

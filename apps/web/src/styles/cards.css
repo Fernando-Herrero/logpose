@@ -118,3 +118,36 @@
   outline: 1px solid --alpha(var(--color-highlight) / 35%);
   outline-offset: -14px;
 }
+
+/* La carta grande y su reverso: dos caras en el mismo hueco, y solo se ve la que mira al frente */
+@utility card-flip {
+  display: grid;
+  transform: perspective(1200px) rotateY(0deg);
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+
+  &[data-flipped='true'] {
+    transform: perspective(1200px) rotateY(180deg);
+  }
+
+  > * {
+    grid-area: 1 / 1;
+    backface-visibility: hidden;
+  }
+
+  > :last-child {
+    transform: rotateY(180deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+/* Papel viejo del cartel de «Se busca» */
+@utility card-poster {
+  container-type: inline-size;
+  padding: 5%;
+  color: var(--color-shade);
+  background: radial-gradient(circle, #ecd9ae 40%, #c9a86a);
+}

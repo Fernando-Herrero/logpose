@@ -321,6 +321,7 @@
         "detail": {
           "view_card": "View card",
           "view_info": "View details",
+          "flip": "Flip the card",
           "reel": "Their cards",
           "name": "Name",
           "description": "Description",

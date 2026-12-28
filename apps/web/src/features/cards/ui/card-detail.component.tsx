@@ -7,7 +7,7 @@ import type * as z from 'zod/v4';
 
 import { useUnlockedCards } from '@/features/cards/api/use-cards';
 import { CardArrow } from '@/features/cards/ui/card-arrow.component';
-import { CardFace } from '@/features/cards/ui/card-face.component';
+import { CardFlip } from '@/features/cards/ui/card-flip.component';
 import { CardInfo } from '@/features/cards/ui/card-info.component';
 import { CardReel } from '@/features/cards/ui/card-reel.component';
 
@@ -77,7 +77,12 @@ export function CardDetail({
           showInfo && 'max-sm:invisible',
         )}
       >
-        <CardFace key={card.slug} card={card} unlocked={unlocked} large />
+        <CardFlip
+          key={card.slug}
+          card={card}
+          unlocked={unlocked}
+          lastWatchedEpisode={lastWatchedEpisode}
+        />
         {arrow('previous')}
         {arrow('next')}
       </Box>

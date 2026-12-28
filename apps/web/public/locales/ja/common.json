@@ -317,6 +317,7 @@
         "detail": {
           "view_card": "カードを見る",
           "view_info": "詳細を見る",
+          "flip": "カードを裏返す",
           "reel": "このキャラクターのカード",
           "name": "名前",
           "description": "説明",

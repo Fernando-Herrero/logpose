@@ -1,16 +1,17 @@
 /* Carta coleccionable: el marco y el brillo dicen la rareza.
-   `card-face.component.tsx` escribe en el padre dónde está el ratón: `--x` y `--y` de 0 a 1, y `--shine: 1`. */
+   `card-face.component.tsx` escribe en el padre dónde está el ratón: `--x` y `--y` de 0 a 1, y `--shine: 1`.
+   En la carta grande, `follow-device.ts` escribe las mismas con la inclinación del móvil. */
 @utility card-frame {
   position: relative;
   background: var(--card-frame);
   transform: perspective(700px) rotateX(calc((0.5 - var(--y, 0.5)) * 24deg))
     rotateY(calc((var(--x, 0.5) - 0.5) * 24deg))
-    scale(calc(1 + var(--shine, 0) * 0.06));
-  transition: transform 0.5s ease-out;
+    scale(var(--scale, calc(1 + var(--shine, 0) * 0.06)));
+  /* Rápida mientras sigue al ratón o al móvil, lenta al volver a su sitio */
+  transition: transform calc(0.5s - var(--shine, 0) * 0.4s) ease-out;
 
   :hover > & {
     z-index: 1;
-    transition-duration: 0.1s;
   }
 
   /* El brillo de la rareza y, encima, el reflejo que sigue al ratón */

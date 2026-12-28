@@ -5,6 +5,7 @@ import { useTranslation } from 'next-i18next/pages';
 import type { PointerEvent } from 'react';
 import type * as z from 'zod/v4';
 
+import { followDevice } from '@/features/cards/follow-device';
 import { isMotionDisabled } from '@/integrations/gsap/motion';
 
 type CardFaceProps = {
@@ -60,6 +61,7 @@ export function CardFace({ card, unlocked, large = false }: CardFaceProps) {
     <Box
       as="span"
       display="block"
+      ref={large ? followDevice : undefined}
       onPointerMove={followPointer}
       onPointerLeave={event => event.currentTarget.removeAttribute('style')}
     >

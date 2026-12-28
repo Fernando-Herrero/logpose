@@ -31,7 +31,7 @@ Preferencia del usuario, apagada por defecto. Encendida, la web se salta los epi
 Entidad estable del personaje; agrupa sus cartas. Sin implementar.
 
 **Card**:
-Coleccionable concreto anclado a un momento de la historia (Luffy Gear 5), no el personaje genérico. Todas las categorías (`character`, `item`, `fruit`, `sword`, `boat`) son `Card`. Sin implementar.
+Coleccionable concreto anclado a un momento de la historia (Luffy Gear 5), no el personaje genérico. Todas las categorías (`character`, `item`, `fruit`, `sword`, `boat`) son `Card`; de momento solo hay de personaje. Tienes las de los episodios que has visto: se calcula, no se guarda.
 Regla de variante: una carta = un cambio visual anclado a un episodio (una transformación, una etapa como niño o tras el salto temporal, un disfraz con nombre propio en el arco). Un hito de poder sin cambio visual no es carta.
 _Evitar_: versión (a secas), personaje.
 

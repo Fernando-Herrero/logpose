@@ -79,14 +79,6 @@ export const DEFAULT_PRIVACY: z.infer<typeof privacySchema> = {
   showComments: true,
 };
 
-export const unlockedCardsSchema = z.object({
-  characters: z.array(z.number()),
-  items: z.array(z.number()),
-  fruits: z.array(z.number()),
-  swords: z.array(z.number()),
-  boats: z.array(z.number()),
-});
-
 const profileFieldsSchema = z.object({
   username: z.string().trim().min(3),
   firstName: z.string().trim().min(2),
@@ -153,7 +145,6 @@ export const userProfileSchema = z.object({
   isActive: z.boolean(),
   experience: z.number(),
   lastWatchedEpisode: z.number().int().nonnegative(),
-  unlockedCards: unlockedCardsSchema,
   privacy: privacySchema,
   createdAt: z.string().optional(),
   updatedAt: z.string().optional(),

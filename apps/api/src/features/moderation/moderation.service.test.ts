@@ -51,13 +51,6 @@ const newUser = (
   isActive: true,
   experience: 0,
   lastWatchedEpisode: 0,
-  unlockedCards: {
-    characters: [],
-    items: [],
-    fruits: [],
-    swords: [],
-    boats: [],
-  },
   followers: [],
   following: [],
   createdAt: new Date('2026-01-01T00:00:00Z'),

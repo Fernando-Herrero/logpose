@@ -1,7 +1,6 @@
 import {
   DEFAULT_USER_PREFERENCES,
   type privacySchema,
-  type unlockedCardsSchema,
   type userPreferencesSchema,
   type userRoleSchema,
 } from '@logpose/contracts/common/user.schemas';
@@ -30,7 +29,6 @@ export type UserDocument = {
   isActive: boolean;
   experience: number;
   lastWatchedEpisode: number;
-  unlockedCards: z.infer<typeof unlockedCardsSchema>;
   privacy: z.infer<typeof privacySchema>;
   /** Opcional en Mongo: los usuarios creados antes de settings no lo tienen. */
   preferences?: UserPreferences;
@@ -98,7 +96,6 @@ export function serializeUserProfile(user: WithId<UserDocument>) {
     isActive: user.isActive,
     experience: user.experience,
     lastWatchedEpisode: user.lastWatchedEpisode,
-    unlockedCards: user.unlockedCards,
     privacy: user.privacy,
     createdAt: user.createdAt?.toISOString(),
     updatedAt: user.updatedAt?.toISOString(),

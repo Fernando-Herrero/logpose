@@ -60,13 +60,6 @@ const newUser = (
   isActive: true,
   experience: 0,
   lastWatchedEpisode: 0,
-  unlockedCards: {
-    characters: [],
-    items: [],
-    fruits: [],
-    swords: [],
-    boats: [],
-  },
   followers: [],
   following: [],
   ...extra,

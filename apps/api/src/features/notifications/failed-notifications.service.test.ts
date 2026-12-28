@@ -40,13 +40,6 @@ const newUser = (username: string): UserDocument & { _id: ObjectId } => ({
   isActive: true,
   experience: 0,
   lastWatchedEpisode: 0,
-  unlockedCards: {
-    characters: [],
-    items: [],
-    fruits: [],
-    swords: [],
-    boats: [],
-  },
   followers: [],
   following: [],
 });

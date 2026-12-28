@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest';
 
-import { highestSeenBounty } from '@/features/cards/cards.selectors';
+import {
+  getCardsToReveal,
+  highestSeenBounty,
+} from '@/features/cards/cards.selectors';
 
 const kaido = [
   { amount: 70_000_000, episode: 1076 },
@@ -14,5 +17,42 @@ describe('highestSeenBounty', () => {
 
   it('se queda con la más alta aunque después se cuente una antigua', () => {
     expect(highestSeenBounty(kaido, 1100)?.amount).toBe(4_611_100_000);
+  });
+});
+
+describe('getCardsToReveal', () => {
+  const card = (
+    slug: string,
+    episode: number,
+    rarity: 'common' | 'uncommon' | 'rare' | 'legendary',
+  ) => ({ slug, episode, rarity, characterSlug: slug, bounties: [] });
+  const slugs = (from: number, to: number) =>
+    getCardsToReveal(
+      [
+        card('legendaria', 2, 'legendary'),
+        card('comun', 3, 'common'),
+        card('rara-tarde', 6, 'rare'),
+        card('rara-pronto', 4, 'rare'),
+        card('poco-comun', 5, 'uncommon'),
+        card('comun-final', 7, 'common'),
+      ],
+      from,
+      to,
+    ).map(({ slug }) => slug);
+
+  it('solo trae las del tramo, sin la del episodio en el que ya estaba', () => {
+    expect(slugs(3, 4)).toEqual(['rara-pronto']);
+    expect(slugs(4, 4)).toEqual([]);
+    expect(slugs(6, 2)).toEqual([]);
+  });
+
+  it('se queda con las cinco más raras y deja la mejor para el final', () => {
+    expect(slugs(0, 7)).toEqual([
+      'comun-final',
+      'poco-comun',
+      'rara-pronto',
+      'rara-tarde',
+      'legendaria',
+    ]);
   });
 });

@@ -318,6 +318,12 @@
           "all_rarities": "Todas las rarezas",
           "empty": "No hay cartas con estos filtros."
         },
+        "reveal": {
+          "title_one": "Carta nueva",
+          "title_other": "Carta nueva {{current}} de {{count}}",
+          "next": "Siguiente",
+          "skip": "Saltar"
+        },
         "detail": {
           "view_card": "Ver carta",
           "view_info": "Ver ficha",

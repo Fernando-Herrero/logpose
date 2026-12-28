@@ -318,6 +318,12 @@
           "all_rarities": "All rarities",
           "empty": "No cards match these filters."
         },
+        "reveal": {
+          "title_one": "New card",
+          "title_other": "New card {{current}} of {{count}}",
+          "next": "Next",
+          "skip": "Skip"
+        },
         "detail": {
           "view_card": "View card",
           "view_info": "View details",

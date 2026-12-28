@@ -6,6 +6,7 @@ import { ErrorBoundary } from 'react-error-boundary';
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
 import { MapHeader } from '@/components/map-header/map-header.component';
 import { useAuthSession } from '@/features/auth/api/use-auth';
+import { CardReveal } from '@/features/cards/ui/card-reveal.component';
 import { useSuspenseSerieSagas } from '@/features/serie/api/use-serie';
 import { SerieArrival } from '@/features/serie/ui/serie-arrival.component';
 import { SerieCatchUp } from '@/features/serie/ui/serie-catch-up.component';
@@ -143,6 +144,7 @@ export default function SeriePageContent() {
           />
         </Suspense>
       </ErrorBoundary>
+      {user && <CardReveal lastWatchedEpisode={user.lastWatchedEpisode} />}
     </Box>
   );
 }

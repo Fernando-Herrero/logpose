@@ -314,6 +314,11 @@
           "all_rarities": "すべてのレアリティ",
           "empty": "条件に合うカードはありません。"
         },
+        "reveal": {
+          "title_other": "新しいカード {{current}}/{{count}}",
+          "next": "次へ",
+          "skip": "スキップ"
+        },
         "detail": {
           "view_card": "カードを見る",
           "view_info": "詳細を見る",

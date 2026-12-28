@@ -9,6 +9,6 @@ function DashboardHomePage() {
 }
 
 export const getServerSideProps: GetServerSideProps = context =>
-  getDashboardPageProps(context);
+  getDashboardPageProps(context, ['cards']);
 
 export default withDashboardLayout(DashboardHomePage);

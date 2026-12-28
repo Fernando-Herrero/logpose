@@ -16,6 +16,7 @@ import { ErrorBoundary } from 'react-error-boundary';
 import { QueryErrorFallback } from '@/components/error-boundary/query-error-fallback';
 import { MapHeader } from '@/components/map-header/map-header.component';
 import { useAuthSession } from '@/features/auth/api/use-auth';
+import { CardReveal } from '@/features/cards/ui/card-reveal.component';
 import { DashboardFollowingPosts } from '@/features/dashboard/ui/dashboard-following-posts.component';
 import { DashboardGuestNotice } from '@/features/dashboard/ui/dashboard-guest-notice.component';
 import { DashboardLevelProgress } from '@/features/dashboard/ui/dashboard-level-progress.component';
@@ -225,6 +226,7 @@ export default function HomePageContent() {
         </section>
       </Card>
       <DashboardFollowingPosts />
+      {user && <CardReveal lastWatchedEpisode={user.lastWatchedEpisode} />}
     </Box>
   );
 }

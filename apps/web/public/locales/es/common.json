@@ -317,6 +317,17 @@
           "rarity_label": "Rareza",
           "all_rarities": "Todas las rarezas",
           "empty": "No hay cartas con estos filtros."
+        },
+        "detail": {
+          "name": "Nombre",
+          "description": "Descripción",
+          "episode": "Episodio",
+          "rarity": "Rareza",
+          "previous": "Carta anterior",
+          "next": "Carta siguiente",
+          "close": "Cerrar",
+          "missing_one": "Te falta {{count}} episodio para conseguirla.",
+          "missing_other": "Te faltan {{count}} episodios para conseguirla."
         }
       },
       "admin": {

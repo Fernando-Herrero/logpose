@@ -313,6 +313,16 @@
           "rarity_label": "レアリティ",
           "all_rarities": "すべてのレアリティ",
           "empty": "条件に合うカードはありません。"
+        },
+        "detail": {
+          "name": "名前",
+          "description": "説明",
+          "episode": "話数",
+          "rarity": "レアリティ",
+          "previous": "前のカード",
+          "next": "次のカード",
+          "close": "閉じる",
+          "missing_other": "あと{{count}}話で獲得できます。"
         }
       },
       "admin": {

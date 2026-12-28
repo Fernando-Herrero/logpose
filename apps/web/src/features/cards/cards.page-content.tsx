@@ -109,8 +109,9 @@ function CardGrid({ lastWatchedEpisode }: { lastWatchedEpisode: number }) {
             {visibleCards.map(card => (
               <CardItem
                 key={card.slug}
-                card={card}
-                unlocked={card.episode <= lastWatchedEpisode}
+                cards={visibleCards}
+                initialCard={card}
+                lastWatchedEpisode={lastWatchedEpisode}
               />
             ))}
           </ul>

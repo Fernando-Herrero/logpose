@@ -1,5 +1,5 @@
 /* Carta coleccionable: el marco y el brillo dicen la rareza.
-   `card-item.component.tsx` escribe en el `li` dónde está el ratón: `--x` y `--y` de 0 a 1, y `--shine: 1`. */
+   `card-face.component.tsx` escribe en el padre dónde está el ratón: `--x` y `--y` de 0 a 1, y `--shine: 1`. */
 @utility card-frame {
   position: relative;
   background: var(--card-frame);

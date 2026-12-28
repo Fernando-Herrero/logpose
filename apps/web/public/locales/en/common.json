@@ -317,6 +317,17 @@
           "rarity_label": "Rarity",
           "all_rarities": "All rarities",
           "empty": "No cards match these filters."
+        },
+        "detail": {
+          "name": "Name",
+          "description": "Description",
+          "episode": "Episode",
+          "rarity": "Rarity",
+          "previous": "Previous card",
+          "next": "Next card",
+          "close": "Close",
+          "missing_one": "{{count}} episode to go until you unlock it.",
+          "missing_other": "{{count}} episodes to go until you unlock it."
         }
       },
       "admin": {

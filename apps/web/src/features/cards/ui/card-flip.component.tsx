@@ -13,7 +13,7 @@ type CardFlipProps = {
   lastWatchedEpisode: number;
 };
 
-/** La carta grande: al pulsarla se da la vuelta y enseña el cartel, si ya se ha visto alguno. */
+/** La carta grande: al pulsarla se da la vuelta y enseña el cartel. Una bloqueada no gira: ya se ve por detrás. */
 export function CardFlip({
   card,
   unlocked,
@@ -21,10 +21,9 @@ export function CardFlip({
 }: CardFlipProps) {
   const { t } = useTranslation();
   const [flipped, setFlipped] = useState(false);
-  const bounty = highestSeenBounty(card.bounties, lastWatchedEpisode);
   const face = <CardFace card={card} unlocked={unlocked} large />;
 
-  if (!unlocked || !bounty) return face;
+  if (!unlocked) return face;
 
   return (
     <button
@@ -38,7 +37,10 @@ export function CardFlip({
       <span data-flipped={flipped} className="card-flip">
         <span aria-hidden={flipped}>{face}</span>
         <span aria-hidden={!flipped}>
-          <CardPoster card={card} bounty={bounty} />
+          <CardPoster
+            card={card}
+            bounty={highestSeenBounty(card.bounties, lastWatchedEpisode)}
+          />
         </span>
       </span>
     </button>

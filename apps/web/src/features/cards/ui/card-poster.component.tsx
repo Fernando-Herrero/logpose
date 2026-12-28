@@ -8,12 +8,12 @@ type Card = z.infer<typeof cardSchema>;
 
 type CardPosterProps = {
   card: Card;
-  bounty: Card['bounties'][number];
+  bounty?: Card['bounties'][number];
 };
 
-/** El cartel de «Se busca». Los tamaños van en `cqw`, proporcionales al ancho de la carta. */
+/** El cartel de «Se busca» o, si aún no se le conoce recompensa, el mismo papel sin buscarlo. Los tamaños van en `cqw`, proporcionales al ancho de la carta. */
 export function CardPoster({ card, bounty }: CardPosterProps) {
-  const { t, i18n } = useTranslation('cards');
+  const { t, i18n } = useTranslation(['common', 'cards']);
 
   return (
     <Flex
@@ -22,9 +22,11 @@ export function CardPoster({ card, bounty }: CardPosterProps) {
       align="center"
       className="card-poster aspect-5/7 rounded-xl text-center font-serif leading-none font-bold"
     >
-      <span lang="en" className="text-[18cqw] tracking-widest">
-        WANTED
-      </span>
+      {bounty && (
+        <span lang="en" className="text-[18cqw] tracking-widest">
+          WANTED
+        </span>
+      )}
       <Box
         as="span"
         display="block"
@@ -38,16 +40,24 @@ export function CardPoster({ card, bounty }: CardPosterProps) {
           className="object-cover object-top sepia-50"
         />
       </Box>
-      <span lang="en" className="text-[6cqw] tracking-wider">
-        DEAD OR ALIVE
-      </span>
+      {bounty && (
+        <span lang="en" className="text-[6cqw] tracking-wider">
+          DEAD OR ALIVE
+        </span>
+      )}
       <Text className="my-[2cqw] text-[8cqw] leading-tight text-balance uppercase">
-        {t(`${card.slug}.name`, { defaultValue: card.slug })}
+        {t(`${card.slug}.name`, { ns: 'cards', defaultValue: card.slug })}
       </Text>
-      <span className="text-[11cqw] whitespace-nowrap">
-        <span aria-hidden>฿ </span>
-        {bounty.amount?.toLocaleString(i18n.language) ?? '???'}
-      </span>
+      {bounty ? (
+        <span className="text-[11cqw] whitespace-nowrap">
+          <span aria-hidden>฿ </span>
+          {bounty.amount?.toLocaleString(i18n.language) ?? '???'}
+        </span>
+      ) : (
+        <span className="text-[6cqw]">
+          {t('dashboard.pages.cards.detail.no_bounty')}
+        </span>
+      )}
     </Flex>
   );
 }

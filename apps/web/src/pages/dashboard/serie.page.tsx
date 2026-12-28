@@ -9,6 +9,6 @@ function DashboardSeriePage() {
 }
 
 export const getServerSideProps: GetServerSideProps = context =>
-  getDashboardPageProps(context, ['serie']);
+  getDashboardPageProps(context, ['serie', 'cards']);
 
 export default withDashboardLayout(DashboardSeriePage);

@@ -1,7 +1,5 @@
 import * as z from 'zod/v4';
 
-import { unlockedCardsSchema } from './user.schemas.js';
-
 export const sagaSchema = z.object({
   slug: z.string(),
   totalArcs: z.number().int().nonnegative(),
@@ -28,7 +26,7 @@ export const episodeSchema = z.object({
   closesArc: z.boolean(),
   closesSaga: z.boolean(),
   experience: z.number().int().nonnegative(),
-  rewards: unlockedCardsSchema,
+  rewards: z.array(z.string()),
 });
 
 export const arcTextsSchema = z.object({

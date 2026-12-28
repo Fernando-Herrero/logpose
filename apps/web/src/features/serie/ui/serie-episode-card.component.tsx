@@ -133,7 +133,11 @@ export function SerieEpisodeCard({
                 className="faq-panel"
               >
                 <Box className="faq-panel-inner">
-                  <SerieEpisodeRewards episode={episode} texts={texts} />
+                  <SerieEpisodeRewards
+                    episode={episode}
+                    texts={texts}
+                    watched={watched}
+                  />
                 </Box>
               </Box>
             </Card>

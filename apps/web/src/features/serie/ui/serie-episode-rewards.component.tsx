@@ -7,20 +7,22 @@ import {
 import { Box, Flex, Heading, Text } from '@radix-ui/themes';
 import { useTranslation } from 'next-i18next/pages';
 
-import { SERIE_REWARD_TYPES } from '@/features/serie/serie.constants';
 import type { SerieArcTexts, SerieEpisode } from '@/features/serie/serie.types';
+import { useLocale } from '@/integrations/next-i18next/use-locale';
 
 type SerieEpisodeRewardsProps = {
   episode: SerieEpisode;
   texts: SerieArcTexts;
+  watched: boolean;
 };
 
 export function SerieEpisodeRewards({
   episode,
   texts,
+  watched,
 }: SerieEpisodeRewardsProps) {
-  const { t } = useTranslation();
-  const hasRewards = Object.values(episode.rewards).some(ids => ids.length > 0);
+  const { t } = useTranslation(['common', 'cards']);
+  const locale = useLocale();
 
   return (
     <Box className="p-3">
@@ -72,24 +74,21 @@ export function SerieEpisodeRewards({
         ) : null}
       </Flex>
 
-      {hasRewards ? (
-        <Flex direction="column" gap="1" mt="2">
-          {SERIE_REWARD_TYPES.map(({ key, labelKey }) => {
-            const ids = episode.rewards[key];
-            if (!ids.length) {
-              return null;
-            }
-
-            return (
-              <Text key={key} as="p" size="1" className="text-foreground/80">
-                <Text as="span" weight="medium" className="text-foreground">
-                  {t(labelKey)}:
-                </Text>{' '}
-                {ids.join(', ')}
-              </Text>
-            );
-          })}
-        </Flex>
+      {episode.rewards.length > 0 ? (
+        <Text as="p" size="1" mt="2" className="text-foreground/80">
+          {watched
+            ? t('serie.rewards_cards', {
+                count: episode.rewards.length,
+                cards: new Intl.ListFormat(locale).format(
+                  episode.rewards.map(slug =>
+                    t(`${slug}.name`, { ns: 'cards', defaultValue: slug }),
+                  ),
+                ),
+              })
+            : t('serie.rewards_cards_locked', {
+                count: episode.rewards.length,
+              })}
+        </Text>
       ) : null}
     </Box>
   );

@@ -99,7 +99,7 @@ const texts = (
   ...(summary && { description: summary[locale] }),
 });
 
-export function normalizeResearch(input: unknown) {
+export function normalizeResearch(input: unknown, cards: Card[]) {
   const sagas = researchSchema.parse(input).sort(byOrder);
   const arcs = sagas.flatMap(saga =>
     saga.arcs.sort(byOrder).map(arc => ({ ...arc, sagaSlug: saga.slug })),
@@ -202,13 +202,9 @@ export function normalizeResearch(input: unknown) {
       closesArc: episode.closesArc,
       closesSaga: episode.closesSaga,
       experience: episode.experience,
-      rewards: {
-        characters: [],
-        items: [],
-        fruits: [],
-        swords: [],
-        boats: [],
-      },
+      rewards: cards
+        .filter(card => card.episode === episode.number)
+        .map(card => card.slug),
     })),
     locales: {
       es: localeTexts('es'),
@@ -281,12 +277,14 @@ if (import.meta.main) {
     };
   });
 
-  const { sagas, arcs, episodes, locales, arcTexts } =
-    normalizeResearch(research);
   const { cards, cardTexts } = normalizeCards(
     readdirSync(charactersDir).map(file =>
       readJson(path.join(charactersDir, file)),
     ),
+  );
+  const { sagas, arcs, episodes, locales, arcTexts } = normalizeResearch(
+    research,
+    cards,
   );
   writeJson(path.join(dataDir, 'sagas.json'), sagas);
   writeJson(path.join(dataDir, 'arcs.json'), arcs);

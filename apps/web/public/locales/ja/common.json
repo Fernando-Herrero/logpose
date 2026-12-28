@@ -698,6 +698,8 @@
     "no_episodes": "このアークのエピソードはまだインポートされていません",
     "filler": "フィラー",
     "rewards_heading": "報酬",
+    "rewards_cards_other": "カード：{{cards}}",
+    "rewards_cards_locked_other": "未発見のカード：{{count}}枚",
     "viewed_chapter": "視聴済み",
     "show_rewards": "報酬を見る",
     "hide_rewards": "報酬を隠す",

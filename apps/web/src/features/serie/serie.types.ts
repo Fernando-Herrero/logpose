@@ -13,8 +13,6 @@ export type SerieArc = z.infer<typeof arcSchema>;
 
 export type SerieEpisode = z.infer<typeof episodeSchema>;
 
-export type SerieEpisodeRewards = SerieEpisode['rewards'];
-
 export type SerieArcTexts = z.infer<typeof arcTextsSchema>;
 
 export type SerieProgressState = z.infer<

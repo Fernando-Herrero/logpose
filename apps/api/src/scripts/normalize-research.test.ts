@@ -2,14 +2,6 @@ import { describe, expect, it } from 'vitest';
 
 import { normalizeCards, normalizeResearch } from './normalize-research.js';
 
-const noRewards = {
-  characters: [],
-  items: [],
-  fruits: [],
-  swords: [],
-  boats: [],
-};
-
 const phrase = (slug: string) => ({
   es: `${slug} es`,
   en: `${slug} en`,
@@ -174,7 +166,7 @@ const buildInput = () => [
 
 describe('normalizeResearch', () => {
   it('devuelve exactamente sagas, arcs, episodes, locales y arcTexts', () => {
-    const result = normalizeResearch(buildInput());
+    const result = normalizeResearch(buildInput(), []);
 
     expect(Object.keys(result).sort()).toEqual([
       'arcTexts',
@@ -188,14 +180,14 @@ describe('normalizeResearch', () => {
   });
 
   it('ordena las sagas por su order, no por el orden de entrada', () => {
-    expect(normalizeResearch(buildInput()).sagas).toStrictEqual([
+    expect(normalizeResearch(buildInput(), []).sagas).toStrictEqual([
       { slug: 'east-blue', totalArcs: 2, totalEpisodes: 5 },
       { slug: 'alabasta', totalArcs: 2, totalEpisodes: 3 },
     ]);
   });
 
   it('ordena los arcos por el order de su saga y luego por su order, no por su primer episodio', () => {
-    expect(normalizeResearch(buildInput()).arcs).toStrictEqual([
+    expect(normalizeResearch(buildInput(), []).arcs).toStrictEqual([
       {
         slug: 'buggy-side-story',
         sagaSlug: 'east-blue',
@@ -233,7 +225,10 @@ describe('normalizeResearch', () => {
 
   it('da a cada arco como firstEpisode su episodio más bajo, aunque su order vaya antes que el de otro arco con episodios más bajos', () => {
     const firstOf = Object.fromEntries(
-      normalizeResearch(buildInput()).arcs.map(a => [a.slug, a.firstEpisode]),
+      normalizeResearch(buildInput(), []).arcs.map(a => [
+        a.slug,
+        a.firstEpisode,
+      ]),
     );
 
     expect(firstOf).toStrictEqual({
@@ -246,7 +241,7 @@ describe('normalizeResearch', () => {
 
   it('lleva en skippableEpisodes los episodios filler y recap de cada arco en orden ascendente, sin los mixed ni los canon', () => {
     const skippableOf = Object.fromEntries(
-      normalizeResearch(buildInput()).arcs.map(a => [
+      normalizeResearch(buildInput(), []).arcs.map(a => [
         a.slug,
         a.skippableEpisodes,
       ]),
@@ -261,14 +256,19 @@ describe('normalizeResearch', () => {
   });
 
   it('ordena los episodios por número ascendente', () => {
-    const numbers = normalizeResearch(buildInput()).episodes.map(e => e.number);
+    const numbers = normalizeResearch(buildInput(), []).episodes.map(
+      e => e.number,
+    );
 
     expect(numbers).toStrictEqual([45, 46, 47, 48, 53, 80, 91, 92]);
   });
 
   it('asigna cada episodio al arco donde aparece, no al que lo contiene por episodeRange', () => {
     const arcOf = Object.fromEntries(
-      normalizeResearch(buildInput()).episodes.map(e => [e.number, e.arcSlug]),
+      normalizeResearch(buildInput(), []).episodes.map(e => [
+        e.number,
+        e.arcSlug,
+      ]),
     );
 
     expect(arcOf).toStrictEqual({
@@ -285,7 +285,7 @@ describe('normalizeResearch', () => {
 
   it('da a cada episodio la XP de su tipo, sus eventos y los cierres de arco y saga', () => {
     const experience = Object.fromEntries(
-      normalizeResearch(buildInput()).episodes.map(e => [
+      normalizeResearch(buildInput(), []).episodes.map(e => [
         e.number,
         e.experience,
       ]),
@@ -303,12 +303,22 @@ describe('normalizeResearch', () => {
     });
   });
 
-  it('deja rewards vacío en todos los episodios y sin más campos', () => {
-    const { episodes } = normalizeResearch(buildInput());
+  it('lleva en rewards las cartas que da cada episodio y sin más campos', () => {
+    const card = {
+      characterSlug: 'buggy',
+      rarity: 'common' as const,
+      episode: 46,
+    };
+    const { episodes } = normalizeResearch(buildInput(), [
+      { ...card, slug: 'buggy-orange-town' },
+      { ...card, slug: 'nami-thief' },
+    ]);
 
     expect(episodes).toHaveLength(8);
     for (const episode of episodes) {
-      expect(episode.rewards).toStrictEqual(noRewards);
+      expect(episode.rewards).toStrictEqual(
+        episode.number === 46 ? ['buggy-orange-town', 'nami-thief'] : [],
+      );
       expect(Object.keys(episode).sort()).toEqual([
         'adaptsChapters',
         'arcSlug',
@@ -325,7 +335,7 @@ describe('normalizeResearch', () => {
 
   it('lleva en cada episodio su tipo, sus capítulos, sus eventos y si cierra arco o saga', () => {
     const byNumber = Object.fromEntries(
-      normalizeResearch(buildInput()).episodes.map(
+      normalizeResearch(buildInput(), []).episodes.map(
         ({ number, type, adaptsChapters, events, closesArc, closesSaga }) => [
           number,
           { type, adaptsChapters, events, closesArc, closesSaga },
@@ -354,7 +364,7 @@ describe('normalizeResearch', () => {
   });
 
   it('genera el locale es con fallback a title.en y description solo si hay summary, sin episodios', () => {
-    expect(normalizeResearch(buildInput()).locales.es).toStrictEqual({
+    expect(normalizeResearch(buildInput(), []).locales.es).toStrictEqual({
       sagas: {
         'east-blue': { name: 'East Blue', nameJa: 'イーストブルー編' },
         alabasta: { name: 'Alabasta', nameJa: 'アラバスタ編' },
@@ -372,7 +382,7 @@ describe('normalizeResearch', () => {
   });
 
   it('genera el locale en con title.en y summary.en', () => {
-    expect(normalizeResearch(buildInput()).locales.en).toStrictEqual({
+    expect(normalizeResearch(buildInput(), []).locales.en).toStrictEqual({
       sagas: {
         'east-blue': { name: 'East Blue', nameJa: 'イーストブルー編' },
         alabasta: { name: 'Alabasta', nameJa: 'アラバスタ編' },
@@ -390,7 +400,7 @@ describe('normalizeResearch', () => {
   });
 
   it('genera el locale ja con title.ja y fallback a title.en cuando falta', () => {
-    expect(normalizeResearch(buildInput()).locales.ja).toStrictEqual({
+    expect(normalizeResearch(buildInput(), []).locales.ja).toStrictEqual({
       sagas: {
         'east-blue': { name: 'イーストブルー編', nameJa: 'イーストブルー編' },
         alabasta: { name: 'アラバスタ編', nameJa: 'アラバスタ編' },
@@ -468,7 +478,9 @@ describe('normalizeResearch', () => {
   ] as const)(
     'genera un fichero de textos por arco en %s con su nombre, sus episodios y las frases de sus eventos',
     (locale, episodes, names) => {
-      expect(normalizeResearch(buildInput()).arcTexts[locale]).toStrictEqual({
+      expect(
+        normalizeResearch(buildInput(), []).arcTexts[locale],
+      ).toStrictEqual({
         'buggy-side-story': {
           name: names['buggy-side-story'],
           episodes: { 46: episodes[46], 47: episodes[47] },
@@ -498,7 +510,7 @@ describe('normalizeResearch', () => {
   );
 
   it('no crea la clave description cuando el arco o el episodio no trae summary', () => {
-    const { locales, arcTexts } = normalizeResearch(buildInput());
+    const { locales, arcTexts } = normalizeResearch(buildInput(), []);
 
     for (const locale of ['es', 'en', 'ja'] as const) {
       expect('description' in locales[locale].arcs['buggy-side-story']!).toBe(
@@ -534,7 +546,7 @@ describe('normalizeResearch', () => {
       },
     ];
 
-    expect(() => normalizeResearch(input)).toThrow(/46/);
+    expect(() => normalizeResearch(input, [])).toThrow(/46/);
   });
 
   it.each([
@@ -567,12 +579,12 @@ describe('normalizeResearch', () => {
     const input = buildInput();
     corrupt(input);
 
-    expect(() => normalizeResearch(input)).toThrow();
+    expect(() => normalizeResearch(input, [])).toThrow();
   });
 
   it('lanza si la entrada no es un array de sagas', () => {
-    expect(() => normalizeResearch({})).toThrow();
-    expect(() => normalizeResearch(null)).toThrow();
+    expect(() => normalizeResearch({}, [])).toThrow();
+    expect(() => normalizeResearch(null, [])).toThrow();
   });
 });
 

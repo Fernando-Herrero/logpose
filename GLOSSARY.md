@@ -127,4 +127,4 @@ _Evitar_: v2 a secas.
 Lo mismo. En el código, `experience`; en la interfaz y en los docs, XP.
 
 **`rewards`**:
-`episode.rewards` son solo las cartas que da un episodio, por categoría; la XP va aparte en `experience`. «Logro» queda para `Achievement`.
+`episode.rewards` son solo las cartas que da un episodio, por su `slug`; la XP va aparte en `experience`. «Logro» queda para `Achievement`.

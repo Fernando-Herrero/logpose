@@ -6,6 +6,7 @@ import { ORPCModule } from '@orpc/nest';
 
 import { CoreModule } from './core.module.js';
 import { AuthModule } from './features/auth/auth.module.js';
+import { CardsModule } from './features/cards/cards.module.js';
 import { CommentsModule } from './features/comments/comments.module.js';
 import { ContactModule } from './features/contact/contact.module.js';
 import { HealthModule } from './features/health/health.module.js';
@@ -29,6 +30,7 @@ import { OrpcDocsController } from './integrations/orpc/orpc-docs.controller.js'
     UsersModule,
     HealthModule,
     SerieModule,
+    CardsModule,
     ProgressModule,
     PostsModule,
     CommentsModule,

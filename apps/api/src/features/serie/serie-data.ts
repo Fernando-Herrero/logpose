@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { cardSchema } from '@logpose/contracts/common/card.schemas';
 import {
   arcSchema,
   episodeSchema,
@@ -23,6 +24,7 @@ function readSerieFile<T>(fileName: string, schema: z.ZodType<T>) {
 export const sagas = readSerieFile('sagas.json', sagaSchema);
 export const arcs = readSerieFile('arcs.json', arcSchema);
 const episodes = readSerieFile('episodes.json', episodeSchema);
+export const cards = readSerieFile('cards.json', cardSchema);
 
 export const totalExperience = experienceUpTo(episodes.length);
 

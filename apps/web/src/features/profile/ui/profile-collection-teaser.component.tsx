@@ -2,30 +2,20 @@ import { Card, Flex, Heading, Text } from '@radix-ui/themes';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next/pages';
 
-import { PROFILE_UNLOCKED_CARD_KEYS } from '@/features/profile/profile.constants';
-import type { ProfileUser } from '@/features/profile/profile.types';
+import { useUnlockedCards } from '@/features/cards/api/use-cards';
 
 type ProfileCollectionTeaserProps = {
-  unlockedCards: ProfileUser['unlockedCards'];
+  lastWatchedEpisode: number;
   isOwner?: boolean;
 };
 
 export function ProfileCollectionTeaser({
-  unlockedCards,
+  lastWatchedEpisode,
   isOwner = true,
 }: ProfileCollectionTeaserProps) {
   const { t } = useTranslation();
 
-  const totalUnlocked = PROFILE_UNLOCKED_CARD_KEYS.reduce(
-    (sum, key) => sum + unlockedCards[key].length,
-    0,
-  );
-
-  const breakdown = PROFILE_UNLOCKED_CARD_KEYS.map(key => ({
-    key,
-    count: unlockedCards[key].length,
-    label: t(`profile.collection_${key}`),
-  })).filter(item => item.count > 0);
+  const unlockedCards = useUnlockedCards(lastWatchedEpisode);
 
   return (
     <Card asChild className="card p-4">
@@ -49,47 +39,9 @@ export function ProfileCollectionTeaser({
           ) : null}
         </Flex>
 
-        <Text as="p" size="2" mb="3" className="text-foreground/85">
-          {t('profile.collection_total', { count: totalUnlocked })}
+        <Text as="p" size="2" className="text-foreground/85">
+          {t('profile.collection_total', { count: unlockedCards.length })}
         </Text>
-
-        {breakdown.length === 0 ? (
-          <Text as="p" size="2" className="text-foreground/50 italic">
-            {t(
-              isOwner
-                ? 'profile.collection_empty'
-                : 'profile.collection_empty_other',
-            )}
-          </Text>
-        ) : (
-          <Flex asChild direction="column" gap="2">
-            <dl className="m-0">
-              {breakdown.map(item => (
-                <Flex
-                  asChild
-                  key={item.key}
-                  align="center"
-                  justify="between"
-                  gap="3"
-                >
-                  <div className="tile">
-                    <Text asChild size="2" className="text-foreground/85">
-                      <dt>{item.label}</dt>
-                    </Text>
-                    <Text
-                      asChild
-                      size="2"
-                      weight="bold"
-                      className="text-highlight"
-                    >
-                      <dd className="m-0">{item.count}</dd>
-                    </Text>
-                  </div>
-                </Flex>
-              ))}
-            </dl>
-          </Flex>
-        )}
       </section>
     </Card>
   );

@@ -656,14 +656,7 @@
     "follow_list_empty_following": "Aún no sigue a nadie.",
     "collection_title": "Colección",
     "collection_view_all": "Ver cartas",
-    "collection_total": "{{count}} cartas desbloqueadas",
-    "collection_empty": "Las cartas todavía no están disponibles.",
-    "collection_empty_other": "Las cartas todavía no están disponibles.",
-    "collection_characters": "Personajes",
-    "collection_items": "Objetos",
-    "collection_fruits": "Frutas",
-    "collection_swords": "Espadas",
-    "collection_boats": "Barcos"
+    "collection_total": "{{count}} cartas desbloqueadas"
   },
   "search": {
     "title": "Buscar",

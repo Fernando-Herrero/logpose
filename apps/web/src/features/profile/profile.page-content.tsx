@@ -129,10 +129,14 @@ function ProfilePageBody({ user, isOwner, isFollowing }: ProfilePageBodyProps) {
                   <ProfileFollowCountsCard userId={user._id} />
                 </Suspense>
               </ErrorBoundary>
-              <ProfileCollectionTeaser
-                unlockedCards={user.unlockedCards}
-                isOwner={isOwner}
-              />
+              <ErrorBoundary FallbackComponent={QueryErrorFallback}>
+                <Suspense fallback={<Skeleton height="94px" />}>
+                  <ProfileCollectionTeaser
+                    lastWatchedEpisode={user.lastWatchedEpisode}
+                    isOwner={isOwner}
+                  />
+                </Suspense>
+              </ErrorBoundary>
             </Grid>
           </Grid>
 

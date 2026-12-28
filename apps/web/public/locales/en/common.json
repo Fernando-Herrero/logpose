@@ -656,14 +656,7 @@
     "follow_list_empty_following": "Not following anyone yet.",
     "collection_title": "Collection",
     "collection_view_all": "View cards",
-    "collection_total": "{{count}} cards unlocked",
-    "collection_empty": "Cards are not available yet.",
-    "collection_empty_other": "Cards are not available yet.",
-    "collection_characters": "Characters",
-    "collection_items": "Items",
-    "collection_fruits": "Devil fruits",
-    "collection_swords": "Swords",
-    "collection_boats": "Ships"
+    "collection_total": "{{count}} cards unlocked"
   },
   "search": {
     "title": "Search",

@@ -306,6 +306,17 @@
           "uncommon": "Poco común",
           "rare": "Rara",
           "legendary": "Legendaria"
+        },
+        "filters": {
+          "status_label": "Mostrar cartas",
+          "status": {
+            "all": "Todas",
+            "unlocked": "Tuyas",
+            "locked": "Bloqueadas"
+          },
+          "rarity_label": "Rareza",
+          "all_rarities": "Todas las rarezas",
+          "empty": "No hay cartas con estos filtros."
         }
       },
       "admin": {

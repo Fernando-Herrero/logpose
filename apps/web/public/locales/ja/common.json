@@ -302,6 +302,17 @@
           "uncommon": "アンコモン",
           "rare": "レア",
           "legendary": "レジェンダリー"
+        },
+        "filters": {
+          "status_label": "表示するカード",
+          "status": {
+            "all": "すべて",
+            "unlocked": "獲得済み",
+            "locked": "未解除"
+          },
+          "rarity_label": "レアリティ",
+          "all_rarities": "すべてのレアリティ",
+          "empty": "条件に合うカードはありません。"
         }
       },
       "admin": {

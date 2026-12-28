@@ -306,6 +306,17 @@
           "uncommon": "Uncommon",
           "rare": "Rare",
           "legendary": "Legendary"
+        },
+        "filters": {
+          "status_label": "Show cards",
+          "status": {
+            "all": "All",
+            "unlocked": "Yours",
+            "locked": "Locked"
+          },
+          "rarity_label": "Rarity",
+          "all_rarities": "All rarities",
+          "empty": "No cards match these filters."
         }
       },
       "admin": {

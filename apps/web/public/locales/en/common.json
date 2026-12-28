@@ -319,6 +319,10 @@
           "empty": "No cards match these filters."
         },
         "detail": {
+          "view_label": "View",
+          "view_card": "Card",
+          "view_info": "Details",
+          "reel": "Their cards",
           "name": "Name",
           "description": "Description",
           "episode": "Episode",

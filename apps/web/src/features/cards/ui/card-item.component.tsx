@@ -26,7 +26,9 @@ export function CardItem(props: ComponentProps<typeof CardDetail>) {
         </Dialog.Trigger>
         <Dialog.Content
           maxWidth="760px"
-          className="border-highlight/20 bg-page/95 border"
+          // Arriba y no centrado: así la carta no se mueve al cambiar el alto
+          align="start"
+          className="border-highlight/20 bg-page border"
         >
           <Dialog.Close>
             <IconButton

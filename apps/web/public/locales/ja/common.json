@@ -315,6 +315,10 @@
           "empty": "条件に合うカードはありません。"
         },
         "detail": {
+          "view_label": "表示",
+          "view_card": "カード",
+          "view_info": "詳細",
+          "reel": "このキャラクターのカード",
           "name": "名前",
           "description": "説明",
           "episode": "話数",

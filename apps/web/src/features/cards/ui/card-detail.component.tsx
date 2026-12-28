@@ -1,18 +1,15 @@
 import type { cardSchema } from '@logpose/contracts/common/card.schemas';
-import {
-  Box,
-  DataList,
-  Dialog,
-  Flex,
-  Grid,
-  IconButton,
-} from '@radix-ui/themes';
+import { Box, Grid, SegmentedControl } from '@radix-ui/themes';
+import classNames from 'classnames';
 import { useTranslation } from 'next-i18next/pages';
 import { useState } from 'react';
 import type * as z from 'zod/v4';
 
-import { Icon } from '@/components/icons/icon';
+import { useUnlockedCards } from '@/features/cards/api/use-cards';
+import { CardArrow } from '@/features/cards/ui/card-arrow.component';
 import { CardFace } from '@/features/cards/ui/card-face.component';
+import { CardInfo } from '@/features/cards/ui/card-info.component';
+import { CardReel } from '@/features/cards/ui/card-reel.component';
 
 type Card = z.infer<typeof cardSchema>;
 
@@ -28,94 +25,83 @@ export function CardDetail({
   initialCard,
   lastWatchedEpisode,
 }: CardDetailProps) {
-  const { t } = useTranslation(['common', 'cards']);
-  const [card, setCard] = useState(initialCard);
+  const { t } = useTranslation();
+  const [galleryCard, setGalleryCard] = useState(initialCard);
+  const [reelCard, setReelCard] = useState<Card>();
+  const [view, setView] = useState('card');
+  const card = reelCard ?? galleryCard;
   const unlocked = card.episode <= lastWatchedEpisode;
+  const characterCards = useUnlockedCards(lastWatchedEpisode).filter(
+    ({ characterSlug }) => characterSlug === card.characterSlug,
+  );
 
-  /** Da la vuelta en los extremos: un botón desactivado perdería el foco del teclado. */
-  const move = (step: number) =>
-    setCard(cards.at((cards.indexOf(card) + step) % cards.length) ?? card);
+  /** Sigue por la galería aunque se haya elegido otra en el carrete, que puede estar fuera de los filtros. */
+  const index = cards.indexOf(galleryCard);
+  const arrow = (direction: 'previous' | 'next') => {
+    const target = cards[direction === 'previous' ? index - 1 : index + 1];
+    return (
+      <CardArrow
+        direction={direction}
+        disabled={!target}
+        onClick={() => {
+          if (!target) return;
+          setGalleryCard(target);
+          setReelCard(undefined);
+        }}
+      />
+    );
+  };
 
   return (
-    // El hueco de la derecha y, en móvil, la carta más estrecha dejan sitio al botón de cerrar
+    // El hueco de la derecha deja sitio al botón de cerrar
     <Grid columns={{ initial: '1', sm: '2' }} gap="5" className="sm:pr-8">
-      <Box className="mx-auto w-full max-w-60 sm:max-w-75">
+      <SegmentedControl.Root
+        aria-label={t('dashboard.pages.cards.detail.view_label')}
+        value={view}
+        onValueChange={setView}
+        className="mx-auto sm:hidden"
+      >
+        <SegmentedControl.Item value="card">
+          {t('dashboard.pages.cards.detail.view_card')}
+        </SegmentedControl.Item>
+        <SegmentedControl.Item value="info">
+          {t('dashboard.pages.cards.detail.view_info')}
+        </SegmentedControl.Item>
+      </SegmentedControl.Root>
+      {/* En móvil, carta y ficha comparten hueco: al cambiar, el carrete no se mueve */}
+      <Box
+        className={classNames(
+          'relative mx-auto w-full max-w-75 max-sm:col-start-1 max-sm:row-start-2',
+          view !== 'card' && 'max-sm:invisible',
+        )}
+      >
         <CardFace key={card.slug} card={card} unlocked={unlocked} large />
+        {arrow('previous')}
+        {arrow('next')}
       </Box>
-      {cards.length > 1 && (
-        <Flex justify="center" gap="5" className="sm:order-last sm:col-span-2">
-          <IconButton
-            variant="outline"
-            color="gray"
-            size="3"
-            aria-label={t('dashboard.pages.cards.detail.previous')}
-            onClick={() => move(-1)}
-          >
-            <Icon.CaretLeft size={18} />
-          </IconButton>
-          <IconButton
-            variant="outline"
-            color="gray"
-            size="3"
-            aria-label={t('dashboard.pages.cards.detail.next')}
-            onClick={() => move(1)}
-          >
-            <Icon.CaretRight size={18} />
-          </IconButton>
-        </Flex>
+      <Box
+        aria-live="polite"
+        className={classNames(
+          'bg-deep rounded-xl p-5 max-sm:col-start-1 max-sm:row-start-2',
+          view !== 'info' && 'max-sm:invisible',
+        )}
+      >
+        <CardInfo
+          card={card}
+          unlocked={unlocked}
+          lastWatchedEpisode={lastWatchedEpisode}
+        />
+      </Box>
+      {/* En una bloqueada diría de quién es la carta */}
+      {unlocked && characterCards.length > 1 && (
+        <CardReel
+          // Al pasar de carta con las flechas, el carrete nace de nuevo y se centra
+          key={galleryCard.slug}
+          cards={characterCards}
+          current={card}
+          onSelect={setReelCard}
+        />
       )}
-      <Box aria-live="polite" className="bg-deep rounded-xl p-5">
-        <DataList.Root orientation="vertical" size="3">
-          <DataList.Item>
-            <DataList.Label>
-              {t('dashboard.pages.cards.detail.name')}
-            </DataList.Label>
-            <DataList.Value>
-              <Dialog.Title size="6" mb="0" className="text-highlight">
-                {unlocked
-                  ? t(`${card.slug}.name`, {
-                      ns: 'cards',
-                      defaultValue: card.slug,
-                    })
-                  : '???'}
-              </Dialog.Title>
-            </DataList.Value>
-          </DataList.Item>
-          <DataList.Item>
-            <DataList.Label>
-              {t('dashboard.pages.cards.detail.description')}
-            </DataList.Label>
-            <DataList.Value>
-              <Dialog.Description size="3">
-                {unlocked
-                  ? t(`${card.slug}.description`, {
-                      ns: 'cards',
-                      defaultValue: '',
-                    })
-                  : t('dashboard.pages.cards.detail.missing', {
-                      count: card.episode - lastWatchedEpisode,
-                    })}
-              </Dialog.Description>
-            </DataList.Value>
-          </DataList.Item>
-          <DataList.Item>
-            <DataList.Label>
-              {t('dashboard.pages.cards.detail.episode')}
-            </DataList.Label>
-            <DataList.Value>{card.episode}</DataList.Value>
-          </DataList.Item>
-          <DataList.Item>
-            <DataList.Label>
-              {t('dashboard.pages.cards.detail.rarity')}
-            </DataList.Label>
-            <DataList.Value>
-              {unlocked
-                ? t(`dashboard.pages.cards.rarity.${card.rarity}`)
-                : '???'}
-            </DataList.Value>
-          </DataList.Item>
-        </DataList.Root>
-      </Box>
     </Grid>
   );
 }

@@ -27,7 +27,10 @@ export function CardItem({ card, unlocked }: CardItemProps) {
           justify="center"
           className="card-back border-highlight/15 aspect-5/7 rounded-xl border"
         >
-          <Text size="2" className="font-road-captain text-highlight/70">
+          <Text
+            size="2"
+            className="text-highlight bg-page rounded-lg px-2 py-1"
+          >
             {t('dashboard.pages.cards.episode', { number: card.episode })}
           </Text>
         </Flex>
